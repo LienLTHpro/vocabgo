@@ -1,7 +1,7 @@
 /* VocabGo Shadowing service worker (works under any sub-path, e.g. GitHub Pages /<repo>/).
    app shell + data: network-first, cache fallback · daily news: always network (no HTTP cache), cache only for offline
    images: cache-first · audio: recently played files cached whole (LRU), Range requests served from cache */
-const V = 'v6', SHELL = 'vg2-shell-' + V, MEDIA = 'vg2-media-' + V, AUDIO = 'vg2-audio-' + V, AUDIO_MAX = 40;
+const V = 'v7', SHELL = 'vg2-shell-' + V, MEDIA = 'vg2-media-' + V, AUDIO = 'vg2-audio-' + V, AUDIO_MAX = 40;
 const SHELL_FILES = ['./', 'index.html', 'app.css', 'onboard.css', 'app.js', 'icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).catch(() => {})); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => ![SHELL, MEDIA, AUDIO].includes(k)).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

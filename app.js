@@ -1258,7 +1258,7 @@ function heroPlay() {
   const p = prog(LV.L.id);
   if (!LV.started) {
     LV.started = true;
-    if (prefs().blindFirst && L.strand !== 'song' && !p.listens && !LV.unlocked && !LV.isNews) LV.blindNow = true;
+    if (prefs().blindFirst && LV.L.strand !== 'song' && !p.listens && !LV.unlocked && !LV.isNews) LV.blindNow = true;
     LV.unlocked = true;
     $('#cine')?.classList.add('started');
     renderBody();
