@@ -1,0 +1,390 @@
+{
+ "id": "news-2026-12-24-k-beauty-exports-rules",
+ "kind": "news",
+ "date": "2026-12-24",
+ "level": "L4",
+ "cefr": "B2",
+ "strand": "news",
+ "topic": "beauty",
+ "title": "K-Beauty's Record Year, and the Rules Catching Up",
+ "title_vi": "Năm kỷ lục của mỹ phẩm Hàn và những quy định đuổi theo",
+ "headline_vi": "Xuất khẩu mỹ phẩm Hàn Quốc 11 tháng đạt gần 13,9 tỷ USD, tăng 34%, nhưng quy định toàn cầu thành rào cản mới",
+ "sapo_vi": "Theo Bộ Thương mại, Công nghiệp và Năng lượng Hàn Quốc, xuất khẩu mỹ phẩm từ tháng 1 đến tháng 11/2026 đạt gần 13,9 tỷ USD, tăng 34,2% và đã vượt cả năm 2025, nhiều khả năng cán mốc 15 tỷ USD cả năm. Song các quy định ngày càng chặt ở châu Âu, Mỹ, Trung Quốc về thành phần, nhãn mác và trách nhiệm sau bán hàng đang khiến chi phí của các thương hiệu nhỏ tăng lên.",
+ "sapo_en": "South Korea's cosmetics exports reached nearly fourteen billion dollars in the first eleven months of 2026, already beating last year's total, as K-beauty brands sell more to the United States, Europe, and Japan. But tougher rules on ingredients, labels, and safety around the world are making life harder and more expensive, especially for small brands.",
+ "summary_vi": "Bài nói về năm kỷ lục của mỹ phẩm Hàn Quốc, vì sao ngành này bùng nổ, những quy định mới đang thành rào cản, và ai được ai chật vật. Có nhiều cụm từ dùng ngay được khi bàn về thị trường và quy định trong công việc.",
+ "message_vi": "Vào được thị trường là phần dễ, giữ được chỗ đứng mới là phần khó.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "f"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "A record year for K-beauty",
+   "title_vi": "Năm kỷ lục của mỹ phẩm Hàn",
+   "sentences": [
+    {
+     "en": "Take a quick look at your bathroom shelf, and there is a good chance you will find at least one Korean product.",
+     "vi": "Thử nhìn nhanh lên kệ phòng tắm, rất có thể bạn sẽ thấy ít nhất một sản phẩm của Hàn Quốc.",
+     "speaker": "N"
+    },
+    {
+     "en": "You are definitely not the only one, because Korean beauty, or K-beauty, is having its biggest year ever.",
+     "vi": "Chắc chắn bạn không phải người duy nhất, vì mỹ phẩm Hàn, hay K-beauty, đang có năm thành công nhất từ trước tới nay.",
+     "speaker": "N"
+    },
+    {
+     "en": "New figures from South Korea's trade ministry show that cosmetics exports reached nearly fourteen billion dollars from January to November.",
+     "vi": "Số liệu mới của Bộ Thương mại Hàn Quốc cho thấy xuất khẩu mỹ phẩm từ tháng Một đến tháng Mười Một đạt gần mười bốn tỷ đô la.",
+     "speaker": "N"
+    },
+    {
+     "en": "That is up about thirty four percent from a year earlier, and it already beats the total for the whole of 2025.",
+     "vi": "Con số này tăng khoảng ba mươi bốn phần trăm so với một năm trước và đã vượt tổng cả năm 2025.",
+     "speaker": "N"
+    },
+    {
+     "en": "November alone was especially strong, with exports jumping more than fifty percent compared with the same month last year.",
+     "vi": "Riêng tháng Mười Một đặc biệt mạnh, xuất khẩu tăng vọt hơn năm mươi phần trăm so với cùng tháng năm ngoái.",
+     "speaker": "N"
+    },
+    {
+     "en": "If December sales stay anywhere near November's level, exports for the full year should pass fifteen billion dollars.",
+     "vi": "Nếu doanh số tháng Mười Hai giữ được gần mức tháng Mười Một, xuất khẩu cả năm sẽ vượt mười lăm tỷ đô la.",
+     "speaker": "N"
+    },
+    {
+     "en": "Last year, South Korea had already become the world's second largest cosmetics exporter, behind only France.",
+     "vi": "Năm ngoái, Hàn Quốc đã trở thành nước xuất khẩu mỹ phẩm lớn thứ hai thế giới, chỉ sau Pháp.",
+     "speaker": "N"
+    },
+    {
+     "en": "For a country of about fifty million people, that is a remarkable result.",
+     "vi": "Với một quốc gia khoảng năm mươi triệu dân, đó là một kết quả đáng nể.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "What is driving the boom",
+   "title_vi": "Điều gì tạo nên cơn sốt",
+   "sentences": [
+    {
+     "en": "So what is driving this boom, and why is it happening now rather than ten years ago?",
+     "vi": "Vậy điều gì đang tạo nên cơn sốt này, và vì sao nó diễn ra bây giờ chứ không phải mười năm trước?",
+     "speaker": "N"
+    },
+    {
+     "en": "One big reason is that Korean brands no longer depend so heavily on China, which used to be their main market.",
+     "vi": "Một lý do lớn là các thương hiệu Hàn không còn phụ thuộc quá nhiều vào Trung Quốc, nơi từng là thị trường chính của họ.",
+     "speaker": "N"
+    },
+    {
+     "en": "Today they are selling much more to the United States, Europe, and Japan, as well as to newer markets.",
+     "vi": "Ngày nay họ bán nhiều hơn hẳn sang Mỹ, châu Âu và Nhật Bản, cũng như sang các thị trường mới hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "Brazil is a good example, as monthly shipments there doubled to about one hundred million dollars this November.",
+     "vi": "Brazil là ví dụ điển hình, khi hàng xuất sang đây trong tháng Mười Một năm nay tăng gấp đôi, lên khoảng một trăm triệu đô la.",
+     "speaker": "N"
+    },
+    {
+     "en": "The way products are sold has also changed, especially for smaller and newer brands.",
+     "vi": "Cách bán hàng cũng đã thay đổi, nhất là với các thương hiệu nhỏ và mới.",
+     "speaker": "N"
+    },
+    {
+     "en": "In the past, big companies relied on department stores, duty-free shops, and local distributors to reach customers abroad.",
+     "vi": "Trước đây, các công ty lớn dựa vào trung tâm thương mại, cửa hàng miễn thuế và nhà phân phối địa phương để tiếp cận khách nước ngoài.",
+     "speaker": "N"
+    },
+    {
+     "en": "Now, many indie brands sell directly to shoppers through online platforms like Amazon and TikTok.",
+     "vi": "Giờ đây, nhiều thương hiệu độc lập bán thẳng cho người mua qua các nền tảng trực tuyến như Amazon và TikTok.",
+     "speaker": "N"
+    },
+    {
+     "en": "A clever product, a fair price, and one viral video can sometimes do more than an expensive store in a shopping mall.",
+     "vi": "Một sản phẩm khéo, giá phải chăng và một video lan truyền đôi khi làm được nhiều hơn một cửa hàng đắt đỏ trong trung tâm thương mại.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "The new barrier: rules",
+   "title_vi": "Rào cản mới: quy định",
+   "sentences": [
+    {
+     "en": "However, success brings new challenges, and the biggest one right now is a growing pile of rules around the world.",
+     "vi": "Tuy nhiên, thành công kéo theo thách thức mới, và lớn nhất lúc này là núi quy định ngày càng dày trên khắp thế giới.",
+     "speaker": "N"
+    },
+    {
+     "en": "In Europe, labels must now give more detail about fragrance ingredients that can cause allergies.",
+     "vi": "Ở châu Âu, nhãn sản phẩm giờ phải ghi chi tiết hơn về các thành phần hương liệu có thể gây dị ứng.",
+     "speaker": "N"
+    },
+    {
+     "en": "From October 2027, the European Union will also limit tiny plastic particles added on purpose to products you wash off.",
+     "vi": "Từ tháng Mười năm 2027, Liên minh châu Âu cũng sẽ hạn chế hạt vi nhựa được cố ý cho vào các sản phẩm rửa trôi.",
+     "speaker": "N"
+    },
+    {
+     "en": "France and New Zealand are cracking down on so-called forever chemicals, which stay in the environment for a very long time.",
+     "vi": "Pháp và New Zealand đang siết chặt các hóa chất vĩnh cửu, loại tồn tại trong môi trường rất lâu.",
+     "speaker": "N"
+    },
+    {
+     "en": "In the United States, regulators have made it clearer how companies must recall unsafe products.",
+     "vi": "Ở Mỹ, cơ quan quản lý đã làm rõ hơn cách các công ty phải thu hồi sản phẩm không an toàn.",
+     "speaker": "N"
+    },
+    {
+     "en": "China wants more data on new ingredients, and South Korea itself will start stricter safety checks in 2028.",
+     "vi": "Trung Quốc đòi thêm dữ liệu về thành phần mới, còn chính Hàn Quốc sẽ bắt đầu kiểm tra an toàn chặt hơn từ năm 2028.",
+     "speaker": "N"
+    },
+    {
+     "en": "As one industry insider put it, getting into a new market is now the easy part.",
+     "vi": "Như một người trong ngành nhận xét, vào được thị trường mới giờ là phần dễ.",
+     "speaker": "N"
+    },
+    {
+     "en": "The hard part is all the cost and responsibility that come after you arrive.",
+     "vi": "Phần khó là tất cả chi phí và trách nhiệm theo sau khi đã vào được.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "Who wins and who struggles",
+   "title_vi": "Ai được, ai chật vật",
+   "sentences": [
+    {
+     "en": "In practice, a brand must name a responsible person in each country and report any side effects customers have.",
+     "vi": "Trên thực tế, thương hiệu phải cử người chịu trách nhiệm ở từng nước và báo cáo mọi tác dụng phụ mà khách hàng gặp phải.",
+     "speaker": "N"
+    },
+    {
+     "en": "For big companies with legal teams, that is manageable, even if it is annoying and expensive.",
+     "vi": "Với công ty lớn có đội pháp chế, việc này vẫn xoay xở được, dù phiền và tốn kém.",
+     "speaker": "N"
+    },
+    {
+     "en": "For small brands that rely on outside factories to make their products, it could mean slower launches and higher costs.",
+     "vi": "Với thương hiệu nhỏ phải thuê nhà máy bên ngoài sản xuất, điều này có thể đồng nghĩa với ra mắt chậm hơn và chi phí cao hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "Supporters of the rules say this is a fair price to pay for safer products and less pollution.",
+     "vi": "Người ủng hộ cho rằng đây là cái giá hợp lý để có sản phẩm an toàn hơn và ít ô nhiễm hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "The worry is that the paperwork could slow down the small, creative brands that made K-beauty exciting in the first place.",
+     "vi": "Nỗi lo là thủ tục giấy tờ có thể làm chậm chân chính những thương hiệu nhỏ, sáng tạo đã làm nên sức hút của K-beauty ngay từ đầu.",
+     "speaker": "N"
+    },
+    {
+     "en": "For Vietnam, the story is close to home, since Korea and Vietnam have agreed to simplify export paperwork for cosmetics.",
+     "vi": "Với Việt Nam, câu chuyện này rất gần gũi, vì Hàn Quốc và Việt Nam đã thống nhất đơn giản hóa giấy tờ xuất khẩu mỹ phẩm.",
+     "speaker": "N"
+    },
+    {
+     "en": "It also shows that people who understand products, rules, and different markets all at once are becoming very valuable.",
+     "vi": "Nó cũng cho thấy những người vừa hiểu sản phẩm, vừa hiểu quy định và nhiều thị trường khác nhau đang ngày càng được săn đón.",
+     "speaker": "N"
+    },
+    {
+     "en": "Next time you buy a skincare product, will you check where it comes from, or just how it makes your skin feel?",
+     "vi": "Lần tới mua đồ dưỡng da, bạn sẽ xem nó đến từ đâu, hay chỉ quan tâm da mình cảm thấy thế nào?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "there is a good chance",
+   "ipa": "/ðɛr ɪz ə ɡʊd tʃæns/",
+   "vi": "rất có thể",
+   "note": "Cách nói khả năng cao mà vẫn mềm, hợp khi dự đoán trong họp. Theo sau là mệnh đề, không cần that.",
+   "example": "There is a good chance the client will ask for a discount.",
+   "example_vi": "Rất có thể khách hàng sẽ đòi giảm giá."
+  },
+  {
+   "w": "used to be",
+   "ipa": "/juːst tə bi/",
+   "vi": "từng là",
+   "note": "Nói về trạng thái trong quá khứ nay không còn. Used đọc là /juːst/, không đọc /juːzd/.",
+   "example": "This building used to be a textile factory.",
+   "example_vi": "Tòa nhà này từng là xưởng dệt."
+  },
+  {
+   "w": "relied on",
+   "ipa": "/rɪˈlaɪd ɑːn/",
+   "vi": "dựa vào, trông cậy vào",
+   "note": "Rely on + người hoặc vật. Đừng nói rely to hay rely in.",
+   "example": "Our team relied on spreadsheets before we bought the new software.",
+   "example_vi": "Trước khi mua phần mềm mới, nhóm tôi dựa vào bảng tính."
+  },
+  {
+   "w": "a growing pile of",
+   "ipa": "/ə ˈɡroʊɪŋ paɪl əv/",
+   "vi": "một đống ngày càng cao",
+   "note": "Pile là chồng, đống. Dùng hình ảnh này cho việc, email, giấy tờ, quy định đang dồn lên.",
+   "example": "I came back from holiday to a growing pile of emails.",
+   "example_vi": "Đi nghỉ về, tôi gặp một núi email ngày càng cao."
+  },
+  {
+   "w": "cracking down on",
+   "ipa": "/ˈkrækɪŋ daʊn ɑːn/",
+   "vi": "siết chặt, trấn áp",
+   "note": "Crack down on là cơ quan quản lý hoặc công ty xử lý mạnh tay một việc xấu. Danh từ là crackdown.",
+   "example": "The company is cracking down on fake reviews.",
+   "example_vi": "Công ty đang mạnh tay xử lý đánh giá giả."
+  },
+  {
+   "w": "the easy part",
+   "ipa": "/ði ˈiːzi pɑːrt/",
+   "vi": "phần dễ",
+   "note": "Hay đi cặp với the hard part để nói việc nào mới thật sự khó. Rất tự nhiên khi chia sẻ kinh nghiệm dự án.",
+   "example": "Building the prototype was the easy part, getting users was hard.",
+   "example_vi": "Làm bản mẫu là phần dễ, kéo được người dùng mới khó."
+  },
+  {
+   "w": "a fair price to pay",
+   "ipa": "/ə fɛr praɪs tə peɪ/",
+   "vi": "cái giá đáng phải trả",
+   "note": "Dùng theo nghĩa bóng: một bất tiện chấp nhận được để đổi lấy lợi ích lớn hơn.",
+   "example": "A few late nights is a fair price to pay for a successful launch.",
+   "example_vi": "Vài đêm thức muộn là cái giá đáng trả cho một lần ra mắt thành công."
+  },
+  {
+   "w": "in the first place",
+   "ipa": "/ɪn ðə fɝːst pleɪs/",
+   "vi": "ngay từ đầu",
+   "note": "Đặt cuối câu để nhắc lại lý do ban đầu. Ví dụ Why did we choose this vendor in the first place?",
+   "example": "Let's remember why we started this project in the first place.",
+   "example_vi": "Hãy nhớ vì sao ngay từ đầu chúng ta bắt tay vào dự án này."
+  },
+  {
+   "w": "close to home",
+   "ipa": "/kloʊs tə hoʊm/",
+   "vi": "gần gũi, chạm đến mình",
+   "note": "Nói một chuyện liên quan trực tiếp đến bản thân hoặc đất nước mình. Close đọc /kloʊs/ với âm s, không phải z.",
+   "example": "The news about layoffs hit close to home for many of us.",
+   "example_vi": "Tin cắt giảm nhân sự chạm đến chính nhiều người trong chúng tôi."
+  }
+ ],
+ "explainer_vi": "K-beauty là cách gọi chung mỹ phẩm Hàn Quốc, nổi tiếng với đồ dưỡng da nhiều bước, giá vừa phải và mẫu mã liên tục đổi mới. Ngày 15/12, Bộ An toàn Thực phẩm và Dược phẩm Hàn Quốc cho biết năm 2025 nước này đã là nhà xuất khẩu mỹ phẩm lớn thứ hai thế giới, đạt 11,4 tỷ USD, sau Pháp. Ngày 24/12, báo Asia Economy dẫn số liệu của Bộ Thương mại, Công nghiệp và Năng lượng: 11 tháng năm 2026 đạt khoảng 13,9 tỷ USD, tăng 34,2%. Đi kèm là làn sóng quy định mới: nhãn chất gây dị ứng ở EU, hạn chế vi nhựa từ tháng 10/2027, cấm PFAS (hóa chất vĩnh cửu) ở Pháp và New Zealand, hướng dẫn thu hồi theo luật MoCRA của Mỹ. Hàn Quốc cũng đã thống nhất với Việt Nam và Trung Quốc để đơn giản hóa hồ sơ xuất khẩu mỹ phẩm.",
+ "grammar_points": [
+  {
+   "pattern": "no longer + V",
+   "vi": "Diễn tả điều từng đúng nay không còn. Trang trọng hơn not anymore và đứng trước động từ thường.",
+   "example": "One big reason is that Korean brands no longer depend so heavily on China, which used to be their main market."
+  },
+  {
+   "pattern": "If + hiện tại, should + V (dự đoán có cơ sở)",
+   "vi": "Dùng should trong mệnh đề chính để dự đoán điều nhiều khả năng xảy ra nếu điều kiện đúng.",
+   "example": "If December sales stay anywhere near November's level, exports for the full year should pass fifteen billion dollars."
+  },
+  {
+   "pattern": "As someone put it, ...",
+   "vi": "Cách dẫn lại ý người khác một cách tự nhiên mà không cần trích nguyên văn.",
+   "example": "As one industry insider put it, getting into a new market is now the easy part."
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P19",
+   "words": [
+    "fourteen billion",
+    "thirty four percent",
+    "fifteen billion"
+   ],
+   "note_vi": "FourTEEN, fifTEEN nhấn âm cuối, còn THIRty nhấn âm đầu. Đọc rõ để người nghe không nhầm fourteen với forty."
+  },
+  {
+   "unit_id": "P09",
+   "words": [
+    "shelf",
+    "shoppers",
+    "sell",
+    "safer"
+   ],
+   "note_vi": "Phân biệt /ʃ/ trong shelf, shoppers (môi tròn, lưỡi lùi) với /s/ trong sell, safer (môi dẹt, lưỡi gần răng). Đừng đọc sell thành shell."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "How much did South Korea's cosmetics exports reach from January to November?",
+   "options": [
+    "About five billion dollars",
+    "Nearly fourteen billion dollars",
+    "Exactly fifteen billion dollars",
+    "About fifty billion dollars"
+   ],
+   "answer": 1,
+   "explain_vi": "Bộ Thương mại Hàn Quốc cho biết 11 tháng đạt gần mười bốn tỷ đô la."
+  },
+  {
+   "q": "How do many indie K-beauty brands reach customers now?",
+   "options": [
+    "Only through department stores",
+    "Directly through online platforms",
+    "Through duty-free shops only",
+    "They do not sell abroad"
+   ],
+   "answer": 1,
+   "explain_vi": "Nhiều thương hiệu độc lập bán thẳng qua nền tảng trực tuyến như Amazon, TikTok."
+  },
+  {
+   "q": "What does the industry insider say is the hard part?",
+   "options": [
+    "Getting into a market",
+    "The cost and responsibility after arriving",
+    "Designing packaging",
+    "Finding factories in Korea"
+   ],
+   "answer": 1,
+   "explain_vi": "Vào thị trường giờ là phần dễ, phần khó là chi phí và trách nhiệm sau đó."
+  },
+  {
+   "q": "Who may struggle most with the new rules?",
+   "options": [
+    "Big companies with legal teams",
+    "Small brands that use outside factories",
+    "Department stores",
+    "Customers in Brazil"
+   ],
+   "answer": 1,
+   "explain_vi": "Thương hiệu nhỏ phải thuê ngoài sản xuất có thể ra mắt chậm hơn và tốn kém hơn."
+  }
+ ],
+ "retell_prompt": "In about one minute, explain why K-beauty exports hit a record this year, what new rules are making things harder, who may struggle, and whether you think the rules are a fair price to pay.",
+ "source_notes": "Bộ Thương mại, Công nghiệp và Năng lượng Hàn Quốc: xuất khẩu mỹ phẩm tháng 1 đến 11/2026 đạt 13,895 tỷ USD, tăng 34,2%, vượt cả năm 2025 (11,418 tỷ USD); tháng 11 đạt 1,446 tỷ USD, tăng 52,8%; tháng 12 cần khoảng 1,105 tỷ USD để vượt 15 tỷ USD; đa dạng hóa từ Trung Quốc sang Mỹ, châu Âu, Nhật; thương hiệu indie bán trực tiếp qua Amazon, TikTok, trước kia công ty lớn dựa vào trung tâm thương mại, cửa hàng miễn thuế, nhà phân phối; quy định: EU nhãn chất gây dị ứng hương liệu, PPWR, hạn chế vi nhựa cố ý trong sản phẩm rửa trôi từ 10/2027; Pháp hạn chế PFAS; Mỹ FDA làm rõ hướng dẫn thu hồi theo MoCRA; Trung Quốc siết dữ liệu thành phần mới; New Zealand cấm PFAS từ 2027; Hàn Quốc đánh giá an toàn theo giai đoạn từ 2028 đến 2031; thương hiệu phải cử người chịu trách nhiệm ở từng nước, báo cáo tác dụng phụ; thương hiệu nhỏ phụ thuộc ODM có thể chậm và tốn kém hơn; một người trong ngành nói vào thị trường dễ hơn nhưng chi phí, trách nhiệm sau đó tăng (Asia Economy 24/12/2026: https://view.asiae.co.kr/en/article/2026122207303869561). Bộ An toàn Thực phẩm và Dược phẩm 15/12/2026: Hàn Quốc là nước xuất khẩu mỹ phẩm lớn thứ hai năm 2025 (11,4 tỷ USD), sau Pháp; hàng sang Brazil tăng từ 50 triệu USD (11/2025) lên 100 triệu USD (11/2026); thống nhất với Việt Nam và Trung Quốc đơn giản hóa giấy tờ xuất khẩu (Korea JoongAng Daily: https://www.koreajoongangdaily.com/business/korea-becomes-secondlargest-exporter-of-cosmetics-in-2025/13024048 ; Yonhap qua Korea Herald: https://www.koreaherald.com/article/10970085). Dân số Hàn Quốc khoảng 50 triệu là kiến thức phổ thông. Ý người hiểu cả sản phẩm và quy định được săn đón là nhận định của bài.",
+ "sources": [
+  {
+   "title": "K-Beauty Nears $15 Billion in Exports... Global Regulations Emerge as a New Barrier (Asia Economy, 24/12/2026)",
+   "url": "https://view.asiae.co.kr/en/article/2026122207303869561"
+  },
+  {
+   "title": "Korea becomes second-largest exporter of cosmetics in 2025 (Korea JoongAng Daily, 15/12/2026)",
+   "url": "https://www.koreajoongangdaily.com/business/korea-becomes-secondlargest-exporter-of-cosmetics-in-2025/13024048"
+  },
+  {
+   "title": "S. Korea becomes 2nd largest exporter of cosmetics in 2025 (Yonhap via Korea Herald, 15/12/2026)",
+   "url": "https://www.koreaherald.com/article/10970085"
+  }
+ ],
+ "originality": "original",
+ "img_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\">\n<defs>\n <filter id=\"ink\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter>\n <filter id=\"wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter>\n</defs>\n<rect width=\"640\" height=\"360\" fill=\"#FBF8F1\"/>\n<g filter=\"url(#wash)\" opacity=\".55\">\n <ellipse cx=\"320\" cy=\"324\" rx=\"290\" ry=\"20\" fill=\"#D9CBB0\"/>\n <path d=\"M80 150 h220 v12 h-220z\" fill=\"#E9B872\"/>\n <path d=\"M100 96 h26 v54 h-26z\" fill=\"#D98C7A\"/>\n <path d=\"M146 110 q14-14 28 0 v40 h-28z\" fill=\"#8FB3C9\"/>\n <path d=\"M196 120 h40 v30 h-40z\" fill=\"#F2D48A\"/>\n <path d=\"M250 100 h22 v50 h-22z\" fill=\"#B7C99A\"/>\n <path d=\"M400 196 q30-26 60 0 v100 h-60z\" fill=\"#D98C7A\"/>\n <path d=\"M500 150 h80 v110 h-80z\" fill=\"#D9CBB0\"/>\n <path d=\"M300 230 h90 v66 h-90z\" fill=\"#E9B872\"/>\n</g>\n<g filter=\"url(#ink)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n <path d=\"M40 302 Q320 294 600 304\" stroke-width=\"2.4\"/>\n <!-- shelf with bottles -->\n <path d=\"M80 150 h220 M80 162 h220 M96 162 v20 M284 162 v20\" stroke-width=\"2.4\"/>\n <path d=\"M100 150 v-54 h26 v54 M106 96 v-10 h14 v10\" stroke-width=\"2.2\"/>\n <path d=\"M146 150 v-40 q14-14 28 0 v40 M156 100 v-14 h8 v14\" stroke-width=\"2.2\"/>\n <path d=\"M196 150 v-30 h40 v30 M206 120 v-8 h20 v8\" stroke-width=\"2.2\"/>\n <path d=\"M250 150 v-50 h22 v50 M256 100 v-14 l10 -6\" stroke-width=\"2.2\"/>\n <!-- shipping boxes -->\n <path d=\"M300 230 h90 v66 h-90z M300 230 l14 -18 h90 l-14 18 M404 212 v66 l-14 18\" stroke-width=\"2.4\"/>\n <path d=\"M330 230 v22 h30 v-22\" stroke-width=\"1.6\"/>\n <!-- woman holding a small jar -->\n <circle cx=\"430\" cy=\"166\" r=\"19\" stroke-width=\"2.6\"/>\n <path d=\"M410 168 q-2 -32 22 -32 q22 0 20 30 q4 18 -4 30 M412 168 q-6 16 0 30\" stroke-width=\"2\"/>\n <path d=\"M422 164 q3 -3 6 0 M434 164 q3 -3 6 0 M424 176 q6 6 12 0\" stroke-width=\"1.6\"/>\n <path d=\"M430 185 v11 M400 196 q30-26 60 0 l4 100 M402 196 l-6 100\" stroke-width=\"2.6\"/>\n <path d=\"M456 210 q20 -4 30 -22\" stroke-width=\"2.2\"/>\n <path d=\"M478 186 h16 v-12 h-16z M480 174 v-4 h12 v4\" stroke-width=\"2\"/>\n <!-- rules clipboard -->\n <path d=\"M500 150 h80 v110 h-80z M524 150 v-8 h32 v8\" stroke-width=\"2.4\"/>\n <path d=\"M512 172 l6 6 l10 -12 M536 174 h34 M512 200 l6 6 l10 -12 M536 202 h34 M512 228 h10 M536 230 h34\" stroke-width=\"1.8\"/>\n <!-- globe and route -->\n <circle cx=\"560\" cy=\"70\" r=\"28\" stroke-width=\"2.2\"/>\n <path d=\"M532 70 h56 M560 42 q-16 28 0 56 q16 -28 0 -56\" stroke-width=\"1.6\"/>\n <path d=\"M300 200 q100 -150 230 -120\" stroke-width=\"1.4\" stroke-dasharray=\"5 8\" opacity=\".6\"/>\n</g>\n<g stroke=\"#25221E\" stroke-width=\"1\" opacity=\".35\" filter=\"url(#ink)\"><path d=\"M304 292 l16-16 M320 292 l18-18 M404 292 l14-14 M504 256 l14-14 M520 256 l14-14\"/></g>\n</svg>"
+}

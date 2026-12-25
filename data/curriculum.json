@@ -1,0 +1,2194 @@
+{
+ "app": "VocabGo Shadowing",
+ "version": "1.0",
+ "created": "2026-12-25",
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Foundation",
+   "name_vi": "Nền tảng",
+   "cefr": "A1",
+   "wpm": [
+    90,
+    100
+   ],
+   "sentence_words": [
+    5,
+    8
+   ],
+   "vocab_band": "top 500–1000 (NGSL/Oxford 3000 mức A1)",
+   "grammar": [
+    "to be, have got",
+    "present simple",
+    "can/can't",
+    "there is/are",
+    "câu hỏi Wh- ngắn",
+    "giới từ chỉ nơi chốn/thời gian"
+   ],
+   "lesson_length_sec": [
+    30,
+    45
+   ],
+   "sentences_per_lesson": [
+    4,
+    6
+   ],
+   "parts": 1,
+   "default_mode": "sentence",
+   "mode_detail": "Nghe từng câu, lặp 3 lần; có nút 0.8x; hiện chữ + nghĩa mặc định",
+   "accent_default": "US/UK chuẩn, giọng chậm rõ"
+  },
+  {
+   "id": "L2",
+   "name": "Everyday",
+   "name_vi": "Đời thường",
+   "cefr": "A2",
+   "wpm": [
+    100,
+    120
+   ],
+   "sentence_words": [
+    8,
+    12
+   ],
+   "vocab_band": "top 1000–2000",
+   "grammar": [
+    "past simple (đều/bất quy tắc)",
+    "be going to / will",
+    "so sánh hơn, nhất",
+    "should, have to",
+    "present continuous cho kế hoạch",
+    "liên từ because/so/but"
+   ],
+   "lesson_length_sec": [
+    45,
+    75
+   ],
+   "sentences_per_lesson": [
+    6,
+    9
+   ],
+   "parts": 1,
+   "default_mode": "sentence",
+   "mode_detail": "Từng câu, sau đó 'nối 2 câu'; cuối bài ghi âm cả đoạn (không bắt buộc)",
+   "accent_default": "US/UK"
+  },
+  {
+   "id": "L3",
+   "name": "Working English",
+   "name_vi": "Tiếng Anh đi làm",
+   "cefr": "B1",
+   "wpm": [
+    120,
+    140
+   ],
+   "sentence_words": [
+    10,
+    16
+   ],
+   "vocab_band": "top 2000–3000 + ~150 từ công việc/PM/HR",
+   "grammar": [
+    "present perfect (kinh nghiệm, kết quả)",
+    "câu điều kiện loại 1–2",
+    "bị động thì đơn",
+    "mệnh đề quan hệ who/which/that",
+    "used to",
+    "modal suy đoán might/could"
+   ],
+   "lesson_length_sec": [
+    60,
+    120
+   ],
+   "sentences_per_lesson": [
+    10,
+    16
+   ],
+   "parts": [
+    1,
+    2
+   ],
+   "default_mode": "chunk",
+   "mode_detail": "Shadow theo cụm 2–3 câu; bước cuối shadow liền cả bài có chữ",
+   "accent_default": "US/UK + 1 giọng châu Á (SG/PH) mỗi 5 bài"
+  },
+  {
+   "id": "L4",
+   "name": "Professional",
+   "name_vi": "Chuyên nghiệp",
+   "cefr": "B2",
+   "wpm": [
+    140,
+    160
+   ],
+   "sentence_words": [
+    14,
+    22
+   ],
+   "vocab_band": "top 3000–5000 + AWL sublist 1–5",
+   "grammar": [
+    "điều kiện hỗn hợp",
+    "bị động đủ thì, have something done",
+    "câu tường thuật",
+    "từ nối diễn ngôn (however, as a result, on the other hand)",
+    "hedging (it seems, tend to)",
+    "phrasal verbs thông dụng nơi làm việc"
+   ],
+   "lesson_length_sec": [
+    120,
+    240
+   ],
+   "sentences_per_lesson": [
+    16,
+    30
+   ],
+   "parts": 2,
+   "default_mode": "continuous_part",
+   "mode_detail": "Mỗi phần 1–1.5 phút shadow liền; có thể bật 'cả bài'; chữ mờ dần sau lượt 2",
+   "accent_default": "US/UK/AU luân phiên"
+  },
+  {
+   "id": "L5",
+   "name": "Advanced",
+   "name_vi": "Nâng cao",
+   "cefr": "C1",
+   "wpm": [
+    160,
+    180
+   ],
+   "sentence_words": [
+    18,
+    30
+   ],
+   "vocab_band": "5000–8000 + toàn bộ AWL + collocation, idiom",
+   "grammar": [
+    "đảo ngữ (Not only…, Rarely…)",
+    "câu chẻ (What I mean is…, It was… that)",
+    "danh từ hóa",
+    "phân từ rút gọn",
+    "modal quá khứ (should have, might have)",
+    "giọng điệu mỉa/nhấn mạnh"
+   ],
+   "lesson_length_sec": [
+    180,
+    300
+   ],
+   "sentences_per_lesson": [
+    25,
+    45
+   ],
+   "parts": [
+    2,
+    3
+   ],
+   "default_mode": "continuous_whole",
+   "mode_detail": "Shadow liền cả bài; ẩn chữ mặc định, chỉ xem lại khi chấm",
+   "accent_default": "đa giọng, gồm giọng châu Á, Ấn"
+  },
+  {
+   "id": "L6",
+   "name": "Mastery",
+   "name_vi": "Thành thạo",
+   "cefr": "C1+/C2",
+   "wpm": [
+    170,
+    200
+   ],
+   "sentence_words": [
+    5,
+    35
+   ],
+   "vocab_band": "từ tần suất thấp, idiom, ẩn dụ, tiếng lóng nhẹ",
+   "grammar": [
+    "câu dài nhiều tầng mệnh đề",
+    "ellipsis, câu cụt trong hội thoại",
+    "tu từ (rhetorical questions, tricolon)",
+    "chồng lời trong hội thoại"
+   ],
+   "lesson_length_sec": [
+    240,
+    360
+   ],
+   "sentences_per_lesson": [
+    35,
+    60
+   ],
+   "parts": 3,
+   "default_mode": "blind_continuous",
+   "mode_detail": "Shadow mù (không chữ) cả bài; chấm độ trùng + nhịp",
+   "accent_default": "tốc độ tự nhiên, nhiều giọng, có hội thoại 2–3 người"
+  }
+ ],
+ "strands": [
+  {
+   "id": "news",
+   "name": "Đọc báo hộ",
+   "name_en": "News Explained",
+   "desc": "Người dẫn đọc và giải thích một vấn đề thời sự như bản tin: mở bằng câu hỏi, 2–3 dữ kiện, ý kiến hai phía, kết bằng câu hỏi để Li tự nghĩ.",
+   "subtopics": [
+    "society",
+    "money",
+    "family",
+    "tech_ai",
+    "health",
+    "environment",
+    "culture",
+    "vietnam"
+   ],
+   "rules": "Chỉ dùng dữ kiện thật đã kiểm chứng (ghi source_notes); không chép bài báo. Số liệu minh họa không chắc chắn thì nói chung chung ('many', 'about half') hoặc ghi rõ là ví dụ."
+  },
+  {
+   "id": "work",
+   "name": "Tình huống công việc",
+   "name_en": "Work Situations",
+   "desc": "Họp, stand-up, thuyết trình, email đọc to, đàm phán, phỏng vấn, 1:1 feedback, tình huống PM/HR/sản phẩm phần mềm.",
+   "subtopics": [
+    "meetings",
+    "standup",
+    "presenting",
+    "email",
+    "negotiation",
+    "interview",
+    "feedback",
+    "product",
+    "hr"
+   ],
+   "rules": "Bối cảnh công ty phần mềm Việt Nam làm việc với đối tác nước ngoài; không dùng tên công ty thật."
+  },
+  {
+   "id": "life",
+   "name": "Đời sống",
+   "name_en": "Daily Life",
+   "desc": "Du lịch, nhà hàng, bác sĩ, ngân hàng, hàng xóm, nhà thuê, mua sắm, small talk.",
+   "subtopics": [
+    "travel",
+    "food",
+    "doctor",
+    "banking",
+    "neighbours",
+    "housing",
+    "shopping",
+    "smalltalk"
+   ],
+   "rules": "Mỗi bài có ít nhất 3 câu 'mang đi dùng được ngay'."
+  },
+  {
+   "id": "talk",
+   "name": "Bài nói & ý tưởng",
+   "name_en": "Talks & Ideas",
+   "desc": "Độc thoại kiểu TED: một ý tưởng sống/làm việc, kể chuyện cá nhân, có câu chốt đáng nhớ.",
+   "subtopics": [
+    "philosophy",
+    "motivation",
+    "career",
+    "learning",
+    "wellbeing"
+   ],
+   "rules": "Kịch bản viết mới hoàn toàn, nhân vật hư cấu; không phỏng theo bài TED cụ thể nào."
+  },
+  {
+   "id": "drama",
+   "name": "Thoại phim",
+   "name_en": "Film-style Scenes",
+   "desc": "Cảnh kịch ngắn 2–3 nhân vật có xung đột/cảm xúc: gia đình, công sở, tình bạn. Luyện ngữ điệu cảm xúc.",
+   "subtopics": [
+    "family",
+    "office",
+    "friendship",
+    "romance",
+    "decision"
+   ],
+   "rules": "Kịch bản gốc; mỗi nhân vật một giọng TTS khác (giới tính/tuổi)."
+  },
+  {
+   "id": "rhythm",
+   "name": "Nhịp & bài hát",
+   "name_en": "Chants & Songs",
+   "desc": "(1) Chant gốc kiểu jazz chant do app viết, nhịp 4/4, luyện trọng âm câu, dạng yếu, -s/-ed; (2) dân ca tiếng Anh thuộc phạm vi công cộng (lời trước 1929, tác giả mất lâu).",
+   "subtopics": [
+    "chant",
+    "folk_song"
+   ],
+   "rules": "Chỉ dùng lời tự viết hoặc lời dân gian/công cộng trước 1929 (vd. The Water Is Wide, Shenandoah, Auld Lang Syne, Danny Boy 1913, Home on the Range, Amazing Grace). Dùng lời truyền thống, không dùng lời của bản phối hiện đại có bản quyền (vd. Scarborough Fair bản Simon & Garfunkel). Bản thu do app tự tạo, không dùng bản ghi âm có sẵn. Tránh bài có câu chữ phân biệt chủng tộc (vd. Oh! Susanna)."
+  }
+ ],
+ "pronunciation_units": [
+  {
+   "id": "P01",
+   "title": "Final stops /p t k/",
+   "goal": "Giữ âm cuối /p t k/, nhất là khi từ sau bắt đầu bằng nguyên âm",
+   "angle_vi": "Tiếng Việt có âm cuối p/t/c nhưng 'nuốt' hẳn; tiếng Anh cũng có thể không bật hơi nhưng phải đóng miệng đúng chỗ và nối sang nguyên âm sau.",
+   "items": [
+    "cap – cat – cap",
+    "cut it out",
+    "stop it",
+    "I like it",
+    "a black cat",
+    "Keep it up"
+   ],
+   "suggested_from_level": "L1"
+  },
+  {
+   "id": "P02",
+   "title": "Final -s: /s z ɪz/",
+   "goal": "Phát âm đuôi số nhiều, ngôi 3, sở hữu",
+   "angle_vi": "Người Việt hay bỏ -s vì tiếng Việt không biến hình từ; bỏ -s làm sai ngữ pháp khi nghe.",
+   "items": [
+    "books /s/ – bags /z/ – buses /ɪz/",
+    "She works in HR.",
+    "My manager's office",
+    "It costs six dollars.",
+    "He watches the news.",
+    "two weeks, three months"
+   ],
+   "suggested_from_level": "L1"
+  },
+  {
+   "id": "P03",
+   "title": "-ed endings /t d ɪd/",
+   "goal": "Ba cách đọc đuôi -ed",
+   "angle_vi": "Quy tắc theo âm cuối hữu thanh/vô thanh; luyện bằng chant 'Yesterday'.",
+   "items": [
+    "worked /t/ – played /d/ – needed /ɪd/",
+    "I asked my boss.",
+    "We finished early.",
+    "They decided to wait.",
+    "She changed the plan.",
+    "I wanted to call you."
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P04",
+   "title": "Final /l/, /n/ vs /ŋ/",
+   "goal": "Âm cuối /l/ (dark l) và phân biệt /n/–/ŋ/",
+   "angle_vi": "Người Việt đọc 'feel' thành 'phiu', 'school' thành 'xcun'; lưỡi phải chạm lợi ở /l/ cuối.",
+   "items": [
+    "feel – fill – full",
+    "school, email, people",
+    "thin – thing",
+    "ban – bang",
+    "I'll call you.",
+    "a long meeting"
+   ],
+   "suggested_from_level": "L1"
+  },
+  {
+   "id": "P05",
+   "title": "Final clusters",
+   "goal": "Cụm phụ âm cuối /st ks nts lt sks/",
+   "angle_vi": "Không bỏ bớt phụ âm và không thêm nguyên âm.",
+   "items": [
+    "test, last, first",
+    "asked /æskt/",
+    "texts, months, tasks",
+    "result, adult",
+    "next steps",
+    "the facts"
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P06",
+   "title": "Initial clusters",
+   "goal": "Cụm phụ âm đầu /pl br str spr kw/",
+   "angle_vi": "Tránh chèn 'ơ' (s-tress → sơ-tres).",
+   "items": [
+    "plan, price, project",
+    "stress, street, strong",
+    "spring, split",
+    "quick, quality",
+    "Please bring the printouts.",
+    "Strategy starts with structure."
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P07",
+   "title": "/θ/ and /ð/",
+   "goal": "Đặt lưỡi giữa răng",
+   "angle_vi": "Người Việt thay bằng 'th' (tʰ) hoặc 'd/z'; đặt đầu lưỡi giữa răng, thổi hơi.",
+   "items": [
+    "think – sink – tink",
+    "this, that, those",
+    "three things",
+    "with the team",
+    "Thank you for this.",
+    "I'd rather not think about it."
+   ],
+   "suggested_from_level": "L1"
+  },
+  {
+   "id": "P08",
+   "title": "/ʃ ʒ tʃ dʒ/",
+   "goal": "Nhóm âm 'sh/ch/j' và /ʒ/",
+   "angle_vi": "/ʒ/ (usually, decision) không có trong tiếng Việt; /dʒ/ trong 'job' khác 'z' Hà Nội.",
+   "items": [
+    "she, shop, sure",
+    "usually, decision, measure",
+    "chair, change, check",
+    "job, just, project",
+    "a major change",
+    "Which journey was cheaper?"
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P09",
+   "title": "/s/ vs /ʃ/",
+   "goal": "Phân biệt s – sh",
+   "angle_vi": "Giọng Bắc thường không phân biệt s/x; tiếng Anh đổi nghĩa.",
+   "items": [
+    "see – she",
+    "sell – shell",
+    "seat – sheet",
+    "save – shave",
+    "She sells sea shells.",
+    "Please sign the sheet."
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P10",
+   "title": "/l n/ and /r z/",
+   "goal": "Phân biệt l–n, r–z",
+   "angle_vi": "Lỗi phổ biến vùng Bắc: n/l lẫn, r đọc như z.",
+   "items": [
+    "light – night",
+    "long – north",
+    "right – zip",
+    "rice – size",
+    "Really? Right now?",
+    "I need a new laptop."
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P11",
+   "title": "/v w f/",
+   "goal": "Môi răng /v f/ vs tròn môi /w/",
+   "angle_vi": "'very' không phải 'wery', 'wine' không phải 'vine'.",
+   "items": [
+    "very – wary",
+    "vine – wine",
+    "fine – vine",
+    "west – vest",
+    "We've reviewed the video.",
+    "Wednesday works well."
+   ],
+   "suggested_from_level": "L3"
+  },
+  {
+   "id": "P12",
+   "title": "/iː/ vs /ɪ/",
+   "goal": "Nguyên âm dài – ngắn",
+   "angle_vi": "Tiếng Việt không phân biệt độ dài; ship/sheep, live/leave đổi nghĩa.",
+   "items": [
+    "ship – sheep",
+    "live – leave",
+    "fill – feel",
+    "sit – seat",
+    "Please feel free to leave.",
+    "It's a big team meeting."
+   ],
+   "suggested_from_level": "L1"
+  },
+  {
+   "id": "P13",
+   "title": "/uː ʊ/ and /ɔː ɒ/",
+   "goal": "Cặp u dài/ngắn, o dài/ngắn",
+   "angle_vi": "pool/pull, caught/cot.",
+   "items": [
+    "pool – pull",
+    "fool – full",
+    "food – foot",
+    "caught – cot",
+    "Look at the full report.",
+    "We walked to the shop."
+   ],
+   "suggested_from_level": "L3"
+  },
+  {
+   "id": "P14",
+   "title": "/æ e/ and /ʌ ɑː/",
+   "goal": "Mở miệng đúng độ",
+   "angle_vi": "bad/bed, cut/cart; /æ/ mở rộng hơn 'e' tiếng Việt.",
+   "items": [
+    "bad – bed",
+    "man – men",
+    "cut – cart",
+    "much – march",
+    "That's a bad plan.",
+    "Come back in a month."
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P15",
+   "title": "Schwa /ə/",
+   "goal": "Âm yếu quan trọng nhất",
+   "angle_vi": "Âm tiết không nhấn → /ə/; người Việt đọc đủ mọi âm tiết nên nghe 'gồ ghề'.",
+   "items": [
+    "about, banana",
+    "today, support",
+    "problem, system",
+    "manager, computer",
+    "a cup of tea",
+    "Can I ask a question?"
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P16",
+   "title": "Diphthongs /eɪ aɪ əʊ aʊ/",
+   "goal": "Đọc đủ hai thành phần",
+   "angle_vi": "'make' không phải 'mét', 'go' không phải 'gô'.",
+   "items": [
+    "make – met",
+    "late – let",
+    "go, know, slow",
+    "time, price",
+    "Don't wait, go now.",
+    "I'll take the train."
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P17",
+   "title": "Word stress 1: noun vs verb",
+   "goal": "Trọng âm 2 âm tiết danh từ/động từ",
+   "angle_vi": "REcord (n) – reCORD (v); sai trọng âm gây khó hiểu hơn sai âm.",
+   "items": [
+    "PREsent – preSENT",
+    "REcord – reCORD",
+    "PROgress – proGRESS",
+    "INcrease – inCREASE",
+    "We need to reCORD the REcord.",
+    "Sales inCREASED, a big INcrease."
+   ],
+   "suggested_from_level": "L3"
+  },
+  {
+   "id": "P18",
+   "title": "Word stress 2: suffixes",
+   "goal": "Quy tắc đuôi -tion, -ity, -ic, -ical, -ian",
+   "angle_vi": "Trọng âm rơi trước đuôi: inforMAtion, aBIlity, ecoNOmic.",
+   "items": [
+    "information, presentation",
+    "ability, priority",
+    "economic, strategic",
+    "technician, politician",
+    "PHOtograph – phoTOgrapher – photoGRAphic",
+    "Our priority is quality."
+   ],
+   "suggested_from_level": "L3"
+  },
+  {
+   "id": "P19",
+   "title": "Word stress 3: numbers & compounds",
+   "goal": "thirTEEN/THIRty, danh từ ghép",
+   "angle_vi": "Đọc nhầm 15/50 rất nguy hiểm khi báo số.",
+   "items": [
+    "thirteen – thirty",
+    "fifteen – fifty",
+    "DEADline, LAPtop",
+    "credit card, project manager",
+    "The price is fifteen, not fifty.",
+    "Send it by the deadline."
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P20",
+   "title": "Sentence stress & rhythm",
+   "goal": "Nhấn từ nội dung, lướt từ chức năng",
+   "angle_vi": "Tiếng Anh nhịp theo trọng âm, tiếng Việt nhịp theo âm tiết; luyện bằng gõ nhịp.",
+   "items": [
+    "CATS EAT FISH. / The CATS have EATen the FISH.",
+    "I NEED to FINish this REport.",
+    "WHAT do you THINK?",
+    "We CAN'T MEET toDAY.",
+    "I said TUESday, not THURSday.",
+    "She didn't SAY it; she WROTE it."
+   ],
+   "suggested_from_level": "L2"
+  },
+  {
+   "id": "P21",
+   "title": "Weak forms",
+   "goal": "Dạng yếu: to, of, and, for, can, at, a, the, have, was",
+   "angle_vi": "to → /tə/, can → /kən/; nghe không ra vì chờ dạng mạnh.",
+   "items": [
+    "want to go /wɒnə/",
+    "a lot of people /ə lɒtəv/",
+    "fish and chips /fɪʃn tʃɪps/",
+    "I can help /aɪ kən help/",
+    "at the office",
+    "What have you done?"
+   ],
+   "suggested_from_level": "L3"
+  },
+  {
+   "id": "P22",
+   "title": "Linking",
+   "goal": "Nối phụ âm – nguyên âm, nguyên âm – nguyên âm",
+   "angle_vi": "'turn it off' → 'tur-ni-toff'.",
+   "items": [
+    "turn it off",
+    "pick it up",
+    "an apple",
+    "not at all",
+    "Check it out.",
+    "Is it on or off?"
+   ],
+   "suggested_from_level": "L3"
+  },
+  {
+   "id": "P23",
+   "title": "Elision & assimilation",
+   "goal": "Lược âm và đồng hóa",
+   "angle_vi": "next day → nex day; don't you → /dəʊntʃu/; handbag → hambag.",
+   "items": [
+    "next day, last week",
+    "handbag, good boy",
+    "Did you?/dɪdʒu/",
+    "Would you mind?/wʊdʒu/",
+    "I don't know /aɪ dəʊnəʊ/",
+    "What do you want? /wɒdʒə/"
+   ],
+   "suggested_from_level": "L4"
+  },
+  {
+   "id": "P24",
+   "title": "Intrusive /j w r/ & flap T",
+   "goal": "Âm chen và T bật (giọng Mỹ)",
+   "angle_vi": "go on → go(w)on; I agree → I(j)agree; water → /ˈwɑːɾər/.",
+   "items": [
+    "go on, do it",
+    "I agree, the end",
+    "law and order (UK /r/)",
+    "water, better, city",
+    "get it, a lot of",
+    "Put it on the matter."
+   ],
+   "suggested_from_level": "L4"
+  },
+  {
+   "id": "P25",
+   "title": "Intonation 1: rise & fall",
+   "goal": "Lên/xuống giọng cơ bản",
+   "angle_vi": "Câu khẳng định, Wh- xuống; Yes/No lên; liệt kê lên–lên–xuống.",
+   "items": [
+    "It's ready.↘",
+    "Where's the file?↘",
+    "Is it ready?↗",
+    "We need time↗, money↗, and people.↘",
+    "Really?↗",
+    "You're coming, aren't you?↘ (chắc chắn) / ↗ (hỏi thật)"
+   ],
+   "suggested_from_level": "L3"
+  },
+  {
+   "id": "P26",
+   "title": "Intonation 2: attitude & chunking",
+   "goal": "Ngữ điệu thái độ, chia cụm khi thuyết trình",
+   "angle_vi": "Ngữ điệu phẳng nghe thờ ơ/thô; tách cụm ý | dừng | nhấn từ khóa khi present.",
+   "items": [
+    "Could you possibly | send it today?",
+    "Oh, that's great. (thật) vs. Oh, that's great. (mỉa)",
+    "Last quarter, | revenue grew | by twelve percent.",
+    "Sorry, | could you say that again?",
+    "I see what you mean, | but…",
+    "Let me show you | three things."
+   ],
+   "suggested_from_level": "L4"
+  },
+  {
+   "id": "P27",
+   "title": "Tricky words 1: silent letters",
+   "goal": "Từ có chữ câm",
+   "angle_vi": "Học theo nhóm chữ câm b, k, l, s, t, w, h.",
+   "items": [
+    "debt, doubt, subtle",
+    "knowledge, know",
+    "walk, talk, half, calm, salmon",
+    "island, aisle",
+    "listen, castle, often",
+    "answer, sword, honest"
+   ],
+   "suggested_from_level": "L3"
+  },
+  {
+   "id": "P28",
+   "title": "Tricky words 2: spelling ≠ sound",
+   "goal": "Từ đọc khác mặt chữ & từ người Việt hay đọc sai trọng âm",
+   "angle_vi": "Rút gọn âm tiết (comfortable = 3 âm tiết) và từ mượn trong công việc.",
+   "items": [
+    "comfortable, vegetable, chocolate",
+    "Wednesday, February, library",
+    "colonel, suite, recipe, queue",
+    "determine, hotel, career",
+    "event, idea, develop",
+    "genre, women, busy"
+   ],
+   "suggested_from_level": "L3"
+  }
+ ],
+ "tricky_words": [
+  {
+   "word": "comfortable",
+   "ipa": "/ˈkʌmftəbl/",
+   "common_error_vi": "đọc 4 âm 'com-for-ta-ble'"
+  },
+  {
+   "word": "vegetable",
+   "ipa": "/ˈvedʒtəbl/",
+   "common_error_vi": "'ve-giê-te-bồ'"
+  },
+  {
+   "word": "Wednesday",
+   "ipa": "/ˈwenzdeɪ/",
+   "common_error_vi": "đọc chữ d"
+  },
+  {
+   "word": "colonel",
+   "ipa": "/ˈkɜːnl/",
+   "common_error_vi": "'cô-lô-nồ'"
+  },
+  {
+   "word": "suite",
+   "ipa": "/swiːt/",
+   "common_error_vi": "nhầm với suit"
+  },
+  {
+   "word": "recipe",
+   "ipa": "/ˈresəpi/",
+   "common_error_vi": "'ri-xai-p'"
+  },
+  {
+   "word": "determine",
+   "ipa": "/dɪˈtɜːmɪn/",
+   "common_error_vi": "'đi-tơ-mai'"
+  },
+  {
+   "word": "hotel",
+   "ipa": "/həʊˈtel/",
+   "common_error_vi": "nhấn âm 1"
+  },
+  {
+   "word": "hostel",
+   "ipa": "/ˈhɒstl/",
+   "common_error_vi": "nhấn âm 2 như hotel"
+  },
+  {
+   "word": "debt",
+   "ipa": "/det/",
+   "common_error_vi": "đọc b"
+  },
+  {
+   "word": "receipt",
+   "ipa": "/rɪˈsiːt/",
+   "common_error_vi": "đọc p"
+  },
+  {
+   "word": "island",
+   "ipa": "/ˈaɪlənd/",
+   "common_error_vi": "đọc s"
+  },
+  {
+   "word": "subtle",
+   "ipa": "/ˈsʌtl/",
+   "common_error_vi": "đọc b"
+  },
+  {
+   "word": "salmon",
+   "ipa": "/ˈsæmən/",
+   "common_error_vi": "đọc l"
+  },
+  {
+   "word": "often",
+   "ipa": "/ˈɒfn/",
+   "common_error_vi": "t thường câm"
+  },
+  {
+   "word": "listen",
+   "ipa": "/ˈlɪsn/",
+   "common_error_vi": "đọc t"
+  },
+  {
+   "word": "knowledge",
+   "ipa": "/ˈnɒlɪdʒ/",
+   "common_error_vi": "'nâu-lít'"
+  },
+  {
+   "word": "February",
+   "ipa": "/ˈfebruəri/",
+   "common_error_vi": "bỏ r đầu"
+  },
+  {
+   "word": "library",
+   "ipa": "/ˈlaɪbrəri/",
+   "common_error_vi": "'lai-be-ri'"
+  },
+  {
+   "word": "chocolate",
+   "ipa": "/ˈtʃɒklət/",
+   "common_error_vi": "3 âm tiết"
+  },
+  {
+   "word": "interesting",
+   "ipa": "/ˈɪntrəstɪŋ/",
+   "common_error_vi": "nhấn 'res'"
+  },
+  {
+   "word": "temperature",
+   "ipa": "/ˈtemprətʃə/",
+   "common_error_vi": "đọc đủ 4 âm"
+  },
+  {
+   "word": "clothes",
+   "ipa": "/kləʊðz/",
+   "common_error_vi": "'clô-thét'"
+  },
+  {
+   "word": "months",
+   "ipa": "/mʌnθs/",
+   "common_error_vi": "bỏ th"
+  },
+  {
+   "word": "women",
+   "ipa": "/ˈwɪmɪn/",
+   "common_error_vi": "đọc như woman"
+  },
+  {
+   "word": "busy",
+   "ipa": "/ˈbɪzi/",
+   "common_error_vi": "'bu-di'"
+  },
+  {
+   "word": "business",
+   "ipa": "/ˈbɪznəs/",
+   "common_error_vi": "3 âm tiết"
+  },
+  {
+   "word": "genre",
+   "ipa": "/ˈʒɒnrə/",
+   "common_error_vi": "'gien-rơ'"
+  },
+  {
+   "word": "queue",
+   "ipa": "/kjuː/",
+   "common_error_vi": "'kiu-ê'"
+  },
+  {
+   "word": "foreign",
+   "ipa": "/ˈfɒrən/",
+   "common_error_vi": "đọc g"
+  },
+  {
+   "word": "iron",
+   "ipa": "/ˈaɪən/",
+   "common_error_vi": "'ai-ron'"
+  },
+  {
+   "word": "sword",
+   "ipa": "/sɔːd/",
+   "common_error_vi": "đọc w"
+  },
+  {
+   "word": "career",
+   "ipa": "/kəˈrɪə/",
+   "common_error_vi": "nhầm Korea /kəˈriːə/"
+  },
+  {
+   "word": "event",
+   "ipa": "/ɪˈvent/",
+   "common_error_vi": "nhấn âm 1"
+  },
+  {
+   "word": "idea",
+   "ipa": "/aɪˈdɪə/",
+   "common_error_vi": "'ai-đi'"
+  },
+  {
+   "word": "develop",
+   "ipa": "/dɪˈveləp/",
+   "common_error_vi": "nhấn âm 1"
+  },
+  {
+   "word": "technology",
+   "ipa": "/tekˈnɒlədʒi/",
+   "common_error_vi": "nhấn âm 1"
+  },
+  {
+   "word": "analysis / analyse",
+   "ipa": "/əˈnæləsɪs/ /ˈænəlaɪz/",
+   "common_error_vi": "trọng âm đổi"
+  },
+  {
+   "word": "schedule",
+   "ipa": "US /ˈskedʒuːl/, UK /ˈʃedjuːl/",
+   "common_error_vi": "chọn 1 giọng"
+  },
+  {
+   "word": "data",
+   "ipa": "/ˈdeɪtə/ hoặc /ˈdɑːtə/",
+   "common_error_vi": "'đa-ta' kiểu Việt"
+  },
+  {
+   "word": "photograph / photographer",
+   "ipa": "/ˈfəʊtəɡrɑːf/ /fəˈtɒɡrəfə/",
+   "common_error_vi": "trọng âm dời"
+  },
+  {
+   "word": "advertisement",
+   "ipa": "UK /ədˈvɜːtɪsmənt/, US /ˌædvərˈtaɪzmənt/",
+   "common_error_vi": "lẫn hai giọng"
+  }
+ ],
+ "placement_test": {
+  "duration_min": [
+   5,
+   7
+  ],
+  "shadowing": [
+   {
+    "id": "S1",
+    "level": "A2",
+    "wpm": 110,
+    "text": "I usually take the bus to work, but today I walked because the weather was so nice.",
+    "weight": 0.15
+   },
+   {
+    "id": "S2",
+    "level": "B1",
+    "wpm": 130,
+    "text": "Our team has finished the first version of the app, and we're planning to test it with twenty users next week before we decide on the final design.",
+    "weight": 0.25
+   },
+   {
+    "id": "S3",
+    "level": "B2",
+    "wpm": 150,
+    "text": "Although remote work has given many employees more flexibility, a growing number of managers argue that it has made collaboration harder, particularly for new staff who rarely get the chance to learn by simply watching experienced colleagues.",
+    "weight": 0.3
+   }
+  ],
+  "shadowing_procedure": "Nghe 1 lần có chữ → shadow 1 lần (được thử lại 1 lần, lấy điểm cao). Chấm: căn chỉnh Levenshtein theo từ đã chuẩn hóa (thường, bỏ dấu câu, số→chữ); accuracy = số từ khớp / số từ mẫu ×100. Từ chức năng (a, the, to, of) bị nhận dạng sai chỉ trừ 0.5.",
+  "listening": {
+   "weight": 0.3,
+   "clips": [
+    {
+     "id": "C1",
+     "level": "A2",
+     "wpm": 110,
+     "type": "dialogue",
+     "script": "A: Hi, sorry, could you tell me where the meeting room is? B: Sure. It's on the third floor, next to the lift.",
+     "questions": [
+      {
+       "q": "Where is the meeting room?",
+       "options": [
+        "On the third floor, next to the lift",
+        "On the first floor, next to the stairs",
+        "On the third floor, next to the kitchen"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": "C2",
+     "level": "B1",
+     "wpm": 130,
+     "type": "news",
+     "script": "Good morning. Here's a quick look at today's main story. A software company in Hanoi asked its two hundred staff about their evening habits. Nearly half said they check work messages after ten at night. Most explained that they do it because they're afraid of missing something important, not because their manager asks them to. The company is now testing a simple rule: from nine p.m. to seven a.m., non-urgent messages are scheduled to send the next morning. After one month, staff say they feel calmer, and the team has not missed a single deadline.",
+     "note": "Bối cảnh hư cấu dùng cho bài kiểm tra.",
+     "questions": [
+      {
+       "q": "What is the story mainly about?",
+       "options": [
+        "Staff checking work messages late at night",
+        "A new office opening in Hanoi",
+        "Managers working longer hours"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How many staff check messages after 10 p.m.?",
+       "options": [
+        "About a quarter",
+        "Nearly half",
+        "Almost all"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why do most of them do it?",
+       "options": [
+        "Their manager asks them to",
+        "They are afraid of missing something important",
+        "They have more free time at night"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What happened after one month?",
+       "options": [
+        "Staff felt calmer and no deadlines were missed",
+        "The rule was cancelled",
+        "More staff worked at night"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    {
+     "id": "C3",
+     "level": "B2",
+     "wpm": 155,
+     "type": "dialogue",
+     "script": "A: Did you manage to get the slides over to Minh before the deadline? B: I did, but only just. The client changed the figures at the last minute, so I ended up redoing half the charts.",
+     "questions": [
+      {
+       "q": "Why was B almost late?",
+       "options": [
+        "Minh lost the slides",
+        "The client changed the figures at the last minute",
+        "B forgot the deadline"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   ]
+  },
+  "self_report": [
+   {
+    "id": "goal",
+    "q": "Mục tiêu chính của bạn?",
+    "options": [
+     "Công việc: họp, thuyết trình, email",
+     "Du lịch & đời sống",
+     "Nghe tin tức, bài nói",
+     "Phát âm chuẩn hơn"
+    ],
+    "multi": true,
+    "effect": "Đặt trọng số strand trong gợi ý bài hằng ngày"
+   },
+   {
+    "id": "minutes",
+    "q": "Mỗi ngày bạn có bao nhiêu phút?",
+    "options": [
+     15,
+     30,
+     45
+    ],
+    "effect": "Chọn mẫu buổi học"
+   },
+   {
+    "id": "comfort",
+    "q": "Bạn muốn bắt đầu thế nào?",
+    "options": [
+     "Thoải mái (dễ hơn 1 bậc)",
+     "Vừa sức",
+     "Thử thách"
+    ],
+    "effect": "−1 / 0 / +1 bậc, trong giới hạn trần"
+   }
+  ],
+  "scoring": {
+   "formula": "composite = 0.15*S1 + 0.25*S2 + 0.30*S3 + 0.30*(listening_correct/6*100)",
+   "bands": [
+    {
+     "min": 0,
+     "max": 39,
+     "level": "L1"
+    },
+    {
+     "min": 40,
+     "max": 59,
+     "level": "L2"
+    },
+    {
+     "min": 60,
+     "max": 74,
+     "level": "L3"
+    },
+    {
+     "min": 75,
+     "max": 87,
+     "level": "L4"
+    },
+    {
+     "min": 88,
+     "max": 100,
+     "level": "L5"
+    }
+   ],
+   "gates": [
+    "L4 yêu cầu S3 ≥ 65 và nghe đúng ≥ 4/6",
+    "L5 yêu cầu S3 ≥ 85 và nghe đúng 6/6",
+    "Nếu S1 < 50 → L1 bất kể composite",
+    "L6 không xếp qua placement, chỉ mở bằng lộ trình"
+   ],
+   "ceiling": "Bậc xếp không vượt quá (bậc của câu shadow cao nhất đạt ≥70%) + 1",
+   "example": "Li dự kiến: S1 90, S2 72, S3 50, nghe 5/6 → 13.5+18+15+25 = 71.5 → L3 (B1)"
+  }
+ },
+ "roadmap": {
+  "lesson_flow": [
+   "1. Nghe mù (không chữ) 1 lần, đoán ý chính",
+   "2. Hiểu: đọc song ngữ + 'More understanding' (cụm từ, ngữ pháp, ví dụ)",
+   "3. Shadow có chữ (theo chế độ của bậc), tốc độ 0.8–1.0x",
+   "4. Shadow không chữ ở 1.0x",
+   "5. Ghi âm cả bài, chấm điểm, luyện lại các từ bị gắn cờ",
+   "6. (B1+) Retell: tóm tắt 30–60 giây bằng lời của mình"
+  ],
+  "review_rule": "Cứ 5 bài mới thì bài thứ 6 là 'Ôn tập': shadow lại 8–12 câu có điểm thấp nhất + từ gắn cờ (spaced repetition 1–3–7–14 ngày).",
+  "pronunciation_rule": "L1–L3: chèn 1 unit phát âm sau mỗi 3 bài; L4+: unit nối âm/ngữ điệu sau mỗi 4 bài; bài lesson có pronunciation_focus trùng unit vừa học.",
+  "levels": [
+   {
+    "level": "L1",
+    "lessons": 30,
+    "mix": {
+     "life": 10,
+     "work": 6,
+     "news": 5,
+     "talk": 3,
+     "rhythm": 4,
+     "drama": 2
+    },
+    "pron_units": [
+     "P01",
+     "P02",
+     "P04",
+     "P07",
+     "P12"
+    ],
+    "review_every": 5,
+    "checkpoint": "3 đoạn chưa học, A1, ≥75%"
+   },
+   {
+    "level": "L2",
+    "lessons": 40,
+    "mix": {
+     "life": 11,
+     "work": 10,
+     "news": 8,
+     "talk": 4,
+     "drama": 4,
+     "rhythm": 3
+    },
+    "pron_units": [
+     "P03",
+     "P05",
+     "P06",
+     "P08",
+     "P09",
+     "P10",
+     "P14",
+     "P15",
+     "P16",
+     "P19",
+     "P20"
+    ],
+    "review_every": 5,
+    "checkpoint": "3 đoạn A2 chưa học ≥75% + nghe 4/5"
+   },
+   {
+    "level": "L3",
+    "lessons": 60,
+    "mix": {
+     "work": 18,
+     "news": 16,
+     "life": 10,
+     "talk": 7,
+     "drama": 6,
+     "rhythm": 3
+    },
+    "pron_units": [
+     "P11",
+     "P13",
+     "P17",
+     "P18",
+     "P21",
+     "P22",
+     "P25",
+     "P27",
+     "P28"
+    ],
+    "review_every": 5,
+    "checkpoint": "2 đoạn B1 ≥80% + retell 45s"
+   },
+   {
+    "level": "L4",
+    "lessons": 60,
+    "mix": {
+     "work": 18,
+     "news": 18,
+     "talk": 9,
+     "drama": 8,
+     "life": 5,
+     "rhythm": 2
+    },
+    "pron_units": [
+     "P23",
+     "P24",
+     "P26"
+    ],
+    "review_every": 5,
+    "checkpoint": "1 bài B2 2 phút shadow liền ≥78%"
+   },
+   {
+    "level": "L5",
+    "lessons": 50,
+    "mix": {
+     "news": 15,
+     "work": 13,
+     "talk": 12,
+     "drama": 10
+    },
+    "pron_units": [
+     "ôn P20–P26 trên đoạn dài"
+    ],
+    "review_every": 6,
+    "checkpoint": "1 bài C1 3 phút shadow mù ≥75%"
+   },
+   {
+    "level": "L6",
+    "lessons": "mở",
+    "mix": {
+     "news": 1,
+     "work": 1,
+     "talk": 1,
+     "drama": 1
+    },
+    "pron_units": [],
+    "review_every": 6,
+    "checkpoint": "—"
+   }
+  ],
+  "unlock": {
+   "rule": "Mở bậc kế khi: (a) đã học ≥ 70% số bài của bậc; (b) điểm cao nhất trung bình ≥ 80% trên 10 bài gần nhất của bậc, gồm ít nhất 3 strand; (c) qua checkpoint.",
+   "test_out": "Có thể làm checkpoint sớm bất kỳ lúc nào; qua thì mở bậc nhưng bài cũ vẫn học được.",
+   "step_down": "Nếu 5 bài liên tiếp < 60%, gợi ý (không ép) học bài bậc dưới cùng chủ đề.",
+   "within_level": "Bài trong bậc mở tự do; gợi ý 'Hôm nay' xoay vòng strand theo mục tiêu đã chọn."
+  },
+  "daily_sessions": {
+   "15": [
+    [
+     "2 phút",
+     "Ôn 3–5 câu gắn cờ hôm trước"
+    ],
+    [
+     "10 phút",
+     "1 bài mới (bước 1–5)"
+    ],
+    [
+     "3 phút",
+     "Luyện 3 từ bị gắn cờ trong bài"
+    ]
+   ],
+   "30": [
+    [
+     "3 phút",
+     "Ôn câu gắn cờ"
+    ],
+    [
+     "12 phút",
+     "1 bài mới đủ 5 bước"
+    ],
+    [
+     "8 phút",
+     "1 unit phát âm (hoặc bài nhịp)"
+    ],
+    [
+     "5 phút",
+     "Shadow lại bài mới không chữ, ghi âm lần 2"
+    ],
+    [
+     "2 phút",
+     "Retell 30s / tự ghi chú 3 cụm mới"
+    ]
+   ],
+   "45": [
+    [
+     "3 phút",
+     "Ôn câu gắn cờ"
+    ],
+    [
+     "12 phút",
+     "Bài mới strand công việc/tin tức"
+    ],
+    [
+     "8 phút",
+     "Unit phát âm"
+    ],
+    [
+     "12 phút",
+     "Bài thứ 2 strand Talk/Drama, chủ yếu nghe và shadow mù"
+    ],
+    [
+     "5 phút",
+     "Retell 60s bài 1, ghi âm"
+    ],
+    [
+     "5 phút",
+     "Nghe thụ động bài cũ (tốc độ 1.1x)"
+    ]
+   ]
+  }
+ },
+ "first_batch": [
+  {
+   "id": "a1-life-01",
+   "level": "L1",
+   "strand": "life",
+   "topic": "smalltalk",
+   "title": "Good Morning, Neighbour",
+   "target_length_sec": 35,
+   "brief_vi": "Chào hàng xóm trong thang máy chung cư, nói vài câu về thời tiết và công việc."
+  },
+  {
+   "id": "a1-life-02",
+   "level": "L1",
+   "strand": "life",
+   "topic": "food",
+   "title": "One Coffee, Please",
+   "target_length_sec": 35,
+   "brief_vi": "Gọi cà phê sữa đá mang đi, hỏi giá, trả bằng thẻ."
+  },
+  {
+   "id": "a1-work-01",
+   "level": "L1",
+   "strand": "work",
+   "topic": "hr",
+   "title": "My First Day at Work",
+   "target_length_sec": 40,
+   "brief_vi": "Tự giới thiệu với đồng nghiệp mới: tên, phòng ban, việc mình làm."
+  },
+  {
+   "id": "a1-news-01",
+   "level": "L1",
+   "strand": "news",
+   "topic": "vietnam",
+   "title": "Hanoi in Four Seasons",
+   "target_length_sec": 45,
+   "brief_vi": "Người dẫn mô tả ngắn bốn mùa Hà Nội: hoa, thời tiết, món ăn theo mùa."
+  },
+  {
+   "id": "a1-life-03",
+   "level": "L1",
+   "strand": "life",
+   "topic": "travel",
+   "title": "Where Is Gate 12?",
+   "target_length_sec": 35,
+   "brief_vi": "Hỏi đường ở sân bay, nghe chỉ dẫn trái/phải/thẳng, cảm ơn."
+  },
+  {
+   "id": "a1-news-02",
+   "level": "L1",
+   "strand": "news",
+   "topic": "family",
+   "title": "A Day in a Busy Family",
+   "target_length_sec": 45,
+   "brief_vi": "Một ngày của gia đình hai con: đưa đón, đi làm, bữa tối cùng nhau."
+  },
+  {
+   "id": "a1-rhythm-01",
+   "level": "L1",
+   "strand": "rhythm",
+   "topic": "chant",
+   "title": "What Do You Do? (chant)",
+   "target_length_sec": 30,
+   "brief_vi": "Chant gốc 4/4 hỏi – đáp nghề nghiệp, luyện -s ngôi 3 (She works, He teaches)."
+  },
+  {
+   "id": "a1-talk-01",
+   "level": "L1",
+   "strand": "talk",
+   "topic": "learning",
+   "title": "Ten Minutes a Day",
+   "target_length_sec": 40,
+   "brief_vi": "Độc thoại ngắn: vì sao 10 phút mỗi ngày tốt hơn 2 giờ mỗi tháng."
+  },
+  {
+   "id": "a2-news-01",
+   "level": "L2",
+   "strand": "news",
+   "topic": "money",
+   "title": "Why Is Everything More Expensive?",
+   "target_length_sec": 70,
+   "brief_vi": "Giải thích lạm phát qua giá bát phở, cốc cà phê, đổ xăng; ai bị ảnh hưởng nhiều nhất."
+  },
+  {
+   "id": "a2-news-02",
+   "level": "L2",
+   "strand": "news",
+   "topic": "tech_ai",
+   "title": "My Mother Talks to an AI",
+   "target_length_sec": 65,
+   "brief_vi": "Một bà mẹ 65 tuổi dùng trợ lý AI để tìm công thức nấu ăn và nhắc uống thuốc; lợi ích và điều cần cẩn thận."
+  },
+  {
+   "id": "a2-news-03",
+   "level": "L2",
+   "strand": "news",
+   "topic": "health",
+   "title": "Do We Really Need 10,000 Steps?",
+   "target_length_sec": 65,
+   "brief_vi": "Con số 10.000 bước xuất phát từ quảng cáo; đi bộ ít hơn vẫn có lợi, quan trọng là đều đặn."
+  },
+  {
+   "id": "a2-news-04",
+   "level": "L2",
+   "strand": "news",
+   "topic": "environment",
+   "title": "Saying No to Plastic Bags",
+   "target_length_sec": 60,
+   "brief_vi": "Đi chợ mang giỏ, cửa hàng thu phí túi; thói quen nhỏ thay đổi thế nào."
+  },
+  {
+   "id": "a2-news-05",
+   "level": "L2",
+   "strand": "news",
+   "topic": "vietnam",
+   "title": "Tet Is Changing",
+   "target_length_sec": 70,
+   "brief_vi": "Nhiều gia đình đi du lịch dịp Tết thay vì ở nhà; người lớn tuổi nghĩ gì."
+  },
+  {
+   "id": "a2-work-01",
+   "level": "L2",
+   "strand": "work",
+   "topic": "meetings",
+   "title": "Sorry I'm Late",
+   "target_length_sec": 50,
+   "brief_vi": "Vào họp muộn, xin lỗi ngắn gọn, hỏi đã nói đến đâu, cập nhật phần của mình."
+  },
+  {
+   "id": "a2-work-02",
+   "level": "L2",
+   "strand": "work",
+   "topic": "standup",
+   "title": "My Daily Stand-up",
+   "target_length_sec": 55,
+   "brief_vi": "Stand-up 3 câu: hôm qua làm gì, hôm nay làm gì, đang vướng gì."
+  },
+  {
+   "id": "a2-work-03",
+   "level": "L2",
+   "strand": "work",
+   "topic": "email",
+   "title": "Can We Move the Meeting?",
+   "target_length_sec": 50,
+   "brief_vi": "Đọc to email xin dời lịch họp, đề xuất hai khung giờ khác."
+  },
+  {
+   "id": "a2-work-04",
+   "level": "L2",
+   "strand": "work",
+   "topic": "hr",
+   "title": "Asking for a Day Off",
+   "target_length_sec": 55,
+   "brief_vi": "Xin quản lý nghỉ phép một ngày vì việc gia đình, bàn giao việc."
+  },
+  {
+   "id": "a2-life-01",
+   "level": "L2",
+   "strand": "life",
+   "topic": "travel",
+   "title": "Checking In at the Hotel",
+   "target_length_sec": 60,
+   "brief_vi": "Check-in khách sạn: đặt phòng, giờ ăn sáng, mật khẩu wifi, xin phòng yên tĩnh."
+  },
+  {
+   "id": "a2-life-02",
+   "level": "L2",
+   "strand": "life",
+   "topic": "food",
+   "title": "A Table for Two",
+   "target_length_sec": 60,
+   "brief_vi": "Nhà hàng: đặt bàn, hỏi món đặc trưng, báo dị ứng hải sản, xin hóa đơn."
+  },
+  {
+   "id": "a2-life-03",
+   "level": "L2",
+   "strand": "life",
+   "topic": "doctor",
+   "title": "I Have a Sore Throat",
+   "target_length_sec": 60,
+   "brief_vi": "Khám bác sĩ: mô tả triệu chứng, bao lâu rồi, cách uống thuốc."
+  },
+  {
+   "id": "a2-life-04",
+   "level": "L2",
+   "strand": "life",
+   "topic": "banking",
+   "title": "Opening a Bank Account",
+   "target_length_sec": 60,
+   "brief_vi": "Mở tài khoản ở nước ngoài: giấy tờ, thẻ, phí hằng tháng."
+  },
+  {
+   "id": "a2-life-05",
+   "level": "L2",
+   "strand": "life",
+   "topic": "shopping",
+   "title": "Can I Return This?",
+   "target_length_sec": 50,
+   "brief_vi": "Đổi áo sai cỡ, hỏi chính sách trả hàng, không có hóa đơn thì sao."
+  },
+  {
+   "id": "a2-life-06",
+   "level": "L2",
+   "strand": "life",
+   "topic": "smalltalk",
+   "title": "How Was Your Weekend?",
+   "target_length_sec": 50,
+   "brief_vi": "Small talk sáng thứ Hai với đồng nghiệp nước ngoài: đi đâu, làm gì, hỏi lại."
+  },
+  {
+   "id": "a2-talk-01",
+   "level": "L2",
+   "strand": "talk",
+   "topic": "motivation",
+   "title": "Learning English at Forty",
+   "target_length_sec": 70,
+   "brief_vi": "Nhân vật hư cấu kể chuyện học lại tiếng Anh ở tuổi 40: ngại, sai, rồi tiến bộ."
+  },
+  {
+   "id": "a2-talk-02",
+   "level": "L2",
+   "strand": "talk",
+   "topic": "philosophy",
+   "title": "The Art of Saying No",
+   "target_length_sec": 65,
+   "brief_vi": "Từ chối nhẹ nhàng mà không áy náy: ba câu mẫu dùng được ngay."
+  },
+  {
+   "id": "a2-drama-01",
+   "level": "L2",
+   "strand": "drama",
+   "topic": "friendship",
+   "title": "The Wrong Umbrella",
+   "target_length_sec": 60,
+   "brief_vi": "Cảnh hài nhẹ: hai người cầm nhầm ô ở quán cà phê, rồi thành quen."
+  },
+  {
+   "id": "a2-drama-02",
+   "level": "L2",
+   "strand": "drama",
+   "topic": "decision",
+   "title": "We Missed the Train",
+   "target_length_sec": 60,
+   "brief_vi": "Hai đồng nghiệp lỡ chuyến tàu đi công tác, bàn nhau đi taxi hay chờ chuyến sau."
+  },
+  {
+   "id": "a2-rhythm-01",
+   "level": "L2",
+   "strand": "rhythm",
+   "topic": "chant",
+   "title": "Yesterday (chant)",
+   "target_length_sec": 40,
+   "brief_vi": "Chant gốc thì quá khứ, mỗi khổ một nhóm -ed: /t/ worked, /d/ played, /ɪd/ needed."
+  },
+  {
+   "id": "b1-news-01",
+   "level": "L3",
+   "strand": "news",
+   "topic": "money",
+   "title": "Can a Family Live on Eight Million a Month?",
+   "target_length_sec": 110,
+   "brief_vi": "Thu nhập 7–8 triệu ở thành phố: tiền nhà, sữa, học phí; có nên sinh con, các cách xoay xở và hỗ trợ."
+  },
+  {
+   "id": "b1-news-02",
+   "level": "L3",
+   "strand": "news",
+   "topic": "family",
+   "title": "Why Young People Are Marrying Later",
+   "target_length_sec": 100,
+   "brief_vi": "Tuổi kết hôn ở đô thị tăng: học lâu hơn, chi phí, kỳ vọng; gia đình nghĩ gì."
+  },
+  {
+   "id": "b1-news-03",
+   "level": "L3",
+   "strand": "news",
+   "topic": "tech_ai",
+   "title": "Will AI Take My Job?",
+   "target_length_sec": 110,
+   "brief_vi": "Công việc nào đổi nhiều nhất, công việc nào ít; kỹ năng nên học; AI là trợ lý chứ chưa thay người."
+  },
+  {
+   "id": "b1-news-04",
+   "level": "L3",
+   "strand": "news",
+   "topic": "health",
+   "title": "The Truth About Sleep",
+   "target_length_sec": 100,
+   "brief_vi": "Người lớn cần 7–9 tiếng; ánh sáng điện thoại, cà phê chiều; 3 thói quen dễ áp dụng."
+  },
+  {
+   "id": "b1-news-05",
+   "level": "L3",
+   "strand": "news",
+   "topic": "environment",
+   "title": "Hanoi's Air in Winter",
+   "target_length_sec": 100,
+   "brief_vi": "Vì sao không khí mùa đông tệ hơn: nghịch nhiệt, xe máy, đốt rơm; đọc chỉ số AQI thế nào."
+  },
+  {
+   "id": "b1-news-06",
+   "level": "L3",
+   "strand": "news",
+   "topic": "society",
+   "title": "The Rise of Living Alone",
+   "target_length_sec": 95,
+   "brief_vi": "Ngày càng nhiều người trẻ sống một mình ở thành phố: tự do, cô đơn, căn hộ mini."
+  },
+  {
+   "id": "b1-news-07",
+   "level": "L3",
+   "strand": "news",
+   "topic": "culture",
+   "title": "How Coffee Took Over Vietnam",
+   "target_length_sec": 100,
+   "brief_vi": "Từ cà phê phin đến cà phê trứng, cà phê muối và chuỗi hiện đại; quán cà phê là văn phòng thứ hai."
+  },
+  {
+   "id": "b1-news-08",
+   "level": "L3",
+   "strand": "news",
+   "topic": "money",
+   "title": "Buy Now, Pay Later: Convenient or Risky?",
+   "target_length_sec": 100,
+   "brief_vi": "Mua trước trả sau tiện thế nào và vì sao dễ tiêu quá tay; ba câu hỏi trước khi bấm mua."
+  },
+  {
+   "id": "b1-work-01",
+   "level": "L3",
+   "strand": "work",
+   "topic": "meetings",
+   "title": "Kicking Off a New Project",
+   "target_length_sec": 100,
+   "brief_vi": "PM mở đầu buổi kickoff: mục tiêu, phạm vi, mốc thời gian, ai phụ trách gì."
+  },
+  {
+   "id": "b1-work-02",
+   "level": "L3",
+   "strand": "work",
+   "topic": "presenting",
+   "title": "Presenting Last Month's Numbers",
+   "target_length_sec": 95,
+   "brief_vi": "Trình bày số liệu sử dụng sản phẩm: tăng, giảm, đi ngang; giải thích nguyên nhân."
+  },
+  {
+   "id": "b1-work-03",
+   "level": "L3",
+   "strand": "work",
+   "topic": "product",
+   "title": "Introducing a New Leave Request Feature",
+   "target_length_sec": 95,
+   "brief_vi": "Giới thiệu tính năng xin nghỉ phép trên ứng dụng HR cho người dùng: vấn đề cũ, cách dùng mới."
+  },
+  {
+   "id": "b1-work-04",
+   "level": "L3",
+   "strand": "work",
+   "topic": "feedback",
+   "title": "Feedback That Helps",
+   "target_length_sec": 100,
+   "brief_vi": "1:1 với nhân viên: góp ý theo tình huống – hành vi – tác động, kết bằng câu hỏi mở."
+  },
+  {
+   "id": "b1-work-05",
+   "level": "L3",
+   "strand": "work",
+   "topic": "interview",
+   "title": "Tell Me About Yourself",
+   "target_length_sec": 90,
+   "brief_vi": "Trả lời phỏng vấn theo quá khứ – hiện tại – tương lai, gói trong 60 giây."
+  },
+  {
+   "id": "b1-work-06",
+   "level": "L3",
+   "strand": "work",
+   "topic": "email",
+   "title": "Following Up After a Meeting",
+   "target_length_sec": 80,
+   "brief_vi": "Đọc to email tổng kết họp: quyết định, việc cần làm, hạn chót, người phụ trách."
+  },
+  {
+   "id": "b1-work-07",
+   "level": "L3",
+   "strand": "work",
+   "topic": "hr",
+   "title": "Your First Week With Us",
+   "target_length_sec": 90,
+   "brief_vi": "HR chào đón nhân viên mới: lịch tuần đầu, buddy, công cụ, ai để hỏi."
+  },
+  {
+   "id": "b1-work-08",
+   "level": "L3",
+   "strand": "work",
+   "topic": "negotiation",
+   "title": "Asking for More Time",
+   "target_length_sec": 85,
+   "brief_vi": "Xin dời hạn chót: nêu lý do, đưa hai phương án, chốt cam kết mới."
+  },
+  {
+   "id": "b1-work-09",
+   "level": "L3",
+   "strand": "work",
+   "topic": "meetings",
+   "title": "Disagreeing Politely",
+   "target_length_sec": 85,
+   "brief_vi": "Phản biện lịch sự trong họp: ghi nhận ý người khác, nêu lo ngại, đề xuất thử nghiệm."
+  },
+  {
+   "id": "b1-life-01",
+   "level": "L3",
+   "strand": "life",
+   "topic": "travel",
+   "title": "My Suitcase Didn't Arrive",
+   "target_length_sec": 80,
+   "brief_vi": "Báo thất lạc hành lý ở sân bay: mô tả vali, để lại thông tin, hỏi bồi thường."
+  },
+  {
+   "id": "b1-life-02",
+   "level": "L3",
+   "strand": "life",
+   "topic": "housing",
+   "title": "Talking to the Landlord",
+   "target_length_sec": 80,
+   "brief_vi": "Báo chủ nhà điều hòa hỏng, thương lượng ai trả tiền sửa."
+  },
+  {
+   "id": "b1-life-03",
+   "level": "L3",
+   "strand": "life",
+   "topic": "doctor",
+   "title": "Your Annual Check-up",
+   "target_length_sec": 90,
+   "brief_vi": "Khám sức khỏe định kỳ: huyết áp, cholesterol, lời khuyên về ăn uống và vận động."
+  },
+  {
+   "id": "b1-life-04",
+   "level": "L3",
+   "strand": "life",
+   "topic": "neighbours",
+   "title": "The Renovation Next Door",
+   "target_length_sec": 80,
+   "brief_vi": "Nói chuyện với hàng xóm đang sửa nhà ồn: nhờ đổi giờ làm, giữ hòa khí."
+  },
+  {
+   "id": "b1-life-05",
+   "level": "L3",
+   "strand": "life",
+   "topic": "travel",
+   "title": "A Weekend in Da Lat",
+   "target_length_sec": 90,
+   "brief_vi": "Lên kế hoạch cuối tuần: so sánh xe khách và máy bay, homestay và khách sạn."
+  },
+  {
+   "id": "b1-talk-01",
+   "level": "L3",
+   "strand": "talk",
+   "topic": "philosophy",
+   "title": "Busy Is Not the Same as Productive",
+   "target_length_sec": 110,
+   "brief_vi": "Bận rộn không phải hiệu quả; câu chuyện một danh sách việc 40 dòng và 3 việc thật sự quan trọng."
+  },
+  {
+   "id": "b1-talk-02",
+   "level": "L3",
+   "strand": "talk",
+   "topic": "motivation",
+   "title": "Starting Again After a Long Break",
+   "target_length_sec": 110,
+   "brief_vi": "Quay lại công việc sau thời gian dài nghỉ: sợ bị bỏ lại, rồi nhận ra mình mang theo gì."
+  },
+  {
+   "id": "b1-talk-03",
+   "level": "L3",
+   "strand": "talk",
+   "topic": "philosophy",
+   "title": "What My Grandmother Knew About Happiness",
+   "target_length_sec": 100,
+   "brief_vi": "Người bà hư cấu với ba thói quen giản dị: dậy sớm, nấu cho người khác, không ôm giận qua đêm."
+  },
+  {
+   "id": "b1-drama-01",
+   "level": "L3",
+   "strand": "drama",
+   "topic": "family",
+   "title": "The Job Offer",
+   "target_length_sec": 100,
+   "brief_vi": "Vợ chồng bàn chuyện nhận lời mời làm việc ở Sài Gòn: tiền, con cái, ông bà."
+  },
+  {
+   "id": "b1-drama-02",
+   "level": "L3",
+   "strand": "drama",
+   "topic": "friendship",
+   "title": "A Second Chance",
+   "target_length_sec": 95,
+   "brief_vi": "Hai đồng nghiệp cũ tình cờ gặp lại, một người xin lỗi chuyện năm xưa."
+  },
+  {
+   "id": "b1-rhythm-01",
+   "level": "L3",
+   "strand": "rhythm",
+   "topic": "folk_song",
+   "title": "The Water Is Wide (traditional)",
+   "target_length_sec": 90,
+   "brief_vi": "Dân ca Anh–Scotland (công cộng); giải nghĩa lời cổ, luyện nối âm và nguyên âm dài."
+  },
+  {
+   "id": "b2-news-01",
+   "level": "L4",
+   "strand": "news",
+   "topic": "society",
+   "title": "Should We Work Fewer Days?",
+   "target_length_sec": 180,
+   "brief_vi": "Tuần làm 4 ngày: các thử nghiệm ở châu Âu, ưu nhược, có hợp với Việt Nam không."
+  },
+  {
+   "id": "b2-news-02",
+   "level": "L4",
+   "strand": "news",
+   "topic": "money",
+   "title": "Why Housing Feels Out of Reach",
+   "target_length_sec": 200,
+   "brief_vi": "Tỷ lệ giá nhà trên thu nhập ở thành phố lớn; thuê hay mua; tâm lý 'an cư lạc nghiệp'."
+  },
+  {
+   "id": "b2-news-03",
+   "level": "L4",
+   "strand": "news",
+   "topic": "tech_ai",
+   "title": "AI in Hiring: Fair or Biased?",
+   "target_length_sec": 190,
+   "brief_vi": "AI lọc hồ sơ: nhanh hơn nhưng có thể học thiên lệch từ dữ liệu cũ; HR nên kiểm soát thế nào."
+  },
+  {
+   "id": "b2-news-04",
+   "level": "L4",
+   "strand": "news",
+   "topic": "health",
+   "title": "Burnout Is Not a Personal Failure",
+   "target_length_sec": 180,
+   "brief_vi": "WHO xếp burnout là hiện tượng nghề nghiệp; dấu hiệu, vai trò của tổ chức chứ không chỉ cá nhân."
+  },
+  {
+   "id": "b2-news-05",
+   "level": "L4",
+   "strand": "news",
+   "topic": "environment",
+   "title": "Can Our Cities Cope With Flooding?",
+   "target_length_sec": 190,
+   "brief_vi": "Ngập đô thị: bê tông hóa, hồ bị lấp, mưa cực đoan; giải pháp 'thành phố bọt biển'."
+  },
+  {
+   "id": "b2-news-06",
+   "level": "L4",
+   "strand": "news",
+   "topic": "family",
+   "title": "The Sandwich Generation",
+   "target_length_sec": 180,
+   "brief_vi": "Người 40–50 tuổi vừa chăm cha mẹ già vừa nuôi con; áp lực tài chính và tinh thần."
+  },
+  {
+   "id": "b2-news-07",
+   "level": "L4",
+   "strand": "news",
+   "topic": "culture",
+   "title": "Why So Many Families Choose Study Abroad",
+   "target_length_sec": 190,
+   "brief_vi": "Du học: chi phí, học bổng, giá trị thật, câu hỏi 'có quay về không'."
+  },
+  {
+   "id": "b2-news-08",
+   "level": "L4",
+   "strand": "news",
+   "topic": "vietnam",
+   "title": "The Gig Economy on Two Wheels",
+   "target_length_sec": 180,
+   "brief_vi": "Tài xế công nghệ: tự do giờ giấc, thu nhập bấp bênh, bảo hiểm xã hội."
+  },
+  {
+   "id": "b2-work-01",
+   "level": "L4",
+   "strand": "work",
+   "topic": "presenting",
+   "title": "Pitching an Idea to Leadership",
+   "target_length_sec": 150,
+   "brief_vi": "Pitch 2 phút cho ban lãnh đạo: vấn đề, bằng chứng, giải pháp, nguồn lực cần."
+  },
+  {
+   "id": "b2-work-02",
+   "level": "L4",
+   "strand": "work",
+   "topic": "product",
+   "title": "From Complaint to Problem Statement",
+   "target_length_sec": 160,
+   "brief_vi": "PM biến phàn nàn của khách thành problem statement và user story, giải thích cho team."
+  },
+  {
+   "id": "b2-work-03",
+   "level": "L4",
+   "strand": "work",
+   "topic": "negotiation",
+   "title": "Negotiating Scope With a Client",
+   "target_length_sec": 170,
+   "brief_vi": "Khách muốn thêm tính năng mà giữ hạn; đàm phán đánh đổi phạm vi, thời gian, chi phí."
+  },
+  {
+   "id": "b2-work-04",
+   "level": "L4",
+   "strand": "work",
+   "topic": "hr",
+   "title": "Explaining the New Review Process",
+   "target_length_sec": 160,
+   "brief_vi": "HR giới thiệu quy trình đánh giá hiệu suất theo OKR: mốc, vai trò, trả lời lo ngại."
+  },
+  {
+   "id": "b2-work-05",
+   "level": "L4",
+   "strand": "work",
+   "topic": "meetings",
+   "title": "Running a Retrospective",
+   "target_length_sec": 160,
+   "brief_vi": "Điều phối retro: điều gì tốt, điều gì chưa, hành động cụ thể; giữ không khí an toàn."
+  },
+  {
+   "id": "b2-work-06",
+   "level": "L4",
+   "strand": "work",
+   "topic": "feedback",
+   "title": "A Difficult Conversation",
+   "target_length_sec": 170,
+   "brief_vi": "Quản lý nói chuyện với nhân viên giảm hiệu suất: thẳng thắn, đồng cảm, kế hoạch cải thiện."
+  },
+  {
+   "id": "b2-work-07",
+   "level": "L4",
+   "strand": "work",
+   "topic": "interview",
+   "title": "My Biggest Weakness",
+   "target_length_sec": 130,
+   "brief_vi": "Trả lời câu hỏi điểm yếu theo STAR, thật mà không tự hạ mình."
+  },
+  {
+   "id": "b2-work-08",
+   "level": "L4",
+   "strand": "work",
+   "topic": "email",
+   "title": "Delivering Bad News by Email",
+   "target_length_sec": 120,
+   "brief_vi": "Đọc to email báo trễ phát hành: lý do, ảnh hưởng, kế hoạch khắc phục, lời xin lỗi đúng mức."
+  },
+  {
+   "id": "b2-life-01",
+   "level": "L4",
+   "strand": "life",
+   "topic": "travel",
+   "title": "The Night the Hotel Lost My Booking",
+   "target_length_sec": 150,
+   "brief_vi": "Kể lại chuyến đi: khách sạn mất đặt phòng lúc nửa đêm, cách giữ bình tĩnh và đòi quyền lợi."
+  },
+  {
+   "id": "b2-life-02",
+   "level": "L4",
+   "strand": "life",
+   "topic": "banking",
+   "title": "Disputing a Card Charge",
+   "target_length_sec": 140,
+   "brief_vi": "Gọi tổng đài ngân hàng khiếu nại giao dịch lạ: xác minh, khóa thẻ, quy trình hoàn tiền."
+  },
+  {
+   "id": "b2-talk-01",
+   "level": "L4",
+   "strand": "talk",
+   "topic": "philosophy",
+   "title": "The Courage to Be Ordinary",
+   "target_length_sec": 200,
+   "brief_vi": "Áp lực phải xuất sắc; giá trị của một cuộc đời bình thường mà tử tế."
+  },
+  {
+   "id": "b2-talk-02",
+   "level": "L4",
+   "strand": "talk",
+   "topic": "career",
+   "title": "Your Career Is Not a Ladder",
+   "target_length_sec": 200,
+   "brief_vi": "Sự nghiệp như mạng lưới leo núi chứ không phải cái thang: rẽ ngang cũng là tiến."
+  },
+  {
+   "id": "b2-drama-01",
+   "level": "L4",
+   "strand": "drama",
+   "topic": "office",
+   "title": "The Resignation Letter",
+   "target_length_sec": 180,
+   "brief_vi": "Nhân viên giỏi nộp đơn nghỉ; sếp cố giữ, cả hai nói thật lần đầu."
+  },
+  {
+   "id": "b2-drama-02",
+   "level": "L4",
+   "strand": "drama",
+   "topic": "family",
+   "title": "Goodbye at the Airport",
+   "target_length_sec": 170,
+   "brief_vi": "Mẹ tiễn con gái đi du học: dặn dò, giấu nước mắt, lời hứa gọi video mỗi tuần."
+  },
+  {
+   "id": "c1-news-01",
+   "level": "L5",
+   "strand": "news",
+   "topic": "tech_ai",
+   "title": "Who Owns Your Data When You Leave?",
+   "target_length_sec": 260,
+   "brief_vi": "Dữ liệu nhân sự sau khi nghỉ việc: quyền riêng tư, quy định bảo vệ dữ liệu cá nhân, trách nhiệm doanh nghiệp."
+  },
+  {
+   "id": "c1-news-02",
+   "level": "L5",
+   "strand": "news",
+   "topic": "society",
+   "title": "The Loneliness Paradox",
+   "target_length_sec": 250,
+   "brief_vi": "Kết nối nhiều hơn mà cô đơn hơn: mạng xã hội, đô thị hóa, các sáng kiến cộng đồng."
+  },
+  {
+   "id": "c1-news-03",
+   "level": "L5",
+   "strand": "news",
+   "topic": "money",
+   "title": "The Hidden Cost of Cheap",
+   "target_length_sec": 250,
+   "brief_vi": "Thời trang nhanh, hàng siêu rẻ: chi phí môi trường và lao động ẩn sau giá thấp."
+  },
+  {
+   "id": "c1-work-01",
+   "level": "L5",
+   "strand": "work",
+   "topic": "presenting",
+   "title": "Defending a Roadmap Under Pressure",
+   "target_length_sec": 240,
+   "brief_vi": "PM trả lời câu hỏi khó của ban lãnh đạo về lộ trình: thừa nhận rủi ro, giữ ưu tiên, dùng dữ liệu."
+  },
+  {
+   "id": "c1-work-02",
+   "level": "L5",
+   "strand": "work",
+   "topic": "hr",
+   "title": "Designing Work for an Ageing Workforce",
+   "target_length_sec": 260,
+   "brief_vi": "Bài nói HR: lực lượng lao động già đi, làm việc linh hoạt, học suốt đời, chống định kiến tuổi."
+  },
+  {
+   "id": "c1-talk-01",
+   "level": "L5",
+   "strand": "talk",
+   "topic": "philosophy",
+   "title": "On Changing Your Mind",
+   "target_length_sec": 270,
+   "brief_vi": "Đổi ý không phải yếu đuối; cách người khôn ngoan cập nhật niềm tin."
+  },
+  {
+   "id": "c1-talk-02",
+   "level": "L5",
+   "strand": "talk",
+   "topic": "wellbeing",
+   "title": "What We Owe Our Younger Selves",
+   "target_length_sec": 260,
+   "brief_vi": "Lá thư tưởng tượng gửi chính mình năm 25 tuổi: những điều đáng giữ và đáng buông."
+  },
+  {
+   "id": "c1-drama-01",
+   "level": "L5",
+   "strand": "drama",
+   "topic": "office",
+   "title": "The Board Meeting",
+   "target_length_sec": 240,
+   "brief_vi": "Cảnh căng thẳng: CEO và giám đốc tài chính tranh luận về cắt giảm nhân sự, giọng điệu kìm nén."
+  },
+  {
+   "id": "c2-news-01",
+   "level": "L6",
+   "strand": "news",
+   "topic": "tech_ai",
+   "title": "The Automation of Judgement",
+   "target_length_sec": 320,
+   "brief_vi": "Khi máy ra quyết định thay người (tín dụng, tuyển dụng, y tế): hiệu quả, trách nhiệm, quyền được giải thích."
+  },
+  {
+   "id": "c2-talk-01",
+   "level": "L6",
+   "strand": "talk",
+   "topic": "philosophy",
+   "title": "In Praise of Unfinished Things",
+   "target_length_sec": 300,
+   "brief_vi": "Bài nói giàu hình ảnh về sự dở dang: dự án, mối quan hệ, bản thân như một bản nháp."
+  },
+  {
+   "id": "c2-drama-01",
+   "level": "L6",
+   "strand": "drama",
+   "topic": "friendship",
+   "title": "Two Old Friends, One Last Argument",
+   "target_length_sec": 300,
+   "brief_vi": "Hội thoại nhanh, chồng lời giữa hai người bạn lâu năm trước khi một người di cư."
+  },
+  {
+   "id": "c2-work-01",
+   "level": "L6",
+   "strand": "work",
+   "topic": "negotiation",
+   "title": "The Final Round",
+   "target_length_sec": 320,
+   "brief_vi": "Đàm phán hợp đồng phần mềm ba bên ở vòng cuối, tốc độ tự nhiên, nhiều giọng."
+  }
+ ],
+ "lesson_spec": {
+  "existing": [
+   "id",
+   "topic",
+   "len",
+   "level",
+   "title",
+   "title_vi",
+   "message_vi",
+   "sentences[{en,vi}]",
+   "vocab[{w,vi,note}]"
+  ],
+  "proposed": {
+   "id": "string, '<cefr>-<strand>-<nn>'",
+   "level": "L1..L6",
+   "cefr": "A1..C2",
+   "strand": "news|work|life|talk|drama|rhythm",
+   "topic": "mã subtopic",
+   "title": "EN",
+   "title_vi": "VI",
+   "summary_vi": "1–2 câu tóm tắt",
+   "message_vi": "thông điệp/câu chốt (giữ từ bản cũ)",
+   "duration_sec": "tổng thời lượng audio",
+   "wpm": "tốc độ thực tế",
+   "word_count": "số từ",
+   "default_mode": "sentence|chunk|continuous_part|continuous_whole|blind_continuous",
+   "voices": "[{role,voice_id,accent,gender,age}]",
+   "image": "đường dẫn ảnh minh họa",
+   "parts": "[{id,title,audio,sentences:[{id,en,vi,speaker,start_ms,end_ms,chunk_id,stress_marks?}]}]",
+   "phrases": "[{w,vi,note,example,level,ipa?}] (thay cho vocab)",
+   "grammar_points": "[{pattern,vi,example}]",
+   "pronunciation_focus": "[{unit_id,words[],note_vi}] liên kết P01–P28",
+   "comprehension": "[{type:'mcq'|'tf'|'open', q, q_vi?, options?, answer, explain_vi}]",
+   "retell_prompt": "câu gợi ý tóm tắt (B1+)",
+   "tags": "[work-ready, travel, numbers, ...]",
+   "prerequisites": "[lesson_id hoặc unit_id]",
+   "source_notes": "dữ kiện thật đã dùng + nguồn kiểm chứng (nội bộ, không hiển thị)",
+   "originality": "'original' (bắt buộc) | 'public_domain:<tác phẩm, năm>'",
+   "version": "số phiên bản nội dung"
+  }
+ }
+}

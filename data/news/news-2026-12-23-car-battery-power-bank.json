@@ -1,0 +1,299 @@
+{
+ "id": "news-2026-12-23-car-battery-power-bank",
+ "kind": "news",
+ "date": "2026-12-23",
+ "level": "L3",
+ "cefr": "B1",
+ "strand": "news",
+ "topic": "tech_ai",
+ "title": "Can Your Car Become a Giant Power Bank?",
+ "title_vi": "Ô tô điện thành cục sạc dự phòng khổng lồ",
+ "headline_vi": "Tesla mở tính năng lấy điện từ xe cho Model 3, Model Y mới ở châu Âu và Australia",
+ "sapo_vi": "Ngày 23/12, Tesla cho biết Model 3 và Model Y sản xuất từ cuối năm 2026 ở châu Âu và Australia có thể cấp điện cho thiết bị bên ngoài qua tính năng Powershare, công suất khoảng 3 đến 3,7 kW. Người dùng cần mua bộ chuyển đổi giá 100 bảng Anh ở Anh, mở bán từ tháng sau.",
+ "sapo_en": "Some new electric cars in Europe and Australia can now power your lights, your kettle, or even your fridge. It sounds great for camping and power cuts, but it is not as new as it looks.",
+ "summary_vi": "Bài kể về tính năng cho phép ô tô điện cấp điện cho thiết bị gia dụng, dùng được khi đi cắm trại hay mất điện, kèm điểm cộng và giới hạn của nó. Bạn học được cách nói về công nghệ mới, giá cả và cách dùng hằng ngày.",
+ "message_vi": "Công nghệ mới hay thật, nhưng cứ hỏi trước mình có cần nó không đã.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "m"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "A power bank on wheels",
+   "title_vi": "Cục sạc dự phòng có bánh xe",
+   "sentences": [
+    {
+     "en": "What if your car could work like a giant power bank on wheels?",
+     "vi": "Nếu chiếc ô tô của bạn có thể hoạt động như một cục sạc dự phòng khổng lồ có bánh xe thì sao?",
+     "speaker": "N"
+    },
+    {
+     "en": "That idea is getting closer for many electric car owners in Europe and Australia.",
+     "vi": "Ý tưởng đó đang đến gần hơn với nhiều người có ô tô điện ở châu Âu và Australia.",
+     "speaker": "N"
+    },
+    {
+     "en": "On December twenty-third, Tesla said its newest Model Three and Model Y cars there can now share power.",
+     "vi": "Ngày hai mươi ba tháng Mười Hai, Tesla cho biết các xe Model Three và Model Y mới nhất ở đó giờ đã có thể chia sẻ điện.",
+     "speaker": "N"
+    },
+    {
+     "en": "The feature is called Powershare, and it lets you plug normal devices into the car.",
+     "vi": "Tính năng này tên là Powershare, cho phép bạn cắm các thiết bị thông thường vào xe.",
+     "speaker": "N"
+    },
+    {
+     "en": "You need a small adapter that fits into the charging port.",
+     "vi": "Bạn cần một bộ chuyển đổi nhỏ gắn vào cổng sạc.",
+     "speaker": "N"
+    },
+    {
+     "en": "In the UK, the adapter costs one hundred pounds, and it goes on sale next month.",
+     "vi": "Ở Anh, bộ chuyển đổi giá một trăm bảng, và sẽ được bán từ tháng sau.",
+     "speaker": "N"
+    },
+    {
+     "en": "The car can supply about three kilowatts of power, depending on the country.",
+     "vi": "Xe có thể cấp khoảng ba kilowatt điện, tùy từng nước.",
+     "speaker": "N"
+    },
+    {
+     "en": "That is enough for lights, phones, camping gear, power tools, or even a small heater.",
+     "vi": "Như vậy là đủ cho đèn, điện thoại, đồ cắm trại, dụng cụ điện, thậm chí cả một chiếc máy sưởi nhỏ.",
+     "speaker": "N"
+    },
+    {
+     "en": "Owners can also set a limit, so the battery never drops too low.",
+     "vi": "Chủ xe cũng có thể đặt giới hạn để pin không bao giờ xuống quá thấp.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Game changer or nice extra?",
+   "title_vi": "Thay đổi lớn hay chỉ là món phụ?",
+   "sentences": [
+    {
+     "en": "So is this a real game changer, or just a nice extra?",
+     "vi": "Vậy đây là một thay đổi lớn thật sự, hay chỉ là một tiện ích phụ dễ thương?",
+     "speaker": "N"
+    },
+    {
+     "en": "For campers and people who work outdoors, it is clearly very useful.",
+     "vi": "Với người hay cắm trại và người làm việc ngoài trời, nó rõ ràng rất hữu ích.",
+     "speaker": "N"
+    },
+    {
+     "en": "During a power cut, the car could even keep a fridge running for a while.",
+     "vi": "Khi mất điện, chiếc xe thậm chí có thể giữ cho tủ lạnh chạy được một lúc.",
+     "speaker": "N"
+    },
+    {
+     "en": "It can charge another electric car too, but only slowly, so it is mainly for emergencies.",
+     "vi": "Nó cũng sạc được cho một xe điện khác, nhưng rất chậm, nên chủ yếu để dùng lúc khẩn cấp.",
+     "speaker": "N"
+    },
+    {
+     "en": "However, Tesla is not the first company to offer this kind of feature.",
+     "vi": "Tuy vậy, Tesla không phải hãng đầu tiên có tính năng kiểu này.",
+     "speaker": "N"
+    },
+    {
+     "en": "Brands like Hyundai, Kia and BYD already offer something similar on some of their cars.",
+     "vi": "Các hãng như Hyundai, Kia và BYD đã có tính năng tương tự trên một số mẫu xe.",
+     "speaker": "N"
+    },
+    {
+     "en": "Tesla drivers in the US and China have also had this option for a while.",
+     "vi": "Người lái Tesla ở Mỹ và Trung Quốc cũng đã có lựa chọn này được một thời gian.",
+     "speaker": "N"
+    },
+    {
+     "en": "And unlike drivers in the US, UK drivers still cannot use the car to power their whole home.",
+     "vi": "Và khác với người lái ở Mỹ, người lái ở Anh vẫn chưa thể dùng xe để cấp điện cho cả ngôi nhà.",
+     "speaker": "N"
+    },
+    {
+     "en": "In Vietnam, many people already carry a power bank everywhere they go.",
+     "vi": "Ở Việt Nam, nhiều người vốn đã mang sạc dự phòng theo mọi lúc mọi nơi.",
+     "speaker": "N"
+    },
+    {
+     "en": "Would you use your car as a backup power source, or is a power bank enough for you?",
+     "vi": "Bạn có muốn dùng ô tô làm nguồn điện dự phòng không, hay một cục sạc dự phòng là đủ rồi?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "what if",
+   "ipa": "/wʌt ɪf/",
+   "vi": "nếu... thì sao",
+   "note": "Mở đầu một giả định hoặc gợi ý ý tưởng mới. Trong họp rất hay dùng: What if we test it with five users first?",
+   "example": "What if we move the meeting to Friday afternoon?",
+   "example_vi": "Hay mình dời cuộc họp sang chiều thứ Sáu nhé?"
+  },
+  {
+   "w": "getting closer",
+   "ipa": "/ˈɡɛtɪŋ ˈkloʊsər/",
+   "vi": "đang đến gần hơn",
+   "note": "Dùng cho mục tiêu, thời hạn hay công nghệ sắp thành hiện thực. Có thể nói The deadline is getting closer.",
+   "example": "The launch date is getting closer, so let's finish testing this week.",
+   "example_vi": "Ngày ra mắt đang đến gần, nên mình xong phần kiểm thử trong tuần này nhé."
+  },
+  {
+   "w": "goes on sale",
+   "ipa": "/ɡoʊz ɑːn seɪl/",
+   "vi": "được mở bán",
+   "note": "Go on sale là bắt đầu bán; on sale một mình có thể là đang giảm giá. Để ý ngữ cảnh.",
+   "example": "The new phone goes on sale in Vietnam next week.",
+   "example_vi": "Điện thoại mới sẽ mở bán ở Việt Nam vào tuần sau."
+  },
+  {
+   "w": "depending on",
+   "ipa": "/dɪˈpɛndɪŋ ɑːn/",
+   "vi": "tùy vào",
+   "note": "Thường đặt cuối câu sau dấu phẩy. Đừng nói depending of.",
+   "example": "The project will take two or three months, depending on the budget.",
+   "example_vi": "Dự án sẽ mất hai đến ba tháng, tùy vào ngân sách."
+  },
+  {
+   "w": "game changer",
+   "ipa": "/ˈɡeɪm ˌtʃeɪndʒər/",
+   "vi": "thứ làm thay đổi cuộc chơi",
+   "note": "Nói về thứ tạo ra thay đổi lớn. Đừng lạm dụng trong báo cáo vì nghe hơi quảng cáo.",
+   "example": "Online payments were a game changer for small shops.",
+   "example_vi": "Thanh toán trực tuyến là bước ngoặt với các cửa hàng nhỏ."
+  },
+  {
+   "w": "a nice extra",
+   "ipa": "/ə naɪs ˈɛkstrə/",
+   "vi": "một món thêm dễ chịu",
+   "note": "Chỉ thứ có thì tốt nhưng không thật cần. Tương tự nice to have trong quản lý sản phẩm.",
+   "example": "Free coffee at the office is a nice extra, but salary matters more.",
+   "example_vi": "Cà phê miễn phí ở văn phòng là điểm cộng, nhưng lương vẫn quan trọng hơn."
+  },
+  {
+   "w": "power cut",
+   "ipa": "/ˈpaʊər kʌt/",
+   "vi": "mất điện, cắt điện",
+   "note": "Tiếng Anh Mỹ hay nói power outage, tiếng Anh Anh hay nói power cut. Cả hai đều dễ hiểu.",
+   "example": "We lost an hour of work because of a power cut this morning.",
+   "example_vi": "Sáng nay mất điện nên chúng tôi mất một tiếng làm việc."
+  },
+  {
+   "w": "for a while",
+   "ipa": "/fɔːr ə waɪl/",
+   "vi": "một lúc, một thời gian",
+   "note": "Không nói rõ dài bao lâu. Have had something for a while là đã có được một thời gian.",
+   "example": "I have used this app for a while, and I really like it.",
+   "example_vi": "Tôi dùng ứng dụng này được một thời gian rồi và rất thích."
+  },
+  {
+   "w": "backup power source",
+   "ipa": "/ˈbækʌp ˈpaʊər sɔːrs/",
+   "vi": "nguồn điện dự phòng",
+   "note": "Backup là danh từ hoặc tính từ: a backup plan, a backup copy. Động từ thì tách ra: back up your files.",
+   "example": "The hospital keeps a backup power source for its main machines.",
+   "example_vi": "Bệnh viện luôn có nguồn điện dự phòng cho các máy móc chính."
+  }
+ ],
+ "explainer_vi": "Tính năng trong bài có tên chung là vehicle-to-load, viết tắt V2L, tức là lấy điện từ pin xe để cấp cho thiết bị bên ngoài. Ngày 23/12/2026, Tesla mở tính năng này, gọi là Powershare, cho Model 3 và Model Y sản xuất từ cuối năm 2026 tại châu Âu và Australia, với phần mềm bản 2026.42.3 trở lên. Người dùng cần một bộ chuyển đổi cắm vào cổng sạc, giá 100 bảng ở Anh và 115 euro ở Đức, bán từ tháng 1/2027. Công suất khoảng 3 kW hoặc 3,7 kW tùy chuẩn điện mỗi nước. Thực ra nhiều hãng như Hyundai, Kia, BYD, MG đã có V2L từ trước, và Tesla cũng đã mở ở Mỹ, Trung Quốc. Ở Anh, xe chưa cấp điện được cho cả ngôi nhà như một số mẫu ở Mỹ. Với người Việt, đây là câu chuyện để nghĩ xem ô tô điện còn dùng được vào việc gì ngoài việc chạy.",
+ "grammar_points": [
+  {
+   "pattern": "What if + quá khứ đơn / could",
+   "vi": "Giả định một tình huống chưa có thật để gợi trí tò mò: What if your car could...?",
+   "example": "What if your car could work like a giant power bank on wheels?"
+  },
+  {
+   "pattern": "keep + tân ngữ + V-ing",
+   "vi": "Giữ cho cái gì tiếp tục hoạt động: keep the engine running, keep the team moving.",
+   "example": "During a power cut, the car could even keep a fridge running for a while."
+  },
+  {
+   "pattern": "have had + danh từ + for a while (hiện tại hoàn thành)",
+   "vi": "Nói một việc bắt đầu trong quá khứ và vẫn còn đến nay.",
+   "example": "Tesla drivers in the US and China have also had this option for a while."
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P16",
+   "words": [
+    "power",
+    "while",
+    "Australia",
+    "sale"
+   ],
+   "note_vi": "Nguyên âm đôi phải trượt đủ: power có /aʊ/, while có /aɪ/, sale và Australia có /eɪ/. Đừng đọc thành nguyên âm đơn."
+  },
+  {
+   "unit_id": "P19",
+   "words": [
+    "power bank",
+    "game changer"
+   ],
+   "note_vi": "Danh từ ghép nhấn vào từ đầu: POWer bank, GAME changer."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "What do drivers need to use Powershare?",
+   "options": [
+    "A new battery",
+    "A small adapter for the charging port",
+    "A solar panel",
+    "A second car"
+   ],
+   "answer": 1,
+   "explain_vi": "Cần một bộ chuyển đổi nhỏ gắn vào cổng sạc, giá một trăm bảng ở Anh."
+  },
+  {
+   "q": "Why is charging another car mainly for emergencies?",
+   "options": [
+    "It is very slow",
+    "It is illegal",
+    "It damages the battery",
+    "It costs too much"
+   ],
+   "answer": 0,
+   "explain_vi": "Sạc xe khác được nhưng rất chậm, nên chỉ dùng khi khẩn cấp."
+  },
+  {
+   "q": "What is true about this feature?",
+   "options": [
+    "Tesla invented it this week",
+    "Other brands already offer something similar",
+    "It can power a whole home in the UK",
+    "It is free with every car"
+   ],
+   "answer": 1,
+   "explain_vi": "Hyundai, Kia, BYD đã có tính năng tương tự; ở Anh chưa cấp điện được cho cả ngôi nhà."
+  }
+ ],
+ "retell_prompt": "In about one minute, explain what Powershare does, give two ways people could use it, and say whether you think it is useful.",
+ "source_notes": "Ngày 23/12/2026: Tesla mở Powershare (vehicle-to-load) cho Model 3 và Model Y mới ở châu Âu và Australia, áp dụng cho xe sản xuất từ cuối 2026, phần mềm 2026.42.3 trở lên; công suất 3 kW hoặc 3,7 kW tùy nước (Anh, Ireland, Australia 13 A/230 V; nước khác 16 A/230 V); bộ chuyển đổi 115 euro ở Đức, bán từ tháng sau tại Tesla Shop và trung tâm dịch vụ; có thể đặt giới hạn xả pin; đã có ở Mỹ và Trung Quốc (electrive.com 23/12/2026 https://www.electrive.com/2026/12/23/new-tesla-model-y-and-model-3-are-now-v2l-capable/). Ở Anh bộ chuyển đổi giá 100 bảng, dùng cho đèn, điện thoại, đồ cắm trại, tủ lạnh khi mất điện, sạc xe khác chậm khi khẩn cấp; Anh chưa có vehicle-to-home như Mỹ (TechRadar 23/12/2026 https://techradar.com/transport/hybrid-electric-vehicles/never-worry-about-a-power-cut-or-flat-phone-again-teslas-powershare-feature-arrives-in-the-uk-for-model-3-and-model-y-drivers). Hyundai, Kia, Genesis, BYD, MG có tính năng V2L tương tự (T3 23/12/2026 https://www.t3.com/auto/tesla-powershare-lands-in-the-uk-use-your-cars-battery-for-camping-appliances-or-tools).",
+ "sources": [
+  {
+   "title": "New Tesla Model Y and Model 3 in Europe are now V2L-capable (electrive, 23/12/2026)",
+   "url": "https://www.electrive.com/2026/12/23/new-tesla-model-y-and-model-3-are-now-v2l-capable/"
+  },
+  {
+   "title": "Tesla's Powershare feature arrives in the UK for Model 3 and Model Y drivers (TechRadar, 23/12/2026)",
+   "url": "https://techradar.com/transport/hybrid-electric-vehicles/never-worry-about-a-power-cut-or-flat-phone-again-teslas-powershare-feature-arrives-in-the-uk-for-model-3-and-model-y-drivers"
+  },
+  {
+   "title": "Tesla Powershare lands in the UK (T3, 23/12/2026)",
+   "url": "https://www.t3.com/auto/tesla-powershare-lands-in-the-uk-use-your-cars-battery-for-camping-appliances-or-tools"
+  }
+ ],
+ "originality": "original",
+ "img_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\">\n<defs>\n <filter id=\"ink\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter>\n <filter id=\"wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter>\n</defs>\n<rect width=\"640\" height=\"360\" fill=\"#FBF8F1\"/>\n<g filter=\"url(#wash)\" opacity=\".55\">\n <ellipse cx=\"320\" cy=\"320\" rx=\"295\" ry=\"22\" fill=\"#D9CBB0\"/>\n <path d=\"M50 280 l20-50 q10-20 40-24 l60-36 q20-10 60-10 h50 q30 0 60 30 l30 20 q30 6 34 30 v40z\" fill=\"#8FB3C9\"/>\n <circle cx=\"560\" cy=\"70\" r=\"30\" fill=\"#F2D48A\"/>\n <path d=\"M390 238 h70 v10 h-70z\" fill=\"#B7C99A\"/>\n</g>\n<g filter=\"url(#ink)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n <path d=\"M30 300 Q320 292 610 302\" stroke-width=\"2.4\"/>\n <!-- car -->\n <path d=\"M50 280 l20-50 q10-20 40-24 l60-36 q20-10 60-10 h50 q30 0 60 30 l30 20 q30 6 34 30 v40 h-40 M140 280 h130 M50 280 h20\" stroke-width=\"2.6\"/>\n <path d=\"M130 204 l50-30 h50 v30z M240 174 h36 q20 0 40 30 h-76z\" stroke-width=\"2\"/>\n <circle cx=\"104\" cy=\"282\" r=\"26\" stroke-width=\"2.6\"/><circle cx=\"104\" cy=\"282\" r=\"10\" stroke-width=\"2\"/>\n <circle cx=\"306\" cy=\"282\" r=\"26\" stroke-width=\"2.6\"/><circle cx=\"306\" cy=\"282\" r=\"10\" stroke-width=\"2\"/>\n <path d=\"M226 214 h20\" stroke-width=\"2\"/>\n <!-- charge port + adapter cable -->\n <path d=\"M340 222 h12 v12 h-12z\" stroke-width=\"2\"/>\n <path d=\"M352 228 q30 0 40 20 q8 16 24 16 h10\" stroke-width=\"2.2\"/>\n <path d=\"M424 258 h10 v12 h-10z M434 262 h6 M434 266 h6\" stroke-width=\"1.8\"/>\n <!-- folding table with kettle and lamp -->\n <path d=\"M386 238 h80 M396 238 l-10 56 M456 238 l10 56 M392 270 h68\" stroke-width=\"2.2\"/>\n <path d=\"M400 236 v-22 q12-10 24 0 v22 M424 218 q10 0 8 10\" stroke-width=\"2\"/>\n <path d=\"M408 206 q4-10 0-16 M416 204 q4-10 0-16\" stroke-width=\"1.4\" opacity=\".7\"/>\n <path d=\"M446 236 v-26 M436 210 h20 l-6 -16 h-8z\" stroke-width=\"2\"/>\n <path d=\"M432 186 l-6 -6 M460 186 l6 -6 M446 180 v-8\" stroke-width=\"1.6\"/>\n <!-- woman sitting on camp chair holding mug, smiling -->\n <path d=\"M500 296 l14 -40 h36 l14 40 M514 256 l50 40 M550 256 l-36 40\" stroke-width=\"2\"/>\n <circle cx=\"532\" cy=\"176\" r=\"16\" stroke-width=\"2.6\"/>\n <path d=\"M516 174 q0-24 18-22 q18 2 14 26 q6 14 -4 22 M516 174 q-4 16 6 22\" stroke-width=\"2\"/>\n <path d=\"M526 176 q3 3 6 0 M536 176 q3 3 6 0 M528 186 q5 4 10 0\" stroke-width=\"1.6\"/>\n <path d=\"M514 214 q18-22 40 0 l2 40 h-44z\" stroke-width=\"2.4\"/>\n <path d=\"M516 222 q-14 14 -4 24 l10 -4 M552 222 q10 16 -2 26\" stroke-width=\"2.2\"/>\n <path d=\"M508 238 h12 v12 h-12z\" stroke-width=\"1.8\"/>\n <path d=\"M524 254 l-8 42 M546 254 l2 42\" stroke-width=\"2.2\"/>\n <!-- phone charging on bonnet -->\n <path d=\"M70 206 h14 v22 h-14z M77 228 q0 10 -4 14\" stroke-width=\"1.6\"/>\n <path d=\"M90 196 l6 -8 M96 206 l8 -2\" stroke-width=\"1.4\"/>\n <!-- moon/stars -->\n <path d=\"M150 70 l4 8 l8 2 l-8 2 l-4 8 l-4 -8 l-8 -2 l8 -2z M220 50 l3 6 l6 2 l-6 2 l-3 6 l-3 -6 l-6 -2 l6 -2z\" stroke-width=\"1.6\"/>\n</g>\n<g stroke=\"#25221E\" stroke-width=\"1\" opacity=\".35\" filter=\"url(#ink)\">\n <path d=\"M60 276 l12-12 M80 276 l10-10 M150 276 l14-14 M170 276 l14-14 M190 276 l14-14 M590 286 l10-10\"/>\n</g>\n</svg>"
+}

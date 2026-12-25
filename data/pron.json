@@ -1,0 +1,1848 @@
+{
+ "units": [
+  {
+   "id": "P01",
+   "title": "Final stops /p t k/",
+   "title_vi": "Âm cuối /p t k/",
+   "goal_vi": "Giữ rõ âm cuối /p t k/ và nối nó sang nguyên âm của từ đứng sau.",
+   "explain_vi": "Tiếng Việt cũng có âm cuối p, t, c như trong 'đẹp', 'mát', 'các', nhưng ta khép miệng rồi dừng luôn, nên tai người bản xứ thường không nghe thấy âm cuối. Tiếng Anh cần đóng miệng đúng chỗ: /p/ hai môi khép lại, /t/ đầu lưỡi chạm lợi ngay sau răng cửa trên, /k/ cuống lưỡi chạm vòm mềm. Ở cuối câu, bạn không cần bật hơi mạnh, nhưng phải có điểm đóng đó. Khi từ sau bắt đầu bằng nguyên âm, hãy chuyển âm cuối sang làm âm đầu của từ sau: 'cut it out' nghe như 'cu-ti-tao'. Lỗi hay gặp là bỏ hẳn âm cuối, khiến 'cap', 'cat' và 'cab' nghe như nhau. Tự kiểm tra: ghi âm câu 'I like it' rồi nghe lại; nếu chỉ nghe 'lai-ít' mà không có tiếng /k/ nối sang 'it' là bạn đang nuốt âm.",
+   "tips_vi": [
+    "Đọc chậm: đóng miệng ở âm cuối, giữ nửa giây rồi mới thả.",
+    "Gặp nguyên âm phía sau thì kéo âm cuối sang: 'stop it' thành 'sta-pit'.",
+    "Đặt ngón tay trước môi: /p/ cuối phải thấy hai môi khép lại."
+   ],
+   "items": [
+    {
+     "text": "cap",
+     "ipa": "/kæp/"
+    },
+    {
+     "text": "cat",
+     "ipa": "/kæt/"
+    },
+    {
+     "text": "cap, cat",
+     "ipa": "/kæp kæt/",
+     "note_vi": "Chỉ khác âm cuối: môi khép với /p/, lưỡi chạm lợi với /t/."
+    },
+    {
+     "text": "back, bat",
+     "ipa": "/bæk bæt/"
+    },
+    {
+     "text": "cut it out",
+     "ipa": "/kʌt ɪt aʊt/",
+     "note_vi": "Nối: 'cu-ti-tao'."
+    },
+    {
+     "text": "stop it",
+     "ipa": "/stɑp ɪt/"
+    },
+    {
+     "text": "I like it",
+     "ipa": "/aɪ laɪk ɪt/"
+    },
+    {
+     "text": "a black cat",
+     "ipa": "/ə blæk kæt/",
+     "note_vi": "Hai /k/ liền nhau: đóng một lần, giữ lâu hơn chút."
+    },
+    {
+     "text": "Keep it up!",
+     "ipa": "/kip ɪt ʌp/"
+    },
+    {
+     "text": "Pick it up and put it back."
+    },
+    {
+     "text": "Check it out at eight.",
+     "note_vi": "Ba lần nối phụ âm cuối sang nguyên âm."
+    }
+   ],
+   "passage": {
+    "en": "Kate keeps a black notebook at work. Every night, she writes what went right and what went wrong. Last week, she picked it up and looked back at it. It helped her stop and think about what she could fix next.",
+    "vi": "Kate giữ một cuốn sổ đen ở chỗ làm. Tối nào chị cũng ghi lại việc gì suôn sẻ và việc gì trục trặc. Tuần trước, chị cầm sổ lên và đọc lại. Việc đó giúp chị dừng lại và nghĩ xem lần tới nên sửa gì."
+   }
+  },
+  {
+   "id": "P02",
+   "title": "Final -s: /s z ɪz/",
+   "title_vi": "Đuôi -s: /s z ɪz/",
+   "goal_vi": "Đọc đúng đuôi -s của danh từ số nhiều, động từ ngôi thứ ba và sở hữu cách.",
+   "explain_vi": "Từ tiếng Việt không đổi hình thức, nên người Việt rất hay rơi mất -s. Với người nghe, thiếu -s là sai ngữ pháp: 'she work' nghe như câu chưa xong. Có ba cách đọc. Sau âm vô thanh /p t k f θ/, đọc /s/: books, works, costs. Sau âm hữu thanh và nguyên âm, đọc /z/: bags, plays, manager's. Sau /s z ʃ tʃ dʒ/, thêm một âm tiết /ɪz/: buses, watches, changes. Âm /z/ là /s/ có rung dây thanh; đặt tay lên cổ họng, nói 'zzz' sẽ thấy rung. Lỗi thường gặp: bỏ -s, đọc mọi -s thành 'x' mạnh, hoặc thêm 'ơ' thành 'búc-xơ'. Tự kiểm tra: ghi âm 'two weeks, three months' và nghe xem cuối mỗi từ có tiếng xì nhẹ không.",
+   "tips_vi": [
+    "Âm -s rất nhẹ và ngắn, không thêm 'ơ' phía sau.",
+    "Tay đặt lên cổ: /z/ phải rung, /s/ không rung.",
+    "Chỉ thêm âm tiết khi từ gốc tận cùng bằng âm xuýt: bus, watch, change."
+   ],
+   "items": [
+    {
+     "text": "books",
+     "ipa": "/bʊks/"
+    },
+    {
+     "text": "bags",
+     "ipa": "/bæɡz/"
+    },
+    {
+     "text": "buses",
+     "ipa": "/ˈbʌsɪz/"
+    },
+    {
+     "text": "books, bags, buses",
+     "ipa": "/bʊks bæɡz ˈbʌsɪz/",
+     "note_vi": "Ba cách đọc: /s/, /z/, /ɪz/."
+    },
+    {
+     "text": "works, plays, watches",
+     "ipa": "/wɝks pleɪz ˈwɑtʃɪz/"
+    },
+    {
+     "text": "my manager's office",
+     "ipa": "/maɪ ˈmænɪdʒɚz ˈɔfɪs/",
+     "note_vi": "manager's đọc /z/, không thêm âm tiết."
+    },
+    {
+     "text": "two weeks, three months",
+     "ipa": "/tu wiks θri mʌnθs/"
+    },
+    {
+     "text": "She works in human resources."
+    },
+    {
+     "text": "It costs six dollars."
+    },
+    {
+     "text": "He watches the news every morning."
+    },
+    {
+     "text": "My boss's car is outside.",
+     "note_vi": "boss's thêm âm tiết /ɪz/."
+    }
+   ],
+   "passage": {
+    "en": "My sister works for a big bank. She starts at eight, checks her emails, and takes notes in meetings. On Fridays, she leaves early and buys fresh vegetables at the market. She says it helps her relax after long weeks of numbers and deadlines.",
+    "vi": "Chị gái tôi làm cho một ngân hàng lớn. Chị bắt đầu lúc tám giờ, xem email và ghi chép trong các cuộc họp. Thứ Sáu, chị về sớm và mua rau tươi ở chợ. Chị bảo việc đó giúp chị thư giãn sau những tuần dài toàn con số và hạn chót."
+   }
+  },
+  {
+   "id": "P03",
+   "title": "-ed endings /t d ɪd/",
+   "title_vi": "Đuôi -ed: /t d ɪd/",
+   "goal_vi": "Đọc đúng ba cách của đuôi -ed để người nghe biết bạn đang nói về quá khứ.",
+   "explain_vi": "Đuôi -ed không bao giờ đọc là 'ét' hay 'ed' theo mặt chữ. Quy tắc dựa vào âm cuối của động từ gốc. Sau âm vô thanh như /p k s ʃ tʃ f/, đọc /t/: worked, stopped, finished. Sau âm hữu thanh và nguyên âm, đọc /d/: played, called, changed. Chỉ khi gốc tận cùng bằng /t/ hoặc /d/ mới thêm âm tiết /ɪd/: needed, wanted, decided. Như vậy 'worked' vẫn là một âm tiết, không phải 'wơ-kít'. Người Việt hay mắc ba lỗi: bỏ hẳn đuôi, thêm âm tiết thừa, hoặc đọc /d/ thành 'đờ'. Khi từ sau bắt đầu bằng nguyên âm, nối luôn: 'asked Anna' nghe như 'ask-tan-na'. Tự kiểm tra: vỗ tay theo âm tiết; 'worked' chỉ một lần vỗ, 'needed' hai lần.",
+   "tips_vi": [
+    "/t/ và /d/ không làm thêm âm tiết.",
+    "Chỉ -ted và -ded mới đọc /ɪd/.",
+    "Luyện theo nhịp: 'Yesterday I worked, played, needed', gõ tay mỗi từ."
+   ],
+   "items": [
+    {
+     "text": "worked",
+     "ipa": "/wɝkt/"
+    },
+    {
+     "text": "played",
+     "ipa": "/pleɪd/"
+    },
+    {
+     "text": "needed",
+     "ipa": "/ˈnidɪd/"
+    },
+    {
+     "text": "worked, played, needed",
+     "ipa": "/wɝkt pleɪd ˈnidɪd/"
+    },
+    {
+     "text": "stopped, called, started",
+     "ipa": "/stɑpt kɔld ˈstɑrtɪd/"
+    },
+    {
+     "text": "I asked my boss.",
+     "ipa": "/aɪ æskt maɪ bɔs/",
+     "note_vi": "asked: cụm /skt/, không thêm âm tiết."
+    },
+    {
+     "text": "We finished early.",
+     "note_vi": "Nối /t/ sang 'early': nghe như 'fi-nish-tơ-li'."
+    },
+    {
+     "text": "They decided to wait."
+    },
+    {
+     "text": "She changed the plan."
+    },
+    {
+     "text": "I wanted to call you yesterday."
+    }
+   ],
+   "passage": {
+    "en": "Yesterday I started work early. I opened my laptop, checked the tasks, and called two clients. One client wanted a new date, so we moved the meeting and updated the plan. By five, I had finished everything I needed and walked home.",
+    "vi": "Hôm qua tôi bắt đầu làm việc sớm. Tôi mở máy tính, xem danh sách việc và gọi cho hai khách hàng. Một khách muốn đổi ngày, nên chúng tôi dời cuộc họp và cập nhật kế hoạch. Đến năm giờ, tôi đã làm xong mọi việc cần làm và đi bộ về nhà."
+   }
+  },
+  {
+   "id": "P04",
+   "title": "Final /l/, /n/ vs /ŋ/",
+   "title_vi": "Âm /l/ cuối, phân biệt /n/ và /ŋ/",
+   "goal_vi": "Đọc rõ /l/ ở cuối từ và tách được /n/ với /ŋ/ ở cuối từ.",
+   "explain_vi": "Âm /l/ cuối từ (gọi là 'dark l') không có trong tiếng Việt, nên ta hay đọc 'feel' thành 'phiu' hoặc 'school' thành 'xcun'. Cách đúng: sau nguyên âm, đưa đầu lưỡi lên chạm lợi trên và giữ ở đó, cuống lưỡi hơi nâng, âm nghe hơi 'ồ'. Không được biến nó thành 'u' hay 'n'. Với /n/ và /ŋ/: /n/ là đầu lưỡi chạm lợi trên; /ŋ/ là cuống lưỡi chạm vòm mềm, đầu lưỡi nằm thấp. Người miền Bắc còn hay đọc '-ing' như vần 'inh' (thing thành 'thinh'), trong khi tiếng Anh cần một /ɪ/ ngắn rồi đến /ŋ/ ở cuống lưỡi, không kéo sang 'i'. Tự kiểm tra: nói 'thin' rồi 'thing' và giữ âm cuối; với /n/ đầu lưỡi phải ở trên, với /ŋ/ đầu lưỡi phải ở dưới.",
+   "tips_vi": [
+    "Kết thúc /l/ bằng lưỡi chạm lợi, không môi tròn như 'u'.",
+    "'-ing' đọc gọn, đừng thành vần 'inh'.",
+    "Giữ âm cuối một giây để cảm nhận vị trí lưỡi."
+   ],
+   "items": [
+    {
+     "text": "feel",
+     "ipa": "/fil/"
+    },
+    {
+     "text": "fill",
+     "ipa": "/fɪl/"
+    },
+    {
+     "text": "full",
+     "ipa": "/fʊl/"
+    },
+    {
+     "text": "school, email, people",
+     "ipa": "/skul ˈimeɪl ˈpipəl/",
+     "note_vi": "Đừng đọc 'xcun', 'i-meo', 'pi-pồ'."
+    },
+    {
+     "text": "thin, thing",
+     "ipa": "/θɪn θɪŋ/"
+    },
+    {
+     "text": "ban, bang",
+     "ipa": "/bæn bæŋ/"
+    },
+    {
+     "text": "sin, sing",
+     "ipa": "/sɪn sɪŋ/"
+    },
+    {
+     "text": "I'll call you.",
+     "ipa": "/aɪl kɔl ju/"
+    },
+    {
+     "text": "a long meeting",
+     "ipa": "/ə lɔŋ ˈmitɪŋ/"
+    },
+    {
+     "text": "Bring all the files to the final meeting."
+    }
+   ],
+   "passage": {
+    "en": "Paul runs a small school in a cool hill town. Every morning, he rings a bell and calls all the children in. They sing a long song, then begin reading. Paul feels that learning should feel natural, not like a battle.",
+    "vi": "Paul điều hành một ngôi trường nhỏ ở thị trấn đồi mát mẻ. Mỗi sáng, ông rung chuông gọi tất cả bọn trẻ vào lớp. Chúng hát một bài thật dài rồi bắt đầu đọc sách. Paul nghĩ việc học nên đến một cách tự nhiên, đừng như một cuộc chiến."
+   }
+  },
+  {
+   "id": "P05",
+   "title": "Final clusters",
+   "title_vi": "Cụm phụ âm cuối",
+   "goal_vi": "Đọc đủ các cụm phụ âm cuối như /st ks nts lt sks/ mà không bỏ bớt hay thêm nguyên âm.",
+   "explain_vi": "Âm tiết tiếng Việt chỉ kết thúc bằng tối đa một phụ âm, nên gặp cụm như 'asked', 'months', 'texts', người Việt thường cắt còn một âm ('át', 'mân') hoặc chèn thêm nguyên âm ('tét-xờ'). Cả hai cách đều làm người nghe khó hiểu, vì phụ âm cuối thường mang thông tin ngữ pháp như số nhiều hoặc quá khứ. Cách luyện: tách cụm ra rồi ghép dần, ví dụ 'tas', 'task', 'tasks'. Miệng và lưỡi chuyển thẳng từ âm này sang âm kia, không mở ra thành nguyên âm ở giữa. Khi nói nhanh, người bản xứ có thể lược nhẹ một âm ở giữa (months gần như 'mʌns'), nhưng âm cuối vẫn phải còn. Tự kiểm tra: ghi âm 'next steps' và đếm âm tiết; chỉ được hai.",
+   "tips_vi": [
+    "Ghép dần từ trái sang phải: res, resul, result.",
+    "Không chèn 'ơ' giữa các phụ âm.",
+    "Âm cuối cùng trong cụm là quan trọng nhất, đừng bỏ."
+   ],
+   "items": [
+    {
+     "text": "test, last, first",
+     "ipa": "/tɛst læst fɝst/"
+    },
+    {
+     "text": "asked",
+     "ipa": "/æskt/",
+     "note_vi": "Một âm tiết, cụm /skt/."
+    },
+    {
+     "text": "texts",
+     "ipa": "/tɛksts/"
+    },
+    {
+     "text": "months",
+     "ipa": "/mʌnθs/"
+    },
+    {
+     "text": "tasks",
+     "ipa": "/tæsks/"
+    },
+    {
+     "text": "result, adult",
+     "ipa": "/rɪˈzʌlt əˈdʌlt/"
+    },
+    {
+     "text": "next steps",
+     "ipa": "/nɛkst stɛps/"
+    },
+    {
+     "text": "the facts",
+     "ipa": "/ðə fækts/"
+    },
+    {
+     "text": "I asked for the latest test results."
+    },
+    {
+     "text": "She sends texts most nights."
+    }
+   ],
+   "passage": {
+    "en": "Last month, our team tested the first draft of the product. We asked fifty users to complete six tasks. The results helped us find the weakest parts. Next, we fixed the texts, cleaned up the lists, and sent the facts to our clients.",
+    "vi": "Tháng trước, nhóm chúng tôi thử nghiệm bản nháp đầu tiên của sản phẩm. Chúng tôi nhờ năm mươi người dùng làm sáu nhiệm vụ. Kết quả giúp chúng tôi tìm ra những phần yếu nhất. Sau đó, chúng tôi sửa phần chữ, dọn lại các danh sách và gửi số liệu cho khách hàng."
+   }
+  },
+  {
+   "id": "P06",
+   "title": "Initial clusters",
+   "title_vi": "Cụm phụ âm đầu",
+   "goal_vi": "Đọc cụm phụ âm đầu như /pl br str spr kw/ trong một nhịp, không chèn 'ơ'.",
+   "explain_vi": "Âm tiết tiếng Việt chỉ bắt đầu bằng một phụ âm, nên gặp 'stress' ta dễ đọc thành 'sơ-tret', 'plan' thành 'pơ-lan', biến một âm tiết thành hai. Trong tiếng Anh, cả cụm phải nằm gọn trong một nhịp. Cách làm: với cụm bắt đầu bằng /s/, kéo dài tiếng 'sss' rồi chuyển thẳng sang phần còn lại mà không mở miệng ra nguyên âm, ví dụ 'sss-tress'. Với /pl/, /bl/, /kl/, lưỡi đã đặt sẵn ở vị trí /l/ ngay khi môi hoặc cuống lưỡi chuẩn bị bật âm đầu. Với /pr/, /br/, /str/, môi hơi tròn sẵn cho /r/. Âm /kw/ trong 'quick' là /k/ cộng với môi tròn /w/, không phải 'qu' tiếng Việt. Tự kiểm tra: vỗ tay khi đọc 'strong'; nếu bạn vỗ hai lần là đang chèn 'ơ'.",
+   "tips_vi": [
+    "Một từ một nhịp: 'street' chỉ vỗ tay một lần.",
+    "Chuẩn bị khẩu hình cho âm thứ hai trước khi bật âm thứ nhất.",
+    "Với cụm /s/, bắt đầu bằng tiếng xì kéo dài rồi nối liền."
+   ],
+   "items": [
+    {
+     "text": "plan",
+     "ipa": "/plæn/"
+    },
+    {
+     "text": "price",
+     "ipa": "/praɪs/"
+    },
+    {
+     "text": "project",
+     "ipa": "/ˈprɑdʒɛkt/"
+    },
+    {
+     "text": "stress, street, strong",
+     "ipa": "/strɛs strit strɔŋ/",
+     "note_vi": "Một âm tiết mỗi từ, không đọc 'sơ-tret'."
+    },
+    {
+     "text": "spring, split",
+     "ipa": "/sprɪŋ splɪt/"
+    },
+    {
+     "text": "quick, quality",
+     "ipa": "/kwɪk ˈkwɑləti/"
+    },
+    {
+     "text": "please, play, place",
+     "ipa": "/pliz pleɪ pleɪs/"
+    },
+    {
+     "text": "Please bring the printouts."
+    },
+    {
+     "text": "Strategy starts with structure."
+    },
+    {
+     "text": "The street is crowded in spring."
+    }
+   ],
+   "passage": {
+    "en": "Every spring, Brian plans a trip to a small island. He travels with friends, and they split the price of a quiet place near the beach. This year, work stress was strong, so the break felt precious. They swam, played cards, and slept without screens.",
+    "vi": "Mùa xuân nào Brian cũng lên kế hoạch đi một hòn đảo nhỏ. Anh đi cùng bạn bè và họ chia tiền thuê một chỗ yên tĩnh gần biển. Năm nay áp lực công việc nặng nề nên kỳ nghỉ càng quý giá. Họ bơi, chơi bài và ngủ mà không cần màn hình."
+   }
+  },
+  {
+   "id": "P07",
+   "title": "/θ/ and /ð/",
+   "title_vi": "Âm /θ/ và /ð/",
+   "goal_vi": "Đặt đầu lưỡi giữa hai hàm răng để đọc đúng /θ/ trong 'think' và /ð/ trong 'this'.",
+   "explain_vi": "Cả hai âm này đều không có trong tiếng Việt. Người Việt thường thay /θ/ bằng 'th' tiếng Việt (think thành 'thính') hoặc bằng 's' (think thành 'sink'), còn /ð/ thì thay bằng 'd' hay 'z' (this thành 'dít'). Cách đúng: đưa đầu lưỡi ra nhẹ giữa hai hàm răng, hoặc chạm mặt sau răng cửa trên, rồi thổi hơi qua khe giữa lưỡi và răng. Đừng cắn chặt lưỡi và đừng bật lưỡi như âm 't'. /θ/ là âm vô thanh, chỉ có hơi gió. /ð/ có cùng khẩu hình nhưng rung dây thanh, hay gặp trong các từ nhỏ như the, this, that, with. Tự kiểm tra: soi gương khi đọc 'three things'; bạn phải thấy một chút đầu lưỡi giữa hai hàm răng.",
+   "tips_vi": [
+    "Soi gương: thấy đầu lưỡi mới đúng.",
+    "Thổi hơi liên tục, không bật như 't'.",
+    "/ð/ là /θ/ cộng rung cổ họng."
+   ],
+   "items": [
+    {
+     "text": "think",
+     "ipa": "/θɪŋk/"
+    },
+    {
+     "text": "sink",
+     "ipa": "/sɪŋk/"
+    },
+    {
+     "text": "think, sink",
+     "ipa": "/θɪŋk sɪŋk/",
+     "note_vi": "Lưỡi giữa răng với think, lưỡi sau răng với sink."
+    },
+    {
+     "text": "three, tree",
+     "ipa": "/θri tri/"
+    },
+    {
+     "text": "this, that, those",
+     "ipa": "/ðɪs ðæt ðoʊz/"
+    },
+    {
+     "text": "three things",
+     "ipa": "/θri θɪŋz/"
+    },
+    {
+     "text": "with the team",
+     "ipa": "/wɪð ðə tim/"
+    },
+    {
+     "text": "Thank you for this."
+    },
+    {
+     "text": "I'd rather not think about it."
+    },
+    {
+     "text": "Both of them thought the theory was worth testing."
+    }
+   ],
+   "passage": {
+    "en": "On Thursday, Beth thanked the three new members of the team. She said their thoughtful questions had helped everyone think more clearly. Then they gathered together and talked through the theme for the month. Nothing was rushed, and the atmosphere was warm.",
+    "vi": "Thứ Năm, Beth cảm ơn ba thành viên mới của nhóm. Chị nói những câu hỏi chu đáo của họ đã giúp mọi người suy nghĩ rõ ràng hơn. Sau đó cả nhóm ngồi lại và bàn kỹ chủ đề của tháng. Không có gì vội vã, và không khí rất ấm áp."
+   }
+  },
+  {
+   "id": "P08",
+   "title": "/ʃ ʒ tʃ dʒ/",
+   "title_vi": "Nhóm âm /ʃ ʒ tʃ dʒ/",
+   "goal_vi": "Đọc đúng bốn âm 'sh', 'ch', 'j' và âm /ʒ/ trong 'usually'.",
+   "explain_vi": "Bốn âm này đều có môi hơi tròn và đẩy ra phía trước, lưỡi lùi sau vị trí của 's'. /ʃ/ (she) là tiếng 'suỵt' kéo dài. /ʒ/ (usually, decision) có cùng khẩu hình nhưng rung dây thanh; tiếng Việt không có âm này nên người Việt thường đọc thành 'd' hoặc 'z' ('diu-diu-ơ-li'). /tʃ/ (chair) bắt đầu bằng một tiếng chặn /t/ rồi bật ra /ʃ/; nó khác 'ch' tiếng Việt vốn phẳng môi và không có hơi xuýt. /dʒ/ (job) là /tʃ/ có rung; giọng Hà Nội hay đọc thành 'z' hoặc 'gi' ('zóp'), thiếu tiếng chặn ở đầu. Tự kiểm tra: soi gương khi đọc 'job, just, project'; môi phải chu ra và đầu lưỡi chạm lợi trước khi bật âm.",
+   "tips_vi": [
+    "Môi chu ra như chuẩn bị huýt sáo cho cả bốn âm.",
+    "/dʒ/ có tiếng chặn ở đầu, không phải 'z'.",
+    "/ʒ/ là /ʃ/ có rung: kéo dài 'shhh' rồi thêm tiếng ở cổ họng."
+   ],
+   "items": [
+    {
+     "text": "she, shop, sure",
+     "ipa": "/ʃi ʃɑp ʃʊr/"
+    },
+    {
+     "text": "usually, decision, measure",
+     "ipa": "/ˈjuʒuəli dɪˈsɪʒən ˈmɛʒɚ/",
+     "note_vi": "Âm /ʒ/: đừng đọc thành 'd'."
+    },
+    {
+     "text": "chair, change, check",
+     "ipa": "/tʃɛr tʃeɪndʒ tʃɛk/"
+    },
+    {
+     "text": "job, just, project",
+     "ipa": "/dʒɑb dʒʌst ˈprɑdʒɛkt/"
+    },
+    {
+     "text": "cheap, jeep",
+     "ipa": "/tʃip dʒip/"
+    },
+    {
+     "text": "chin, gin",
+     "ipa": "/tʃɪn dʒɪn/"
+    },
+    {
+     "text": "a major change",
+     "ipa": "/ə ˈmeɪdʒɚ tʃeɪndʒ/"
+    },
+    {
+     "text": "Which journey was cheaper?"
+    },
+    {
+     "text": "Usually, the manager makes the final decision."
+    },
+    {
+     "text": "Should Jack check the budget?"
+    }
+   ],
+   "passage": {
+    "en": "Jane usually takes a short journey to work by train. She checks the news, shares jokes with a colleague, and enjoys the change of scene. Last June, she made a big decision and joined a charity project. It was a pleasure, she says, to share her energy.",
+    "vi": "Jane thường đi tàu một quãng ngắn để đến chỗ làm. Cô đọc tin, đùa vui với một đồng nghiệp và thích được đổi cảnh. Tháng Sáu năm ngoái, cô quyết định một việc lớn là tham gia một dự án từ thiện. Cô nói được góp sức mình là một niềm vui."
+   }
+  },
+  {
+   "id": "P09",
+   "title": "/s/ vs /ʃ/",
+   "title_vi": "Phân biệt /s/ và /ʃ/",
+   "goal_vi": "Tách được 's' và 'sh' khi nói, vì hai âm này làm đổi nghĩa từ.",
+   "explain_vi": "Giọng Bắc đọc chữ 's' và 'x' giống nhau, nên tai người Hà Nội ít quen tách hai âm xuýt. Trong tiếng Anh, 'see' và 'she', 'seat' và 'sheet' là các từ khác nhau. /s/: đầu lưỡi gần lợi trên, môi dẹt hoặc hơi cười, tiếng gió mỏng và cao như tiếng rắn. /ʃ/: lưỡi lùi về sau một chút, môi tròn và chu ra như khi bảo ai đó 'suỵt', tiếng gió dày và trầm hơn. Lỗi thường gặp là dùng một âm cho cả hai, hoặc đọc 'sh' như 's' tiếng Việt với môi dẹt. Tự kiểm tra: kéo dài 'sss' rồi chuyển sang 'shhh' trước gương. Nếu môi không đổi hình là chưa đúng; nếu cao độ của tiếng gió không hạ xuống là lưỡi chưa lùi.",
+   "tips_vi": [
+    "/s/ môi cười, /ʃ/ môi chu.",
+    "Luyện cặp từ chậm, phóng đại khẩu hình rồi tăng tốc dần.",
+    "Ghi âm 'seat, sheet' và nhờ người khác đoán bạn nói từ nào."
+   ],
+   "items": [
+    {
+     "text": "see",
+     "ipa": "/si/"
+    },
+    {
+     "text": "she",
+     "ipa": "/ʃi/"
+    },
+    {
+     "text": "see, she",
+     "ipa": "/si ʃi/"
+    },
+    {
+     "text": "sell, shell",
+     "ipa": "/sɛl ʃɛl/"
+    },
+    {
+     "text": "seat, sheet",
+     "ipa": "/sit ʃit/"
+    },
+    {
+     "text": "save, shave",
+     "ipa": "/seɪv ʃeɪv/"
+    },
+    {
+     "text": "sip, ship",
+     "ipa": "/sɪp ʃɪp/"
+    },
+    {
+     "text": "She sells sea shells."
+    },
+    {
+     "text": "Please sign the sheet."
+    },
+    {
+     "text": "Sue showed me her new shoes."
+    }
+   ],
+   "passage": {
+    "en": "Sam owns a small shop by the sea. In summer, he sells shells, shirts, and simple souvenirs. Sometimes shy children ask him to show them the shiniest shell. He smiles, shares a short story about the ocean, and sends them home happy.",
+    "vi": "Sam có một cửa hàng nhỏ cạnh biển. Mùa hè, anh bán vỏ sò, áo sơ mi và vài món quà lưu niệm đơn giản. Đôi khi những đứa trẻ rụt rè nhờ anh cho xem chiếc vỏ sò bóng nhất. Anh mỉm cười, kể một câu chuyện ngắn về đại dương rồi tiễn chúng về nhà vui vẻ."
+   }
+  },
+  {
+   "id": "P10",
+   "title": "/l n/ and /r z/",
+   "title_vi": "Phân biệt l và n, r và z",
+   "goal_vi": "Không lẫn 'l' với 'n' và không đọc 'r' thành 'z'.",
+   "explain_vi": "Một số vùng phía Bắc hay lẫn 'n' và 'l', và giọng Hà Nội đọc chữ 'r' như 'z'. Mang thói quen đó sang tiếng Anh sẽ biến 'light' thành 'night' và 'right' thành 'zight'. Với /n/, đầu lưỡi chạm lợi trên và hơi thoát qua mũi. Với /l/, đầu lưỡi cũng chạm lợi nhưng hơi thoát ra hai bên lưỡi, không qua mũi. Mẹo kiểm tra: bịt mũi rồi nói 'light' vẫn nói được, nói 'night' sẽ nghe nghẹt. Với /r/ kiểu Mỹ, cong đầu lưỡi lên và lùi về sau, không chạm vào đâu cả, môi hơi tròn. Với /z/, đầu lưỡi gần lợi và có tiếng xì rung. Nếu khi nói 'red' bạn nghe thấy tiếng xì là lưỡi đang quá gần lợi. Tự kiểm tra: ghi âm 'rest, zest' và nghe xem hai từ có khác nhau rõ không.",
+   "tips_vi": [
+    "Bịt mũi để kiểm tra l và n.",
+    "/r/ không có tiếng xì, lưỡi không chạm vòm.",
+    "Bắt đầu /r/ với môi hơi tròn như sắp nói 'u'."
+   ],
+   "items": [
+    {
+     "text": "light",
+     "ipa": "/laɪt/"
+    },
+    {
+     "text": "night",
+     "ipa": "/naɪt/"
+    },
+    {
+     "text": "light, night",
+     "ipa": "/laɪt naɪt/"
+    },
+    {
+     "text": "lock, knock",
+     "ipa": "/lɑk nɑk/"
+    },
+    {
+     "text": "low, no",
+     "ipa": "/loʊ noʊ/"
+    },
+    {
+     "text": "rip, zip",
+     "ipa": "/rɪp zɪp/"
+    },
+    {
+     "text": "rest, zest",
+     "ipa": "/rɛst zɛst/"
+    },
+    {
+     "text": "Really? Right now?"
+    },
+    {
+     "text": "I need a new laptop."
+    },
+    {
+     "text": "Lucy rarely leaves the lab at night."
+    }
+   ],
+   "passage": {
+    "en": "Nina lives near a lovely lake in the north. Every night, she runs along the road and listens to the rain. Last Monday, she noticed a little rabbit resting near the reeds. Now she looks for it on every run, and she has named it Rosie.",
+    "vi": "Nina sống gần một hồ nước xinh đẹp ở miền bắc. Tối nào cô cũng chạy dọc con đường và lắng nghe tiếng mưa. Thứ Hai tuần trước, cô thấy một chú thỏ nhỏ nằm nghỉ gần đám lau sậy. Giờ mỗi lần chạy cô đều tìm nó, và cô đã đặt tên nó là Rosie."
+   }
+  },
+  {
+   "id": "P11",
+   "title": "/v w f/",
+   "title_vi": "Âm /v w f/",
+   "goal_vi": "Phân biệt âm môi răng /v f/ với âm tròn môi /w/.",
+   "explain_vi": "Với /f/ và /v/, răng cửa trên chạm nhẹ vào môi dưới rồi thổi hơi; /v/ có rung dây thanh, /f/ thì không. Chữ 'v' giọng Bắc vốn đã gần đúng, nên điểm khó nằm ở /w/. Với /w/, răng không chạm môi; hai môi chúm tròn như sắp nói 'u' rồi mở nhanh sang nguyên âm phía sau. Người Việt hay đọc 'wine' thành 'vai' hoặc 'quai', và khi cố sửa lại đọc 'very' thành 'wery'. Nhóm từ công việc dễ sai: Wednesday, website, workflow, review, video. Tự kiểm tra trước gương: khi đọc 'vine' bạn phải thấy răng trên chạm môi dưới; khi đọc 'wine' không được thấy răng, chỉ thấy môi chúm. Đọc chậm từng cặp rồi tăng tốc.",
+   "tips_vi": [
+    "/v/: răng trên chạm môi dưới. /w/: không chạm, chỉ chúm môi.",
+    "Bắt đầu /w/ từ khẩu hình 'u' rồi mở ra.",
+    "Luyện 'west, vest' thật chậm trước gương."
+   ],
+   "items": [
+    {
+     "text": "very",
+     "ipa": "/ˈvɛri/"
+    },
+    {
+     "text": "wary",
+     "ipa": "/ˈwɛri/"
+    },
+    {
+     "text": "very, wary",
+     "ipa": "/ˈvɛri ˈwɛri/"
+    },
+    {
+     "text": "vine, wine",
+     "ipa": "/vaɪn waɪn/"
+    },
+    {
+     "text": "fine, vine",
+     "ipa": "/faɪn vaɪn/"
+    },
+    {
+     "text": "west, vest",
+     "ipa": "/wɛst vɛst/"
+    },
+    {
+     "text": "wet, vet",
+     "ipa": "/wɛt vɛt/"
+    },
+    {
+     "text": "We've reviewed the video."
+    },
+    {
+     "text": "Wednesday works well."
+    },
+    {
+     "text": "Victor waved from the van."
+    }
+   ],
+   "passage": {
+    "en": "Every Wednesday, Vivian walks to a village market west of the river. She buys fresh vegetables, warm bread, and a few flowers for the windows. The vendors wave when they see her. It's a very small routine, but it gives her week a lovely rhythm.",
+    "vi": "Thứ Tư nào Vivian cũng đi bộ tới phiên chợ làng phía tây con sông. Cô mua rau tươi, bánh mì nóng và vài bông hoa để cắm bên cửa sổ. Những người bán hàng vẫy tay khi thấy cô. Chỉ là một thói quen rất nhỏ, nhưng nó cho cả tuần của cô một nhịp dễ chịu."
+   }
+  },
+  {
+   "id": "P12",
+   "title": "/iː/ vs /ɪ/",
+   "title_vi": "Nguyên âm dài /iː/ và ngắn /ɪ/",
+   "goal_vi": "Tách được 'i' dài và 'i' ngắn, như trong 'sheep' và 'ship'.",
+   "explain_vi": "Tiếng Việt không phân biệt nguyên âm dài và ngắn, nên người Việt hay đọc 'ship' và 'sheep', 'live' và 'leave' giống hệt nhau. Thực ra hai âm khác nhau cả về khẩu hình chứ không chỉ độ dài. /iː/ (sheep, feel): môi căng sang hai bên như đang cười, lưỡi nâng cao, giữ âm lâu hơn. /ɪ/ (ship, fill): miệng thả lỏng, lưỡi thấp hơn một chút, âm ngắn và nghe nằm giữa 'i' và 'ê'. Cần cẩn thận vì vài cặp từ nếu đọc lẫn sẽ gây hiểu lầm tế nhị, như 'sheet' hay 'beach'. Trong ký hiệu IPA kiểu Mỹ, /iː/ thường viết gọn là /i/. Tự kiểm tra: ghi âm 'fill, feel' và 'sit, seat'; khi nghe lại, mỗi cặp phải nghe như hai từ khác nhau, không chỉ một từ đọc hai lần.",
+   "tips_vi": [
+    "/iː/: cười rộng và kéo dài. /ɪ/: thả lỏng và ngắn.",
+    "Đừng đọc /ɪ/ thành 'i' Việt, hãy hơi ngả sang 'ê'.",
+    "Luyện cặp từ theo nhịp: dài, ngắn, dài, ngắn."
+   ],
+   "items": [
+    {
+     "text": "ship",
+     "ipa": "/ʃɪp/"
+    },
+    {
+     "text": "sheep",
+     "ipa": "/ʃip/"
+    },
+    {
+     "text": "ship, sheep",
+     "ipa": "/ʃɪp ʃip/"
+    },
+    {
+     "text": "live, leave",
+     "ipa": "/lɪv liv/"
+    },
+    {
+     "text": "fill, feel",
+     "ipa": "/fɪl fil/"
+    },
+    {
+     "text": "sit, seat",
+     "ipa": "/sɪt sit/"
+    },
+    {
+     "text": "bin, bean",
+     "ipa": "/bɪn bin/"
+    },
+    {
+     "text": "Please feel free to leave."
+    },
+    {
+     "text": "It's a big team meeting."
+    },
+    {
+     "text": "This week, we need six people."
+    }
+   ],
+   "passage": {
+    "en": "Steve lives in a city near the sea. Each evening, he leaves his building, sits on a green bench, and eats a piece of fish. He sees ships slip in and out of the busy bay. It is simple, but he feels it is the best minute of his week.",
+    "vi": "Steve sống ở một thành phố gần biển. Mỗi tối, anh rời tòa nhà, ngồi trên chiếc ghế băng màu xanh và ăn một miếng cá. Anh nhìn những con tàu lướt ra vào vịnh tấp nập. Chỉ đơn giản vậy thôi, nhưng anh thấy đó là phút đẹp nhất trong tuần."
+   }
+  },
+  {
+   "id": "P13",
+   "title": "/uː ʊ/ and /ɔː ɑ/",
+   "title_vi": "Cặp u dài, u ngắn và o mở",
+   "goal_vi": "Phân biệt 'u' dài và 'u' ngắn (pool, pull), và đọc đúng các âm 'o' mở kiểu Mỹ.",
+   "explain_vi": "Người Việt thường đọc cả 'pool' và 'pull' thành 'pun', 'food' và 'foot' đều thành 'phút'. /uː/ (pool, food): môi chúm tròn và đẩy ra, lưỡi lùi về sau, âm kéo dài. /ʊ/ (pull, foot, good, book): môi thả lỏng, chỉ hơi tròn, âm ngắn, nghe nằm giữa 'u' và 'ư'. Với nhóm 'o': /ɔ/ (caught, walk) môi hơi tròn, miệng mở vừa; /ɑ/ (cot, shop, job) mở miệng rộng, không tròn môi, gần như 'a' Việt kéo dài. Nhiều người Mỹ đọc 'caught' và 'cot' gần như nhau, nên quan trọng nhất là đừng đọc 'shop' thành 'sốp' hay 'job' thành 'jốp' với môi tròn. Tự kiểm tra: soi gương khi đọc 'food, foot'; môi phải chúm nhiều hơn ở 'food'.",
+   "tips_vi": [
+    "/uː/ chúm môi và kéo dài, /ʊ/ thả lỏng và ngắn.",
+    "Giọng Mỹ đọc 'shop', 'stop', 'job' với miệng mở rộng như 'a'.",
+    "Nhóm từ /ʊ/ hay gặp: good, book, look, could, would, should."
+   ],
+   "items": [
+    {
+     "text": "pool",
+     "ipa": "/pul/"
+    },
+    {
+     "text": "pull",
+     "ipa": "/pʊl/"
+    },
+    {
+     "text": "pool, pull",
+     "ipa": "/pul pʊl/"
+    },
+    {
+     "text": "fool, full",
+     "ipa": "/ful fʊl/"
+    },
+    {
+     "text": "food, foot",
+     "ipa": "/fud fʊt/"
+    },
+    {
+     "text": "Luke, look",
+     "ipa": "/luk lʊk/"
+    },
+    {
+     "text": "caught, cot",
+     "ipa": "/kɔt kɑt/",
+     "note_vi": "Nhiều người Mỹ đọc hai từ này gần giống nhau."
+    },
+    {
+     "text": "Look at the full report."
+    },
+    {
+     "text": "We walked to the shop."
+    },
+    {
+     "text": "Could you put the books in the box?"
+    }
+   ],
+   "passage": {
+    "en": "Every afternoon, Lucy takes a good book to the pool. She sits under a wooden roof and reads until the sun goes soft. Her son would rather play football with a few friends. Later, they walk home together and cook food for the whole family.",
+    "vi": "Chiều nào Lucy cũng mang một cuốn sách hay ra hồ bơi. Cô ngồi dưới mái gỗ và đọc cho tới khi nắng dịu đi. Cậu con trai thì thích chơi bóng đá với vài người bạn hơn. Sau đó, hai mẹ con cùng đi bộ về nhà và nấu ăn cho cả gia đình."
+   }
+  },
+  {
+   "id": "P14",
+   "title": "/æ e/ and /ʌ ɑ/",
+   "title_vi": "Mở miệng đúng độ: /æ e/ và /ʌ ɑ/",
+   "goal_vi": "Mở miệng đúng độ để tách 'bad' với 'bed' và 'cut' với 'cart'.",
+   "explain_vi": "/æ/ (bad, man, plan) không có trong tiếng Việt. Hãy bắt đầu từ 'e' rồi hạ hàm thật thấp và kéo môi sang ngang; âm nghe nằm giữa 'e' và 'a'. Người Việt thường đọc thành 'e' nên 'bad' nghe như 'bed', 'man' nghe như 'men'. /e/ (bed, men) gần với 'e' tiếng Việt nhưng ngắn và mở ít hơn. /ʌ/ (cut, much, month) là âm ngắn, miệng mở vừa và thả lỏng, gần với 'ă' hoặc 'â' trong tiếng Việt. /ɑ/ (hot, job, và 'car', 'march' khi đi với r) mở miệng rộng và dài hơn. Người Việt hay đọc 'month' thành 'mon' với môi tròn. Tự kiểm tra: đặt ngón tay lên cằm rồi đọc 'bed, bad'; ở 'bad', cằm phải hạ xuống rõ hơn.",
+   "tips_vi": [
+    "/æ/: há miệng to như khi ngạc nhiên, môi kéo ngang.",
+    "/ʌ/ ngắn, gọn như 'ă', không tròn môi.",
+    "Dùng ngón tay trên cằm để cảm nhận độ mở."
+   ],
+   "items": [
+    {
+     "text": "bad",
+     "ipa": "/bæd/"
+    },
+    {
+     "text": "bed",
+     "ipa": "/bɛd/"
+    },
+    {
+     "text": "bad, bed",
+     "ipa": "/bæd bɛd/"
+    },
+    {
+     "text": "man, men",
+     "ipa": "/mæn mɛn/"
+    },
+    {
+     "text": "sad, said",
+     "ipa": "/sæd sɛd/"
+    },
+    {
+     "text": "cut, cart",
+     "ipa": "/kʌt kɑrt/"
+    },
+    {
+     "text": "much, march",
+     "ipa": "/mʌtʃ mɑrtʃ/"
+    },
+    {
+     "text": "hut, hot",
+     "ipa": "/hʌt hɑt/"
+    },
+    {
+     "text": "That's a bad plan."
+    },
+    {
+     "text": "Come back in a month."
+    },
+    {
+     "text": "My dad has a black cap."
+    }
+   ],
+   "passage": {
+    "en": "Last month, Dan ran a fun run for his company. Sadly, it rained, and the track was a muddy mess. But everyone laughed, cheered, and ran anyway. At the end, they had hot tea and sandwiches, and Dan's manager asked him to plan another one in March.",
+    "vi": "Tháng trước, Dan tổ chức một cuộc chạy vui cho công ty. Tiếc là trời mưa, đường chạy lầy lội bùn đất. Nhưng ai cũng cười, cổ vũ và vẫn chạy. Cuối buổi, mọi người uống trà nóng và ăn bánh kẹp, rồi sếp của Dan bảo anh lên kế hoạch cho một cuộc nữa vào tháng Ba."
+   }
+  },
+  {
+   "id": "P15",
+   "title": "Schwa /ə/",
+   "title_vi": "Âm schwa /ə/",
+   "goal_vi": "Biến âm tiết không nhấn thành âm /ə/ nhẹ, ngắn để câu nghe mềm và tự nhiên.",
+   "explain_vi": "/ə/ là âm phổ biến nhất trong tiếng Anh: một tiếng 'ơ' rất ngắn và nhẹ, miệng, môi và lưỡi đều thả lỏng hoàn toàn. Nó xuất hiện ở hầu hết âm tiết không mang trọng âm, bất kể viết bằng chữ gì: chữ a trong 'about', o trong 'today', e trong 'problem', er trong 'manager'. Người Việt có thói quen đọc rõ từng âm tiết theo mặt chữ, như 'a-bao', 'tu-đây', 'prốp-lem', khiến câu nghe nặng, đều và 'gồ ghề'. Cách đúng là đọc âm tiết có trọng âm to và dài, còn các âm tiết khác co lại thành /ə/ thật nhanh. Các từ nhỏ như a, of, to, the trong câu cũng thường thành /ə/. Tự kiểm tra: đọc 'banana'; chỉ âm 'na' ở giữa rõ ràng, hai âm còn lại gần như chỉ là 'bơ' và 'nơ'.",
+   "tips_vi": [
+    "Tìm âm tiết nhấn trước, những âm còn lại cho 'xẹp' xuống thành /ə/.",
+    "Đừng đọc theo mặt chữ: 'today' là /təˈdeɪ/, không phải 'tu-đây'.",
+    "Schwa luôn ngắn, không bao giờ kéo dài."
+   ],
+   "items": [
+    {
+     "text": "about",
+     "ipa": "/əˈbaʊt/"
+    },
+    {
+     "text": "banana",
+     "ipa": "/bəˈnænə/"
+    },
+    {
+     "text": "today, support",
+     "ipa": "/təˈdeɪ səˈpɔrt/"
+    },
+    {
+     "text": "problem, system",
+     "ipa": "/ˈprɑbləm ˈsɪstəm/"
+    },
+    {
+     "text": "manager, computer",
+     "ipa": "/ˈmænɪdʒɚ kəmˈpjuɾɚ/"
+    },
+    {
+     "text": "agenda, salary",
+     "ipa": "/əˈdʒɛndə ˈsæləri/"
+    },
+    {
+     "text": "a cup of tea",
+     "ipa": "/ə ˈkʌp əv ˈti/",
+     "note_vi": "a và of đều thành /ə/."
+    },
+    {
+     "text": "Can I ask a question?"
+    },
+    {
+     "text": "Tell the manager about the problem."
+    },
+    {
+     "text": "Today's agenda has a lot of items."
+    }
+   ],
+   "passage": {
+    "en": "Amanda is a manager at a software company. Today, she has a problem with the computer system, so she asks a colleague for support. Together, they collect the data and present a solution. Afterwards, she makes a cup of tea and thanks the team for their patience.",
+    "vi": "Amanda là quản lý ở một công ty phần mềm. Hôm nay chị gặp sự cố với hệ thống máy tính nên nhờ một đồng nghiệp hỗ trợ. Hai người cùng thu thập dữ liệu và đưa ra giải pháp. Sau đó, chị pha một tách trà và cảm ơn cả nhóm đã kiên nhẫn."
+   }
+  },
+  {
+   "id": "P16",
+   "title": "Diphthongs /eɪ aɪ oʊ aʊ/",
+   "title_vi": "Nguyên âm đôi /eɪ aɪ oʊ aʊ/",
+   "goal_vi": "Đọc đủ hai thành phần của nguyên âm đôi, để 'make' không thành 'mét' và 'go' không thành 'gô'.",
+   "explain_vi": "Nguyên âm đôi là một nguyên âm lướt từ vị trí này sang vị trí khác trong cùng một nhịp. /eɪ/ (make, late): bắt đầu từ 'ê' rồi lướt lên 'i'. Người Việt hay đọc thành 'mếch' hoặc 'mét', thiếu phần 'i', nên 'late' nghe như 'let'. /oʊ/ (go, know): bắt đầu từ 'ô' rồi chúm môi dần sang 'u'; nếu giữ nguyên 'ô' thì nghe như 'gô' rất Việt. /aɪ/ (time) gần 'ai' và /aʊ/ (now) gần 'ao', thường dễ hơn, nhưng đừng nuốt phụ âm cuối như 'tai' cho 'time'. Phần đầu của nguyên âm đôi dài và rõ hơn, phần sau nhẹ hơn. Tự kiểm tra: soi gương khi đọc 'go, know, slow'; ở cuối mỗi từ, môi phải tròn lại rõ ràng. Với 'make, late', khóe miệng phải kéo ngang ở cuối.",
+   "tips_vi": [
+    "Cảm nhận miệng di chuyển: một nguyên âm đôi là một chuyển động, không phải một tư thế.",
+    "/oʊ/ kết thúc bằng môi tròn.",
+    "Vẫn giữ phụ âm cuối sau nguyên âm đôi: make, time, phone."
+   ],
+   "items": [
+    {
+     "text": "make",
+     "ipa": "/meɪk/"
+    },
+    {
+     "text": "met",
+     "ipa": "/mɛt/"
+    },
+    {
+     "text": "make, met",
+     "ipa": "/meɪk mɛt/"
+    },
+    {
+     "text": "late, let",
+     "ipa": "/leɪt lɛt/"
+    },
+    {
+     "text": "go, know, slow",
+     "ipa": "/ɡoʊ noʊ sloʊ/"
+    },
+    {
+     "text": "time, price",
+     "ipa": "/taɪm praɪs/"
+    },
+    {
+     "text": "now, how, town",
+     "ipa": "/naʊ haʊ taʊn/"
+    },
+    {
+     "text": "Don't wait, go now."
+    },
+    {
+     "text": "I'll take the train."
+    },
+    {
+     "text": "Kate says the road is closed."
+    }
+   ],
+   "passage": {
+    "en": "Grace wakes up at eight and makes a quick plate of eggs. She takes the train downtown, where the crowd moves slowly. On the way, she phones her mother and talks about their holiday plans. By nine, she's at her desk with a smile, ready to go.",
+    "vi": "Grace thức dậy lúc tám giờ và làm nhanh một đĩa trứng. Cô đi tàu vào trung tâm, nơi dòng người di chuyển chậm chạp. Trên đường, cô gọi cho mẹ và bàn về kế hoạch kỳ nghỉ. Đến chín giờ, cô đã ngồi ở bàn làm việc với nụ cười, sẵn sàng bắt đầu."
+   }
+  },
+  {
+   "id": "P17",
+   "title": "Word stress 1: noun vs verb",
+   "title_vi": "Trọng âm 1: danh từ và động từ",
+   "goal_vi": "Nhấn đúng âm tiết ở những từ hai âm tiết vừa là danh từ vừa là động từ.",
+   "explain_vi": "Nhiều từ hai âm tiết có cùng cách viết nhưng đổi trọng âm theo từ loại: danh từ thường nhấn âm đầu (a RE-cord), động từ thường nhấn âm sau (to re-CORD). Âm tiết được nhấn thì to hơn, dài hơn và cao hơn; âm tiết không nhấn bị thu nhỏ, thường thành /ə/ hoặc /ɪ/. Vì vậy, khi đổi trọng âm thì nguyên âm cũng đổi theo. Người Việt hay đọc đều cả hai âm tiết, hoặc nhấn âm cuối theo thói quen, nên người bản xứ phải đoán từ. Thực tế, sai trọng âm gây khó hiểu hơn sai một âm đơn lẻ. Tự kiểm tra: gõ tay xuống bàn ở âm tiết nhấn khi đọc 'a record, to record'; nếu tay bạn gõ cùng một chỗ cho cả hai là chưa đổi trọng âm.",
+   "tips_vi": [
+    "Danh từ: nhấn trước. Động từ: nhấn sau.",
+    "Âm tiết nhấn kéo dài và cao giọng hơn, âm còn lại nói nhanh.",
+    "Nghe audio rồi gõ nhịp theo trước khi tự đọc."
+   ],
+   "items": [
+    {
+     "text": "a record",
+     "ipa": "/ə ˈrɛkɚd/",
+     "note_vi": "Danh từ: nhấn RE."
+    },
+    {
+     "text": "to record",
+     "ipa": "/tə rɪˈkɔrd/",
+     "note_vi": "Động từ: nhấn CORD."
+    },
+    {
+     "text": "a present, to present",
+     "ipa": "/ə ˈprɛzənt tə prɪˈzɛnt/"
+    },
+    {
+     "text": "progress, to progress",
+     "ipa": "/ˈprɑɡrɛs tə prəˈɡrɛs/"
+    },
+    {
+     "text": "an increase, to increase",
+     "ipa": "/ən ˈɪnkris tə ɪnˈkris/"
+    },
+    {
+     "text": "an object, to object",
+     "ipa": "/ən ˈɑbdʒɛkt tə əbˈdʒɛkt/"
+    },
+    {
+     "text": "a project, to project",
+     "ipa": "/ə ˈprɑdʒɛkt tə prəˈdʒɛkt/"
+    },
+    {
+     "text": "We need to record the record.",
+     "note_vi": "Động từ trước, danh từ sau."
+    },
+    {
+     "text": "Sales increased, so there was a big increase."
+    },
+    {
+     "text": "Let me present the new project."
+    }
+   ],
+   "passage": {
+    "en": "Our team will present the new report on Monday. The figures record a steady increase in users, and the progress is clear. However, some managers object to the cost, so we plan to record their concerns. If sales increase again, the project will continue next year.",
+    "vi": "Nhóm chúng tôi sẽ trình bày báo cáo mới vào thứ Hai. Số liệu ghi nhận lượng người dùng tăng đều, và tiến độ rất rõ ràng. Tuy vậy, một số quản lý phản đối chi phí, nên chúng tôi định ghi lại các lo ngại của họ. Nếu doanh số tiếp tục tăng, dự án sẽ được duy trì sang năm sau."
+   }
+  },
+  {
+   "id": "P18",
+   "title": "Word stress 2: suffixes",
+   "title_vi": "Trọng âm 2: theo đuôi từ",
+   "goal_vi": "Dùng đuôi từ như -tion, -ity, -ic, -ian để đoán đúng trọng âm.",
+   "explain_vi": "Một số đuôi từ quyết định vị trí trọng âm. Với -tion, -sion, -ic, -ical, -ian, -ious, trọng âm rơi vào âm tiết ngay trước đuôi: infor-MA-tion, de-CI-sion, eco-NO-mic, tech-NI-cian. Với -ity, -graphy, -grapher, -logy, trọng âm rơi vào âm tiết ngay trước đuôi đó, tức là thứ ba tính từ cuối: a-BI-li-ty, pho-TO-gra-pher, tech-NO-lo-gy. Vì thế khi thêm đuôi, trọng âm của từ gốc thường dời đi: PHO-to-graph, pho-TO-gra-pher, pho-to-GRA-phic. Người Việt hay giữ trọng âm của từ gốc hoặc nhấn âm đầu cho mọi từ dài. Tự kiểm tra: tách từ thành âm tiết, tìm đuôi, đếm ngược lại để đặt trọng âm, rồi so với audio mẫu. Các âm tiết không nhấn vẫn co lại thành /ə/.",
+   "tips_vi": [
+    "-tion, -ic, -ian: nhấn ngay trước đuôi.",
+    "-ity, -graphy, -logy: nhấn âm thứ ba từ cuối.",
+    "Từ dài vẫn chỉ có một trọng âm chính, các âm khác nói nhẹ."
+   ],
+   "items": [
+    {
+     "text": "information, presentation",
+     "ipa": "/ˌɪnfɚˈmeɪʃən ˌprɛzənˈteɪʃən/"
+    },
+    {
+     "text": "ability, priority",
+     "ipa": "/əˈbɪləti praɪˈɔrəti/"
+    },
+    {
+     "text": "economic, strategic",
+     "ipa": "/ˌɛkəˈnɑmɪk strəˈtidʒɪk/"
+    },
+    {
+     "text": "technician, politician",
+     "ipa": "/tɛkˈnɪʃən ˌpɑləˈtɪʃən/"
+    },
+    {
+     "text": "photograph",
+     "ipa": "/ˈfoʊɾəˌɡræf/"
+    },
+    {
+     "text": "photographer",
+     "ipa": "/fəˈtɑɡrəfɚ/"
+    },
+    {
+     "text": "photographic",
+     "ipa": "/ˌfoʊɾəˈɡræfɪk/"
+    },
+    {
+     "text": "technology, biology",
+     "ipa": "/tɛkˈnɑlədʒi baɪˈɑlədʒi/"
+    },
+    {
+     "text": "Our priority is quality."
+    },
+    {
+     "text": "The technician gave a clear presentation."
+    }
+   ],
+   "passage": {
+    "en": "At the annual conference, a young technician gave a presentation on digital security. She explained the economic impact of each decision and shared practical information. Her ability to make technical ideas simple was impressive. Afterwards, the organization made her proposal a top priority.",
+    "vi": "Tại hội nghị thường niên, một kỹ thuật viên trẻ thuyết trình về an ninh số. Cô giải thích tác động kinh tế của từng quyết định và chia sẻ những thông tin thực tế. Cách cô biến ý tưởng kỹ thuật thành điều dễ hiểu thật ấn tượng. Sau đó, tổ chức đã xếp đề xuất của cô vào nhóm ưu tiên hàng đầu."
+   }
+  },
+  {
+   "id": "P19",
+   "title": "Word stress 3: numbers and compounds",
+   "title_vi": "Trọng âm 3: số đếm và từ ghép",
+   "goal_vi": "Đọc phân biệt rõ 13 và 30, 15 và 50, và nhấn đúng danh từ ghép.",
+   "explain_vi": "Báo nhầm 15 thành 50 trong cuộc họp có thể gây hậu quả thật. Số -teen nhấn ở cuối, nguyên âm 'ee' dài, có /t/ rõ và /n/ cuối: fif-TEEN. Số -ty nhấn ở đầu, phần 'ty' ngắn, và giọng Mỹ thường đọc /t/ thành âm bật nhẹ như 'đ': FIF-dy. Người Việt hay nuốt /n/ cuối của -teen nên hai số nghe gần như nhau. Khi đếm một mạch, người bản xứ đôi khi dời trọng âm của -teen lên trước, nên với con số quan trọng, hãy nói rõ rồi xác nhận lại, ví dụ 'fifteen, one five'. Danh từ ghép thường nhấn ở từ đầu: DEAD-line, LAP-top, CRE-dit card, PRO-ject manager. Tự kiểm tra: ghi âm 'thirteen, thirty' và nhờ người khác viết lại con số họ nghe được.",
+   "tips_vi": [
+    "-teen: dài, nhấn cuối, có /n/. -ty: ngắn, nhấn đầu.",
+    "Số quan trọng thì đọc lại từng chữ số để xác nhận.",
+    "Danh từ ghép: nhấn từ đầu tiên."
+   ],
+   "items": [
+    {
+     "text": "thirteen",
+     "ipa": "/θɝˈtin/"
+    },
+    {
+     "text": "thirty",
+     "ipa": "/ˈθɝɾi/"
+    },
+    {
+     "text": "thirteen, thirty",
+     "ipa": "/θɝˈtin ˈθɝɾi/"
+    },
+    {
+     "text": "fifteen, fifty",
+     "ipa": "/fɪfˈtin ˈfɪfti/"
+    },
+    {
+     "text": "eighteen, eighty",
+     "ipa": "/eɪˈtin ˈeɪɾi/"
+    },
+    {
+     "text": "deadline, laptop",
+     "ipa": "/ˈdɛdlaɪn ˈlæptɑp/"
+    },
+    {
+     "text": "credit card, project manager",
+     "ipa": "/ˈkrɛdɪt kɑrd ˈprɑdʒɛkt ˌmænɪdʒɚ/"
+    },
+    {
+     "text": "The price is fifteen, not fifty."
+    },
+    {
+     "text": "Send it by the deadline."
+    },
+    {
+     "text": "We have nineteen new customers, not ninety."
+    }
+   ],
+   "passage": {
+    "en": "The supplier said the price was fifteen dollars, but I heard fifty. Luckily, our project manager checked the email before the deadline. We ordered thirteen laptops, not thirty, and paid with the company credit card. Now I always repeat numbers back, just to be safe.",
+    "vi": "Nhà cung cấp nói giá là mười lăm đô, nhưng tôi lại nghe thành năm mươi. May mà quản lý dự án đã kiểm tra email trước hạn chót. Chúng tôi đặt mười ba chiếc máy tính, không phải ba mươi, và thanh toán bằng thẻ tín dụng công ty. Giờ tôi luôn nhắc lại các con số cho chắc."
+   }
+  },
+  {
+   "id": "P20",
+   "title": "Sentence stress and rhythm",
+   "title_vi": "Trọng âm câu và nhịp điệu",
+   "goal_vi": "Nhấn từ mang nội dung, lướt nhanh từ chức năng để câu có nhịp tiếng Anh.",
+   "explain_vi": "Tiếng Việt có nhịp theo âm tiết: mỗi tiếng dài gần bằng nhau. Tiếng Anh có nhịp theo trọng âm: các từ mang nội dung (danh từ, động từ chính, tính từ, trạng từ, từ phủ định, từ để hỏi) được nhấn, còn từ chức năng (a, the, to, of, can, have, is) được nói nhanh, nhẹ và chen vào giữa các nhịp. Khoảng cách giữa các nhịp nhấn gần như đều nhau, nên 'Cats eat fish' và 'The cats have eaten the fish' kéo dài gần bằng nhau. Người Việt đọc đều từng từ nên nghe như máy đọc. Ngoài ra, từ mang thông tin mới hoặc ý đối lập được nhấn mạnh nhất: 'I said TUESday, not THURSday.' Tự kiểm tra: vừa đọc vừa gõ bàn ở từ nhấn, giữ các nhịp gõ đều, các từ còn lại phải ép vào giữa.",
+   "tips_vi": [
+    "Gõ bàn đều tay, mỗi cái gõ là một từ nhấn.",
+    "Từ chức năng nói nhanh, nhỏ, đừng bỏ hẳn.",
+    "Từ đối lập hoặc thông tin mới được nhấn mạnh nhất."
+   ],
+   "items": [
+    {
+     "text": "Cats eat fish.",
+     "note_vi": "Ba nhịp: CATS, EAT, FISH."
+    },
+    {
+     "text": "The cats have eaten the fish.",
+     "note_vi": "Vẫn ba nhịp, các từ nhỏ chen vào giữa."
+    },
+    {
+     "text": "a cup of coffee",
+     "ipa": "/ə ˈkʌp əv ˈkɔfi/",
+     "note_vi": "Hai nhịp: CUP, COF."
+    },
+    {
+     "text": "I need to finish this report.",
+     "note_vi": "Nhấn: NEED, FIN, REP."
+    },
+    {
+     "text": "What do you think?",
+     "note_vi": "Nhấn: WHAT, THINK."
+    },
+    {
+     "text": "We can't meet today.",
+     "note_vi": "can't được nhấn vì là phủ định."
+    },
+    {
+     "text": "Can you send me the file?"
+    },
+    {
+     "text": "I said Tuesday, not Thursday.",
+     "note_vi": "Nhấn đối lập: TUES, THURS."
+    },
+    {
+     "text": "She didn't say it. She wrote it.",
+     "note_vi": "Nhấn đối lập: SAY, WROTE."
+    }
+   ],
+   "passage": {
+    "en": "I need to finish this report before lunch. My manager wants it on her desk by two, and she hates waiting. I've written most of it, but the numbers still look wrong. If I can fix them in an hour, I'll have time for a quick coffee.",
+    "vi": "Tôi cần làm xong bản báo cáo này trước giờ trưa. Sếp tôi muốn nó nằm trên bàn chị ấy trước hai giờ, và chị rất ghét phải chờ. Tôi đã viết gần xong, nhưng các con số trông vẫn sai. Nếu sửa được trong một tiếng, tôi sẽ có thời gian uống vội ly cà phê."
+   }
+  },
+  {
+   "id": "P21",
+   "title": "Weak forms",
+   "title_vi": "Dạng yếu của từ chức năng",
+   "goal_vi": "Dùng và nghe ra dạng yếu của to, of, and, for, can, at, a, the, have, was.",
+   "explain_vi": "Các từ chức năng có hai cách đọc. Dạng mạnh dùng khi đứng một mình, khi được nhấn hoặc khi đứng cuối câu. Dạng yếu dùng trong câu bình thường và thường chứa /ə/: to /tə/, of /əv/ hoặc chỉ /ə/, and /ən/ hoặc /n/, for /fɚ/, can /kən/, at /ət/, was /wəz/, have /əv/, the /ðə/. Người Việt thường đọc mọi từ ở dạng mạnh nên câu nghe cứng, và khi nghe thì chờ một tiếng 'tu' hay 'óp' rõ ràng nên không nhận ra. Chú ý cặp 'can' và 'can't' trong giọng Mỹ: 'I can help' dùng /kən/ không nhấn, còn 'I can't help' dùng /kænt/ được nhấn; người nghe phân biệt chủ yếu nhờ nguyên âm và trọng âm, vì âm /t/ cuối thường rất nhẹ. Tự kiểm tra: ghi âm 'a lot of people' và so tốc độ với audio mẫu.",
+   "tips_vi": [
+    "Trong câu thường, từ chức năng gần như luôn có /ə/.",
+    "Cuối câu thì dùng dạng mạnh: 'Who's it for?' đọc /fɔr/.",
+    "can /kən/ không nhấn, can't /kænt/ có nhấn."
+   ],
+   "items": [
+    {
+     "text": "want to go",
+     "ipa": "/ˈwɑnə ɡoʊ/",
+     "note_vi": "Nói nhanh nghe như 'wanna go'."
+    },
+    {
+     "text": "a lot of people",
+     "ipa": "/ə ˈlɑɾəv ˈpipəl/"
+    },
+    {
+     "text": "fish and chips",
+     "ipa": "/ˈfɪʃən ˈtʃɪps/"
+    },
+    {
+     "text": "I can help.",
+     "ipa": "/aɪ kən ˈhɛlp/"
+    },
+    {
+     "text": "I can't help.",
+     "ipa": "/aɪ ˈkænt ˈhɛlp/"
+    },
+    {
+     "text": "at the office",
+     "ipa": "/ət ði ˈɔfɪs/"
+    },
+    {
+     "text": "What have you done?",
+     "ipa": "/ˈwʌt əv jə ˈdʌn/"
+    },
+    {
+     "text": "for a minute",
+     "ipa": "/fɚ ə ˈmɪnɪt/"
+    },
+    {
+     "text": "I was there for an hour."
+    },
+    {
+     "text": "Some of the staff can come at ten."
+    }
+   ],
+   "passage": {
+    "en": "I was at the office for most of the day. A lot of people wanted to talk to me about the new plan, and I can understand why. Some of them were worried, and some were excited. By six, I'd had three cups of coffee and a sandwich, and I was ready to go home.",
+    "vi": "Tôi ở văn phòng gần như cả ngày. Rất nhiều người muốn nói chuyện với tôi về kế hoạch mới, và tôi hiểu vì sao. Một số người lo lắng, một số lại hào hứng. Đến sáu giờ, tôi đã uống ba cốc cà phê, ăn một chiếc bánh kẹp, và sẵn sàng về nhà."
+   }
+  },
+  {
+   "id": "P22",
+   "title": "Linking",
+   "title_vi": "Nối âm",
+   "goal_vi": "Nối phụ âm cuối với nguyên âm đầu của từ sau để câu nói liền một hơi.",
+   "explain_vi": "Khi một từ kết thúc bằng phụ âm và từ sau bắt đầu bằng nguyên âm, người bản xứ chuyển phụ âm đó sang làm âm đầu của từ sau: 'turn it off' nghe như 'tơ-ni-tóf', 'an apple' nghe như 'a-nap-pồ'. Khi hai phụ âm giống nhau đứng liền nhau, chỉ đọc một lần nhưng giữ lâu hơn một chút: 'bad day', 'big gap'. Tiếng Việt tách rời từng tiếng, và người Việt thường ngắt nhẹ hoặc bật cổ họng trước mỗi nguyên âm, nên câu nghe rời rạc. Khi nghe, tai cũng khó tách một cụm nối thành các từ riêng. Cách luyện: viết lại cụm theo âm như 'pi-ki-tup', đọc chậm cho liền rồi tăng tốc dần. Tự kiểm tra: ghi âm 'not at all'; nếu nghe ra ba tiếng rời là chưa nối, nghe như 'na-ɾə-ɾɔl' là đúng kiểu Mỹ.",
+   "tips_vi": [
+    "Phụ âm cuối 'nhảy' sang nguyên âm của từ sau.",
+    "Hai phụ âm giống nhau: đọc một lần, giữ lâu hơn.",
+    "Đọc cả cụm như một từ dài."
+   ],
+   "items": [
+    {
+     "text": "turn it off",
+     "ipa": "/tɝn ɪt ˈɔf/",
+     "note_vi": "Nghe như 'tơ-ni-tóf'."
+    },
+    {
+     "text": "pick it up",
+     "ipa": "/pɪk ɪt ˈʌp/"
+    },
+    {
+     "text": "an apple",
+     "ipa": "/ən ˈæpəl/"
+    },
+    {
+     "text": "not at all",
+     "ipa": "/ˈnɑɾ ət ˈɔl/"
+    },
+    {
+     "text": "an hour ago",
+     "ipa": "/ən ˈaʊɚ əˈɡoʊ/"
+    },
+    {
+     "text": "bad day",
+     "ipa": "/bæd deɪ/",
+     "note_vi": "Một âm /d/ kéo dài."
+    },
+    {
+     "text": "Check it out."
+    },
+    {
+     "text": "Is it on or off?"
+    },
+    {
+     "text": "Hold on a minute."
+    },
+    {
+     "text": "Fill it in and send it over."
+    }
+   ],
+   "passage": {
+    "en": "Emma picked up an old radio at a market in April. When she got it home, she turned it on, but nothing happened. She opened it up and found a loose wire inside. After an hour of work, it came alive, and she left it on all evening.",
+    "vi": "Tháng Tư, Emma mua được một chiếc radio cũ ở chợ. Mang về nhà, cô bật thử nhưng chẳng có gì xảy ra. Cô mở nó ra và thấy một sợi dây bị lỏng bên trong. Sau một giờ sửa, chiếc radio hoạt động trở lại và cô để nó bật suốt buổi tối."
+   }
+  },
+  {
+   "id": "P23",
+   "title": "Elision and assimilation",
+   "title_vi": "Lược âm và đồng hóa âm",
+   "goal_vi": "Nhận ra và bắt chước hiện tượng lược âm, đồng hóa âm khi người bản xứ nói nhanh.",
+   "explain_vi": "Khi nói nhanh, âm /t/ và /d/ kẹp giữa hai phụ âm thường bị lược: 'next day' thành 'nex day', 'last week' thành 'las week'. Đồng hóa là khi một âm đổi theo âm bên cạnh: /d/ gặp /j/ thành /dʒ/ ('did you' nghe như 'đi-giu'), /t/ gặp /j/ thành /tʃ/ ('don't you' nghe như 'đôn-chu'), /n/ trước /b p m/ thành /m/ ('handbag' nghe như 'ham-bag'). Mục tiêu chính của bài này là nghe hiểu. Khi nói, bạn không bắt buộc dùng, nhưng biết các hiện tượng này sẽ giúp bạn shadow tự nhiên hơn. Người Việt thường không nhận ra 'didja' là 'did you'. Ngược lại, khi bắt chước, đừng lược nhầm những âm mang ngữ pháp như -ed hay -s ở cuối câu. Tự kiểm tra: nghe audio mẫu ở tốc độ chậm, chép lại đúng những gì nghe được, rồi so với chữ viết.",
+   "tips_vi": [
+    "/t d/ giữa hai phụ âm thường biến mất: next day, last week.",
+    "did you, would you nghe như có 'gi'; don't you nghe như có 'ch'.",
+    "Ưu tiên nghe ra trước, bắt chước sau."
+   ],
+   "items": [
+    {
+     "text": "next day",
+     "ipa": "/ˈnɛks ˈdeɪ/"
+    },
+    {
+     "text": "last week",
+     "ipa": "/ˈlæs ˈwik/"
+    },
+    {
+     "text": "handbag",
+     "ipa": "/ˈhæmbæɡ/",
+     "note_vi": "n thành m trước b."
+    },
+    {
+     "text": "good boy",
+     "ipa": "/ˈɡʊb ˈbɔɪ/"
+    },
+    {
+     "text": "Did you?",
+     "ipa": "/ˈdɪdʒu/"
+    },
+    {
+     "text": "Would you mind?",
+     "ipa": "/ˈwʊdʒu ˈmaɪnd/"
+    },
+    {
+     "text": "Don't you like it?",
+     "ipa": "/ˈdoʊntʃu ˈlaɪk ɪt/"
+    },
+    {
+     "text": "I don't know.",
+     "ipa": "/aɪ ˈdoʊnoʊ/"
+    },
+    {
+     "text": "What do you want?",
+     "ipa": "/ˈwʌdəjə ˈwɑnt/",
+     "note_vi": "Nói nhanh nghe như 'wa-đơ-giơ'."
+    },
+    {
+     "text": "Could you send it next week?"
+    }
+   ],
+   "passage": {
+    "en": "Did you see the email last week? I don't know who sent it, but it asked us to move the next meeting. Would you mind checking the handbook for the rules? I must admit, I'm not sure what you want me to do about it.",
+    "vi": "Tuần trước bạn có thấy cái email đó không? Tôi không biết ai gửi, nhưng nó yêu cầu chúng ta dời cuộc họp tới. Bạn có phiền xem giúp quy định trong sổ tay không? Thú thật, tôi không chắc bạn muốn tôi xử lý việc này thế nào."
+   }
+  },
+  {
+   "id": "P24",
+   "title": "Linking /j w r/ and the flap T",
+   "title_vi": "Âm chen /j w r/ và T bật kiểu Mỹ",
+   "goal_vi": "Chen âm /j/, /w/ nhẹ giữa hai nguyên âm và đọc T bật trong 'water', 'city'.",
+   "explain_vi": "Khi từ trước kết thúc bằng nguyên âm và từ sau cũng bắt đầu bằng nguyên âm, người bản xứ chen một âm lướt rất nhẹ. Sau /u oʊ aʊ/ (môi tròn), chen /w/: 'go on' nghe như 'gô-wan'. Sau /i eɪ aɪ ɔɪ/ (môi kéo ngang), chen /j/: 'I agree' nghe như 'ai-yơ-gri'. Giọng Mỹ còn đọc /r/ ở cuối từ và nối luôn sang nguyên âm: 'far away'. Người Việt hay ngắt hoặc bật cổ họng giữa hai nguyên âm. T bật (flap T) là đặc trưng giọng Mỹ: khi /t/ nằm giữa hai nguyên âm và âm sau không nhấn, lưỡi chỉ chạm lợi thật nhanh, nghe như 'đ' nhẹ: water thành 'wá-đờ', city thành 'xí-đi', get it thành 'ghé-đít'. Nếu âm sau được nhấn, như trong 'hotel', thì vẫn đọc /t/ bình thường. Tự kiểm tra: đọc 'better, a lot of'; lưỡi chỉ được chạm lợi một cái thật nhanh.",
+   "tips_vi": [
+    "Môi đang tròn thì chen /w/, môi đang kéo ngang thì chen /j/.",
+    "T bật chỉ xảy ra khi âm sau không nhấn.",
+    "T bật là một cú chạm lưỡi rất nhanh, không có hơi."
+   ],
+   "items": [
+    {
+     "text": "go on",
+     "ipa": "/ɡoʊ (w)ɑn/",
+     "note_vi": "Chen /w/ nhẹ."
+    },
+    {
+     "text": "do it",
+     "ipa": "/du (w)ɪt/"
+    },
+    {
+     "text": "I agree",
+     "ipa": "/aɪ (j)əˈɡri/",
+     "note_vi": "Chen /j/ nhẹ."
+    },
+    {
+     "text": "the end",
+     "ipa": "/ði (j)ɛnd/"
+    },
+    {
+     "text": "far away",
+     "ipa": "/fɑr əˈweɪ/",
+     "note_vi": "Giọng Mỹ đọc /r/ và nối sang 'away'."
+    },
+    {
+     "text": "water, better, city",
+     "ipa": "/ˈwɔɾɚ ˈbɛɾɚ ˈsɪɾi/",
+     "note_vi": "T bật: nghe như 'đ' nhẹ."
+    },
+    {
+     "text": "get it, a lot of",
+     "ipa": "/ˈɡɛɾɪt əˈlɑɾəv/"
+    },
+    {
+     "text": "hotel, today",
+     "ipa": "/hoʊˈtɛl təˈdeɪ/",
+     "note_vi": "Âm sau được nhấn nên T vẫn rõ."
+    },
+    {
+     "text": "I'd rather get a bottle of water."
+    },
+    {
+     "text": "Go on, try it, it's better than it looks."
+    }
+   ],
+   "passage": {
+    "en": "My friend Anna lives in a little city by the water. I agree with her that it's better to walk than to drive there. We usually go out at eight, get a bottle of water, and sit on a quiet street. Do it once, and you'll want to go again.",
+    "vi": "Bạn tôi, Anna, sống ở một thành phố nhỏ bên bờ nước. Tôi đồng ý với cô ấy rằng ở đó đi bộ thì tốt hơn lái xe. Chúng tôi thường ra ngoài lúc tám giờ, mua một chai nước rồi ngồi trên một con phố yên tĩnh. Thử một lần thôi, bạn sẽ muốn quay lại."
+   }
+  },
+  {
+   "id": "P25",
+   "title": "Intonation 1: rise and fall",
+   "title_vi": "Ngữ điệu 1: lên giọng và xuống giọng",
+   "goal_vi": "Lên giọng, xuống giọng đúng kiểu câu: khẳng định, câu hỏi Wh-, Yes/No, liệt kê, lựa chọn.",
+   "explain_vi": "Tiếng Việt dùng dấu thanh để đổi nghĩa từng tiếng, nên người Việt hay giữ giọng phẳng cho cả câu, hoặc lên xuống theo từng chữ. Tiếng Anh dùng cao độ của cả câu, và điểm thay đổi rõ nhất nằm ở từ được nhấn cuối cùng. Quy tắc cơ bản: câu khẳng định và câu hỏi bắt đầu bằng what, where, how đi xuống ở cuối. Câu hỏi Yes/No đi lên. Khi liệt kê, mỗi mục đi lên, mục cuối đi xuống. Câu hỏi lựa chọn như 'tea or coffee' lên ở mục đầu, xuống ở mục cuối. Câu hỏi đuôi: xuống giọng nghĩa là bạn đã chắc chắn, chỉ cần người kia xác nhận; lên giọng nghĩa là bạn thật sự hỏi. Tự kiểm tra: ngân 'mmm' theo giai điệu của câu trong audio trước, rồi mới nói chữ; nếu giai điệu không khớp là ngữ điệu chưa đúng.",
+   "tips_vi": [
+    "Ngân giai điệu bằng 'mmm' trước khi nói thành lời.",
+    "Câu hỏi Wh- xuống giọng, đừng lên giọng như câu Yes/No.",
+    "Liệt kê: lên, lên, rồi xuống ở mục cuối."
+   ],
+   "items": [
+    {
+     "text": "It's ready.",
+     "note_vi": "Xuống giọng ở cuối."
+    },
+    {
+     "text": "Where's the file?",
+     "note_vi": "Câu hỏi Wh-: xuống giọng."
+    },
+    {
+     "text": "Is it ready?",
+     "note_vi": "Câu hỏi Yes/No: lên giọng."
+    },
+    {
+     "text": "Really?",
+     "note_vi": "Lên giọng, tỏ ý ngạc nhiên."
+    },
+    {
+     "text": "What time is the meeting?",
+     "note_vi": "Xuống giọng."
+    },
+    {
+     "text": "Could you send it again?",
+     "note_vi": "Lên giọng."
+    },
+    {
+     "text": "We need time, money, and people.",
+     "note_vi": "Lên ở time, lên ở money, xuống ở people."
+    },
+    {
+     "text": "Do you want tea or coffee?",
+     "note_vi": "Lên ở tea, xuống ở coffee."
+    },
+    {
+     "text": "You're coming, aren't you?",
+     "note_vi": "Xuống ở cuối khi bạn chắc chắn; lên khi bạn thật sự hỏi."
+    },
+    {
+     "text": "I finished the report.",
+     "note_vi": "Xuống giọng dứt khoát."
+    }
+   ],
+   "passage": {
+    "en": "Is everyone here today? Good, let's look at three things this morning: the budget, the timeline, and the team. Where should we start? I think the budget comes first, because it affects everything else, so does that sound okay to you?",
+    "vi": "Hôm nay mọi người có mặt đủ chưa? Tốt, sáng nay chúng ta sẽ xem ba việc: ngân sách, tiến độ và nhân sự. Nên bắt đầu từ đâu nhỉ? Tôi nghĩ ngân sách nên đi trước, vì nó ảnh hưởng tới mọi thứ khác, vậy mọi người thấy có ổn không?"
+   }
+  },
+  {
+   "id": "P26",
+   "title": "Intonation 2: attitude and chunking",
+   "title_vi": "Ngữ điệu 2: thái độ và chia cụm",
+   "goal_vi": "Dùng ngữ điệu để thể hiện thái độ và chia câu thành cụm ý khi thuyết trình.",
+   "explain_vi": "Tiếng Việt thể hiện sự lễ phép bằng từ như 'ạ', 'dạ'; tiếng Anh thể hiện phần lớn bằng giọng. Ngữ điệu phẳng dễ khiến bạn nghe thờ ơ hoặc thiếu lịch sự, dù câu chữ hoàn toàn đúng. Muốn nghe thân thiện và nhiệt tình, hãy mở rộng biên độ cao thấp và kéo dài từ được nhấn. Ví dụ 'Oh, that's great': nói thật lòng thì giọng cao và lên xuống rõ ở 'great'; nói mỉa thì giọng thấp, phẳng và chậm. Khi thuyết trình, hãy chia câu thành các cụm ý ba đến sáu từ, mỗi cụm có một từ nhấn và một chỗ dừng ngắn. Cụm chưa hết ý thì hơi lên giọng, cụm kết thúc ý thì xuống. Người Việt hay đọc một mạch, hoặc ngắt sai chỗ như giữa tính từ và danh từ. Tự kiểm tra: đánh dấu chỗ dừng trên giấy, ghi âm, rồi nghe xem bạn có dừng đúng chỗ không.",
+   "tips_vi": [
+    "Mở rộng cao độ để nghe thân thiện, đừng nói đều đều.",
+    "Mỗi cụm ý một từ nhấn và một nhịp dừng ngắn.",
+    "Không ngắt giữa các từ đi liền nghĩa như 'new users'."
+   ],
+   "items": [
+    {
+     "text": "Could you possibly send it today?",
+     "note_vi": "Dừng nhẹ sau 'possibly', giọng mềm và lên ở cuối."
+    },
+    {
+     "text": "Oh, that's great!",
+     "note_vi": "Thật lòng: giọng cao, lên xuống rõ ở 'great'. Mỉa thì thấp và phẳng."
+    },
+    {
+     "text": "Last quarter, revenue grew by twelve percent.",
+     "note_vi": "Ba cụm: Last quarter, dừng, revenue grew, dừng, by twelve percent."
+    },
+    {
+     "text": "Sorry, could you say that again?"
+    },
+    {
+     "text": "I see what you mean, but I'm not sure.",
+     "note_vi": "Lên nhẹ ở 'mean', dừng, rồi xuống ở 'sure'."
+    },
+    {
+     "text": "Let me show you three things."
+    },
+    {
+     "text": "Thank you so much, I really appreciate it."
+    },
+    {
+     "text": "First, the problem. Second, the solution. Finally, the next steps."
+    },
+    {
+     "text": "In short, we need more time."
+    }
+   ],
+   "passage": {
+    "en": "Good morning, everyone. Last quarter, our app gained twelve thousand new users, which is great news. However, our support team is under pressure, and response times are getting longer. So today, I'd like to suggest two simple changes. Let me walk you through them, one by one.",
+    "vi": "Chào mọi người. Quý trước, ứng dụng của chúng ta có thêm mười hai nghìn người dùng mới, đó là tin rất tốt. Tuy nhiên, đội hỗ trợ đang chịu nhiều áp lực và thời gian phản hồi ngày càng dài. Vì vậy hôm nay, tôi muốn đề xuất hai thay đổi đơn giản. Tôi sẽ trình bày lần lượt từng thay đổi."
+   }
+  },
+  {
+   "id": "P27",
+   "title": "Tricky words 1: silent letters",
+   "title_vi": "Từ khó 1: chữ câm",
+   "goal_vi": "Không đọc các chữ câm trong những từ thông dụng như debt, know, walk, listen, answer.",
+   "explain_vi": "Nhiều từ tiếng Anh vẫn giữ những chữ cái từ cách viết cũ, nhưng không còn đọc nữa. Người Việt quen đọc theo mặt chữ nên hay phát âm cả những chữ này. Hãy học theo nhóm. Chữ b câm sau m hoặc trước t: climb, debt, doubt, subtle. Chữ k câm trước n ở đầu từ: know, knee, knowledge. Chữ l câm trong -alk, -alf, -alm: walk, talk, half, calm, và cả salmon. Chữ s câm trong island, aisle. Chữ t câm trong -sten, -stle: listen, castle, và thường câm trong often. Chữ w câm trong answer, sword, write. Chữ h câm trong honest, hour, nên phải nói 'an hour', 'an honest man'. Một số người Mỹ đọc cả /l/ trong 'calm' và /t/ trong 'often'; cả hai cách đều chấp nhận được. Tự kiểm tra: tra từ điển có audio và viết phiên âm cạnh từ.",
+   "tips_vi": [
+    "Học chữ câm theo nhóm, mỗi nhóm một câu ví dụ.",
+    "Chữ h câm thì dùng 'an': an hour, an honest answer.",
+    "Khi nghi ngờ, tra từ điển có audio trước khi nói."
+   ],
+   "items": [
+    {
+     "text": "debt, doubt, subtle",
+     "ipa": "/dɛt daʊt ˈsʌɾəl/"
+    },
+    {
+     "text": "know, knowledge, knee",
+     "ipa": "/noʊ ˈnɑlɪdʒ ni/"
+    },
+    {
+     "text": "walk, talk",
+     "ipa": "/wɔk tɔk/"
+    },
+    {
+     "text": "half, calm",
+     "ipa": "/hæf kɑm/"
+    },
+    {
+     "text": "salmon",
+     "ipa": "/ˈsæmən/"
+    },
+    {
+     "text": "island, aisle",
+     "ipa": "/ˈaɪlənd aɪl/"
+    },
+    {
+     "text": "listen, castle, often",
+     "ipa": "/ˈlɪsən ˈkæsəl ˈɔfən/"
+    },
+    {
+     "text": "answer, sword",
+     "ipa": "/ˈænsɚ sɔrd/"
+    },
+    {
+     "text": "honest, hour",
+     "ipa": "/ˈɑnɪst aʊɚ/"
+    },
+    {
+     "text": "I doubt he knows the answer."
+    },
+    {
+     "text": "Listen, it's often calm on the island."
+    }
+   ],
+   "passage": {
+    "en": "Last autumn, I walked around a quiet island with an honest old guide. He knew every castle and every salmon river by heart. I often asked questions, and he always had an answer. Half an hour before sunset, we sat in calm silence and listened to the waves.",
+    "vi": "Mùa thu năm ngoái, tôi đi bộ quanh một hòn đảo yên tĩnh cùng một người hướng dẫn già thật thà. Ông thuộc lòng từng tòa lâu đài và từng con sông có cá hồi. Tôi thường đặt câu hỏi, và ông luôn có câu trả lời. Nửa giờ trước hoàng hôn, chúng tôi ngồi lặng im và lắng nghe tiếng sóng."
+   }
+  },
+  {
+   "id": "P28",
+   "title": "Tricky words 2: spelling and sound",
+   "title_vi": "Từ khó 2: đọc khác mặt chữ",
+   "goal_vi": "Đọc đúng những từ có cách đọc khác mặt chữ và những từ công việc người Việt hay sai trọng âm.",
+   "explain_vi": "Một số từ bị rút gọn âm tiết khi nói: 'comfortable' chỉ có ba âm tiết /ˈkʌmftɚbəl/, 'vegetable' cũng ba /ˈvɛdʒtəbəl/, 'chocolate' và 'business' chỉ hai, 'Wednesday' bỏ chữ d. Một số từ mượn tiếng Pháp đọc rất khác chữ viết: suite /swit/, genre /ˈʒɑnrə/, colonel /ˈkɝnəl/. Nhóm thứ ba là từ công việc người Việt hay nhấn sai: ho-TEL, e-VENT, de-VE-lop, i-DE-a, ca-REER. Riêng 'career' rất dễ bị nghe thành 'Korea' nếu đọc sai. Người Việt thường đọc đủ mọi chữ theo mặt chữ và nhấn âm đầu theo thói quen. Hãy ưu tiên nhóm từ công việc vì bạn dùng chúng hằng ngày trong họp và thuyết trình. Tự kiểm tra: đếm số âm tiết bằng cách vỗ tay theo audio mẫu, rồi so với cách bạn đọc.",
+   "tips_vi": [
+    "Đếm âm tiết theo audio: comfortable chỉ ba nhịp.",
+    "Từ công việc hay sai trọng âm: hotel, event, develop, idea, career.",
+    "Lập danh sách từ khó của riêng bạn và ôn mỗi tuần."
+   ],
+   "items": [
+    {
+     "text": "comfortable, vegetable, chocolate",
+     "ipa": "/ˈkʌmftɚbəl ˈvɛdʒtəbəl ˈtʃɑklət/"
+    },
+    {
+     "text": "Wednesday, February, library",
+     "ipa": "/ˈwɛnzdeɪ ˈfɛbruˌɛri ˈlaɪˌbrɛri/"
+    },
+    {
+     "text": "colonel",
+     "ipa": "/ˈkɝnəl/",
+     "note_vi": "Đọc như 'kernel'."
+    },
+    {
+     "text": "suite, recipe, queue",
+     "ipa": "/swit ˈrɛsəpi kju/"
+    },
+    {
+     "text": "determine, hotel, career",
+     "ipa": "/dɪˈtɝmɪn hoʊˈtɛl kəˈrɪr/"
+    },
+    {
+     "text": "event, idea, develop",
+     "ipa": "/ɪˈvɛnt aɪˈdiə dɪˈvɛləp/"
+    },
+    {
+     "text": "genre, women, busy",
+     "ipa": "/ˈʒɑnrə ˈwɪmɪn ˈbɪzi/"
+    },
+    {
+     "text": "interesting, temperature, business",
+     "ipa": "/ˈɪntrəstɪŋ ˈtɛmprətʃɚ ˈbɪznəs/"
+    },
+    {
+     "text": "The hotel has a comfortable suite."
+    },
+    {
+     "text": "We will develop the idea for the event next Wednesday."
+    }
+   ],
+   "passage": {
+    "en": "Every Wednesday in February, our team meets at a comfortable hotel near the library. The event is busy, and the women who run it are very organized. We develop new ideas over chocolate and vegetable soup. It's interesting, and honestly, it's helping my career.",
+    "vi": "Thứ Tư nào trong tháng Hai, nhóm chúng tôi cũng gặp nhau ở một khách sạn tiện nghi gần thư viện. Buổi gặp rất đông, và mấy chị tổ chức làm việc cực kỳ bài bản. Chúng tôi cùng nghĩ ra ý tưởng mới bên sô-cô-la và súp rau. Rất thú vị, và nói thật, nó đang giúp ích cho sự nghiệp của tôi."
+   }
+  }
+ ],
+ "tricky": [
+  {
+   "w": "comfortable",
+   "ipa": "/ˈkʌmftɚbəl/",
+   "wrong_vi": "Đọc đủ bốn âm tiết theo mặt chữ: 'com-pho-ta-bồ'.",
+   "note_vi": "Chỉ ba âm tiết: 'CẮM-phtơ-bồ'; chữ 'or' gần như biến mất."
+  },
+  {
+   "w": "vegetable",
+   "ipa": "/ˈvɛdʒtəbəl/",
+   "wrong_vi": "'ve-giê-te-bồ', đủ bốn âm.",
+   "note_vi": "Ba âm tiết: 'VÉDJ-tơ-bồ', nhấn âm đầu."
+  },
+  {
+   "w": "Wednesday",
+   "ipa": "/ˈwɛnzdeɪ/",
+   "wrong_vi": "Đọc cả chữ d: 'oét-nét-đây'.",
+   "note_vi": "Chữ d đầu câm, hai âm tiết: 'WÉNZ-đây'."
+  },
+  {
+   "w": "colonel",
+   "ipa": "/ˈkɝnəl/",
+   "wrong_vi": "Đọc theo chữ: 'cô-lô-nồ'.",
+   "note_vi": "Đọc giống 'kernel': 'KƠ-nồ', có /r/ kiểu Mỹ."
+  },
+  {
+   "w": "suite",
+   "ipa": "/swit/",
+   "wrong_vi": "Đọc như 'suit' /sut/: 'xút'.",
+   "note_vi": "Đọc như 'sweet': 'xuýt', nghĩa là dãy phòng hoặc bộ phần mềm."
+  },
+  {
+   "w": "recipe",
+   "ipa": "/ˈrɛsəpi/",
+   "wrong_vi": "'ri-xai-p', như có chữ e câm.",
+   "note_vi": "Ba âm tiết: 'RÉ-xơ-pi', chữ e cuối được đọc."
+  },
+  {
+   "w": "determine",
+   "ipa": "/dɪˈtɝmɪn/",
+   "wrong_vi": "'đi-tơ-mai', đọc 'mine' như 'mai'.",
+   "note_vi": "Nhấn âm hai: 'đi-TƠ-min'; âm cuối là /mɪn/ ngắn."
+  },
+  {
+   "w": "hotel",
+   "ipa": "/hoʊˈtɛl/",
+   "wrong_vi": "Nhấn âm đầu: 'HÔ-ten'.",
+   "note_vi": "Nhấn âm hai: 'hâu-TEL', /l/ cuối chạm lợi."
+  },
+  {
+   "w": "hostel",
+   "ipa": "/ˈhɑstəl/",
+   "wrong_vi": "Nhấn âm hai như 'hotel': 'hốt-TEL'.",
+   "note_vi": "Nhấn âm đầu: 'HÁ-xtồ'; khác hẳn 'hotel'."
+  },
+  {
+   "w": "debt",
+   "ipa": "/dɛt/",
+   "wrong_vi": "Đọc cả chữ b: 'đép-t'.",
+   "note_vi": "Chữ b câm: 'đét'."
+  },
+  {
+   "w": "receipt",
+   "ipa": "/rɪˈsit/",
+   "wrong_vi": "Đọc cả chữ p: 'ri-xíp-t'.",
+   "note_vi": "Chữ p câm: 'ri-XÍT'."
+  },
+  {
+   "w": "island",
+   "ipa": "/ˈaɪlənd/",
+   "wrong_vi": "Đọc cả chữ s: 'ai-xlân'.",
+   "note_vi": "Chữ s câm: 'AI-lơnd'."
+  },
+  {
+   "w": "subtle",
+   "ipa": "/ˈsʌɾəl/",
+   "wrong_vi": "Đọc cả chữ b: 'xắp-tồ'.",
+   "note_vi": "Chữ b câm: 'XẮ-đồ' với T bật kiểu Mỹ."
+  },
+  {
+   "w": "salmon",
+   "ipa": "/ˈsæmən/",
+   "wrong_vi": "Đọc cả chữ l: 'xan-mân'.",
+   "note_vi": "Chữ l câm: 'XÉ-mơn', /æ/ mở rộng."
+  },
+  {
+   "w": "often",
+   "ipa": "/ˈɔfən/",
+   "wrong_vi": "Luôn đọc chữ t: 'óp-tần'.",
+   "note_vi": "Thường đọc 'Ó-phần' không có t; có t cũng được chấp nhận."
+  },
+  {
+   "w": "listen",
+   "ipa": "/ˈlɪsən/",
+   "wrong_vi": "Đọc cả chữ t: 'lít-xừn'.",
+   "note_vi": "Chữ t câm: 'LÍ-xần'."
+  },
+  {
+   "w": "knowledge",
+   "ipa": "/ˈnɑlɪdʒ/",
+   "wrong_vi": "Đọc như 'know': 'nâu-lít'.",
+   "note_vi": "Chữ k câm, âm đầu như 'na': 'NÁ-lịdj'."
+  },
+  {
+   "w": "February",
+   "ipa": "/ˈfɛbruˌɛri/",
+   "wrong_vi": "Bỏ chữ r đầu: 'phép-biu-a-ri'.",
+   "note_vi": "'PHÉ-bru-e-ri'; nhiều người Mỹ cũng nói 'PHÉ-biu-e-ri', cả hai đều chấp nhận."
+  },
+  {
+   "w": "library",
+   "ipa": "/ˈlaɪˌbrɛri/",
+   "wrong_vi": "'lai-be-ri', mất chữ r đầu.",
+   "note_vi": "Giữ cả hai chữ r: 'LAI-bre-ri'."
+  },
+  {
+   "w": "chocolate",
+   "ipa": "/ˈtʃɑklət/",
+   "wrong_vi": "Đọc ba âm tiết: 'sô-cô-la'.",
+   "note_vi": "Hai âm tiết: 'CHÁ-klơt', có /t/ cuối."
+  },
+  {
+   "w": "interesting",
+   "ipa": "/ˈɪntrəstɪŋ/",
+   "wrong_vi": "Nhấn vào 'res': 'in-tơ-RÉT-xtinh'.",
+   "note_vi": "Nhấn âm đầu, ba âm tiết: 'ÍN-trơ-stinh' với -ing gọn."
+  },
+  {
+   "w": "temperature",
+   "ipa": "/ˈtɛmprətʃɚ/",
+   "wrong_vi": "Đọc đủ bốn âm: 'tem-pơ-ra-chơ'.",
+   "note_vi": "Ba âm tiết: 'TÉM-prơ-chơ'."
+  },
+  {
+   "w": "clothes",
+   "ipa": "/kloʊðz/",
+   "wrong_vi": "Hai âm tiết: 'clô-thét'.",
+   "note_vi": "Một âm tiết: 'klâuðz'; nhiều người nói gần như 'klâuz'."
+  },
+  {
+   "w": "months",
+   "ipa": "/mʌnθs/",
+   "wrong_vi": "Bỏ 'th': 'mân' hoặc 'mân-xơ'.",
+   "note_vi": "Một âm tiết 'mắnθs'; khi nói nhanh gần như 'mắns', nhưng phải còn -s."
+  },
+  {
+   "w": "women",
+   "ipa": "/ˈwɪmɪn/",
+   "wrong_vi": "Đọc như 'woman': 'gu-mân'.",
+   "note_vi": "'UÝ-mìn': âm đầu như 'wi', khác hẳn 'woman' /ˈwʊmən/."
+  },
+  {
+   "w": "busy",
+   "ipa": "/ˈbɪzi/",
+   "wrong_vi": "Đọc theo chữ u: 'bu-di'.",
+   "note_vi": "'BÍ-zi', chữ u đọc như /ɪ/."
+  },
+  {
+   "w": "business",
+   "ipa": "/ˈbɪznəs/",
+   "wrong_vi": "Ba âm tiết: 'bu-di-nét'.",
+   "note_vi": "Hai âm tiết: 'BÍZ-nơs'."
+  },
+  {
+   "w": "genre",
+   "ipa": "/ˈʒɑnrə/",
+   "wrong_vi": "Đọc kiểu 'gien-rơ'.",
+   "note_vi": "Từ gốc Pháp: 'ZHÁN-rơ', âm đầu /ʒ/ như trong 'usually'."
+  },
+  {
+   "w": "queue",
+   "ipa": "/kju/",
+   "wrong_vi": "Đọc theo chữ: 'kiu-ê'.",
+   "note_vi": "Một âm tiết 'kiu', bốn chữ cuối đều câm."
+  },
+  {
+   "w": "foreign",
+   "ipa": "/ˈfɔrən/",
+   "wrong_vi": "Đọc cả chữ g: 'pho-rên-g'.",
+   "note_vi": "Chữ g câm: 'PHO-rần'."
+  },
+  {
+   "w": "iron",
+   "ipa": "/ˈaɪɚn/",
+   "wrong_vi": "Đọc theo chữ: 'ai-ron'.",
+   "note_vi": "Hai âm tiết 'AI-ơn', chữ r gần như dời ra sau."
+  },
+  {
+   "w": "sword",
+   "ipa": "/sɔrd/",
+   "wrong_vi": "Đọc cả chữ w: 'xu-ót'.",
+   "note_vi": "Chữ w câm: 'xord'."
+  },
+  {
+   "w": "career",
+   "ipa": "/kəˈrɪr/",
+   "wrong_vi": "Nhấn âm đầu, nghe thành 'Korea': 'CA-ri-a'.",
+   "note_vi": "Nhấn âm hai: 'cơ-RIA' một nhịp; 'Korea' là /kəˈriə/ có ba âm tiết."
+  },
+  {
+   "w": "event",
+   "ipa": "/ɪˈvɛnt/",
+   "wrong_vi": "Nhấn âm đầu: 'I-ven'.",
+   "note_vi": "Nhấn âm hai: 'i-VENT', giữ /nt/ cuối."
+  },
+  {
+   "w": "idea",
+   "ipa": "/aɪˈdiə/",
+   "wrong_vi": "'ai-đi', mất âm cuối.",
+   "note_vi": "Ba âm: 'ai-ĐI-ơ', nhấn vào 'di'."
+  },
+  {
+   "w": "develop",
+   "ipa": "/dɪˈvɛləp/",
+   "wrong_vi": "Nhấn âm đầu: 'ĐI-ve-lốp'.",
+   "note_vi": "Nhấn âm hai: 'đi-VÉ-lớp'; âm cuối là /əp/ nhẹ."
+  },
+  {
+   "w": "technology",
+   "ipa": "/tɛkˈnɑlədʒi/",
+   "wrong_vi": "Nhấn âm đầu: 'TÉC-nô-lô-gi'.",
+   "note_vi": "Nhấn âm hai: 'tec-NÁ-lơ-dji'."
+  },
+  {
+   "w": "analysis, analyze",
+   "ipa": "/əˈnæləsɪs ˈænəlaɪz/",
+   "wrong_vi": "Dùng cùng trọng âm cho cả hai từ.",
+   "note_vi": "analysis nhấn âm hai: 'ơ-NÉ-lơ-xít'; analyze nhấn âm đầu: 'É-nơ-lai-z'."
+  },
+  {
+   "w": "schedule",
+   "ipa": "/ˈskɛdʒul/",
+   "wrong_vi": "Lẫn hai giọng, khi 'xê-đun' khi 'xke-giun'.",
+   "note_vi": "Giọng Mỹ: 'XKÉ-djuồl'; giọng Anh là 'SHÉ-djuồl'. Chọn một giọng và dùng nhất quán."
+  },
+  {
+   "w": "data",
+   "ipa": "/ˈdeɪɾə/",
+   "wrong_vi": "Đọc kiểu Việt: 'đa-ta'.",
+   "note_vi": "Giọng Mỹ thường là 'ĐÂY-đơ' với T bật; 'ĐÁ-đơ' cũng gặp."
+  },
+  {
+   "w": "photograph, photographer",
+   "ipa": "/ˈfoʊɾəˌɡræf fəˈtɑɡrəfɚ/",
+   "wrong_vi": "Giữ trọng âm đầu cho cả hai: 'PHÔ-tô-gráp-phơ'.",
+   "note_vi": "photograph nhấn âm đầu: 'PHÂU-đơ-grép'; photographer nhấn âm hai: 'phơ-THÁ-grơ-phơ'."
+  },
+  {
+   "w": "advertisement",
+   "ipa": "/ˌædvɚˈtaɪzmənt/",
+   "wrong_vi": "Trộn hai giọng, nhấn lung tung.",
+   "note_vi": "Giọng Mỹ: 'ed-vơ-TAIZ-mần'; giọng Anh: 'ơd-VƠ-tis-mần'. Chọn một giọng và dùng nhất quán."
+  }
+ ]
+}

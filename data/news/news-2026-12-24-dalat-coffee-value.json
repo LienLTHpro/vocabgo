@@ -1,0 +1,396 @@
+{
+ "id": "news-2026-12-24-dalat-coffee-value",
+ "kind": "news",
+ "date": "2026-12-24",
+ "level": "L4",
+ "cefr": "B2",
+ "strand": "news",
+ "topic": "economy-agriculture",
+ "title": "Can Da Lat Turn Good Coffee into Better Business?",
+ "title_vi": "Cà phê Lâm Đồng: trồng nhiều rồi, giờ phải bán giá cao",
+ "headline_vi": "Lâm Đồng muốn thành trung tâm cà phê đặc sản, thôi bán hạt thô giá rẻ",
+ "sapo_vi": "Ngày 24/12, hội thảo quốc tế về cà phê trong khuôn khổ Festival Hoa Đà Lạt 2026 chỉ ra nghịch lý của Lâm Đồng: diện tích lớn nhất nước nhưng sức cạnh tranh yếu. Cà phê đặc sản, chế biến sâu và quy định chống phá rừng của châu Âu được xem là ba việc phải làm ngay.",
+ "sapo_en": "At a conference in Da Lat on December twenty fourth, experts said Lam Dong has the biggest coffee growing area in the country but still sells too much of it as cheap raw beans. They named specialty coffee, more processing at home, and new European rules against deforestation as the three things to work on right now.",
+ "summary_vi": "Lâm Đồng trồng nhiều cà phê nhất cả nước nhưng phần lớn vẫn bán hạt thô. Bài kể lại hội thảo ở Đà Lạt ngày 24/12: vì sao giá trị còn thấp, lợi thế giống cà phê quý, áp lực từ luật châu Âu và tác động đến người làm nghề.",
+ "message_vi": "Không cần trồng thêm, cần bán được giá hơn từ mỗi bao cà phê.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "m"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "A meeting in the hills",
+   "title_vi": "Cuộc họp trên cao nguyên",
+   "sentences": [
+    {
+     "en": "When you drink a cup of coffee in Hanoi or Saigon, do you ever wonder where the beans came from?",
+     "vi": "Khi uống một ly cà phê ở Hà Nội hay Sài Gòn, bạn có bao giờ tự hỏi hạt cà phê đến từ đâu không?",
+     "speaker": "N"
+    },
+    {
+     "en": "There is a good chance they were grown in Lam Dong, the province around the city of Da Lat.",
+     "vi": "Rất có thể chúng được trồng ở Lâm Đồng, tỉnh bao quanh thành phố Đà Lạt.",
+     "speaker": "N"
+    },
+    {
+     "en": "On December twenty-fourth, local leaders held an international conference there about the future of their coffee.",
+     "vi": "Ngày 24/12, lãnh đạo tỉnh tổ chức một hội thảo quốc tế ở đó để bàn về tương lai cây cà phê.",
+     "speaker": "N"
+    },
+    {
+     "en": "The meeting was part of the Da Lat Flower Festival, and it brought together experts, growers, roasters, and officials.",
+     "vi": "Hội thảo nằm trong Festival Hoa Đà Lạt, quy tụ chuyên gia, nông dân, người rang xay và cán bộ quản lý.",
+     "speaker": "N"
+    },
+    {
+     "en": "Their main question was how the province can earn more money from the coffee it already grows.",
+     "vi": "Câu hỏi chính là làm sao để tỉnh thu được nhiều tiền hơn từ chính lượng cà phê đang trồng.",
+     "speaker": "N"
+    },
+    {
+     "en": "Lam Dong has the largest coffee growing area in Vietnam, at well over three hundred thousand hectares.",
+     "vi": "Lâm Đồng có diện tích cà phê lớn nhất Việt Nam, hơn ba trăm nghìn héc ta.",
+     "speaker": "N"
+    },
+    {
+     "en": "It produces more than one million tonnes of coffee a year, which is a huge amount for one province.",
+     "vi": "Mỗi năm tỉnh làm ra hơn một triệu tấn cà phê, một con số rất lớn đối với một tỉnh.",
+     "speaker": "N"
+    },
+    {
+     "en": "About one hundred twenty thousand hectares already meet international standards for safe and sustainable farming.",
+     "vi": "Khoảng một trăm hai mươi nghìn héc ta đã đạt các tiêu chuẩn quốc tế về canh tác an toàn và bền vững.",
+     "speaker": "N"
+    },
+    {
+     "en": "Some high-tech farms even use sensors, water-saving irrigation, and tracking systems for every bag of beans.",
+     "vi": "Một số vườn công nghệ cao còn dùng cảm biến, tưới tiết kiệm nước và hệ thống truy xuất cho từng bao hạt.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Big in size, weak in value",
+   "title_vi": "Quy mô lớn, giá trị thấp",
+   "sentences": [
+    {
+     "en": "Yet speakers at the conference were quite honest about the problem behind these impressive numbers.",
+     "vi": "Thế nhưng các diễn giả tại hội thảo khá thẳng thắn về vấn đề nằm sau những con số ấn tượng này.",
+     "speaker": "N"
+    },
+    {
+     "en": "A former vice chairman of the province said the industry is large in scale but weak in competitiveness.",
+     "vi": "Một nguyên phó chủ tịch tỉnh nói ngành cà phê có quy mô lớn nhưng sức cạnh tranh yếu.",
+     "speaker": "N"
+    },
+    {
+     "en": "In other words, Lam Dong grows a lot of coffee, but much of it is still sold as cheap raw beans.",
+     "vi": "Nói cách khác, Lâm Đồng trồng rất nhiều cà phê, nhưng phần lớn vẫn bán dưới dạng hạt thô giá rẻ.",
+     "speaker": "N"
+    },
+    {
+     "en": "Buyers abroad roast it, package it, give it a brand, and keep most of the profit for themselves.",
+     "vi": "Người mua ở nước ngoài rang, đóng gói, gắn thương hiệu và giữ phần lớn lợi nhuận.",
+     "speaker": "N"
+    },
+    {
+     "en": "Across Vietnam, processed coffee uses only about a tenth of the beans but brings in nearly a fifth of export value.",
+     "vi": "Trên cả nước, cà phê chế biến chỉ dùng khoảng một phần mười lượng hạt nhưng mang về gần một phần năm giá trị xuất khẩu.",
+     "speaker": "N"
+    },
+    {
+     "en": "That gap shows how much money is left on the table when the beans leave the country unprocessed.",
+     "vi": "Khoảng chênh đó cho thấy bao nhiêu tiền bị bỏ lỡ khi hạt cà phê rời khỏi đất nước mà chưa qua chế biến.",
+     "speaker": "N"
+    },
+    {
+     "en": "To change this, he suggested focusing on specialty coffee, better farm technology, and more factories for finished products.",
+     "vi": "Để thay đổi, ông đề xuất tập trung vào cà phê đặc sản, công nghệ tốt hơn ở vườn và thêm nhà máy làm thành phẩm.",
+     "speaker": "N"
+    },
+    {
+     "en": "He also wants exporters to keep their strong position in Europe while selling more to Asia and other premium markets.",
+     "vi": "Ông cũng muốn doanh nghiệp xuất khẩu giữ vững thị trường châu Âu, đồng thời bán nhiều hơn sang châu Á và các thị trường cao cấp khác.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Rare beans and new rules",
+   "title_vi": "Giống quý và luật mới",
+   "sentences": [
+    {
+     "en": "Lam Dong does have one advantage that many other coffee regions in the world would love to have.",
+     "vi": "Lâm Đồng có một lợi thế mà nhiều vùng cà phê khác trên thế giới rất muốn có.",
+     "speaker": "N"
+    },
+    {
+     "en": "It grows Arabica, Robusta, and Liberica, a mix that one specialty grower in Da Lat called rare.",
+     "vi": "Tỉnh trồng cả Arabica, Robusta và Liberica, sự kết hợp mà một người trồng cà phê đặc sản ở Đà Lạt gọi là hiếm có.",
+     "speaker": "N"
+    },
+    {
+     "en": "The province has also brought back an old Bourbon variety of Arabica that was first grown there in 1920.",
+     "vi": "Tỉnh cũng đã phục tráng giống Arabica Bourbon cổ, được trồng lần đầu ở đây từ năm 1920.",
+     "speaker": "N"
+    },
+    {
+     "en": "Stories like this matter, because specialty buyers often pay more for a coffee with a clear origin and history.",
+     "vi": "Những câu chuyện như vậy rất có giá, vì người mua cà phê đặc sản thường trả cao hơn cho loại có nguồn gốc và lịch sử rõ ràng.",
+     "speaker": "N"
+    },
+    {
+     "en": "However, the same grower stressed that quality starts on the farm, with careful picking, processing, and drying.",
+     "vi": "Tuy vậy, người trồng này nhấn mạnh chất lượng bắt đầu từ vườn, từ khâu hái, sơ chế đến phơi sấy cẩn thận.",
+     "speaker": "N"
+    },
+    {
+     "en": "There is also growing pressure from new European rules against products that are linked to cutting down forests.",
+     "vi": "Ngoài ra còn có áp lực ngày càng lớn từ quy định mới của châu Âu chống các sản phẩm gắn với phá rừng.",
+     "speaker": "N"
+    },
+    {
+     "en": "Under these rules, exporters must be able to prove that their coffee was not grown on recently cleared land.",
+     "vi": "Theo quy định này, doanh nghiệp xuất khẩu phải chứng minh được cà phê không trồng trên đất rừng mới bị phá.",
+     "speaker": "N"
+    },
+    {
+     "en": "Farmers with clean records may get better prices, while those who cannot prove it may lose buyers.",
+     "vi": "Nông dân có hồ sơ minh bạch có thể bán được giá hơn, còn ai không chứng minh được có thể mất khách.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "What it means for people",
+   "title_vi": "Người làm nghề được gì, mất gì",
+   "sentences": [
+    {
+     "en": "So what does all of this actually mean for the people who work in coffee every day?",
+     "vi": "Vậy tất cả những điều này có ý nghĩa gì với những người ngày ngày làm nghề cà phê?",
+     "speaker": "N"
+    },
+    {
+     "en": "The national coffee association has a step-by-step plan to link growers more closely to what markets want.",
+     "vi": "Hiệp hội Cà phê Ca cao Việt Nam có lộ trình từng bước để gắn người trồng chặt hơn với nhu cầu thị trường.",
+     "speaker": "N"
+    },
+    {
+     "en": "For farmers, the upside is higher income, but changing old habits takes time, training, and money.",
+     "vi": "Với nông dân, cái được là thu nhập cao hơn, nhưng thay đổi thói quen cũ cần thời gian, tập huấn và tiền bạc.",
+     "speaker": "N"
+    },
+    {
+     "en": "For young people, specialty coffee could create new jobs in roasting, tasting, marketing, and coffee tourism.",
+     "vi": "Với người trẻ, cà phê đặc sản có thể mở ra việc làm mới trong rang xay, thử nếm, tiếp thị và du lịch cà phê.",
+     "speaker": "N"
+    },
+    {
+     "en": "On the other hand, most coffee businesses are small, and they may find the cost of new rules hard to manage.",
+     "vi": "Mặt khác, phần lớn doanh nghiệp cà phê có quy mô nhỏ, nên có thể khó gánh chi phí để đáp ứng luật mới.",
+     "speaker": "N"
+    },
+    {
+     "en": "The same grower also said a stronger coffee culture at home would help the whole industry grow.",
+     "vi": "Người trồng cà phê kia cũng nói văn hóa cà phê trong nước mạnh hơn sẽ giúp cả ngành đi lên.",
+     "speaker": "N"
+    },
+    {
+     "en": "In short, the goal is not to grow more coffee, but to earn more from every single bag.",
+     "vi": "Tóm lại, mục tiêu không phải là trồng thêm cà phê mà là thu được nhiều hơn từ mỗi bao hạt.",
+     "speaker": "N"
+    },
+    {
+     "en": "Would you pay a little more for your coffee if you knew exactly which farm it came from?",
+     "vi": "Bạn có sẵn sàng trả thêm một chút cho ly cà phê nếu biết chính xác nó đến từ vườn nào không?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "there is a good chance",
+   "ipa": "/ðɛr ɪz ə ɡʊd tʃæns/",
+   "vi": "rất có thể",
+   "note": "Dùng để đoán một điều nhiều khả năng xảy ra, mềm hơn I'm sure. Theo sau là mệnh đề đầy đủ.",
+   "example": "There is a good chance the client will ask for a demo.",
+   "example_vi": "Rất có thể khách hàng sẽ đòi xem bản demo."
+  },
+  {
+   "w": "brought together",
+   "ipa": "/brɔːt təˈɡɛðər/",
+   "vi": "quy tụ, tập hợp",
+   "note": "Bring together people hoặc teams, rất hay dùng khi tả hội thảo, dự án liên phòng ban.",
+   "example": "The workshop brought together HR and product teams.",
+   "example_vi": "Buổi workshop quy tụ cả nhóm nhân sự và nhóm sản phẩm."
+  },
+  {
+   "w": "large in scale but weak in competitiveness",
+   "ipa": "/lɑːrdʒ ɪn skeɪl bət wiːk ɪn kəmˈpɛtətɪvnəs/",
+   "vi": "quy mô lớn nhưng sức cạnh tranh yếu",
+   "note": "Khung A in X but B in Y giúp nhận xét gọn hai mặt. Có thể thay từ: strong in ideas but weak in execution.",
+   "example": "Our team is strong in ideas but weak in follow-up.",
+   "example_vi": "Nhóm mình mạnh về ý tưởng nhưng yếu khâu theo sát."
+  },
+  {
+   "w": "in other words",
+   "ipa": "/ɪn ˈʌðər wɜːrdz/",
+   "vi": "nói cách khác",
+   "note": "Dùng để diễn giải lại một ý khó cho dễ hiểu. Rất hữu ích khi thuyết trình với sếp hoặc khách hàng.",
+   "example": "Sales went down in March. In other words, we missed the target.",
+   "example_vi": "Doanh số tháng Ba giảm. Nói cách khác, mình trượt mục tiêu."
+  },
+  {
+   "w": "left on the table",
+   "ipa": "/lɛft ɑːn ðə ˈteɪbəl/",
+   "vi": "bị bỏ lỡ, không thu về được",
+   "note": "Thành ngữ trong kinh doanh, chỉ lợi ích lẽ ra lấy được mà bỏ lỡ. Thường gặp trong cụm leave money on the table.",
+   "example": "If we don't follow up with old customers, we're leaving money on the table.",
+   "example_vi": "Không chăm lại khách cũ là mình đang bỏ lỡ tiền đấy."
+  },
+  {
+   "w": "keep their strong position",
+   "ipa": "/kiːp ðɛr strɔːŋ pəˈzɪʃən/",
+   "vi": "giữ vững vị thế",
+   "note": "Hay dùng khi nói về thị trường hoặc đối thủ. Có thể đổi thành keep our position, keep a strong position.",
+   "example": "We need to keep a strong position in the northern market.",
+   "example_vi": "Mình cần giữ vững vị thế ở thị trường phía Bắc."
+  },
+  {
+   "w": "brought back",
+   "ipa": "/brɔːt bæk/",
+   "vi": "khôi phục, mang trở lại",
+   "note": "Bring back dùng cho giống cây, truyền thống, tính năng cũ. Văn nói dùng nhiều hơn restore.",
+   "example": "Users asked us to bring back the old search button.",
+   "example_vi": "Người dùng xin mình đưa nút tìm kiếm cũ trở lại."
+  },
+  {
+   "w": "the upside is",
+   "ipa": "/ði ˈʌpsaɪd ɪz/",
+   "vi": "mặt được là, cái lợi là",
+   "note": "Đối lại là the downside is. Cặp này giúp trình bày ưu nhược điểm rất tự nhiên trong họp.",
+   "example": "The upside is speed. The downside is cost.",
+   "example_vi": "Mặt được là nhanh. Mặt dở là tốn tiền."
+  },
+  {
+   "w": "on the other hand",
+   "ipa": "/ɑːn ði ˈʌðər hænd/",
+   "vi": "mặt khác",
+   "note": "Dùng để đưa ra mặt đối lập. Người Việt hay dùng sai thành on the other side, không tự nhiên.",
+   "example": "Remote work saves time. On the other hand, it can feel lonely.",
+   "example_vi": "Làm từ xa tiết kiệm thời gian. Mặt khác, có thể thấy cô đơn."
+  }
+ ],
+ "explainer_vi": "Việt Nam là nước xuất khẩu cà phê lớn thứ hai thế giới, nhưng phần lớn bán hạt nhân xanh, tức hạt chưa rang, nên giá trị gia tăng thấp. Lâm Đồng có diện tích cà phê lớn nhất nước, khoảng 323.000 đến gần 329.000 héc ta, sản lượng hơn một triệu tấn. Tại hội thảo ngày 24/12, nguyên Phó Chủ tịch tỉnh Phạm S nhận xét ngành quy mô lớn nhưng sức cạnh tranh yếu và đề xuất bảy trụ cột, trong đó ưu tiên cà phê đặc sản và tuân thủ EUDR. EUDR là quy định của Liên minh châu Âu cấm nhập hàng gắn với phá rừng, doanh nghiệp phải chứng minh vùng trồng không lấy từ đất rừng. Cà phê đặc sản là loại được chấm điểm chất lượng cao, có nguồn gốc rõ, bán giá cao hơn nhiều so với hàng đại trà. Vicofa là Hiệp hội Cà phê Ca cao Việt Nam.",
+ "grammar_points": [
+  {
+   "pattern": "Bị động thì quá khứ: was grown, were grown",
+   "vi": "Dùng bị động khi quan trọng là sự vật được làm gì, không cần nói ai làm.",
+   "example": "There is a good chance they were grown in Lam Dong, the province around the city of Da Lat."
+  },
+  {
+   "pattern": "Từ nối diễn ngôn: In other words, However, On the other hand",
+   "vi": "Giúp người nghe theo kịp mạch ý: diễn giải lại, đưa ý trái chiều, so sánh hai mặt.",
+   "example": "In other words, Lam Dong grows a lot of coffee, but much of it is still sold as cheap raw beans."
+  },
+  {
+   "pattern": "Câu điều kiện loại 2 để hỏi ý kiến",
+   "vi": "If + quá khứ đơn, would + động từ: hỏi người nghe về một tình huống giả định.",
+   "example": "Would you pay a little more for your coffee if you knew exactly which farm it came from?"
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P18",
+   "words": [
+    "competitiveness",
+    "international",
+    "sustainable",
+    "specialty"
+   ],
+   "note_vi": "Trọng âm theo hậu tố: comPEtitiveness, interNAtional, susTAINable, SPEcialty. Đọc sai trọng âm là người nghe khó bắt từ."
+  },
+  {
+   "unit_id": "P03",
+   "words": [
+    "processed",
+    "stressed",
+    "cleared",
+    "linked"
+   ],
+   "note_vi": "Đuôi -ed: processed, stressed, linked đọc /t/; cleared đọc /d/. Không thêm âm ợt thành pro-xét-xợt."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "What was the main question at the conference in Da Lat?",
+   "options": [
+    "How to plant more coffee",
+    "How to earn more from the coffee already grown",
+    "How to sell more flowers",
+    "How to stop drinking coffee"
+   ],
+   "answer": 1,
+   "explain_vi": "Câu hỏi chính là làm sao thu được nhiều tiền hơn từ lượng cà phê đang trồng."
+  },
+  {
+   "q": "Why does the speaker say money is left on the table?",
+   "options": [
+    "Coffee is too expensive",
+    "Farms are too small",
+    "Most beans leave the country unprocessed",
+    "Tourists do not like coffee"
+   ],
+   "answer": 2,
+   "explain_vi": "Hạt thô bán đi rồi người mua nước ngoài rang, đóng gói và giữ phần lớn lợi nhuận."
+  },
+  {
+   "q": "What do the new European rules require?",
+   "options": [
+    "Lower prices",
+    "Proof that coffee was not grown on recently cleared forest land",
+    "More Robusta",
+    "Only organic coffee"
+   ],
+   "answer": 1,
+   "explain_vi": "Quy định của châu Âu yêu cầu chứng minh cà phê không trồng trên đất rừng mới bị phá."
+  },
+  {
+   "q": "Which group may find the new rules hardest?",
+   "options": [
+    "Large roasters in Europe",
+    "Tourists",
+    "Small coffee businesses",
+    "Government officials"
+   ],
+   "answer": 2,
+   "explain_vi": "Phần lớn doanh nghiệp cà phê quy mô nhỏ nên khó gánh chi phí tuân thủ."
+  }
+ ],
+ "retell_prompt": "Explain why Lam Dong earns less than it could from coffee, name two ideas from the Da Lat conference, and say who wins and who may struggle.",
+ "source_notes": "Hội thảo quốc tế ngày 24/12/2026 tại Đà Lạt, thuộc Festival Hoa Đà Lạt lần thứ 11; TS Phạm S: quy mô lớn nhưng sức cạnh tranh yếu, bảy trụ cột, ưu tiên cà phê đặc sản và EUDR, giữ EU và mở rộng châu Á; Marian Takac (Langbiang): Arabica, Liberica, Robusta hiếm nơi có, cải thiện hái, sơ chế, phơi sấy, phát triển cộng đồng cà phê đặc sản trong nước; Vicofa lộ trình 2026 đến 2030; diện tích khoảng 323.000 đến 328.650 ha, sản lượng trên 1 triệu tấn, khoảng 120.000 ha đạt chứng nhận; Bourbon cổ được phục tráng (Vietnam+ 24/12/2026: https://en.vietnamplus.vn/lam-dong-aims-to-become-global-specialty-coffee-hub-post357802.vnp ; bản tin chiều 24/12: https://en.vietnamplus.vn/afternoon-briefing-on-december-24-post357811.vnp). Chế biến sâu dùng 8 đến 10 phần trăm nguyên liệu nhưng chiếm 17 đến 18 phần trăm giá trị xuất khẩu; khoảng 95 phần trăm doanh nghiệp cà phê nhỏ và siêu nhỏ (VietNamNet 7/10/2026: https://vietnamnet.vn/en/vietnam-seeks-to-boost-value-expand-markets-for-coffee-sector-2562714.html). Hàng tuân thủ EUDR dự kiến được giá cao hơn (VnExpress 8/9/2026: https://e.vnexpress.net/news/business/economy/coffee-exports-top-6b-in-8-months-5117508.html). Thời điểm EUDR áp dụng giữa các nguồn khác nhau nên bài không nêu ngày cụ thể.",
+ "sources": [
+  {
+   "title": "Lam Dong aims to become global specialty coffee hub (Vietnam+, 24/12/2026)",
+   "url": "https://en.vietnamplus.vn/lam-dong-aims-to-become-global-specialty-coffee-hub-post357802.vnp"
+  },
+  {
+   "title": "Afternoon briefing on December 24 (Vietnam+)",
+   "url": "https://en.vietnamplus.vn/afternoon-briefing-on-december-24-post357811.vnp"
+  },
+  {
+   "title": "Vietnam seeks to boost value, expand markets for coffee sector (VietNamNet)",
+   "url": "https://vietnamnet.vn/en/vietnam-seeks-to-boost-value-expand-markets-for-coffee-sector-2562714.html"
+  }
+ ],
+ "originality": "original",
+ "img_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\">\n<defs>\n <filter id=\"ink\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter>\n <filter id=\"wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter>\n</defs>\n<rect width=\"640\" height=\"360\" fill=\"#FBF8F1\"/>\n<g filter=\"url(#wash)\" opacity=\".55\">\n <ellipse cx=\"320\" cy=\"320\" rx=\"285\" ry=\"22\" fill=\"#D9CBB0\"/>\n <path d=\"M30 230 q120-110 260 -20 q120 -80 320 0 v80 h-580z\" fill=\"#B7C99A\"/>\n <circle cx=\"560\" cy=\"70\" r=\"34\" fill=\"#F2D48A\"/>\n <path d=\"M150 170 q22-28 44 0 v120 h-44z\" fill=\"#D98C7A\"/>\n <path d=\"M396 176 q28-24 56 0 v112 h-56z\" fill=\"#8FB3C9\"/>\n <path d=\"M500 232 h52 l-6 56 h-40z\" fill=\"#E9B872\"/>\n <circle cx=\"96\" cy=\"250\" r=\"8\" fill=\"#D98C7A\"/><circle cx=\"250\" cy=\"246\" r=\"8\" fill=\"#D98C7A\"/>\n</g>\n<g filter=\"url(#ink)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n <path d=\"M40 300 Q320 292 600 302\" stroke-width=\"2.4\"/>\n <!-- hills -->\n <path d=\"M30 230 q120-110 260 -20 q120 -80 320 0\" stroke-width=\"2.2\"/>\n <!-- coffee bushes -->\n <path d=\"M80 270 q-20-30 10-40 q4-20 24-8 q22-4 18 22 q16 20 -10 26z\" stroke-width=\"2\"/>\n <path d=\"M236 266 q-20-30 10-40 q4-20 24-8 q22-4 18 22 q16 20 -10 26z\" stroke-width=\"2\"/>\n <path d=\"M96 270 v28 M252 266 v32\" stroke-width=\"2\"/>\n <circle cx=\"92\" cy=\"250\" r=\"3\" stroke-width=\"2\"/><circle cx=\"104\" cy=\"244\" r=\"3\" stroke-width=\"2\"/><circle cx=\"248\" cy=\"246\" r=\"3\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"240\" r=\"3\" stroke-width=\"2\"/>\n <!-- farmer with conical hat and basket -->\n <path d=\"M140 130 l32 -30 l32 30z\" stroke-width=\"2.6\"/>\n <circle cx=\"172\" cy=\"144\" r=\"16\" stroke-width=\"2.6\"/>\n <path d=\"M165 142 q3 3 6 0 M176 142 q3 3 6 0 M166 152 q6 5 12 0\" stroke-width=\"1.6\"/>\n <path d=\"M172 160 v10 M150 186 q22-30 44 0 l-2 100 M152 186 l-2 100\" stroke-width=\"2.6\"/>\n <path d=\"M152 192 q-18 30 4 50 M192 192 q20 24 18 46\" stroke-width=\"2.2\"/>\n <path d=\"M196 238 h40 l-6 30 h-28z\" stroke-width=\"2.2\"/>\n <circle cx=\"206\" cy=\"234\" r=\"4\" stroke-width=\"2\"/><circle cx=\"218\" cy=\"232\" r=\"4\" stroke-width=\"2\"/><circle cx=\"228\" cy=\"235\" r=\"4\" stroke-width=\"2\"/>\n <!-- roaster/barista with cup -->\n <circle cx=\"424\" cy=\"140\" r=\"19\" stroke-width=\"2.6\"/>\n <path d=\"M406 134 q18-26 36 0\" stroke-width=\"2\"/>\n <path d=\"M415 138 q3-3 6 0 M428 138 q3-3 6 0 M417 149 q7 6 14 0\" stroke-width=\"1.6\"/>\n <path d=\"M424 159 v12 M396 190 q28-30 56 0 l-2 98 M398 190 l-2 98\" stroke-width=\"2.6\"/>\n <path d=\"M410 200 v40 h28 v-40\" stroke-width=\"1.6\"/>\n <path d=\"M450 196 q20 0 26 -22\" stroke-width=\"2.2\"/>\n <path d=\"M466 160 h22 l-4 18 h-14z M488 164 q8 2 2 10\" stroke-width=\"2.2\"/>\n <path d=\"M472 150 q-4 -8 2 -14 M480 150 q-4 -8 2 -14\" stroke-width=\"1.6\"/>\n <!-- bean sack -->\n <path d=\"M500 232 q26 -10 52 0 l-6 56 h-40z M512 230 q14 -14 28 0\" stroke-width=\"2.4\"/>\n <ellipse cx=\"520\" cy=\"262\" rx=\"5\" ry=\"8\" stroke-width=\"1.8\"/><path d=\"M520 255 v14\" stroke-width=\"1.2\"/>\n <ellipse cx=\"536\" cy=\"270\" rx=\"5\" ry=\"8\" stroke-width=\"1.8\"/><path d=\"M536 263 v14\" stroke-width=\"1.2\"/>\n <!-- flowers (Da Lat) -->\n <path d=\"M320 298 v-34 M340 298 v-28 M300 298 v-24\" stroke-width=\"1.8\"/>\n <circle cx=\"320\" cy=\"258\" r=\"7\" stroke-width=\"2\"/><circle cx=\"340\" cy=\"264\" r=\"6\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"268\" r=\"6\" stroke-width=\"2\"/>\n <path d=\"M548 36 v-10 M584 46 l8 -8 M520 46 l-8 -8\" stroke-width=\"2\"/>\n</g>\n<g stroke=\"#25221E\" stroke-width=\"1\" opacity=\".35\" filter=\"url(#ink)\">\n <path d=\"M40 296 l16-16 M60 296 l16-16 M560 296 l14-14 M580 296 l12-12\"/>\n</g>\n</svg>\n"
+}

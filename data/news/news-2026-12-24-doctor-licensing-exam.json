@@ -1,0 +1,304 @@
+{
+ "id": "news-2026-12-24-doctor-licensing-exam",
+ "kind": "news",
+ "date": "2026-12-24",
+ "level": "L3",
+ "cefr": "B1",
+ "strand": "news",
+ "topic": "health",
+ "title": "New Doctors Will Need to Pass a National Test",
+ "title_vi": "Bác sĩ mới phải qua kỳ thi quốc gia",
+ "headline_vi": "Từ tháng 3/2027, bác sĩ phải thi đánh giá năng lực trước khi được cấp phép hành nghề",
+ "sapo_vi": "Kỳ đánh giá năng lực hành nghề đầu tiên dự kiến diễn ra vào tháng 3/2027, thi trắc nghiệm trên máy tính, bác sĩ y khoa phải làm 280 câu hỏi. Bộ Y tế khẳng định không đánh đố thí sinh nhưng cũng không hạ chuẩn nghề nghiệp.",
+ "sapo_en": "Starting in 2027, new doctors in Vietnam will have to pass a national skills test on computers before they can get a license, and the first round is planned for March. The health ministry says the test will not try to trick anyone, but it will not lower the standard for the job either.",
+ "summary_vi": "Từ năm 2027, bác sĩ Việt Nam phải qua bài đánh giá năng lực quốc gia mới được cấp phép hành nghề. Bài nghe giải thích kỳ thi gồm những gì, vì sao làm và cách nói về chuyện bằng cấp với năng lực thật bằng tiếng Anh.",
+ "message_vi": "Tấm bằng mở cửa, nhưng năng lực thật mới giữ được nghề.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "f"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "A test before the license",
+   "title_vi": "Thi trước, cấp phép sau",
+   "sentences": [
+    {
+     "en": "Would you trust a doctor more if you knew they had passed a national exam?",
+     "vi": "Bạn có tin bác sĩ hơn không nếu biết họ đã vượt qua một kỳ thi quốc gia?",
+     "speaker": "N"
+    },
+    {
+     "en": "In Vietnam, that is about to become the rule for new doctors.",
+     "vi": "Ở Việt Nam, điều đó sắp trở thành quy định với bác sĩ mới.",
+     "speaker": "N"
+    },
+    {
+     "en": "From 2027, they must pass a skills test before they can get a license to practice.",
+     "vi": "Từ năm 2027, họ phải vượt qua bài đánh giá năng lực thì mới được cấp phép hành nghề.",
+     "speaker": "N"
+    },
+    {
+     "en": "The first round is planned for March, and sign-ups open in January.",
+     "vi": "Đợt đầu tiên dự kiến diễn ra vào tháng Ba, việc đăng ký bắt đầu từ tháng Một.",
+     "speaker": "N"
+    },
+    {
+     "en": "It is a multiple-choice test on computers, held in the north, center, and south.",
+     "vi": "Đây là bài thi trắc nghiệm trên máy tính, tổ chức ở cả ba miền Bắc, Trung, Nam.",
+     "speaker": "N"
+    },
+    {
+     "en": "For medical doctors, the test has two hundred and eighty questions.",
+     "vi": "Với bác sĩ y khoa, bài thi có 280 câu hỏi.",
+     "speaker": "N"
+    },
+    {
+     "en": "Four leading medical universities will run the test centers.",
+     "vi": "Bốn trường đại học y lớn sẽ đứng ra tổ chức các điểm thi.",
+     "speaker": "N"
+    },
+    {
+     "en": "Doctors who qualified earlier but did not apply by the end of 2026 must take it too.",
+     "vi": "Những bác sĩ đủ điều kiện từ trước nhưng chưa nộp hồ sơ trước cuối năm 2026 cũng phải thi.",
+     "speaker": "N"
+    },
+    {
+     "en": "Every year, Vietnam has around ten thousand new medical graduates.",
+     "vi": "Mỗi năm, Việt Nam có khoảng mười nghìn bác sĩ mới tốt nghiệp.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Fair, but not easy",
+   "title_vi": "Công bằng nhưng không dễ",
+   "sentences": [
+    {
+     "en": "A deputy health minister said the goal is not to trick anyone.",
+     "vi": "Một thứ trưởng Bộ Y tế cho biết mục tiêu không phải là đánh đố ai.",
+     "speaker": "N"
+    },
+    {
+     "en": "But the goal is not to lower the standard for the job, either.",
+     "vi": "Nhưng cũng không phải để hạ chuẩn của nghề.",
+     "speaker": "N"
+    },
+    {
+     "en": "There will be no fixed pass rate, so nobody knows in advance how many will pass.",
+     "vi": "Sẽ không có tỷ lệ đỗ định sẵn, nên không ai biết trước bao nhiêu người sẽ đỗ.",
+     "speaker": "N"
+    },
+    {
+     "en": "Supporters say one national test protects patients and builds public trust.",
+     "vi": "Bên ủng hộ cho rằng một kỳ thi chung cả nước sẽ bảo vệ người bệnh và củng cố niềm tin của xã hội.",
+     "speaker": "N"
+    },
+    {
+     "en": "It may also push medical schools to improve the way they teach.",
+     "vi": "Kỳ thi cũng có thể buộc các trường y phải cải thiện cách dạy.",
+     "speaker": "N"
+    },
+    {
+     "en": "Still, some students may feel nervous, because years of study now depend on one exam.",
+     "vi": "Dù vậy, một số sinh viên có thể thấy áp lực, vì bao năm học hành giờ phụ thuộc vào một kỳ thi.",
+     "speaker": "N"
+    },
+    {
+     "en": "Later, the plan is to add nurses, midwives, and other health workers too.",
+     "vi": "Theo lộ trình, kỳ thi sau đó sẽ mở rộng sang điều dưỡng, hộ sinh và các nhân viên y tế khác.",
+     "speaker": "N"
+    },
+    {
+     "en": "In many jobs, a degree alone is no longer enough to prove what you can do.",
+     "vi": "Ở nhiều nghề, chỉ tấm bằng thôi không còn đủ để chứng minh bạn làm được gì.",
+     "speaker": "N"
+    },
+    {
+     "en": "In your field, how do people show that they can really do the job?",
+     "vi": "Trong lĩnh vực của bạn, người ta chứng minh mình thật sự làm được việc bằng cách nào?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "about to become",
+   "ipa": "/əˈbaʊt tə bɪˈkʌm/",
+   "vi": "sắp trở thành",
+   "note": "Be about to + V nói về việc sắp xảy ra trong thời gian rất gần. Đừng nhầm với about là khoảng chừng.",
+   "example": "Remote work is about to become normal in our team.",
+   "example_vi": "Làm việc từ xa sắp trở thành chuyện bình thường trong nhóm mình."
+  },
+  {
+   "w": "sign-ups",
+   "ipa": "/ˈsaɪn ʌps/",
+   "vi": "việc đăng ký",
+   "note": "Cách nói thân mật của registration, hay dùng cho sự kiện, khóa học, ứng dụng. Động từ là sign up, có khoảng trắng.",
+   "example": "Sign-ups for the English club close on Friday.",
+   "example_vi": "Câu lạc bộ tiếng Anh chốt đăng ký vào thứ Sáu."
+  },
+  {
+   "w": "in advance",
+   "ipa": "/ɪn ədˈvæns/",
+   "vi": "trước, từ trước",
+   "note": "Đứng cuối câu: book in advance, pay in advance. Không nói before advance.",
+   "example": "Please send me the slides in advance so I can review them.",
+   "example_vi": "Bạn gửi trước cho tôi bản trình chiếu để tôi xem nhé."
+  },
+  {
+   "w": "pass rate",
+   "ipa": "/ˈpæs reɪt/",
+   "vi": "tỷ lệ đỗ",
+   "note": "Danh từ ghép, nhấn vào pass. Tương tự: success rate, turnover rate trong nhân sự.",
+   "example": "The pass rate for the new course was higher than we expected.",
+   "example_vi": "Tỷ lệ đạt của khóa học mới cao hơn chúng tôi dự đoán."
+  },
+  {
+   "w": "lower the standard",
+   "ipa": "/ˈloʊər ðə ˈstændərd/",
+   "vi": "hạ chuẩn",
+   "note": "Lower ở đây là động từ, nghĩa là hạ xuống. Ngược lại là raise the standard.",
+   "example": "We are short of staff, but we should not lower the standard for hiring.",
+   "example_vi": "Mình đang thiếu người, nhưng không nên hạ chuẩn tuyển dụng."
+  },
+  {
+   "w": "public trust",
+   "ipa": "/ˈpʌblɪk trʌst/",
+   "vi": "niềm tin của công chúng",
+   "note": "Hay đi với build, win, lose: build public trust, lose public trust.",
+   "example": "One mistake can damage public trust in a brand.",
+   "example_vi": "Chỉ một sai sót cũng có thể làm tổn hại niềm tin của công chúng vào thương hiệu."
+  },
+  {
+   "w": "depend on",
+   "ipa": "/dɪˈpɛnd ɑːn/",
+   "vi": "phụ thuộc vào",
+   "note": "Luôn đi với on, không dùng depend of. Câu trả lời ngắn rất hay dùng: It depends.",
+   "example": "Our launch date will depend on the test results.",
+   "example_vi": "Ngày ra mắt sẽ tùy vào kết quả kiểm thử."
+  },
+  {
+   "w": "no longer enough",
+   "ipa": "/noʊ ˈlɔːŋɡər ɪˈnʌf/",
+   "vi": "không còn đủ nữa",
+   "note": "No longer thay cho not anymore, nghe trang trọng hơn. Đặt trước tính từ hoặc sau động từ be.",
+   "example": "A good salary is no longer enough to keep young talent.",
+   "example_vi": "Lương tốt thôi không còn đủ để giữ người trẻ giỏi."
+  },
+  {
+   "w": "prove what you can do",
+   "ipa": "/pruːv wʌt ju kən duː/",
+   "vi": "chứng minh năng lực của mình",
+   "note": "Câu rất hữu ích khi nói về phỏng vấn, thử việc. Có thể đổi chủ ngữ: prove what she can do.",
+   "example": "The trial period is your chance to prove what you can do.",
+   "example_vi": "Thời gian thử việc là cơ hội để bạn chứng minh năng lực."
+  }
+ ],
+ "explainer_vi": "Trước đây, sinh viên y tốt nghiệp xong, đi thực hành lâm sàng đủ thời gian là có thể xin giấy phép hành nghề. Luật Khám bệnh, chữa bệnh năm 2023 thay đổi điều đó: muốn được cấp phép, bác sĩ phải qua bài đánh giá năng lực do Hội đồng Y khoa Quốc gia tổ chức. Đợt đầu dự kiến vào tháng 3/2027, thi trắc nghiệm trên máy tính tại ba miền, do bốn trường y lớn đứng ra làm điểm thi. Điểm đáng chú ý là không có tỷ lệ đỗ định trước, nghĩa là không ai được điều chỉnh ngưỡng đạt cho đẹp số liệu. Mỗi năm có khoảng 10.000 bác sĩ mới ra trường. Theo lộ trình công bố trước đó, điều dưỡng, hộ sinh và các nhóm khác sẽ lần lượt tham gia. Với người làm nhân sự, đây là ví dụ rõ về xu hướng đánh giá năng lực thay vì chỉ nhìn bằng cấp.",
+ "grammar_points": [
+  {
+   "pattern": "be about to + V (sắp sửa)",
+   "vi": "Nói về việc sắp xảy ra ngay, gần hơn will.",
+   "example": "In Vietnam, that is about to become the rule for new doctors."
+  },
+  {
+   "pattern": "must + V (bắt buộc theo quy định)",
+   "vi": "Must dùng cho luật lệ, quy định bắt buộc.",
+   "example": "From 2027, they must pass a skills test before they can get a license to practice."
+  },
+  {
+   "pattern": "is planned for + thời gian (bị động)",
+   "vi": "Dùng bị động khi không cần nói ai lên kế hoạch.",
+   "example": "The first round is planned for March, and sign-ups open in January."
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P03",
+   "words": [
+    "passed",
+    "planned",
+    "qualified"
+   ],
+   "note_vi": "Đuôi -ed: passed đọc /t/, planned và qualified đọc /d/. Đừng thêm âm /ɪd/ thành pass-sed."
+  },
+  {
+   "unit_id": "P08",
+   "words": [
+    "questions",
+    "January"
+   ],
+   "note_vi": "Questions có âm /tʃ/ gần giống ch, January bắt đầu bằng /dʒ/ rung hơn. Đừng đọc cả hai thành /z/."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "When is the first round of the test planned?",
+   "options": [
+    "In January 2027",
+    "In March 2027",
+    "In December 2026",
+    "In 2030"
+   ],
+   "answer": 1,
+   "explain_vi": "Đợt đầu dự kiến vào tháng Ba, còn tháng Một là thời gian đăng ký."
+  },
+  {
+   "q": "What kind of test is it?",
+   "options": [
+    "A spoken interview",
+    "A multiple-choice test on computers",
+    "A written essay",
+    "A day of hospital practice"
+   ],
+   "answer": 1,
+   "explain_vi": "Bài thi trắc nghiệm trên máy tính."
+  },
+  {
+   "q": "What does no fixed pass rate mean here?",
+   "options": [
+    "Everyone will pass",
+    "Nobody knows in advance how many will pass",
+    "Only half will pass",
+    "The pass mark changes every week"
+   ],
+   "answer": 1,
+   "explain_vi": "Không định trước tỷ lệ đỗ nên không ai biết trước bao nhiêu người đạt."
+  },
+  {
+   "q": "Who may have to take a similar test later?",
+   "options": [
+    "Teachers",
+    "Nurses and midwives",
+    "Shop owners",
+    "Bus drivers"
+   ],
+   "answer": 1,
+   "explain_vi": "Lộ trình sẽ mở rộng sang điều dưỡng, hộ sinh và nhân viên y tế khác."
+  }
+ ],
+ "retell_prompt": "In under a minute, explain what the new test for doctors is, when it starts, and why some people support it.",
+ "sources": [
+  {
+   "title": "Vietnam's first medical licensing exam: What doctors face in 2027 (VietNamNet, 24/12/2026)",
+   "url": "https://vietnamnet.vn/en/vietnam-s-first-medical-licensing-exam-what-doctors-face-in-2027-2588048.html"
+  },
+  {
+   "title": "10,000 medical grads to face competency exam for practicing licenses each year (VietNamNet, 13/03/2026)",
+   "url": "https://vietnamnet.vn/en/10-000-medical-grads-to-face-competency-exam-for-practicing-licenses-each-year-2496677.html"
+  },
+  {
+   "title": "From 2027, doctors must pass examinations testing their professional skills (SGGP)",
+   "url": "https://en.sggp.org.vn/from-2027-doctors-must-pass-examinations-testing-their-professional-skills-post118444.html"
+  }
+ ],
+ "source_notes": "VietNamNet 24/12/2026: kỳ đánh giá năng lực hành nghề đầu tiên vào tháng 3/2027; áp dụng cho bác sĩ y khoa, y học cổ truyền, y học dự phòng, răng hàm mặt; người đủ điều kiện nhưng chưa nộp hồ sơ trước 31/12/2026 phải thi; trắc nghiệm trên máy tính; 280 câu cho bác sĩ y khoa và y học cổ truyền; đăng ký online 1 đến 30/1/2027; điểm thi ở ba miền do ĐH Y Hà Nội, ĐH Y Dược Huế, ĐH Y Dược TP.HCM, ĐH Y khoa Phạm Ngọc Thạch tổ chức; Thứ trưởng Đào Xuân Cơ: không đánh đố, không hạ chuẩn; không định trước tỷ lệ đỗ; khoảng 10.000 bác sĩ tốt nghiệp mỗi năm. VietNamNet 13/3/2026: lộ trình 2028 mở rộng sang y sĩ, điều dưỡng, hộ sinh; mục tiêu an toàn người bệnh, đẩy trường nâng chất lượng. SGGP: căn cứ Luật Khám bệnh, chữa bệnh 2023. (Câu sinh viên có thể thấy áp lực là nhận định chung, viết dạng may.)",
+ "img_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><defs><filter id=\"ink\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter><filter id=\"wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter></defs><rect width=\"640\" height=\"360\" fill=\"#FBF8F1\"/><g filter=\"url(#wash)\" opacity=\"0.55\"><ellipse cx=\"320\" cy=\"318\" rx=\"300\" ry=\"20\" fill=\"#D9CBB0\"/><rect x=\"250\" y=\"70\" width=\"170\" height=\"110\" fill=\"#8FB3C9\"/><circle cx=\"560\" cy=\"80\" r=\"26\" fill=\"#F2D48A\"/><rect x=\"430\" y=\"210\" width=\"150\" height=\"12\" fill=\"#D9CBB0\"/></g><g filter=\"url(#ink)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\"><path d=\"M20,300 Q320,294 620,302\" stroke-width=\"2.4\"/><path d=\"M250,70 h170 v110 h-170 Z M335,180 v24 M305,204 h60\" stroke-width=\"2.6\"/><path d=\"M268,92 h14 v14 h-14 Z\" stroke-width=\"1.8\"/><path d=\"M318,92 h14 v14 h-14 Z\" stroke-width=\"1.8\"/><path d=\"M368,92 h14 v14 h-14 Z\" stroke-width=\"1.8\"/><path d=\"M268,118 h14 v14 h-14 Z\" stroke-width=\"1.8\"/><path d=\"M318,118 h14 v14 h-14 Z\" stroke-width=\"1.8\"/><path d=\"M368,118 h14 v14 h-14 Z\" stroke-width=\"1.8\"/><path d=\"M268,144 h14 v14 h-14 Z\" stroke-width=\"1.8\"/><path d=\"M318,144 h14 v14 h-14 Z\" stroke-width=\"1.8\"/><path d=\"M368,144 h14 v14 h-14 Z\" stroke-width=\"1.8\"/><path d=\"M271,99 l4,5 l8,-10 M321,125 l4,5 l8,-10 M371,151 l4,5 l8,-10\" stroke-width=\"2\"/><path d=\"M560,58 v22 l14,8\" stroke-width=\"2\"/><circle cx=\"560\" cy=\"80\" r=\"26\" stroke-width=\"2.2\"/><g transform=\"translate(170,300) scale(1.0,1.0)\"><path d=\"M-15,-102 L-13,-52 L-13,-6 A5 5 0 0 0 -3,-6 L-1,-52 L-1,-102 Z\" fill=\"#8FB3C9\" stroke-width=\"2.2\"/><path d=\"M1,-102 L3,-52 L3,-6 A5 5 0 0 0 13,-6 L15,-52 L15,-102 Z\" fill=\"#8FB3C9\" stroke-width=\"2.2\"/><path d=\"M-14,-1 Q-6,-10 5,-2 L5,2 Z M2,-1 Q10,-10 21,-2 L21,2 Z\" fill=\"#25221E\" stroke-width=\"2\"/><path d=\"M-6,-164 Q-17,-163 -20,-152 L-16,-100 L16,-100 L20,-152 Q17,-163 6,-164 Z\" fill=\"#FBF8F1\" stroke-width=\"2.4\"/><path d=\"M-6,-164 L0,-152 L6,-164 M-15,-112 H15\" stroke-width=\"1.5\"/><path d=\"M-17,-156 L-27,-130 L-11,-170\" stroke-width=\"12.6\"/><path d=\"M-17,-156 L-27,-130 L-11,-170\" stroke=\"#FBF8F1\" stroke-width=\"9\" filter=\"none\"/><circle cx=\"-11\" cy=\"-170\" r=\"5\" fill=\"#F5E7D6\" stroke-width=\"1.8\"/><path d=\"M17,-156 L21,-130 L23,-104\" stroke-width=\"12.6\"/><path d=\"M17,-156 L21,-130 L23,-104\" stroke=\"#FBF8F1\" stroke-width=\"9\" filter=\"none\"/><circle cx=\"23\" cy=\"-104\" r=\"5\" fill=\"#F5E7D6\" stroke-width=\"1.8\"/><g transform=\"translate(1,-180)\"><path d=\"M-4,10 V22 M4,10 V20\" stroke-width=\"2\"/><path d=\"M-11,-2 Q-11.5,-14 0,-14.5 Q11.5,-14 11,-2 Q10.5,9 6,12 Q0,15.5 -6,12 Q-11,9 -11,-2 Z\" fill=\"#F5E7D6\" stroke-width=\"2.3\"/><path d=\"M-10,-1 q-4,1 -2,6\" stroke-width=\"1.5\"/><path d=\"M-12,1 Q-14,-17 0,-16.5 Q14,-17 12.5,0 Q11,-8 5,-10 Q-3,-6 -10,-6 Z\" fill=\"#3E3731\" stroke-width=\"1.8\"/><path d=\"M-2,-1 h0.1 M8,-1 h0.1\" stroke-width=\"3\"/><path d=\"M-5,-7 L0,-5 M6,-5 L11,-7\" stroke-width=\"1.5\"/><path d=\"M4,0 l2,4.5 l-2.5,0.6\" stroke-width=\"1.3\"/><path d=\"M0,10 q3,-3 6,0\" stroke-width=\"1.5\"/></g></g><path d=\"M160,140 q10,24 20,0 M170,164 v6\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"172\" r=\"4\" stroke-width=\"2\"/><g transform=\"translate(500,300) scale(-1.0,1.0)\"><path d=\"M-16,-102 L-24,-40 L24,-40 L16,-102 Z\" fill=\"#A99BC4\" stroke-width=\"2.3\"/><path d=\"M-10,-40 L-11,-5 M10,-40 L11,-5\" stroke-width=\"2.4\"/><path d=\"M-17,-1 Q-10,-9 -1,-2 L-1,1 Z M3,-1 Q12,-9 21,-2 L21,1 Z\" fill=\"#25221E\" stroke-width=\"2\"/><path d=\"M-6,-164 Q-17,-163 -20,-152 L-16,-100 L16,-100 L20,-152 Q17,-163 6,-164 Z\" fill=\"#D98C7A\" stroke-width=\"2.4\"/><path d=\"M-6,-164 L0,-152 L6,-164 M-15,-112 H15\" stroke-width=\"1.5\"/><path d=\"M-17,-156 L-25,-130 L-45,-126\" stroke-width=\"12.6\"/><path d=\"M-17,-156 L-25,-130 L-45,-126\" stroke=\"#D98C7A\" stroke-width=\"9\" filter=\"none\"/><circle cx=\"-45\" cy=\"-126\" r=\"5\" fill=\"#F5E7D6\" stroke-width=\"1.8\"/><path d=\"M17,-156 L21,-130 L23,-104\" stroke-width=\"12.6\"/><path d=\"M17,-156 L21,-130 L23,-104\" stroke=\"#D98C7A\" stroke-width=\"9\" filter=\"none\"/><circle cx=\"23\" cy=\"-104\" r=\"5\" fill=\"#F5E7D6\" stroke-width=\"1.8\"/><g transform=\"translate(1,-180)\"><path d=\"M-4,10 V22 M4,10 V20\" stroke-width=\"2\"/><path d=\"M-12,1 Q-14,-17 0,-16 Q14,-17 13,1 L15,24 Q8,18 10,4 L-10,4 Q-8,18 -15,24 Z\" fill=\"#3E3731\" stroke-width=\"1.8\"/><path d=\"M-11,-2 Q-11.5,-14 0,-14.5 Q11.5,-14 11,-2 Q10.5,9 6,12 Q0,15.5 -6,12 Q-11,9 -11,-2 Z\" fill=\"#F5E7D6\" stroke-width=\"2.3\"/><path d=\"M-10,-1 q-4,1 -2,6\" stroke-width=\"1.5\"/><path d=\"M-12,1 Q-14,-17 0,-16.5 Q14,-17 12.5,0 Q11,-8 5,-10 Q-3,-6 -10,-6 Z\" fill=\"#3E3731\" stroke-width=\"1.8\"/><path d=\"M-2,-1 h0.1 M8,-1 h0.1\" stroke-width=\"3\"/><path d=\"M-5,-5 L0,-7 M6,-7 L11,-5\" stroke-width=\"1.5\"/><path d=\"M4,0 l2,4.5 l-2.5,0.6\" stroke-width=\"1.3\"/><path d=\"M0,8 q3,3 6,0\" stroke-width=\"1.5\"/></g></g><path d=\"M455,166 l22,-6 l6,26 l-22,6 Z\" fill=\"#FBF8F1\" stroke-width=\"2\"/><path d=\"M430,210 h150 v12 h-150 Z M440,222 v78 M570,222 v78\" stroke-width=\"2.2\"/><path d=\"M194,102 q-5,7 0,10 q5,-3 0,-10 Z\" fill=\"#8FB3C9\" stroke-width=\"1.6\"/></g></svg>",
+ "originality": "original"
+}

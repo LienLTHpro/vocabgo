@@ -1,0 +1,235 @@
+{
+ "shadowing": [
+  {
+   "id": "S1",
+   "level": "A2",
+   "text": "I usually take the bus to work, but today I walked because the weather was so nice.",
+   "audio": "audio/placement-S1.mp3"
+  },
+  {
+   "id": "S2",
+   "level": "B1",
+   "text": "Our team has finished the first version of the app, and we're planning to test it with twenty users next week before we decide on the final design.",
+   "audio": "audio/placement-S2.mp3"
+  },
+  {
+   "id": "S3",
+   "level": "B2",
+   "text": "Although remote work has given many employees more flexibility, a growing number of managers argue that it has made collaboration harder, particularly for new staff who rarely get the chance to learn by simply watching experienced colleagues.",
+   "audio": "audio/placement-S3.mp3"
+  }
+ ],
+ "listening": [
+  {
+   "id": "C1",
+   "level": "A2",
+   "audio": "audio/placement-C1.mp3",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Lan",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "Tom",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "A",
+     "en": "Hi, sorry, could you tell me where the meeting room is?"
+    },
+    {
+     "speaker": "B",
+     "en": "Sure. It's on the third floor, next to the lift."
+    }
+   ],
+   "transcript": "Hi, sorry, could you tell me where the meeting room is? Sure. It's on the third floor, next to the lift.",
+   "questions": [
+    {
+     "q": "Where is the meeting room?",
+     "options": [
+      "On the third floor, next to the lift",
+      "On the first floor, next to the stairs",
+      "On the third floor, next to the kitchen",
+      "On the second floor, next to the lift"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "level": "B1",
+   "audio": "audio/placement-C2.mp3",
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Newsreader",
+     "gender": "female"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "N",
+     "en": "Good morning. Here's a quick look at today's main story."
+    },
+    {
+     "speaker": "N",
+     "en": "A software company in Hanoi asked its two hundred staff about their evening habits."
+    },
+    {
+     "speaker": "N",
+     "en": "Nearly half said they check work messages after ten at night."
+    },
+    {
+     "speaker": "N",
+     "en": "Most explained that they do it because they're afraid of missing something important, not because their manager asks them to."
+    },
+    {
+     "speaker": "N",
+     "en": "The company is now testing a simple rule: from nine p.m. to seven a.m., non-urgent messages are scheduled to send the next morning."
+    },
+    {
+     "speaker": "N",
+     "en": "After one month, staff say they feel calmer, and the team has not missed a single deadline."
+    }
+   ],
+   "transcript": "Good morning. Here's a quick look at today's main story. A software company in Hanoi asked its two hundred staff about their evening habits. Nearly half said they check work messages after ten at night. Most explained that they do it because they're afraid of missing something important, not because their manager asks them to. The company is now testing a simple rule: from nine p.m. to seven a.m., non-urgent messages are scheduled to send the next morning. After one month, staff say they feel calmer, and the team has not missed a single deadline.",
+   "questions": [
+    {
+     "q": "What is the story mainly about?",
+     "options": [
+      "Staff checking work messages late at night",
+      "A new office opening in Hanoi",
+      "Managers working longer hours",
+      "A new messaging app for companies"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How many staff check messages after ten p.m.?",
+     "options": [
+      "About a quarter",
+      "Nearly half",
+      "Almost all",
+      "Only a few"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why do most of them do it?",
+     "options": [
+      "Their manager asks them to",
+      "They are afraid of missing something important",
+      "They have more free time at night",
+      "They are paid extra for it"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What happened after one month?",
+     "options": [
+      "Staff felt calmer and no deadlines were missed",
+      "The rule was cancelled",
+      "More staff worked at night",
+      "The team missed several deadlines"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "level": "B2",
+   "audio": "audio/placement-C3.mp3",
+   "speakers": [
+    {
+     "id": "A",
+     "name": "Hoa",
+     "gender": "female"
+    },
+    {
+     "id": "B",
+     "name": "David",
+     "gender": "male"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "A",
+     "en": "Did you manage to get the slides over to Minh before the deadline?"
+    },
+    {
+     "speaker": "B",
+     "en": "I did, but only just. The client changed the figures at the last minute, so I ended up redoing half the charts."
+    }
+   ],
+   "transcript": "Did you manage to get the slides over to Minh before the deadline? I did, but only just. The client changed the figures at the last minute, so I ended up redoing half the charts.",
+   "questions": [
+    {
+     "q": "Why was B almost late?",
+     "options": [
+      "Minh lost the slides",
+      "The client changed the figures at the last minute",
+      "B forgot the deadline",
+      "The charts were too difficult to read"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "duration_min": [
+   5,
+   7
+  ],
+  "weights": {
+   "S1": 0.15,
+   "S2": 0.25,
+   "S3": 0.3,
+   "listening": 0.3
+  },
+  "shadowing_procedure": "Nghe 1 lần có chữ → shadow 1 lần (được thử lại 1 lần, lấy điểm cao). Chấm: căn chỉnh Levenshtein theo từ đã chuẩn hóa (thường, bỏ dấu câu, số→chữ); accuracy = số từ khớp / số từ mẫu ×100. Từ chức năng (a, the, to, of) bị nhận dạng sai chỉ trừ 0.5.",
+  "listening_total": 6,
+  "formula": "composite = 0.15*S1 + 0.25*S2 + 0.30*S3 + 0.30*(listening_correct/6*100)",
+  "bands": [
+   {
+    "min": 0,
+    "max": 39,
+    "level": "L1"
+   },
+   {
+    "min": 40,
+    "max": 59,
+    "level": "L2"
+   },
+   {
+    "min": 60,
+    "max": 74,
+    "level": "L3"
+   },
+   {
+    "min": 75,
+    "max": 87,
+    "level": "L4"
+   },
+   {
+    "min": 88,
+    "max": 100,
+    "level": "L5"
+   }
+  ],
+  "gates": [
+   "L4 yêu cầu S3 ≥ 65 và nghe đúng ≥ 4/6",
+   "L5 yêu cầu S3 ≥ 85 và nghe đúng 6/6",
+   "Nếu S1 < 50 → L1 bất kể composite",
+   "L6 không xếp qua placement, chỉ mở bằng lộ trình"
+  ],
+  "ceiling": "Bậc xếp không vượt quá (bậc của câu shadow cao nhất đạt ≥70%) + 1",
+  "example": "Li dự kiến: S1 90, S2 72, S3 50, nghe 5/6 → 13.5+18+15+25 = 71.5 → L3 (B1)"
+ }
+}

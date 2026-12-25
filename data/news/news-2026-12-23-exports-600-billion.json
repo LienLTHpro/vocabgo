@@ -1,0 +1,431 @@
+{
+ "id": "news-2026-12-23-exports-600-billion",
+ "kind": "news",
+ "date": "2026-12-23",
+ "level": "L5",
+ "cefr": "C1",
+ "strand": "news",
+ "topic": "economy",
+ "title": "Vietnam Races Toward Six Hundred Billion Dollars in Exports",
+ "title_vi": "Xuất khẩu nước rút về đích 600 tỷ đô la",
+ "headline_vi": "Xuất khẩu 11 tháng đạt 564,7 tỷ USD, doanh nghiệp tăng tốc về đích 600 tỷ USD",
+ "sapo_vi": "Kim ngạch xuất khẩu 11 tháng năm 2026 tăng 31%, vượt cả năm 2025, và tháng 12 cần thêm khoảng 35 tỷ USD để chạm mốc 600 tỷ USD. Doanh nghiệp dệt may, đồ gỗ, thủy sản tăng ca, mở rộng sản xuất, nhưng tăng trưởng vẫn dồn vào hàng điện tử và một số ít địa phương.",
+ "sapo_en": "Vietnam sold about five hundred and sixty five billion dollars of goods abroad in the first eleven months of 2026, already more than in the whole of 2025. To reach six hundred billion, December needs around thirty five billion more, but most of the growth still comes from electronics and a few provinces.",
+ "summary_vi": "Việt Nam sắp lập kỷ lục xuất khẩu 600 tỷ USD. Bài nghe đi từ con số lớn xuống tận xưởng sản xuất: tiền đến từ đâu, người lao động được gì, vì sao giới chuyên gia vẫn thận trọng, và năm kỷ lục ảnh hưởng thế nào đến công việc của bạn.",
+ "message_vi": "Năm làm ăn tốt là lúc nên đầu tư cho người và công nghệ, không chỉ để chia thưởng.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "f"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "Racing toward a big number",
+   "title_vi": "Nước rút về con số lớn",
+   "sentences": [
+    {
+     "en": "If you have ever wondered why factory buses look busier than usual in December, part of the answer is a very large number.",
+     "vi": "Nếu bạn từng thắc mắc vì sao xe đưa đón công nhân tháng Mười hai đông hơn thường lệ, một phần câu trả lời nằm ở một con số rất lớn.",
+     "speaker": "N"
+    },
+    {
+     "en": "In the first eleven months of 2026, Vietnam exported goods worth about five hundred and sixty-five billion dollars.",
+     "vi": "Trong mười một tháng đầu năm 2026, Việt Nam xuất khẩu lượng hàng hóa trị giá khoảng 565 tỷ đô la.",
+     "speaker": "N"
+    },
+    {
+     "en": "That is roughly thirty-one percent more than a year earlier, and it is already more than the country sold in the whole of 2025.",
+     "vi": "Con số này cao hơn khoảng 31% so với cùng kỳ năm trước, và đã vượt tổng kim ngạch của cả năm 2025.",
+     "speaker": "N"
+    },
+    {
+     "en": "November alone brought in over sixty-five billion dollars, about two thirds higher than the same month last year.",
+     "vi": "Riêng tháng Mười một đã mang về hơn 65 tỷ đô la, cao hơn khoảng hai phần ba so với cùng tháng năm ngoái.",
+     "speaker": "N"
+    },
+    {
+     "en": "The official target for the year is six hundred billion, which means December needs around thirty-five billion more to get there.",
+     "vi": "Mục tiêu cả năm là 600 tỷ, nghĩa là tháng Mười hai cần thêm khoảng 35 tỷ nữa để về đích.",
+     "speaker": "N"
+    },
+    {
+     "en": "If exports and imports are added together, total trade is expected to pass one point two trillion dollars, another record.",
+     "vi": "Cộng cả xuất khẩu và nhập khẩu, tổng kim ngạch dự kiến vượt 1.200 tỷ đô la, thêm một kỷ lục nữa.",
+     "speaker": "N"
+    },
+    {
+     "en": "For a country that was mainly known for rice, coffee, and clothes not so long ago, these are remarkable figures.",
+     "vi": "Với một đất nước cách đây chưa lâu chủ yếu được biết đến nhờ gạo, cà phê và quần áo, đây là những con số đáng nể.",
+     "speaker": "N"
+    },
+    {
+     "en": "But big national numbers only become meaningful when we look at who is actually making the goods, and who benefits.",
+     "vi": "Nhưng con số lớn của cả nước chỉ thật sự có ý nghĩa khi ta nhìn xem ai đang làm ra hàng hóa và ai được hưởng lợi.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Where the money comes from",
+   "title_vi": "Tiền đến từ đâu",
+   "sentences": [
+    {
+     "en": "The single largest group by far is electronics, computers, and components, which earned more than one hundred and seventy-eight billion dollars.",
+     "vi": "Nhóm hàng lớn nhất, bỏ xa các nhóm khác, là điện tử, máy tính và linh kiện, thu về hơn 178 tỷ đô la.",
+     "speaker": "N"
+    },
+    {
+     "en": "Seven product groups each passed fifteen billion dollars, and together they made up a little under three quarters of all exports.",
+     "vi": "Bảy nhóm hàng mỗi nhóm vượt 15 tỷ đô la, cộng lại chiếm gần ba phần tư tổng kim ngạch xuất khẩu.",
+     "speaker": "N"
+    },
+    {
+     "en": "The growth is also concentrated in a few places, with Bac Ninh in the north exporting about one hundred and fourteen billion on its own.",
+     "vi": "Tăng trưởng cũng dồn vào một vài nơi, riêng Bắc Ninh ở phía bắc đã xuất khẩu khoảng 114 tỷ.",
+     "speaker": "N"
+    },
+    {
+     "en": "Ho Chi Minh City came second, while Phu Tho jumped to third place after its exports more than doubled.",
+     "vi": "Thành phố Hồ Chí Minh đứng thứ hai, còn Phú Thọ vọt lên thứ ba sau khi kim ngạch tăng hơn gấp đôi.",
+     "speaker": "N"
+    },
+    {
+     "en": "Together, the top five provinces and cities account for roughly two thirds of the national total.",
+     "vi": "Năm tỉnh, thành dẫn đầu cộng lại chiếm khoảng hai phần ba tổng kim ngạch cả nước.",
+     "speaker": "N"
+    },
+    {
+     "en": "Imports have grown fast as well, because many factories need to bring in parts before they can assemble and ship finished products.",
+     "vi": "Nhập khẩu cũng tăng nhanh, vì nhiều nhà máy phải nhập linh kiện về rồi mới lắp ráp và xuất đi thành phẩm.",
+     "speaker": "N"
+    },
+    {
+     "en": "In fact, customs data showed a small trade deficit over the first eleven months, even with exports at record levels.",
+     "vi": "Thực tế, số liệu hải quan cho thấy cán cân thương mại mười một tháng hơi nhập siêu, dù xuất khẩu đạt mức kỷ lục.",
+     "speaker": "N"
+    },
+    {
+     "en": "So the headline figure is impressive, but it does not tell us how much of the value is actually created inside Vietnam.",
+     "vi": "Vì vậy con số tổng rất ấn tượng, nhưng chưa cho biết bao nhiêu phần giá trị thật sự được tạo ra ở Việt Nam.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Inside the factories",
+   "title_vi": "Bên trong nhà máy",
+   "sentences": [
+    {
+     "en": "On the factory floor, the rush looks very practical: longer shifts, fuller order books, and pressure to deliver on time.",
+     "vi": "Tại xưởng sản xuất, cuộc chạy nước rút hiện ra rất cụ thể: ca làm dài hơn, đơn hàng kín hơn và áp lực giao hàng đúng hạn.",
+     "speaker": "N"
+    },
+    {
+     "en": "Some garment companies already have orders stretching into January 2027, so they are adding working hours and expanding capacity.",
+     "vi": "Một số doanh nghiệp may đã có đơn hàng kéo dài sang tháng 1/2027, nên họ đang tăng giờ làm và mở rộng công suất.",
+     "speaker": "N"
+    },
+    {
+     "en": "One garment director said his company wants to keep costs competitive while raising workers' incomes by fifteen to twenty percent.",
+     "vi": "Giám đốc một công ty may cho biết doanh nghiệp muốn giữ chi phí cạnh tranh, đồng thời tăng thu nhập cho công nhân từ 15 đến 20%.",
+     "speaker": "N"
+    },
+    {
+     "en": "A furniture maker in Ho Chi Minh City reported that orders from the United States and the Middle East rose by about a fifth.",
+     "vi": "Một doanh nghiệp đồ gỗ ở Thành phố Hồ Chí Minh cho biết đơn hàng từ Mỹ và Trung Đông tăng khoảng một phần năm.",
+     "speaker": "N"
+    },
+    {
+     "en": "At the same time, a seafood exporter explained that it is investing in modern equipment, partly to reduce labor costs.",
+     "vi": "Cùng lúc đó, một doanh nghiệp xuất khẩu thủy sản cho biết họ đang đầu tư thiết bị hiện đại, một phần để giảm chi phí nhân công.",
+     "speaker": "N"
+    },
+    {
+     "en": "Put those two stories side by side and you can see the tension: more orders can mean higher pay, but also more machines doing work that people used to do.",
+     "vi": "Đặt hai câu chuyện cạnh nhau sẽ thấy ngay sự giằng co: nhiều đơn hàng có thể đồng nghĩa với lương cao hơn, nhưng cũng là nhiều máy móc làm thay việc của con người.",
+     "speaker": "N"
+    },
+    {
+     "en": "For workers, the best outcome is a mix of both, where automation takes over the heaviest tasks and people move into better-paid roles.",
+     "vi": "Với người lao động, kết quả tốt nhất là kết hợp cả hai: máy móc đảm nhận việc nặng nhọc nhất, còn con người chuyển sang vị trí lương cao hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "Whether that happens depends heavily on training, and on whether companies are willing to invest in their own people.",
+     "vi": "Điều đó có thành hiện thực hay không phụ thuộc rất nhiều vào đào tạo, và vào việc doanh nghiệp có sẵn lòng đầu tư cho chính người của mình.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "Optimists and the cautious",
+   "title_vi": "Người lạc quan và người thận trọng",
+   "sentences": [
+    {
+     "en": "Officials point out that Vietnam has managed outside trade risks well, despite tariff changes in the United States and uncertainty around the world.",
+     "vi": "Cơ quan quản lý nhấn mạnh Việt Nam đã kiểm soát tốt rủi ro thương mại bên ngoài, bất chấp thay đổi thuế quan ở Mỹ và bất ổn trên thế giới.",
+     "speaker": "N"
+    },
+    {
+     "en": "Optimists see the numbers as proof that Vietnam is now a key link in global supply chains, and that investors still trust it.",
+     "vi": "Người lạc quan coi những con số này là bằng chứng Việt Nam đã trở thành mắt xích quan trọng trong chuỗi cung ứng toàn cầu, và nhà đầu tư vẫn tin tưởng.",
+     "speaker": "N"
+    },
+    {
+     "en": "They also note that strong exports support jobs and incomes in industrial provinces far beyond the big cities.",
+     "vi": "Họ cũng cho rằng xuất khẩu mạnh giúp giữ việc làm và thu nhập ở các tỉnh công nghiệp, chứ đâu riêng gì các thành phố lớn.",
+     "speaker": "N"
+    },
+    {
+     "en": "More cautious voices worry that so much depends on one product group, a handful of provinces, and buyers in a few large markets.",
+     "vi": "Những người thận trọng hơn lo rằng quá nhiều thứ đang phụ thuộc vào một nhóm hàng, một vài tỉnh và khách mua ở vài thị trường lớn.",
+     "speaker": "N"
+    },
+    {
+     "en": "Exporters now face stricter rules on quality, transparent supply chains, and proof of where raw materials come from.",
+     "vi": "Doanh nghiệp xuất khẩu giờ phải đáp ứng quy định khắt khe hơn về chất lượng, chuỗi cung ứng minh bạch và chứng minh nguồn gốc nguyên liệu.",
+     "speaker": "N"
+    },
+    {
+     "en": "Traditional sectors such as farm products, seafood, textiles, and footwear are being urged to find new buyers in Southeast Asia, the Middle East, China, and Halal markets.",
+     "vi": "Các ngành truyền thống như nông sản, thủy sản, dệt may, da giày đang được khuyến khích tìm khách mới ở Đông Nam Á, Trung Đông, Trung Quốc và thị trường Halal.",
+     "speaker": "N"
+    },
+    {
+     "en": "A former trade official put it simply, saying domestic firms need to spend more on science, research, and innovation.",
+     "vi": "Một cựu quan chức ngành công thương nói ngắn gọn rằng doanh nghiệp trong nước cần chi nhiều hơn cho khoa học, nghiên cứu và đổi mới sáng tạo.",
+     "speaker": "N"
+    },
+    {
+     "en": "In other words, selling more is good, but selling smarter is what keeps growth going when conditions change.",
+     "vi": "Nói cách khác, bán nhiều là tốt, nhưng bán khôn ngoan hơn mới giữ được đà tăng trưởng khi tình hình thay đổi.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "What it means for you",
+   "title_vi": "Điều này có ý nghĩa gì với bạn",
+   "sentences": [
+    {
+     "en": "For most of us, export figures feel distant, yet they quietly shape bonuses, hiring plans, and even traffic on the roads to industrial parks.",
+     "vi": "Với phần lớn chúng ta, số liệu xuất khẩu nghe có vẻ xa vời, nhưng chúng âm thầm chi phối tiền thưởng, kế hoạch tuyển dụng, thậm chí cả giao thông trên đường vào khu công nghiệp.",
+     "speaker": "N"
+    },
+    {
+     "en": "If you work in HR, logistics, or finance, a record year usually means more recruiting, more overtime to manage, and tighter deadlines.",
+     "vi": "Nếu bạn làm nhân sự, logistics hay tài chính, một năm kỷ lục thường đồng nghĩa với tuyển nhiều hơn, nhiều giờ tăng ca phải quản lý hơn và hạn chót gấp hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "If you work in a service business, it may mean more customers with money to spend before Tet.",
+     "vi": "Nếu bạn làm dịch vụ, điều đó có thể là thêm nhiều khách có tiền chi tiêu trước Tết.",
+     "speaker": "N"
+    },
+    {
+     "en": "The harder question is what happens next year, when a high base makes it difficult to grow at the same speed again.",
+     "vi": "Câu hỏi khó hơn là chuyện năm sau, khi mức nền cao khiến việc tăng trưởng với tốc độ như cũ trở nên khó khăn.",
+     "speaker": "N"
+    },
+    {
+     "en": "Companies that use this strong period to upgrade skills and technology will probably be in a better position when orders slow down.",
+     "vi": "Những doanh nghiệp tận dụng giai đoạn thuận lợi này để nâng cấp kỹ năng và công nghệ nhiều khả năng sẽ ở thế tốt hơn khi đơn hàng chậm lại.",
+     "speaker": "N"
+    },
+    {
+     "en": "Those that simply run faster on the same treadmill may find that the gains disappear as quickly as they came.",
+     "vi": "Những nơi chỉ chạy nhanh hơn trên cùng một chiếc máy chạy bộ có thể thấy thành quả biến mất nhanh như khi nó đến.",
+     "speaker": "N"
+    },
+    {
+     "en": "So here is something to think about: if your company had a record year, would you spend the extra money on bonuses, machines, or training?",
+     "vi": "Vậy có một câu hỏi để bạn suy ngẫm: nếu công ty bạn có một năm kỷ lục, bạn sẽ dùng khoản tiền dôi ra cho thưởng, máy móc hay đào tạo?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "by far",
+   "ipa": "/baɪ fɑːr/",
+   "vi": "bỏ xa, hơn hẳn",
+   "note": "Đi với so sánh nhất hoặc hơn: by far the largest, by far better. Dùng khi khoảng cách rất rõ.",
+   "example": "This is by far our busiest month of the year.",
+   "example_vi": "Đây là tháng bận rộn nhất trong năm của chúng tôi, hơn hẳn các tháng khác."
+  },
+  {
+   "w": "on its own",
+   "ipa": "/ɑːn ɪts oʊn/",
+   "vi": "riêng nó, tự nó",
+   "note": "Nhấn mạnh một phần đã đủ lớn mà không cần cộng thêm. Có thể đổi thành on my own, on their own.",
+   "example": "The Hanoi office on its own brings in half of our revenue.",
+   "example_vi": "Riêng văn phòng Hà Nội đã mang về một nửa doanh thu."
+  },
+  {
+   "w": "account for",
+   "ipa": "/əˈkaʊnt fɔːr/",
+   "vi": "chiếm (tỷ lệ)",
+   "note": "Cụm chuẩn khi đọc số liệu: account for + phần trăm hoặc phân số. Không dùng account with.",
+   "example": "Young employees account for about half of our staff.",
+   "example_vi": "Nhân viên trẻ chiếm khoảng một nửa số nhân sự của chúng tôi."
+  },
+  {
+   "w": "on the factory floor",
+   "ipa": "/ɑːn ðə ˈfæktəri flɔːr/",
+   "vi": "tại xưởng sản xuất",
+   "note": "Chỉ nơi công nhân trực tiếp làm việc, đối lập với văn phòng. Tương tự on the shop floor.",
+   "example": "Our managers spend one day a month on the factory floor.",
+   "example_vi": "Các quản lý của chúng tôi dành một ngày mỗi tháng xuống xưởng."
+  },
+  {
+   "w": "stretching into",
+   "ipa": "/ˈstrɛtʃɪŋ ˈɪntuː/",
+   "vi": "kéo dài sang",
+   "note": "Dùng cho thời gian, đơn hàng, công việc lấn sang giai đoạn sau: meetings stretching into the evening.",
+   "example": "We have projects stretching into next year.",
+   "example_vi": "Chúng tôi có những dự án kéo dài sang năm sau."
+  },
+  {
+   "w": "takes over",
+   "ipa": "/teɪks ˈoʊvər/",
+   "vi": "đảm nhận, tiếp quản",
+   "note": "Take over + việc hoặc vị trí. Rất hay dùng trong bàn giao công việc: Who will take over this project?",
+   "example": "When Lan is on leave, Minh takes over her tasks.",
+   "example_vi": "Khi Lan nghỉ phép, Minh sẽ đảm nhận việc của cô ấy."
+  },
+  {
+   "w": "put it simply",
+   "ipa": "/pʊt ɪt ˈsɪmpli/",
+   "vi": "nói đơn giản, nói ngắn gọn",
+   "note": "Hay gặp ở đầu câu: To put it simply,... Dùng khi muốn tóm một ý phức tạp cho dễ hiểu.",
+   "example": "To put it simply, we need fewer meetings and clearer goals.",
+   "example_vi": "Nói đơn giản, chúng ta cần ít họp hơn và mục tiêu rõ hơn."
+  },
+  {
+   "w": "a high base",
+   "ipa": "/ə haɪ beɪs/",
+   "vi": "mức nền cao",
+   "note": "Thuật ngữ khi phân tích tăng trưởng: năm trước càng cao thì năm sau càng khó tăng mạnh. Ngược lại là a low base.",
+   "example": "After such a high base this year, ten percent growth will be hard.",
+   "example_vi": "Sau mức nền cao như năm nay, tăng trưởng mười phần trăm sẽ rất khó."
+  },
+  {
+   "w": "in a better position",
+   "ipa": "/ɪn ə ˈbɛtər pəˈzɪʃən/",
+   "vi": "ở thế tốt hơn",
+   "note": "Dùng khi so sánh mức độ sẵn sàng: in a better position to negotiate, to compete.",
+   "example": "With more data, we will be in a better position to decide.",
+   "example_vi": "Có thêm dữ liệu, chúng ta sẽ ở thế tốt hơn để ra quyết định."
+  }
+ ],
+ "explainer_vi": "Xuất khẩu là một trong những động lực chính của kinh tế Việt Nam. Năm 2026, mười một tháng đã đạt 564,7 tỷ USD, tăng 31% và vượt cả năm 2025, nên mục tiêu 600 tỷ USD gần như chắc chắn trong tầm tay. Tuy vậy, cần đọc con số cho đúng. Riêng nhóm điện tử, máy tính và linh kiện đã chiếm khoảng một phần ba kim ngạch, năm tỉnh thành dẫn đầu chiếm khoảng hai phần ba. Nhập khẩu linh kiện cũng tăng mạnh, nên mười một tháng vẫn nhập siêu nhẹ. Điều này cho thấy giá trị giữ lại trong nước chưa tương xứng với con số tổng. Ở cấp doanh nghiệp, đơn hàng dồi dào kéo theo tăng ca, tăng lương, nhưng cũng thúc đẩy tự động hóa. Với người làm nhân sự, đây là lúc vừa phải lo tuyển dụng, quản lý giờ làm thêm, vừa phải tính bài toán đào tạo lại khi máy móc thay dần lao động phổ thông. Cụm a high base nhắc rằng năm sau muốn tăng nhanh như năm nay sẽ khó hơn nhiều.",
+ "grammar_points": [
+  {
+   "pattern": ", which means + mệnh đề",
+   "vi": "Which thay cho cả ý phía trước để rút ra hệ quả, rất hay dùng khi phân tích số liệu.",
+   "example": "The official target for the year is six hundred billion, which means December needs around thirty-five billion more to get there."
+  },
+  {
+   "pattern": "Mệnh lệnh + and + kết quả",
+   "vi": "Cách nói gọn thay cho câu điều kiện: Put them side by side and you can see = Nếu đặt cạnh nhau, bạn sẽ thấy.",
+   "example": "Put those two stories side by side and you can see the tension: more orders can mean higher pay, but also more machines doing work that people used to do."
+  },
+  {
+   "pattern": "Whether ... depends on ... (mệnh đề danh từ làm chủ ngữ)",
+   "vi": "Whether + mệnh đề đứng đầu câu làm chủ ngữ, nghe chuyên nghiệp khi bàn về điều kiện.",
+   "example": "Whether that happens depends heavily on training, and on whether companies are willing to invest in their own people."
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P17",
+   "words": [
+    "exports",
+    "exported",
+    "record"
+   ],
+   "note_vi": "Danh từ nhấn âm đầu: EX-ports, REC-ord; động từ nhấn âm sau: ex-PORT-ed. Trong bài, exports và record là danh từ."
+  },
+  {
+   "unit_id": "P19",
+   "words": [
+    "sixty-five",
+    "thirty-one",
+    "fifteen"
+   ],
+   "note_vi": "Số ghép như sixty-five nhấn mạnh hơn ở phần sau. Fifteen nhấn âm cuối fif-TEEN để không lẫn với fifty."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "How much did Vietnam export in the first eleven months of 2026?",
+   "options": [
+    "About sixty-five billion dollars",
+    "About five hundred and sixty-five billion dollars",
+    "About one point two trillion dollars",
+    "Exactly six hundred billion dollars"
+   ],
+   "answer": 1,
+   "explain_vi": "Mười một tháng đạt khoảng 565 tỷ đô la; 65 tỷ là của riêng tháng Mười một."
+  },
+  {
+   "q": "Which product group earned the most?",
+   "options": [
+    "Rice and coffee",
+    "Electronics, computers, and components",
+    "Furniture",
+    "Seafood"
+   ],
+   "answer": 1,
+   "explain_vi": "Điện tử, máy tính và linh kiện thu về hơn 178 tỷ đô la."
+  },
+  {
+   "q": "Why is the seafood exporter investing in modern equipment?",
+   "options": [
+    "Partly to reduce labor costs",
+    "To stop exporting",
+    "To hire many more workers",
+    "To cut prices for local buyers"
+   ],
+   "answer": 0,
+   "explain_vi": "Doanh nghiệp thủy sản đầu tư thiết bị hiện đại, một phần để giảm chi phí nhân công."
+  },
+  {
+   "q": "What worries the more cautious voices?",
+   "options": [
+    "Exports are falling",
+    "Growth depends on few products, provinces, and markets",
+    "There are too many trade deals",
+    "Workers earn too much"
+   ],
+   "answer": 1,
+   "explain_vi": "Họ lo tăng trưởng phụ thuộc vào một nhóm hàng, vài tỉnh và vài thị trường lớn."
+  }
+ ],
+ "retell_prompt": "In about a minute, explain how close Vietnam is to its export target, where the growth comes from, and what it means for workers and companies.",
+ "sources": [
+  {
+   "title": "Vietnam's exports set to reach 600 billion USD as businesses step up production (VietnamPlus/VNA, 23/12/2026)",
+   "url": "https://en.vietnamplus.vn/vietnams-exports-set-to-reach-600-billion-usd-as-businesses-step-up-production-post357708.vnp"
+  },
+  {
+   "title": "Vietnam's exports hit record $564.7 billion, led by Bac Ninh (VietNamNet, 14/12/2026)",
+   "url": "https://vietnamnet.vn/en/vietnam-s-exports-hit-record-564-7-billion-led-by-bac-ninh-2585042.html"
+  },
+  {
+   "title": "Seven export products exceed 15 billion USD in first 11 months of 2026 (VietnamPlus, 10/12/2026)",
+   "url": "https://en.vietnamplus.vn/seven-export-products-exceed-15-billion-usd-in-first-11-months-of-2026-post356674.vnp"
+  }
+ ],
+ "source_notes": "VNA 23/12/2026: xuất khẩu 11 tháng 564,7 tỷ USD, tăng 31%; tháng 11 hơn 65 tỷ, tăng 66,1%; mục tiêu 600 tỷ, tháng 12 cần khoảng 35,3 tỷ; tổng kim ngạch xuất nhập khẩu dự kiến kỷ lục 1.200 tỷ USD; Dony Garment (Phạm Quang Anh) giữ chi phí cạnh tranh, tăng thu nhập công nhân 15 đến 20%; đơn hàng may kéo sang tháng 1/2027, tăng giờ làm, mở rộng công suất; Bình Minh Design: đơn Mỹ và Trung Đông tăng khoảng 20%; Seaspimex (Nguyễn Kim Hậu) đầu tư thiết bị hiện đại để giảm chi phí nhân công; Thứ trưởng Lương Hoàng Thái: kiểm soát tốt rủi ro thương mại; thách thức: thuế quan Mỹ, chất lượng, minh bạch chuỗi cung ứng, truy xuất nguồn gốc; ngành truyền thống nên đa dạng sang ASEAN, Halal, Trung Đông, Trung Quốc; ông Lê Quốc Phương: đầu tư khoa học công nghệ, R&D, đổi mới. VietNamNet 14/12/2026: vượt mức khoảng 475 tỷ của cả năm 2025; Bắc Ninh khoảng 114,46 tỷ, TP.HCM 92,98 tỷ, Phú Thọ 86,27 tỷ (tăng 161,7%, lên thứ ba); top 5 khoảng 378,1 tỷ, tương đương 67%. VietnamPlus 10/12/2026: bảy nhóm hàng trên 15 tỷ chiếm 72,03%; điện tử, máy tính, linh kiện hơn 178,4 tỷ; nhập siêu 7,81 tỷ USD trong 11 tháng. Nhận định về tự động hóa, đào tạo và tác động tới người làm nhân sự là phân tích của bài, không gán cho nguồn.",
+ "img_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><defs><filter id=\"ink\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter><filter id=\"wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter></defs><rect width=\"640\" height=\"360\" fill=\"#FBF8F1\"/><g filter=\"url(#wash)\" opacity=\"0.55\"><ellipse cx=\"320\" cy=\"318\" rx=\"300\" ry=\"20\" fill=\"#D9CBB0\"/><rect x=\"380\" y=\"200\" width=\"110\" height=\"48\" fill=\"#D98C7A\"/><rect x=\"380\" y=\"250\" width=\"110\" height=\"48\" fill=\"#8FB3C9\"/><rect x=\"492\" y=\"250\" width=\"110\" height=\"48\" fill=\"#E9B872\"/><rect x=\"60\" y=\"60\" width=\"160\" height=\"110\" fill=\"#F2D48A\"/></g><g filter=\"url(#ink)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\"><path d=\"M20,300 Q320,294 620,302\" stroke-width=\"2.4\"/><path d=\"M380,200 h110 v48 h-110 Z\" stroke-width=\"2.4\"/><path d=\"M392,206 v36\" stroke-width=\"1.4\"/><path d=\"M406,206 v36\" stroke-width=\"1.4\"/><path d=\"M420,206 v36\" stroke-width=\"1.4\"/><path d=\"M434,206 v36\" stroke-width=\"1.4\"/><path d=\"M448,206 v36\" stroke-width=\"1.4\"/><path d=\"M462,206 v36\" stroke-width=\"1.4\"/><path d=\"M476,206 v36\" stroke-width=\"1.4\"/><path d=\"M380,250 h110 v48 h-110 Z\" stroke-width=\"2.4\"/><path d=\"M392,256 v36\" stroke-width=\"1.4\"/><path d=\"M406,256 v36\" stroke-width=\"1.4\"/><path d=\"M420,256 v36\" stroke-width=\"1.4\"/><path d=\"M434,256 v36\" stroke-width=\"1.4\"/><path d=\"M448,256 v36\" stroke-width=\"1.4\"/><path d=\"M462,256 v36\" stroke-width=\"1.4\"/><path d=\"M476,256 v36\" stroke-width=\"1.4\"/><path d=\"M492,250 h110 v48 h-110 Z\" stroke-width=\"2.4\"/><path d=\"M504,256 v36\" stroke-width=\"1.4\"/><path d=\"M518,256 v36\" stroke-width=\"1.4\"/><path d=\"M532,256 v36\" stroke-width=\"1.4\"/><path d=\"M546,256 v36\" stroke-width=\"1.4\"/><path d=\"M560,256 v36\" stroke-width=\"1.4\"/><path d=\"M574,256 v36\" stroke-width=\"1.4\"/><path d=\"M588,256 v36\" stroke-width=\"1.4\"/><path d=\"M560,250 V40 M560,52 H400 M560,40 L600,52 L560,64 M440,52 V150 M430,150 h20 v14 h-20 Z M560,90 l-20,-38 M560,130 l-20,-40\" stroke-width=\"2.2\"/><path d=\"M60,60 h160 v110 h-160 Z M140,170 v20 M110,190 h60\" stroke-width=\"2.4\"/><path d=\"M80,150 v-20 h18 v20 M110,150 v-38 h18 v38 M140,150 v-56 h18 v56 M170,150 v-74 h18 v74 M76,150 h130\" stroke-width=\"2\"/><path d=\"M84,118 L120,98 L150,82 L184,66 M174,64 l10,2 l-4,10\" stroke-width=\"2\"/><g transform=\"translate(250,300) scale(0.95,0.95)\"><path d=\"M-15,-102 L-13,-52 L-13,-6 A5 5 0 0 0 -3,-6 L-1,-52 L-1,-102 Z\" fill=\"#3E3731\" stroke-width=\"2.2\"/><path d=\"M1,-102 L3,-52 L3,-6 A5 5 0 0 0 13,-6 L15,-52 L15,-102 Z\" fill=\"#3E3731\" stroke-width=\"2.2\"/><path d=\"M-14,-1 Q-6,-10 5,-2 L5,2 Z M2,-1 Q10,-10 21,-2 L21,2 Z\" fill=\"#25221E\" stroke-width=\"2\"/><path d=\"M-6,-164 Q-17,-163 -20,-152 L-16,-100 L16,-100 L20,-152 Q17,-163 6,-164 Z\" fill=\"#B7C99A\" stroke-width=\"2.4\"/><path d=\"M-6,-164 L0,-152 L6,-164 M-15,-112 H15\" stroke-width=\"1.5\"/><path d=\"M-17,-156 L-43,-162 L-69,-172\" stroke-width=\"12.6\"/><path d=\"M-17,-156 L-43,-162 L-69,-172\" stroke=\"#B7C99A\" stroke-width=\"9\" filter=\"none\"/><circle cx=\"-69\" cy=\"-172\" r=\"5\" fill=\"#F5E7D6\" stroke-width=\"1.8\"/><path d=\"M17,-156 L25,-130 L45,-126\" stroke-width=\"12.6\"/><path d=\"M17,-156 L25,-130 L45,-126\" stroke=\"#B7C99A\" stroke-width=\"9\" filter=\"none\"/><circle cx=\"45\" cy=\"-126\" r=\"5\" fill=\"#F5E7D6\" stroke-width=\"1.8\"/><g transform=\"translate(1,-180)\"><path d=\"M-4,10 V22 M4,10 V20\" stroke-width=\"2\"/><circle cx=\"0\" cy=\"-19\" r=\"6\" fill=\"#3E3731\" stroke-width=\"1.8\"/><path d=\"M-11,-2 Q-11.5,-14 0,-14.5 Q11.5,-14 11,-2 Q10.5,9 6,12 Q0,15.5 -6,12 Q-11,9 -11,-2 Z\" fill=\"#F5E7D6\" stroke-width=\"2.3\"/><path d=\"M-10,-1 q-4,1 -2,6\" stroke-width=\"1.5\"/><path d=\"M-12,1 Q-14,-17 0,-16.5 Q14,-17 12.5,0 Q11,-8 5,-10 Q-3,-6 -10,-6 Z\" fill=\"#3E3731\" stroke-width=\"1.8\"/><path d=\"M-2,-1 h0.1 M8,-1 h0.1\" stroke-width=\"3\"/><path d=\"M-5,-5 L0,-7 M6,-7 L11,-5\" stroke-width=\"1.5\"/><path d=\"M4,0 l2,4.5 l-2.5,0.6\" stroke-width=\"1.3\"/><path d=\"M0,8 q3,3 6,0\" stroke-width=\"1.5\"/></g></g><g transform=\"translate(350,300) scale(0.95,0.95)\"><path d=\"M-15,-102 L-13,-52 L-13,-6 A5 5 0 0 0 -3,-6 L-1,-52 L-1,-102 Z\" fill=\"#D9CBB0\" stroke-width=\"2.2\"/><path d=\"M1,-102 L3,-52 L3,-6 A5 5 0 0 0 13,-6 L15,-52 L15,-102 Z\" fill=\"#D9CBB0\" stroke-width=\"2.2\"/><path d=\"M-14,-1 Q-6,-10 5,-2 L5,2 Z M2,-1 Q10,-10 21,-2 L21,2 Z\" fill=\"#25221E\" stroke-width=\"2\"/><path d=\"M-6,-164 Q-17,-163 -20,-152 L-16,-100 L16,-100 L20,-152 Q17,-163 6,-164 Z\" fill=\"#8FB3C9\" stroke-width=\"2.4\"/><path d=\"M-6,-164 L0,-152 L6,-164 M-15,-112 H15\" stroke-width=\"1.5\"/><path d=\"M-17,-156 L-25,-130 L-45,-126\" stroke-width=\"12.6\"/><path d=\"M-17,-156 L-25,-130 L-45,-126\" stroke=\"#8FB3C9\" stroke-width=\"9\" filter=\"none\"/><circle cx=\"-45\" cy=\"-126\" r=\"5\" fill=\"#F5E7D6\" stroke-width=\"1.8\"/><path d=\"M17,-156 L25,-130 L45,-126\" stroke-width=\"12.6\"/><path d=\"M17,-156 L25,-130 L45,-126\" stroke=\"#8FB3C9\" stroke-width=\"9\" filter=\"none\"/><circle cx=\"45\" cy=\"-126\" r=\"5\" fill=\"#F5E7D6\" stroke-width=\"1.8\"/><g transform=\"translate(1,-180)\"><path d=\"M-4,10 V22 M4,10 V20\" stroke-width=\"2\"/><path d=\"M-11,-2 Q-11.5,-14 0,-14.5 Q11.5,-14 11,-2 Q10.5,9 6,12 Q0,15.5 -6,12 Q-11,9 -11,-2 Z\" fill=\"#F5E7D6\" stroke-width=\"2.3\"/><path d=\"M-10,-1 q-4,1 -2,6\" stroke-width=\"1.5\"/><path d=\"M-12,1 Q-14,-17 0,-16.5 Q14,-17 12.5,0 Q11,-8 5,-10 Q-3,-6 -10,-6 Z\" fill=\"#3E3731\" stroke-width=\"1.8\"/><path d=\"M-2,-1 h0.1 M8,-1 h0.1\" stroke-width=\"3\"/><path d=\"M-5,-5 L0,-7 M6,-7 L11,-5\" stroke-width=\"1.5\"/><path d=\"M4,0 l2,4.5 l-2.5,0.6\" stroke-width=\"1.3\"/><path d=\"M0,9 h5\" stroke-width=\"1.5\"/><path d=\"M-14,-2 Q-14,-20 0,-20 Q14,-20 14,-2 Z\" fill=\"#E9B872\" stroke-width=\"2\"/><path d=\"M-14,-2 H16\" stroke-width=\"2\"/></g></g><path d=\"M314,158 h72 v36 h-72 Z M314,172 h72\" fill=\"#E9B872\" stroke-width=\"2.2\"/><path d=\"M284,166 l20,-6 l6,24 l-20,6 Z\" fill=\"#FBF8F1\" stroke-width=\"2\"/></g></svg>",
+ "originality": "original"
+}
