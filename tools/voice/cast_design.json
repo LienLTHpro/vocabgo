@@ -1,0 +1,12 @@
+{
+ "nar_f":["f","An American woman in her early thirties, warm and bright podcast host voice, General American accent, crisp consonants, lively pitch, smiling, natural pace.","Good morning! Today I have a story that made me smile, and honestly, it surprised me too. Ready? Let's find out what happened."],
+ "nar_m":["m","An American man in his late thirties, confident news podcast host, General American accent, clear articulation, warm baritone, energetic but relaxed.","So here is the big question. What happens when everything changes in one year? Stay with me, because the answer is not what you think."],
+ "woman":["f","An American woman around thirty, friendly and quick-witted office worker, General American accent, natural conversational tone, very clear pronunciation.","Wait, are you serious? That's amazing news! Okay, tell me everything, and please don't skip the good part."],
+ "man":["m","An American man around thirty, easygoing and cheerful, General American accent, natural conversational tone, very clear pronunciation.","Hey, thanks for coming! I know it's early, but trust me, this is going to be worth it. Coffee first, of course."],
+ "girl":["f","A playful young American woman, about twenty, bright high voice, excited and expressive, clear pronunciation.","Oh wow, look at that! No, really, look! I told you it would work, didn't I?"],
+ "boy":["m","A lively young American man, about twenty, slightly high energetic voice, animated cartoon hero style, clear pronunciation.","Hello, world! Speed is my best skill. Well, that, and making a very big mess. Sorry about that!"],
+ "granny":["f","An American woman in her late sixties, gentle, wise and a little amused, slower pace, clear pronunciation.","Oh, my dear, I have seen many winters, and let me tell you something. Nothing good was ever made in a hurry."],
+ "grandpa":["m","An American man in his seventies, deep gravelly but warm voice, dry humor, unhurried, clear pronunciation.","Hmm. Sixty years I've been drinking coffee, and I have never tasted anything quite like this. Is that a good thing? No."],
+ "boss_f":["f","A British woman in her forties, elegant, calm and authoritative, Received Pronunciation, precise diction.","Right, let's begin, shall we? We have three decisions to make, and only one hour to make them well."],
+ "boss_m":["m","A British man in his fifties, composed and slightly mysterious, Received Pronunciation, precise diction, rich low voice.","I'm afraid it isn't quite that simple. You see, the painting was never here in the first place."]
+}
