@@ -1,0 +1,3 @@
+{
+ "en":{"g2p":"espeak","lang":"en-us","key":"heart","main_f":"af_heart","main_m":"am_michael","cast_f":["bf_emma","af_sarah","af_sky","af_nicole"],"cast_m":["am_fenrir","bm_george","am_puck","am_echo"],"voices":{"bf_emma":"en-gb","bm_george":"en-gb"},"speed":{"L1":0.85,"L2":0.92,"L3":1.0,"L4":1.05,"L5":1.1,"L6":1.12},"speed_phrase":0.95}
+}

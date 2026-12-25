@@ -1,0 +1,51 @@
+name: Tao giong doc
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/voice/request.txt']
+permissions:
+  contents: write
+concurrency: {group: voice, cancel-in-progress: false}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {lang: "${{ steps.r.outputs.lang }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tools/voice}
+      - id: r
+        run: echo "lang=$(head -1 tools/voice/request.txt | cut -d' ' -f1 | tr -cd 'a-z')" >> "$GITHUB_OUTPUT"
+  gen:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: {shard: [0,1,2,3,4,5,6,7,8,9,10,11]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: bash tools/voice/setup.sh "$L"
+        env: {L: "${{ needs.plan.outputs.lang }}"}
+      - run: python tools/voice/gen.py "$L" ${{ matrix.shard }} 12
+        env: {L: "${{ needs.plan.outputs.lang }}"}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "voice-${{ matrix.shard }}", path: out, retention-days: 3, if-no-files-found: ignore}
+  collect:
+    needs: [plan, gen]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: in}
+      - env: {L: "${{ needs.plan.outputs.lang }}"}
+        run: |
+          git config user.name "vocabgo-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          python3 tools/voice/collect.py "$L"; rm -rf in
+          git add -A; git commit -m "Them giong doc ($L)" || exit 0
+          git push origin HEAD:main || (git pull --rebase origin main && git push origin HEAD:main)
