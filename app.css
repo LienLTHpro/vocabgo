@@ -1391,3 +1391,12 @@ body:has(.ubar) .top{display:none}
 .lib-sub{font-size:19px;margin:24px 0 12px}
 .cine .lpill.on{background:#fff;color:#14161B}
 .cine .lpill.on .pi{background:rgba(20,22,27,.1)}
+
+/* phone: nothing in a lesson may be wider than the screen */
+.wrapx{min-width:0;max-width:100%}
+.wrapx .chip{flex:0 1 auto;max-width:100%;height:auto;min-height:36px;padding:7px 14px;white-space:normal;text-align:left;line-height:1.35;border-radius:18px;overflow-wrap:anywhere}
+.wrapx .chip .ic{flex:none}
+.lesson,.lesson-main,.lsec,.lsec .body,.player-in,.pmid{min-width:0;max-width:100%}
+.lsec .body{overflow-wrap:break-word}
+.lsec .body .btn{max-width:100%;white-space:normal}
+@media (max-width:360px){.spdseg{margin-left:0;padding-left:3px}.spdseg>.ic{display:none}.spdseg button{min-width:30px;padding:0 4px}}
