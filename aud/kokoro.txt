@@ -1,0 +1,3 @@
+phim audio 24.8 gen 10.0
+tin audio 23.7 gen 9.3
+hoithoai audio 17.5 gen 7.1

@@ -1,0 +1,4 @@
+phim audio 33.3 gen 237.8
+tin audio 27.1 gen 200.0
+hoithoai audio 24.1 gen 173.6
+trung audio 12.6 gen 89.8
