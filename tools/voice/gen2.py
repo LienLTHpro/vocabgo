@@ -1,0 +1,77 @@
+"""Giong doc co cam xuc (Qwen3-TTS, giong tu thiet ke). python gen2.py <shard> <shards> [loc]
+Doc data/lessons, data/films, data/news; bo qua bai da co khoa 'v2' trong data/voice2.json. Moi cau duoc may nghe lai, sai thi doc lai."""
+import json,os,sys,glob,re,time,subprocess,zlib,numpy as np,soundfile as sf,torch,sherpa_onnx
+from difflib import SequenceMatcher as SM
+from qwen_tts import Qwen3TTSModel
+SH,N=int(sys.argv[1]),int(sys.argv[2]);FILT=sys.argv[3] if len(sys.argv)>3 else 'all';MODEL=os.environ.get('VOICE_MODEL','1.7B-Base');T0=time.time();LIMIT=5.2*3600
+C=json.load(open('tools/voice/cast_design.json'));DONE=set(json.load(open('data/voice2.json'))) if os.path.exists('data/voice2.json') else set()
+TEMPO={'L1':.88,'L2':.93,'L3':.98}
+jobs=[]
+for kind,pat in(('news','data/news/news-*.json'),('film','data/films/*.json'),('lesson','data/lessons/*.json')):
+    for p in glob.glob(pat):
+        i=os.path.basename(p)[:-5]
+        if i in DONE:continue
+        L=json.load(open(p))
+        F=FILT.split(',')
+        if FILT!='all' and kind not in F and not (kind=='lesson' and L['level'] in F):continue
+        if L.get('strand')=='song' and kind=='lesson':pass
+        w=sum(len(s['en'].split()) for q in L['parts'] for s in q['sentences'])+sum(len((q.get('example') or '').split())+3 for q in L.get('phrases',[]))
+        jobs.append((w,i,L))
+jobs.sort(key=lambda j:(-j[0],j[1]));bins=[[0,[]] for _ in range(N)]
+for j in jobs:
+    b=min(bins,key=lambda b:b[0]);b[0]+=j[0];b[1].append(j)
+PR={'L3':0,'L4':1,'L2':2,'L1':3,'L5':4,'L6':5}
+mine=sorted(bins[SH][1],key=lambda j:PR.get(j[2]['level'],9));print(len(jobs),'bai cho,',len(mine),'o day',flush=True)
+if not mine:sys.exit()
+torch.manual_seed(11+SH);m=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-'+MODEL,device_map='cpu',dtype=torch.float32);P={}
+A='asr/';rec=sherpa_onnx.OfflineRecognizer.from_sense_voice(model=A+'model.int8.onnx',tokens=A+'tokens.txt',language='en',use_itn=False,num_threads=2)
+nrm=lambda s:re.sub(r'[^a-z ]','',s.lower().replace('-',' ')).split()
+def hear(a,sr):
+    st=rec.create_stream();z=np.zeros(int(sr*.15),np.float32);st.accept_waveform(sr,np.concatenate([z,a,z]));rec.decode_stream(st);return st.result.text
+def trim(a,sr):
+    e=np.where(np.abs(a)>.01)[0];return a[max(0,e[0]-int(.03*sr)):e[-1]+int(.09*sr)] if len(e) else a
+def one(v,t,tempo):
+    if v not in P:P[v]=m.create_voice_clone_prompt(ref_audio=f'tools/voice/refs/ref-{v}.wav',ref_text=C[v][2])
+    best=(-1,None);sr=24000
+    for k in range(4):
+        w,sr=m.generate_voice_clone(text=t,language='English',voice_clone_prompt=P[v]);a=trim(np.asarray(w[0],np.float32),sr)
+        x,y=nrm(t),nrm(hear(a,sr));q=SM(None,''.join(x),''.join(y)).ratio();wps=len(x)/max(.2,len(a)/sr)
+        if len(x)>4 and not 1.3<wps<5.2:q-=.3
+        if q>best[0]:best=(q,a)
+        if q>=.93:break
+    a=best[1];r=np.sqrt(np.mean(a**2)) or .05;a=np.clip(a*min(4,.085/r),-.97,.97)
+    if tempo!=1:
+        sf.write('s.wav',a,sr);subprocess.run(['ffmpeg','-loglevel','error','-y','-i','s.wav','-af',f'atempo={tempo}','s2.wav'],check=True);a,_=sf.read('s2.wav',dtype='float32')
+    return a,sr,best[0]
+def cast(L):
+    cm={};use=set()
+    for s in L.get('speakers',[]):
+        f=s.get('gender','f')[:1]=='f';age=s.get('age','adult')
+        if s['id']=='N' or len(L['speakers'])==1:cm[s['id']]='nar_f' if f else 'nar_m';use.add(cm[s['id']]);continue
+        o=(['girl'] if age in('child','young') else ['granny'] if age=='old' else [])+['woman','boss_f','nar_f','girl','granny'] if f else (['boy'] if age in('child','young') else ['grandpa'] if age=='old' else [])+['man','boss_m','nar_m','boy','grandpa']
+        cm[s['id']]=next((v for v in o if v not in use),o[0]);use.add(cm[s['id']])
+    return cm
+os.makedirs('out/audio',exist_ok=True)
+for w,i,L in mine:
+    if time.time()-T0>LIMIT:print('het gio, de lan sau');break
+    try:
+        news=i.startswith('news-');multi=len({s.get('speaker') for p in L['parts'] for s in p['sentences']})>1;cm=cast(L);tp=TEMPO.get(L['level'],1)
+        main='nar_m' if news and zlib.crc32(i.encode())%2 else 'nar_f'
+        if news or not cm:cm={k:main for k in list(cm)+['N']}
+        key='cast' if multi else 'heart';out=[];pos=0;R={};px=[];sr=24000;low=[]
+        def add(a,g):
+            global pos
+            s=pos/sr;out.append(a);pos+=len(a);e=pos/sr;z=np.zeros(int(sr*g),np.float32);out.append(z);pos+=len(z);return [round(s,3),round(e,3)]
+        for p in L['parts']:
+            S=[];prev=None
+            for s in p['sentences']:
+                a,sr,q=one(cm.get(s.get('speaker'),main),s['en'],tp);S.append(add(a,.38 if multi else .42))
+                if q<.85:low.append([round(q,2),s['en']])
+            R[p['id']]={'file':f'audio/{i}-v2.mp3','spans':S}
+        for q in L.get('phrases',[]):
+            for t in(q['w'],q.get('example') or q['w']):a,sr,_=one('nar_f',t if re.search(r'[.?!]$',t) else t+'.',.95);px.append(add(a,.35))
+        sf.write('t.wav',np.concatenate(out),sr);subprocess.run(['ffmpeg','-loglevel','error','-y','-i','t.wav','-ac','1','-b:a','64k',f'out/audio/{i}-v2.mp3'],check=True)
+        o={key:R}
+        if px:o['phx']={'file':f'audio/{i}-v2.mp3','spans':px}
+        json.dump({i:o},open(f'out/{i}.timing.json','w'));print(i,'ok',round(pos/sr),'s, da chay',round((time.time()-T0)/60),'phut',low,flush=True)
+    except Exception as e:print(i,'ERR',repr(e)[:300],flush=True)

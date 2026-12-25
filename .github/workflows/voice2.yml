@@ -1,0 +1,58 @@
+name: Giong doc moi
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/voice/request2.txt']
+permissions: {contents: write, actions: read}
+concurrency: {group: voice2, cancel-in-progress: false}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {f: "${{ steps.r.outputs.f }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: echo "f=$(head -1 tools/voice/request2.txt)" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        if: hashFiles('tools/voice/refs/*.wav') == ''
+        with: {name: refs, path: rf, run-id: 51822253549, github-token: "${{ github.token }}"}
+      - run: |
+          if [ -d rf ]; then mkdir -p tools/voice/refs; cp rf/*.wav tools/voice/refs/; rm -rf rf
+          git config user.name "vocabgo-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/voice/refs; git commit -qm "Giong mau"; git pull -q --rebase origin main; git push origin HEAD:main; fi
+  gen:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy: {fail-fast: false, matrix: {shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg sox >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q qwen-tts soundfile sherpa-onnx
+          N=sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17
+          curl -sfL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$N.tar.bz2 | tar xj; mv $N asr
+      - run: python tools/voice/gen2.py ${{ matrix.shard }} 20 "$F"
+        env: {F: "${{ needs.plan.outputs.f }}", VOICE_MODEL: 0.6B-Base}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "v2-${{ matrix.shard }}", path: out, retention-days: 3, if-no-files-found: ignore}
+  collect:
+    needs: [plan, gen]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/download-artifact@v4
+        with: {path: in, pattern: 'v2-*'}
+      - run: |
+          git config user.name "vocabgo-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main; git reset -q --hard origin/main; python3 tools/voice/collect2.py; git add -A -- . ':!in'; git commit -qm "Giong doc moi" || exit 0
+            git push origin HEAD:main && exit 0; sleep 5
+          done
