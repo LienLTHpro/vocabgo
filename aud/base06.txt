@@ -1,0 +1,4 @@
+base06 phim audio 39.5 gen 213.0
+base06 phim2 audio 37.5 gen 184.5
+base06 tin audio 29.9 gen 150.0
+base06 hoithoai audio 22.9 gen 116.0

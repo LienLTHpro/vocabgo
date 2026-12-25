@@ -1,0 +1,4 @@
+base17 phim audio 40.0 gen 383.8
+base17 phim2 audio 38.8 gen 334.8
+base17 tin audio 32.6 gen 283.9
+base17 hoithoai audio 25.7 gen 227.4
