@@ -29,14 +29,14 @@ const PACKS = {
   en: { code: 'en', name: 'English', name_vi: 'Tiếng Anh', lang_vi: 'tiếng Anh', glyph: 'Aa', ready: true, base: '', sr: 'en-US', tts: 'en', news: true, start: 'L3',
     labels: { L1: 'A1', L2: 'A2', L3: 'B1', L4: 'B2', L5: 'C1', L6: 'C1+' }, voices: ['heart', 'michael', 'fenrir', 'emma'],
     levels: [
-      { level: 'L1', n: 1, name: 'Mới bắt đầu', desc: 'Câu ngắn, nói chậm' }, { level: 'L3', n: 2, name: 'Nói được chút ít', desc: 'Chuyện hằng ngày' },
-      { level: 'L4', n: 3, name: 'Khá', desc: 'Họp và bài nói' }, { level: 'L5', n: 4, name: 'Tốt', desc: 'Nghe tốc độ thường' }] },
+      { level: 'L1', n: 1, name: 'Mới bắt đầu', desc: 'Câu ngắn, nói chậm' }, { level: 'L3', n: 2, name: 'Giao tiếp cơ bản', desc: 'Chuyện hằng ngày' },
+      { level: 'L4', n: 3, name: 'Khá', desc: 'Họp và bài nói' }, { level: 'L5', n: 4, name: 'Tốt', desc: 'Nghe tốc độ tự nhiên' }] },
   zh: { code: 'zh', name: '中文', name_vi: 'Tiếng Trung', lang_vi: 'tiếng Trung', glyph: '你', ready: true, base: 'lang/zh/', sr: 'zh-CN', tts: 'zh', news: false, start: 'L1', han: true,
     labels: { L1: 'HSK 1', L2: 'HSK 2', L3: 'HSK 3', L4: 'HSK 4' }, voices: ['heart'],
     level_names: { L1: 'Nhập môn', L2: 'Đời thường', L3: 'Kể chuyện', L4: 'Bài nói' },
     voice_meta: { heart: { name: 'Giọng nữ', desc: 'Tiếng phổ thông' } },
     levels: [
-      { level: 'L1', n: 1, name: 'Chưa biết gì', desc: 'Học từ số 0' }, { level: 'L2', n: 2, name: 'Biết chút ít', desc: 'Chào hỏi, mua đồ' },
+      { level: 'L1', n: 1, name: 'Chưa học bao giờ', desc: 'Học từ số 0' }, { level: 'L2', n: 2, name: 'Biết cơ bản', desc: 'Chào hỏi, mua đồ' },
       { level: 'L3', n: 3, name: 'Nói được', desc: 'Kể chuyện, nêu ý kiến' }, { level: 'L4', n: 4, name: 'Khá', desc: 'Nghe bài nói dài' }],
     pgroups: [{ title: 'Thanh điệu', test: n => n <= 3 }, { title: 'Âm', test: n => n >= 4 && n <= 13 }, { title: 'Nói cả câu', test: n => n >= 14 }] },
   ko: { code: 'ko', name: '한국어', name_vi: 'Tiếng Hàn', glyph: '한' }, th: { code: 'th', name: 'ไทย', name_vi: 'Tiếng Thái', glyph: 'ก' },
@@ -78,15 +78,23 @@ function hanHTML(text, py, a = 0, b = text.length) {
 const sentText = (s, a, b) => P.han ? hanHTML(s.en, s.py, a, b) : esc(a == null ? s.en : s.en.slice(a, b));
 const nWords = t => P.han ? (String(t).match(/[\u3400-\u9fff]/g) || []).length / 1.6 : String(t).split(/\s+/).length;
 const wordJoin = P.han ? '' : ' ';
+/* ================= tên chặng lộ trình =================
+   Khóa: `${cấp}-${số chặng}` như trong buildRoadmap. vi và en tối đa 24 ký tự, để hiện đủ trên điện thoại.
+   build.py nạp phần "stages" của review2/names.json vào đây (nếu có). Thiếu khóa nào thì app dùng tên ghép từ chủ đề. */
+const STAGE_NAMES = Object.assign({ en: {}, zh: {} }, {"en": {"L1-1": {"vi": "Những lời chào đầu tiên", "en": "First Hellos"}, "L1-2": {"vi": "Một ngày trong gia đình", "en": "A Day with the Family"}, "L1-3": {"vi": "Dạo quanh khu phố", "en": "Around the Neighborhood"}, "L1-4": {"vi": "Nhịp sống phố phường", "en": "City Life"}, "L1-5": {"vi": "Nhịp điệu ngày thường", "en": "Everyday Rhythms"}, "L1-6": {"vi": "Một ngày ở văn phòng", "en": "A Day at the Office"}, "L1-7": {"vi": "Gặp gỡ và trò chuyện", "en": "Meeting and Catching Up"}, "L1-8": {"vi": "Hỏi sao cho lịch sự", "en": "Asking Politely"}, "L2-1": {"vi": "Đời sống đang đổi thay", "en": "Life Is Changing"}, "L2-2": {"vi": "Khi cần ngỏ lời", "en": "Making Requests"}, "L2-3": {"vi": "Tự tin cất lời", "en": "Speaking Up"}, "L2-4": {"vi": "Những chuyện bất ngờ", "en": "Small Surprises"}, "L2-5": {"vi": "Sống ở một nơi mới", "en": "Settling into the City"}, "L2-6": {"vi": "Vì sao lại thế?", "en": "Why Is That?"}, "L2-7": {"vi": "Những thói quen nhỏ", "en": "Small Habits"}, "L2-8": {"vi": "Hỗ trợ và phối hợp", "en": "Helping Each Other"}, "L2-9": {"vi": "Ấn tượng đầu tiên", "en": "First Impressions"}, "L2-10": {"vi": "Người và nơi đáng nhớ", "en": "People and Places"}, "L3-1": {"vi": "Đời sống đô thị hôm nay", "en": "City Life Today"}, "L3-2": {"vi": "Trình bày cho rõ ý", "en": "Presenting Clearly"}, "L3-3": {"vi": "Nói khéo nơi công sở", "en": "Tact at Work"}, "L3-4": {"vi": "Tìm lại nhịp sống", "en": "Finding Your Balance"}, "L3-5": {"vi": "Lựa chọn và hạnh phúc", "en": "Choices and Happiness"}, "L3-6": {"vi": "Thu xếp cho ổn thỏa", "en": "Sorting Things Out"}, "L3-7": {"vi": "Những điều đáng tò mò", "en": "Things Worth Asking"}, "L3-8": {"vi": "Trào lưu cũ và mới", "en": "Trends Old and New"}, "L3-9": {"vi": "Bài học từ trải nghiệm", "en": "Lessons from Experience"}, "L3-10": {"vi": "Làm chủ công việc", "en": "Taking Charge at Work"}, "L3-11": {"vi": "Tiến thêm một bước", "en": "One Step Further"}, "L4-1": {"vi": "Áp lực thời hiện đại", "en": "Modern Pressures"}, "L4-2": {"vi": "Thuyết phục người nghe", "en": "The Art of Persuasion"}, "L4-3": {"vi": "Nói những điều khó nói", "en": "Saying Hard Things"}, "L4-4": {"vi": "Những ngã rẽ cuộc đời", "en": "Life's Turning Points"}, "L4-5": {"vi": "Khi cần giữ bình tĩnh", "en": "Keeping Your Cool"}, "L4-6": {"vi": "Vấn đề còn tranh cãi", "en": "Open Debates"}, "L4-7": {"vi": "Nhìn lại điều quen thuộc", "en": "A Fresh Look"}, "L4-8": {"vi": "Xây dựng lòng tin", "en": "Building Trust"}, "L4-9": {"vi": "Dẫn dắt và thương lượng", "en": "Leading and Negotiating"}, "L5-1": {"vi": "Cái giá phía sau", "en": "The Hidden Price"}, "L5-2": {"vi": "Thời gian và đổi thay", "en": "Time and Change"}, "L5-3": {"vi": "Đối diện sự thật", "en": "Facing the Truth"}, "L5-4": {"vi": "Ranh giới của tiến bộ", "en": "The Limits of Progress"}, "L5-5": {"vi": "Điều gì thật sự quý giá?", "en": "What Is Truly Valuable?"}, "L5-6": {"vi": "Mở lòng và bắt đầu lại", "en": "Open to New Beginnings"}, "L5-7": {"vi": "Bản lĩnh người dẫn đầu", "en": "Leading in Hard Times"}, "L6-1": {"vi": "Khi chưa có lời kết", "en": "Without a Final Word"}, "L6-2": {"vi": "Điều còn ở lại", "en": "What Remains"}, "L6-3": {"vi": "Phác thảo ngày mai", "en": "Sketching Tomorrow"}, "L6-4": {"vi": "Lời nói và khoảng lặng", "en": "Words and Silence"}, "L6-5": {"vi": "Đối thoại bước ngoặt", "en": "Defining Conversations"}}, "zh": {"L1-1": {"vi": "Lời chào đầu tiên", "en": "First Greetings"}, "L1-2": {"vi": "Gọi tên và hỏi giá", "en": "What Is It? How Much?"}, "L1-3": {"vi": "Ngồi vào bàn ăn", "en": "At the Table"}, "L1-4": {"vi": "Hỏi đường, hỏi giờ", "en": "Asking the Way and Time"}, "L1-5": {"vi": "Làm quen và hỏi thăm", "en": "Getting to Know You"}, "L1-6": {"vi": "Khi nghe chưa kịp", "en": "When You Can't Follow"}, "L1-7": {"vi": "Một buổi ra phố", "en": "A Day Out in Town"}, "L1-8": {"vi": "Sở thích và hẹn gặp", "en": "Likes and Plans"}, "L2-1": {"vi": "Rủ bạn, nhờ người lạ", "en": "Friends and Strangers"}, "L2-2": {"vi": "Nói sao cho phải?", "en": "What Should I Say?"}, "L2-3": {"vi": "Quây quần và hỏi han", "en": "Gathering and Caring"}, "L2-4": {"vi": "Ngày đầu ở nơi mới", "en": "New Place, First Days"}, "L2-5": {"vi": "Xoay xở giữa phố đông", "en": "Getting By in the City"}, "L2-6": {"vi": "Nói ngắn, đủ ý", "en": "Short and Clear"}, "L2-7": {"vi": "Báo tin và dặn dò", "en": "Sharing News and Needs"}, "L2-8": {"vi": "Khi cần người giúp", "en": "When You Need Help"}, "L2-9": {"vi": "Lời nhắn ân cần", "en": "Thoughtful Words"}, "L3-1": {"vi": "Nơi xa và quê nhà", "en": "Far Away and Home"}, "L3-2": {"vi": "Những khoảnh khắc ấm áp", "en": "Warm Little Moments"}, "L3-3": {"vi": "Chân thành và rõ ràng", "en": "Honest and Clear"}, "L3-4": {"vi": "Điều chưa kịp nói", "en": "Things Left Unsaid"}, "L3-5": {"vi": "Thong thả với thời gian", "en": "Taking Time Slowly"}, "L3-6": {"vi": "Những đổi thay lặng lẽ", "en": "Quiet Changes"}, "L4-1": {"vi": "Sống theo nhịp của mình", "en": "At Your Own Pace"}, "L4-2": {"vi": "Lắng nghe rồi hãy quyết", "en": "Listen, Then Decide"}, "L4-3": {"vi": "Một mình với chính mình", "en": "Alone with Yourself"}, "L4-4": {"vi": "Khoảng lặng thường ngày", "en": "Everyday Stillness"}, "L4-5": {"vi": "Gửi lại cho mai sau", "en": "For the Years Ahead"}}});
+const stageName = (lv, k) => STAGE_NAMES[TARGET]?.[`${lv}-${k}`] || null;
+/* tên hiện ra theo ngôn ngữ giao diện; s là một chặng trong ST.roadmap.stages */
+const stageTitle = s => { const n = stageName(s.level, s.n); return n ? (LANG === 'en' ? n.en || n.vi : n.vi) : s.title; };
 
 const lvlN = l => Math.max(0, LEVELS.indexOf(l));
 const STRANDS = [
   { id: 'news', name: 'Tin tức', short: 'Tin tức' }, { id: 'work', name: 'Công việc' }, { id: 'life', name: 'Đời sống' },
-  { id: 'talk', name: 'Bài nói' }, { id: 'drama', name: 'Hội thoại' }, { id: 'rhythm', name: 'Bài vè' },
-  { id: 'film', name: 'Phim hoạt hình', short: 'Phim ngắn' }
+  { id: 'talk', name: 'Bài nói' }, { id: 'drama', name: 'Hội thoại' }, { id: 'rhythm', name: 'Đọc theo nhịp' },
+  { id: 'film', name: 'Phim ngắn', short: 'Phim ngắn' }, { id: 'song', name: 'Hát theo' }
 ];
 const strandName = (id, short) => { const s = STRANDS.find(x => x.id === id) || {}; return (short && s.short) || s.name || 'Bài học'; };
 const VOICE_META = {
+  song: { name: 'Có nhạc', desc: 'Nhạc đệm, lời chạy theo' },
   heart: { name: 'Heart', desc: 'Giọng Mỹ · nữ', acc: 'Mỹ' }, michael: { name: 'Michael', desc: 'Giọng Mỹ · nam', acc: 'Mỹ' },
   fenrir: { name: 'Fenrir', desc: 'Giọng Mỹ · nam trẻ', acc: 'Mỹ' }, emma: { name: 'Emma', desc: 'Giọng Anh · nữ', acc: 'Anh' },
   cast: { name: 'Nhiều vai', desc: 'Mỗi người một giọng' }, tts: { name: 'Giọng máy', desc: 'Giọng có sẵn trên máy' }, claude: { name: 'Buttery', desc: 'Giọng của Claude' }
@@ -453,9 +461,10 @@ async function getLesson(id) {
   D.lessons[id] = L; return L;
 }
 function lessonVoices(L) {
-  if (L.isNews) return platform.canSpeak() ? ['tts'] : [];
   const t = D.timing[L.id] || {};
-  const vs = Object.keys(t).filter(k => k !== 'phx' && t[k] && typeof t[k] === 'object' && L.parts.some(p => t[k][p.id] && Array.isArray(t[k][p.id].spans)));
+  let vs = Object.keys(t).filter(k => k !== 'phx' && t[k] && typeof t[k] === 'object' && L.parts.some(p => t[k][p.id] && Array.isArray(t[k][p.id].spans)));
+  if (L.strand === 'song' && vs.includes('song')) return ['song', ...vs.filter(v => v !== 'song')];
+  if (L.isNews && !vs.length) return platform.canSpeak() ? ['tts'] : [];
   if (L.isFilm && !vs.includes('cast')) { if ('speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined') vs.push('tts'); if (platform.caps.tts) vs.push('claude'); return vs; }
   if (platform.caps.tts && L.id !== 'review' && !vs.includes('cast')) vs.push('claude');
   if (!vs.length && platform.canSpeak()) vs.push('tts');
@@ -746,8 +755,8 @@ function gradeCard(id, quality, pct, resurfacing) {
   else { c.srs.box = Math.min(SRS_DAYS.length - 1, c.srs.box + 1); c.srs.due = addDays(t, SRS_DAYS[c.srs.box]); }
   let msg = '';
   if (c.retired && (quality === 'forgot' || (pct != null && pct < MASTER_PCT))) {
-    c.retired = false; c.correct = Math.min(c.correct, MASTER_READS - 2); c.srs.box = 0; c.srs.due = addDays(t, 1); msg = 'Cụm này sẽ được ôn lại hằng ngày.';
-  } else if (!c.retired && c.correct >= MASTER_READS) { c.retired = true; c.retiredAt = t; msg = `Đã thuộc “${c.w}”. Thẻ sẽ quay lại trong các buổi ôn tổng hợp.`; }
+    c.retired = false; c.correct = Math.min(c.correct, MASTER_READS - 2); c.srs.box = 0; c.srs.due = addDays(t, 1); msg = 'Cụm từ này sẽ được ôn lại hằng ngày.';
+  } else if (!c.retired && c.correct >= MASTER_READS) { c.retired = true; c.retiredAt = t; msg = `Đã thuộc “${c.w}”.`; }
   save();
   return msg;
 }
@@ -774,7 +783,7 @@ function weakSentences(filter = () => true) {
 }
 
 /* ================= roadmap ================= */
-function roadmapSig() { return 'v4:' + D.index.map(e => e.id).join('|').length + ':' + D.index.length + ':' + pronUnits().length; }
+function roadmapSig() { return 'v5:' + D.index.map(e => e.id).join('|').length + ':' + D.index.length + ':' + pronUnits().length; }
 function ensureRoadmap() {
   if (!D.index.length) return;
   if (!ST.roadmap || ST.roadmap.level !== ST.profile.level || ST.roadmap.sig !== roadmapSig()) { ST.roadmap = buildRoadmap(ST.profile.level); ST.dayPlan = null; save(); }
@@ -791,8 +800,8 @@ function itemMinutes(it) {
 }
 function itemInfo(it) {
   if (it.t === 'lesson') { const m = D.byId[it.id]; return m ? { title: m.title, sub: `${m.kind === 'film' ? 'Phim ngắn' : strandName(m.strand, true)} · ${CEFR[m.level]} · ${fmtMin(m.duration_sec)}`, href: m.kind === 'film' ? `#/film/${m.id}` : `#/lesson/${m.id}`, meta: m } : null; }
-  if (it.t === 'pron') { const u = unitById(it.id); return u ? { title: u.title_vi || u.title, sub: `Phát âm · ${u.id}`, href: `#/pron/${u.id}`, icon: 'pron', cls: 'pron' } : null; }
-  return { title: 'Ôn tập cuối chặng', sub: 'Câu còn yếu và cụm từ của chặng', href: `#/review/mix/${it.id}`, icon: 'cards', cls: 'review' };
+  if (it.t === 'pron') { const u = unitById(it.id); return u ? { title: LANG === 'en' ? u.title || u.title_vi : u.title_vi || u.title, sub: `Phát âm · ${u.id}`, href: `#/pron/${u.id}`, icon: 'pron', cls: 'pron' } : null; }
+  return { title: 'Ôn tập cuối chặng', sub: '', href: `#/review/mix/${it.id}`, icon: 'cards', cls: 'review' };
 }
 function lessonStatus(id) { return ST.progress[id]?.status || 'new'; }
 function todayPlan() {
@@ -812,7 +821,7 @@ function todayPlan() {
 }
 function suggestions(n = 3) {
   const lv = lvlN(ST.profile.level);
-  return D.index.filter(e => lessonStatus(e.id) !== 'done').map(e => ({ e, d: Math.abs(lvlN(e.level) - lv) + (lvlN(e.level) < lv ? 0.5 : 0) })).sort((a, b) => a.d - b.d || a.e._ord - b.e._ord).slice(0, n).map(x => x.e);
+  return D.index.filter(e => e.strand !== 'song' && lessonStatus(e.id) !== 'done').map(e => ({ e, d: Math.abs(lvlN(e.level) - lv) + (lvlN(e.level) < lv ? 0.5 : 0) })).sort((a, b) => a.d - b.d || a.e._ord - b.e._ord).slice(0, n).map(x => x.e);
 }
 /* level unlock: >=70% of level done + recent best avg >=80 over >=3 strands (checkpoint = TBD) */
 function checkUnlock() {
@@ -882,13 +891,13 @@ function openPop(anchor, html, o = {}) {
   }
   layerClose = o.onClose || null;
   if (asSheet && !layerPushed) { try { history.pushState({ vgSheet: 1 }, ''); layerPushed = true; } catch { } }
-  const f = box.querySelector('button:not([data-dismiss]),[href],input,select,textarea,[tabindex]') || box.querySelector('button'); if (f && !o.noFocus) setTimeout(() => f.focus({ preventScroll: true }), 30);
+  box.tabIndex = -1; if (!o.noFocus) setTimeout(() => box.focus({ preventScroll: true }), 30);
   return box;
 }
 document.addEventListener('click', e => {
   if (e.target.closest('[data-dismiss]')) { closeLayer(); return; }
   const bk = e.target.closest('[data-back]'); if (bk) { e.preventDefault(); if (navDepth > 1) history.back(); else location.hash = bk.getAttribute('href') || '#/today'; return; }
-  const soon = e.target.closest('[data-soon]'); if (soon) { toast(`${soon.dataset.soon} đang được chuẩn bị. Hiện có tiếng Anh.`); }
+  const soon = e.target.closest('[data-soon]'); if (soon) { toast(`${soon.dataset.soon} đang được chuẩn bị.`); }
 });
 function confirmBox(title, body, okLabel, danger) {
   return new Promise(res => {
@@ -932,8 +941,8 @@ function viewPlacement(V) {
     const stepN = PT.phase === 'shadow' ? PT.i : PT.phase === 'listen' ? sh.length + PT.clip : PT.phase === 'result' ? total : -1;
     const bar = stepN >= 0 ? `<div class="onb-steps" style="grid-template-columns:repeat(${total},1fr)">${Array.from({ length: total }, (_, i) => `<i class="${i <= stepN ? 'on' : ''}"></i>`).join('')}</div>` : '';
     if (PT.phase === 'intro') {
-      h = `<div class="onb-art sm">${markSVG()}</div><h1>Nghe thử giọng bạn</h1><p class="lead">Không có đúng sai, chỉ để chọn bài vừa sức. Phần 1: nghe rồi đọc theo ${sh.length} câu, khó dần (được thử lại 1 lần). Phần 2: nghe và trả lời câu hỏi.</p>
-        <div class="onb-body"><p class="inforow">${I('mic', 'ic-s')}<span>${platform.canListen() ? 'Nói vào micro, máy sẽ chấm' : 'Dùng micro trên bàn phím để nói'}</span><button class="link" data-pt="why">Vì sao?</button></p></div>
+      h = `<div class="onb-art sm">${markSVG()}</div><h1>Kiểm tra trình độ</h1><p class="lead">Phần 1: đọc theo ${sh.length} câu. Phần 2: nghe và trả lời câu hỏi.</p>
+        <div class="onb-body"><p class="inforow">${I('mic', 'ic-s')}<span>${platform.canListen() ? 'Nói vào micro, máy sẽ chấm' : 'Dùng micro trên bàn phím để nói'}</span><button class="link" data-pt="why">Chấm điểm thế nào?</button></p></div>
         <div class="onb-foot"><button class="btn lg" data-pt="start">Bắt đầu</button></div>`;
     } else if (PT.phase === 'shadow') {
       const it = sh[PT.i], best = PT.best[PT.i], tries = PT.tries[PT.i] || 0, r = PT.lastRes;
@@ -950,7 +959,7 @@ function viewPlacement(V) {
       const can = !!(c.audio || platform.canSpeak());
       h = `${bar}<p class="eyebrow">Phần 2 · Đoạn ${PT.clip + 1}/${ls.length} · ${esc(c.level || '')}</p>
         <div class="card pt-card" style="margin-top:12px">
-          ${can ? `<button class="btn sec" data-pt="play">${I('headphones')}Nghe đoạn này</button><p class="small faint" style="margin-top:8px">Nghe tối đa 2 lần rồi trả lời.</p>` : `<p class="muted small">Máy không phát được âm thanh. Đọc đoạn sau rồi trả lời:</p><p class="big" style="font-size:17px">${esc(c.transcript || '')}</p>`}
+          ${can ? `<button class="btn sec" data-pt="play">${I('headphones')}Nghe đoạn này</button><p class="small faint" style="margin-top:8px">Nghe tối đa 2 lần rồi trả lời.</p>` : `<p class="muted small">Máy không phát được âm thanh. Đọc đoạn sau rồi trả lời:</p><p class="big" style="font-size:var(--t4)">${esc(c.transcript || '')}</p>`}
           <div class="quiz" style="margin-top:18px">${(c.questions || []).map((q, qi) => { const a = PT.ans[PT.clip + ':' + qi]; return `<div class="q"><h4>${esc(q.q)}</h4><div class="opts">${(q.options || []).map((o, oi) => `<button class="o" data-ans="${qi}:${oi}" aria-pressed="${a === oi}" style="${a === oi ? 'border-color:var(--blue);background:var(--blue-soft)' : ''}"><span class="k">${'ABCD'[oi]}</span>${esc(o)}</button>`).join('')}</div></div>`; }).join('')}</div>
         </div>
         <div class="onb-foot"><button class="btn lg" data-pt="nextclip" ${(c.questions || []).every((q, qi) => PT.ans[PT.clip + ':' + qi] != null) ? '' : 'disabled'}>${PT.clip < ls.length - 1 ? 'Đoạn tiếp' : 'Xem kết quả'}</button></div>`;
@@ -975,7 +984,7 @@ function viewPlacement(V) {
   V.onclick = async e => {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
     if (d.pt === 'quit') { ptListener && ptListener.stop(); go(ST.onboarded ? '#/me' : '#/welcome/3'); return; }
-    if (d.pt === 'why') { openPop(null, `${sheetHead('Chấm điểm thế nào?')}<p>${platform.canListen() ? 'Máy ghi lại lời bạn nói thành chữ rồi so từng từ với câu mẫu.' : 'Bấm vào ô chữ, bật micro trên bàn phím rồi đọc. App so từng từ với câu mẫu.'}</p><p class="muted small" style="margin-top:10px">Điểm cho biết máy nghe đúng bao nhiêu từ, chưa chấm được từng âm.</p>`, { sheet: true }); return; }
+    if (d.pt === 'why') { openPop(null, `${sheetHead('Chấm điểm thế nào?')}<p>${platform.canListen() ? 'Máy ghi lại lời bạn nói thành chữ rồi so từng từ với câu mẫu.' : 'Bấm vào ô chữ, bật micro trên bàn phím rồi đọc. App so từng từ với câu mẫu.'}</p><p class="muted small" style="margin-top:10px">Điểm tính theo từ, chưa chấm từng âm.</p>`, { sheet: true }); return; }
     if (d.pt === 'start') { Object.assign(PT, { phase: 'shadow', i: 0, best: [], tries: [], wrong: [], ans: {}, clip: 0, res: null, lastRes: null, listenSkipped: false }); draw(); return; }
     if (d.pt === 'hear') { const it = sh[PT.i]; if (it.audio) playClip(it.audio, 0, 0, 1); else sayText(it.text, 1); return; }
     if (d.pt === 'rec') {
@@ -1010,13 +1019,8 @@ function itemRow(it) {
   const info = itemInfo(it); if (!info) return '';
   const st = it.t === 'lesson' ? lessonStatus(it.id) : itemDone(it) ? 'done' : 'new';
   const stLabel = { new: 'Chưa học', started: 'Đang học', done: 'Xong' }[st];
-  const media = info.meta ? thumbHTML(info.meta, { done: false }) : `<div class="icon-tile ${info.cls}">${I(info.icon)}</div>`;
-  return `<a class="titem" href="${info.href}">${media}<span><b>${esc(info.title)}${it.again ? ' <span class="tag gold">Học lại</span>' : ''}</b><small class="meta1">${esc(info.sub)}</small></span><span class="sglyph ${st}" role="img" aria-label="${stLabel}" title="${stLabel}">${st === 'done' ? I('check') : ''}</span></a>`;
-}
-function showRoadmap() {
-  const st = ST.roadmap?.stages || [];
-  openPop(null, `<div class="row"><h3>Lộ trình ${CEFR[ST.profile.level]}</h3><span class="spacer"></span><button class="ib" data-dismiss aria-label="Đóng">${I('close')}</button></div>
-    <div style="margin-top:8px">${st.map((s, i) => `<p class="eyebrow" style="margin:16px 0 4px">Chặng ${i + 1} · ${esc(s.title)}</p><div class="tlist" style="margin:0 -6px">${s.items.map(itemRow).join('')}</div>`).join('')}</div>`, { sheet: true, label: 'Lộ trình' });
+  const media = itemMedia(info);
+  return `<a class="titem" href="${info.href}">${media}<span><b>${esc(info.title)}</b>${itemMeta(it, info)}</span><span class="sglyph ${st}" role="img" aria-label="${stLabel}" title="${stLabel}">${st === 'done' ? I('check') : ''}</span></a>`;
 }
 
 /* ================= Library ================= */
@@ -1127,7 +1131,7 @@ async function viewLesson(V, seg, q, isNews, isFilm) {
   const pv = prefs().voice;
   const p = prog(id);
   Object.assign(LV, {
-    L, meta, voices, back, isNews: !!isNews, voice: voices.includes(pv) ? pv : voices[0] || 'claude', rate: prefs().speed || 1,
+    L, meta, voices, back, isNews: !!isNews, voice: voices[0] === 'song' ? 'song' : voices.includes(pv) ? pv : voices[0] || 'claude', rate: prefs().speed || 1,
     mode: ['listen', 'sentence', 'whole'].includes(q.m) ? q.m : 'listen', cur: clamp(+q.s || 0, 0, L.flat.length - 1),
     started: false, unlocked: p.listens > 0 || p.status !== 'new', blindNow: false, showSubs: prefs().showSubs !== false, showVi: !!prefs().showVi,
     auto: prefs().autoDesk !== false && wideScreen() && finePointer(), drill: null, hf: null, kgi: -1, kw: null, played: false,
@@ -1152,47 +1156,47 @@ function renderLessonPage(V) {
   const msg = L.message_vi || L.summary_vi || meta.summary_vi || '';
   V.innerHTML = `
   <div class="lbar"><a class="ib" href="${LV.back}" aria-label="Quay lại" data-back>${I('back')}</a><h2>${esc(L.title)}</h2>${platform.canExplain() ? `<button class="mentor-pill" data-l="mentor" aria-label="Mentor AI">${I('sparkle')}Mentor</button>` : ''}</div>
-  <div class="lesson ${L.phrases.length ? 'has-aside' : ''}">
+  <div class="lesson ${L.phrases.length ? 'has-aside' : ''}" data-mode="${LV.mode}">
     <div class="lesson-main">
       ${LV.isNews ? newsHeadHTML(L, meta) : ''}
-      ${LV.isFilm ? cineHTML() : `<div class="hero ${LV.started ? 'mini' : ''}" id="hero" data-s="${esc(L.strand)}">
+      ${LV.isFilm ? cineHTML() : `<div class="hero" id="hero" data-s="${esc(L.strand)}">
         <img src="${esc(imgFor(meta))}" alt="Minh hoạ: ${esc(L.title)}">
         <button class="play" data-l="hero-play" aria-label="Phát bài">${I('play')}</button>
-        <span class="hthumb" aria-hidden="true"><img src="${esc(imgFor(meta))}" alt=""></span><span class="htitle"><b data-c>${esc(L.title)}</b><small>${LV.isNews ? `${esc(L.cefr || CEFR[L.level])} · ${esc(sectionOf(meta))}` : esc(L.title_vi)}</small></span>
-        <span class="hmeta">${dur ? fmtMin(dur) + ' · ' : ''}${esc(L.cefr || CEFR[L.level])} · ${esc(strandName(L.strand, true))}</span>
-        ${platform.canUpload() ? `<button class="swap" data-l="swap">Đổi ảnh</button><input type="file" id="img-file" accept="image/png,image/jpeg,image/webp" hidden>` : ''}
+                ${platform.canUpload() ? `<button class="swap" data-l="swap">Đổi ảnh</button><input type="file" id="img-file" accept="image/png,image/jpeg,image/webp" hidden>` : ''}
       </div>`}
       <div class="lhead ${LV.isNews ? 'nh' : ''}">
-        ${LV.isNews ? '' : `<div class="crumbs">${lvBadge(L.level)}<span class="tag">${esc(LV.isFilm ? 'Phim ngắn' : strandName(L.strand, true))}</span>${LV.isFilm && L.genre ? `<span class="tag">${esc(genreVi(L.genre))}</span>` : ''}${p.status === 'done' ? `<span class="tag ok">${I('check', 'ic-xs')}Đã học${p.score != null ? ' · ' + p.score : ''}</span>` : ''}</div>`}
-        ${LV.isNews ? '' : `<h1>${esc(L.title)}</h1><p class="vi">${esc(L.title_vi)}</p>${LV.isFilm ? castHTML(L) : listenPillHTML(dur)}`}
-        ${lvlN(L.level) > lvlN(ST.profile.level) ? `<p class="peeknote">${I('bulb', 'ic-s')}<span>Bài cấp ${CEFR[L.level]}, cao hơn trình độ hiện tại của bạn. Cứ học thử: bật bản dịch và nghe 0.75x nếu thấy khó. Trình độ của bạn không thay đổi.</span></p>` : ''}
-        ${msg && !LV.isNews ? `<div class="msg"><b>Ý nghĩa</b><span data-c>${esc(msg)}</span></div>` : ''}
-        ${hasExplain && !LV.isNews ? `<button class="explain-link" data-l="jump-explain">${I('bulb', 'ic-s')}<span>Giải thích bài này</span>${I('right', 'ic-s')}</button>` : ''}
+        ${LV.isNews ? '' : `<div class="crumbs">${lvBadge(L.level)}<span class="muted small">${esc(LV.isFilm ? genreVi(L.genre) || 'Phim ngắn' : strandName(L.strand, true))}</span>${dur ? `<span class="muted small">${fmtMin(dur)}</span>` : ''}${p.status === 'done' ? `<span class="tag ok">${I('check', 'ic-xs')}Đã học${p.score != null ? ' · ' + p.score : ''}</span>` : ''}</div>`}
+        ${LV.isNews ? '' : `<h1>${esc(L.title)}</h1><p class="vi">${esc(L.title_vi)}</p>${LV.isFilm ? castHTML(L) : ''}`}
+        ${lvlN(L.level) > lvlN(ST.profile.level) ? `<p class="peeknote">${I('bulb', 'ic-s')}<span>Bài cấp ${CEFR[L.level]}, cao hơn trình độ của bạn. Thấy khó, bạn bật bản dịch và nghe 0.75x.</span></p>` : ''}
+        ${msg && !LV.isNews ? `<div class="msg"><b>Điều đọng lại</b><span data-c>${esc(msg)}</span></div>` : ''}
+        ${hasExplain && !LV.isNews ? `<button class="link" data-l="jump-explain">Giải thích bài này</button>` : ''}
         ${multi && !LV.isNews && !LV.isFilm ? `<div class="parts" id="parts">${L.parts.map((pt, i) => { const ps = meta.parts?.find(x => x.id === pt.id); const best = p.parts?.[pt.id]?.bestScore; return `<button class="p" data-part="${i}"><span class="n">${i + 1}</span><span><b>${esc(pt.title || 'Phần ' + (i + 1))}</b><small>${esc(pt.title_vi || '')}</small></span><span class="r">${best != null ? scoreChip(best) : ''}${ps?.duration_sec ? fmtClock(ps.duration_sec) : pt.sentences.length + ' câu'}</span></button>`; }).join('')}</div>` : ''}
       </div>
       <div class="ltabs" id="ltabs">
         <div class="seg" role="tablist" aria-label="Chế độ học">
-          <button role="tab" data-mode="listen" aria-selected="${LV.mode === 'listen'}">${I(LV.isFilm ? 'subs' : 'headphones', 'ic-s')}<span>${LV.isFilm ? 'Kịch bản' : 'Nghe'}</span></button>
-          <button role="tab" data-mode="sentence" aria-selected="${LV.mode === 'sentence'}" aria-label="Đọc từng câu"><span class="lab-l">Đọc từng câu</span><span class="lab-s">Đọc thử</span></button>
+          <button role="tab" data-mode="listen" aria-selected="${LV.mode === 'listen'}"><span>${LV.isFilm ? 'Lời thoại' : 'Nghe'}</span></button>
+          <button role="tab" data-mode="sentence" aria-selected="${LV.mode === 'sentence'}" aria-label="Nói theo từng câu"><span class="lab-l">Nói theo từng câu</span><span class="lab-s">Từng câu</span></button>
           <button role="tab" data-mode="whole" aria-selected="${LV.mode === 'whole'}" aria-label="Nói theo cả bài"><span class="lab-l">Nói theo cả bài</span><span class="lab-s">Cả bài</span></button>
         </div>
       </div>
       <div class="tab-tools" id="tab-extra"></div>
       <div id="lbody"></div>
-      ${L.phrases.length ? `<details class="card lsec phr-inline" open><summary>${I('bookmark', 'faint')}Cụm từ trong bài (${L.phrases.length})${I('chev', 'chev')}</summary><div class="body">${phrasesBlock()}</div></details>` : ''}
-      ${hasExplain ? `<details class="card lsec" id="explain"><summary>${I('bulb', 'faint')}Giải thích bài này${I('chev', 'chev')}</summary><div class="body" id="explain-body">${explainHTML()}</div></details>` : ''}
+      ${L.phrases.length ? `<details class="card lsec phr-inline" open><summary>Cụm từ trong bài${I('chev', 'chev')}</summary><div class="body">${phrasesBlock()}</div></details>` : ''}
+      ${hasExplain ? `<details class="card lsec" id="explain"><summary>Giải thích bài này${I('chev', 'chev')}</summary><div class="body" id="explain-body">${explainHTML()}</div></details>` : ''}
     </div>
     ${L.phrases.length ? `<aside class="lesson-aside"><div class="card lsec" style="margin:0"><div class="h">${I('bookmark', 'faint')}Cụm từ trong bài <span class="faint small" style="font-weight:500">${L.phrases.length}</span></div><div class="body">${phrasesBlock()}</div></div></aside>` : ''}
   </div>`;
   bindLesson(V);
+  const h1 = $('.lesson h1', V), bar = $('.lbar', V);
+  if (h1 && bar && 'IntersectionObserver' in window) { const io = new IntersectionObserver(es => bar.classList.toggle('show', !es[0].isIntersecting), { rootMargin: '-60px 0px 0px 0px' }); io.observe(h1); onLeave(() => io.disconnect()); } else bar?.classList.add('show');
   if (!V._lp) { V._lp = 1; bindLongPress(V); }
   renderBody();
 }
 function phrasesBlock() {
   const L = LV.L; const all = L.phrases.every((_, k) => isSaved(L.id, k));
   return `<div class="phr-list">${L.phrases.map((p, k) => `<div class="phr-row"><button class="w" data-ph="${k}">${esc(p.w)}</button><span class="m">${esc(p.vi || '')}</span>
-    <span class="acts"><button class="ib sm" data-say-ph="${k}" aria-label="Nghe ${esc(p.w)}">${I('spk')}</button><button class="ib sm star ${isSaved(L.id, k) ? 'on' : ''}" data-save="${k}" aria-label="${isSaved(L.id, k) ? 'Bỏ lưu' : 'Lưu vào sổ'}">${I(isSaved(L.id, k) ? 'saved' : 'bookmark')}</button></span></div>`).join('')}</div>
-    <button class="btn sec sm" data-saveall style="margin-top:12px" ${all ? 'disabled' : ''}>${I(all ? 'saved' : 'bookmark')}${all ? 'Đã lưu tất cả' : 'Lưu tất cả vào sổ'}</button>`;
+    <span class="acts"><button class="ib sm" data-say-ph="${k}" aria-label="Nghe ${esc(p.w)}">${I('spk')}</button><button class="ib sm star ${isSaved(L.id, k) ? 'on' : ''}" data-save="${k}" aria-label="${isSaved(L.id, k) ? 'Bỏ lưu' : 'Lưu'}">${I(isSaved(L.id, k) ? 'saved' : 'bookmark')}</button></span></div>`).join('')}</div>
+    <button class="btn sec sm" data-saveall style="margin-top:12px" ${all ? 'disabled' : ''}>${I(all ? 'saved' : 'bookmark')}${all ? 'Đã lưu tất cả' : 'Lưu tất cả'}</button>`;
 }
 function refreshPhrases() { $$('.phr-inline .body, .lesson-aside .body').forEach(b => { b.innerHTML = phrasesBlock(); }); }
 function explainHTML() {
@@ -1200,11 +1204,11 @@ function explainHTML() {
   const ex = L.explainer_vi || '';
   if (ex) out.push(`<div class="ex-txt">${ex.split(/\n+/).map(x => `<p>${esc(x)}</p>`).join('')}</div>`);
   if ((L.grammar_points || []).length) out.push(`<p class="eyebrow" style="margin:20px 0 4px">Ngữ pháp trong bài</p>${L.grammar_points.map(g => `<div class="gp"><b>${esc(g.pattern)}</b><p class="muted small">${esc(g.vi || '')}</p>${g.example ? `<p class="eg">${esc(g.example)}</p>` : ''}</div>`).join('')}`);
-  if ((L.pronunciation_focus || []).length) out.push(`<p class="eyebrow" style="margin:20px 0 8px">Phát âm liên quan</p><div class="row wrapx">${L.pronunciation_focus.map(f => { const u = unitById(f.unit_id); return u ? `<a class="chip" href="#/pron/${u.id}">${I('pron', 'ic-s')}${esc(u.title_vi || u.title)}${(f.words || []).length ? ' · ' + esc(f.words.slice(0, 3).join(', ')) : ''}</a>` : ''; }).join('')}</div>`);
-  if ((L.comprehension || []).length) out.push(`<p class="eyebrow" style="margin:22px 0 10px">Bạn hiểu bài chưa?</p><div class="quiz">${L.comprehension.map((q, i) => `<div class="q" data-q="${i}"><h4>${i + 1}. ${esc(q.q)}</h4><div class="opts">${(q.options || []).map((o, j) => `<button class="o" data-qa="${i}:${j}"><span class="k">${'ABCD'[j]}</span>${esc(o)}</button>`).join('')}</div><div class="why" hidden></div></div>`).join('')}</div>`);
+  if ((L.pronunciation_focus || []).length) out.push(`<p class="eyebrow" style="margin:20px 0 8px">Phát âm trong bài</p><div class="row wrapx">${L.pronunciation_focus.map(f => { const u = unitById(f.unit_id); return u ? `<a class="chip" href="#/pron/${u.id}">${I('pron', 'ic-s')}${esc(LANG === 'en' ? u.title || u.title_vi : u.title_vi || u.title)}${(f.words || []).length ? ' · ' + esc(f.words.slice(0, 3).join(', ')) : ''}</a>` : ''; }).join('')}</div>`);
+  if ((L.comprehension || []).length) out.push(`<p class="eyebrow" style="margin:22px 0 10px">Câu hỏi hiểu bài</p><div class="quiz">${L.comprehension.map((q, i) => `<div class="q" data-q="${i}"><h4>${i + 1}. ${esc(q.q)}</h4><div class="opts">${(q.options || []).map((o, j) => `<button class="o" data-qa="${i}:${j}"><span class="k">${'ABCD'[j]}</span>${esc(o)}</button>`).join('')}</div><div class="why" hidden></div></div>`).join('')}</div>`);
   if (L.retell_prompt) out.push(`<p class="eyebrow" style="margin:22px 0 8px">Kể lại</p><div class="retell"><p class="en">${esc(L.retell_prompt)}</p><p class="small muted" style="margin-top:6px">Kể lại bằng lời của bạn trong 30 đến 60 giây.</p>
     ${platform.canRecord() ? `<div class="row" style="margin-top:10px"><button class="btn sec sm" data-l="retell">${I('mic')}Ghi âm kể lại</button><span id="retell-out"></span></div>` : ''}</div>`);
-  if (platform.canExplain()) out.push(`<div style="margin-top:20px"><button class="btn sec" data-l="mentor">${I('sparkle')}Mentor AI</button><p class="small muted" style="margin-top:6px">Hỏi gì về bài cũng được.</p></div>`);
+  if (platform.canExplain()) out.push(`<div style="margin-top:20px"><button class="btn sec" data-l="mentor">${I('sparkle')}Mentor AI</button></div>`);
   return out.join('');
 }
 function bindLesson(V) {
@@ -1214,7 +1218,7 @@ function bindLesson(V) {
     if (d.ph !== undefined) { e.stopPropagation(); openPhrase(+d.ph, t); return; }
     if (d.sayPh !== undefined) { phraseAudio(+d.sayPh, 'w'); return; }
     if (d.save !== undefined) { toggleSave(+d.save); return; }
-    if (d.saveall !== undefined) { LV.L.phrases.forEach((_, k) => addCard(LV.L, k, 'user')); save(); refreshPhrases(); toast(`Đã lưu ${LV.L.phrases.length} cụm vào Sổ tay.`); return; }
+    if (d.saveall !== undefined) { LV.L.phrases.forEach((_, k) => addCard(LV.L, k, 'user')); save(); refreshPhrases(); toast(`Đã lưu ${LV.L.phrases.length} cụm vào Từ vựng.`); return; }
     if (d.mode) { setMode(d.mode); return; }
     if (d.part !== undefined) { const pt = LV.L.parts[+d.part]; if (LV.mode === 'listen') { LV.unlocked = true; LV.cur = pt.start; renderBody(); hl(pt.start, !LV.isFilm); if (PL.playing) listenPlay(pt.start); } else if (LV.mode === 'sentence') { stopAll(); LV.drill = null; LV.hf = null; LV.cur = pt.start; renderBody(); } else { LV.cur = pt.start; renderBody(); } if (LV.isFilm) cineSync(LV.cur); return; }
     if (d.l === 'cine-en') { LV.cineEn = !LV.cineEn; prefs().filmSubs = LV.cineEn; save(); cineRefresh(); announce(LV.cineEn ? 'Đã bật phụ đề' : 'Đã tắt phụ đề'); return; }
@@ -1254,23 +1258,23 @@ function heroPlay() {
   const p = prog(LV.L.id);
   if (!LV.started) {
     LV.started = true;
-    if (prefs().blindFirst && !p.listens && !LV.unlocked && !LV.isNews) LV.blindNow = true;
+    if (prefs().blindFirst && L.strand !== 'song' && !p.listens && !LV.unlocked && !LV.isNews) LV.blindNow = true;
     LV.unlocked = true;
-    $('#hero')?.classList.add('mini'); $('#cine')?.classList.add('started');
+    $('#cine')?.classList.add('started');
     renderBody();
   }
   listenPlay(LV.cur >= LV.L.flat.length - 1 ? 0 : LV.cur);
 }
 function listenPlay(from) {
   const L = LV.L;
-  if (!LV.started) { LV.started = true; LV.unlocked = true; $('#hero')?.classList.add('mini'); $('#cine')?.classList.add('started'); renderBody(); }
+  if (!LV.started) { LV.started = true; LV.unlocked = true; $('#cine')?.classList.add('started'); renderBody(); }
   const p = prog(L.id); if (p.status === 'new') { p.status = 'started'; p.lastAt = dayKey(); logDay({ lesson: L.id }); save(); }
   playSeq(L, from, L.flat.length - 1, { ...popts(), onDone: listenDone });
 }
 function listenDone() {
   const p = prog(LV.L.id); p.listens = (p.listens || 0) + 1; p.lastAt = dayKey(); save();
   if (LV.blindNow) {
-    const box = openPop(null, `<h3>Bật phụ đề và nghe lại?</h3><p class="muted" style="margin-top:8px">Nghe lại một lần có chữ để xem chỗ nào chưa nghe ra.</p>
+    const box = openPop(null, `<h3>Nghe lại, lần này có chữ?</h3>
       <div class="dlg-stack"><button class="btn lg block" data-c="re">${I('replay')}Nghe lại có phụ đề</button><button class="btn sec lg block" data-c="sh">Sang phần nói theo</button><button class="link" data-c="later">Để sau</button></div>`, { center: true, cls: 'dlg' });
     box.onclick = e => { const b = e.target.closest('[data-c]'); if (!b) return; closeLayer(); LV.blindNow = false; LV.showSubs = true; if (b.dataset.c === 're') { renderBody(); listenPlay(0); } else if (b.dataset.c === 'sh') setMode('sentence'); else renderBody(); };
   }
@@ -1313,7 +1317,7 @@ function renderBody() {
   const b = $('#lbody'); if (!b) return;
   $('#player-slot').innerHTML = '';
   const ex = $('#tab-extra'); if (ex) ex.innerHTML = '';
-  if (LV.mode !== 'listen') $('#hero')?.classList.add('mini');
+  $('#hero')?.classList.toggle('mini', LV.mode !== 'listen'); { const ls = $('.lesson'); if (ls) ls.dataset.mode = LV.mode; }
   if (LV.mode === 'listen') { b.innerHTML = `<div class="tr ${LV.unlocked || LV.started ? '' : 'locked'} ${PL.playing ? 'playing' : ''}" id="tr">${trHTML()}</div>`; renderPlayer(); hl(LV.cur, false); }
   else if (LV.mode === 'sentence') renderSentenceMode(b);
   else renderWholeMode(b);
@@ -1321,14 +1325,14 @@ function renderBody() {
 function trHTML() {
   const L = LV.L; const n = L.flat.length;
   if (LV.blindNow || !LV.showSubs) {
-    return `<div class="blind"><b>${LV.blindNow ? 'Lần đầu nghe chưa xem chữ' : 'Phụ đề đang tắt'}</b><p class="muted small" style="margin-top:4px">${LV.blindNow ? 'Nghe trước, đoán xem bài nói gì.' : 'Bật lại bằng nút phụ đề bên dưới.'}</p>
+    return `<div class="blind"><b>${LV.blindNow ? 'Nghe trước, đọc sau' : 'Phụ đề đang tắt'}</b><p class="muted small" style="margin-top:4px">${LV.blindNow ? 'Thử đoán xem bài nói về điều gì.' : ''}</p>
       <div class="dots" id="blind-dots">${L.flat.map((_, i) => `<i class="${i < LV.cur ? 'past' : i === LV.cur ? 'on' : ''}"></i>`).join('')}</div><p class="small faint" id="blind-count">Câu ${LV.cur + 1}/${n}</p>
       <button class="btn ghost sm" data-l="subs-on" style="margin-top:8px">${I('subs')}Hiện phụ đề</button></div>`;
   }
-  const blocks = L.multiSpk; /* dialogue keeps one line per turn; everything else reads as flowing paragraphs */
+  const blocks = L.multiSpk || L.strand === 'song'; /* dialogue keeps one line per turn; everything else reads as flowing paragraphs */
   let h = '';
   L.parts.forEach((p, pi) => {
-    if (L.parts.length > 1) h += LV.isNews ? (p.title ? `<h3 class="subh">${esc(p.title)}</h3>` : '') : `<p class="part-h">${LV.isFilm ? 'Cảnh' : 'Phần'} ${pi + 1}${p.title ? ' · ' + esc(p.title) : ''}</p>`;
+    if (L.parts.length > 1) h += LV.isNews ? (p.title ? `<h3 class="subh">${esc(p.title)}</h3>` : '') : `<p class="part-h">${trStr(LV.isFilm ? 'Cảnh' : 'Phần')} ${pi + 1}${p.title ? ' · ' + esc(p.title) : ''}</p>`;
     if (blocks) {
       let last = null;
       p.sentences.forEach((_, li) => {
@@ -1345,7 +1349,7 @@ function trHTML() {
       flush(); h += '</div>';
     }
   });
-  const lock = !(LV.unlocked || LV.started) ? `<div class="lockmsg"><p>Bấm ${I('play', 'ic-s')} trên ảnh để nghe trước, phụ đề sẽ hiện theo.</p><div class="row"><button class="link" data-l="read-first">Đọc trước</button></div></div>` : '';
+  const lock = !(LV.unlocked || LV.started) ? `<div class="lockmsg"><p>Bấm ${I('play', 'ic-s')} để nghe trước.</p><div class="row"><button class="link" data-l="read-first">Xem chữ ngay</button></div></div>` : '';
   return `${lock}<div class="tr-body ${blocks ? 'blocks' : ''} ${LV.showVi ? 'allvi' : ''}">${h}</div>`;
 }
 /* one sentence: inline text + subtle translate button; its Vietnamese opens beneath it */
@@ -1353,7 +1357,7 @@ function sentHTML(L, gi) {
   const s = L.flat[gi], open = LV.showVi || (LV.txOpen && LV.txOpen.has(gi));
   const lab = LANG === 'en' ? 'Translate this sentence' : 'Dịch câu này';
   const tx = s.vi ? `<button class="tx ${open ? 'on' : ''}" data-tx="${gi}" aria-label="${lab}" aria-expanded="${open}" title="${lab}">${I('translate')}</button>` : '';
-  return `<span class="s" id="s-${gi}" data-gi="${gi}">${sentInner(L, gi)}</span>${tx}${open && s.vi ? `<span class="vi-l" id="vi-${gi}" lang="vi">${esc(s.vi)}</span>` : ''}`;
+  return `<span class="s" id="s-${gi}" data-gi="${gi}">${sentInner(L, gi)}${s.hv_line ? `<small class="hv-l" lang="vi">${esc(s.hv_line)}</small>` : ''}</span>${tx}${open && s.vi ? `<span class="vi-l" id="vi-${gi}" lang="vi">${esc(s.vi)}</span>` : ''}`;
 }
 function redrawTr() { const tr = $('#tr'); if (!tr) return; const y = scrollY; tr.innerHTML = trHTML(); hl(LV.cur, false); scrollTo(0, y); }
 function toggleTx(gi) {
@@ -1381,8 +1385,8 @@ function renderPlayer() {
     <div class="pmid"><small id="p-txt"></small><div class="ptrack" id="p-track" role="slider" aria-label="Vị trí trong bài" tabindex="0"><i id="p-bar"></i></div></div>
     <span class="pspace"></span>
     <div class="pills">
-      <button class="pill" data-p="speed" aria-label="Tốc độ" aria-haspopup="true">${I('speed')}<span id="p-rate">${LV.rate}x</span></button>
-      <button class="pill" data-p="voice" aria-label="Giọng đọc" aria-haspopup="true">${I('voice')}<span class="vn">${esc(voiceLabel(LV.voice))}</span></button>
+      <button class="pill" data-p="speed" aria-label="Tốc độ" aria-haspopup="true"><span id="p-rate">${LV.rate}x</span></button>
+      <button class="pill" data-p="voice" aria-label="Giọng đọc" aria-haspopup="true">${I('voice')}</button>
       <button class="pill" data-p="aa" aria-label="Phụ đề" aria-haspopup="true">${I('subs')}</button>
     </div>
     <button class="pb kbd" data-p="kbd" aria-label="Phím tắt">${I('kbd')}</button>
@@ -1422,7 +1426,7 @@ function voicePop(anchor) {
     const tr = e.target.closest('[data-try]');
     if (tr) { const v = tr.dataset.try; const gi = LV.cur; const tk = trackFor(LV.L, v, gi); if (tk) { playClip(tk.file, tk.span[0], Math.min(tk.span[1], tk.span[0] + 2.2), LV.rate); } else sayText(LV.L.flat[gi].en.split(' ').slice(0, 6).join(' '), LV.rate); return; }
     const o = e.target.closest('[data-v]'); if (!o) return;
-    const was = PL.playing; LV.voice = o.dataset.v; if (!['cast', 'claude'].includes(LV.voice)) { prefs().voice = LV.voice; save(); }
+    const was = PL.playing; LV.voice = o.dataset.v; if (!['cast', 'claude', 'song'].includes(LV.voice)) { prefs().voice = LV.voice; save(); }
     closeLayer(); const vn = $('.pill .vn'); if (vn) vn.textContent = voiceLabel(LV.voice); updatePlayer(0);
     if (was) listenPlay(LV.cur);
   };
@@ -1433,7 +1437,7 @@ function aaPop(anchor) {
   const subs = LV.showSubs && !LV.blindNow;
   const box = openPop(anchor, `<p class="ph">Phụ đề</p>
     <label class="sw"><span>Hiện phụ đề</span><span class="switch"><input type="checkbox" id="aa-subs" ${subs ? 'checked' : ''}></span></label>
-    <label class="sw"><span>Hiện bản dịch<small class="faint" style="display:block;font-size:12px">Nghĩa tiếng Việt dưới mỗi câu</small></span><span class="switch"><input type="checkbox" id="aa-vi" ${LV.showVi && subs ? 'checked' : ''} ${subs ? '' : 'disabled'}></span></label>${P.han ? `<label class="sw"><span>Hiện pinyin</span><span class="switch"><input type="checkbox" id="aa-py" ${prefs().showPy !== false ? 'checked' : ''}></span></label>` : ''}`);
+    <label class="sw"><span>Hiện bản dịch</span><span class="switch"><input type="checkbox" id="aa-vi" ${LV.showVi && subs ? 'checked' : ''} ${subs ? '' : 'disabled'}></span></label>${P.han ? `<label class="sw"><span>Hiện pinyin</span><span class="switch"><input type="checkbox" id="aa-py" ${prefs().showPy !== false ? 'checked' : ''}></span></label>` : ''}`);
   $('#aa-subs', box).onchange = e => { setSubs(e.target.checked); const vi = $('#aa-vi', box); vi.disabled = !e.target.checked; if (!e.target.checked) vi.checked = false; };
   $('#aa-vi', box).onchange = e => setVi(e.target.checked);
   const py = $('#aa-py', box); if (py) py.onchange = e => { prefs().showPy = e.target.checked; save(); applyPy(); };
@@ -1453,7 +1457,7 @@ function phraseAudio(k, which) {
 }
 function toggleSave(k) {
   const L = LV.L, id = `${L.id}:${k}`;
-  if (ST.notebook[id]) { delete ST.notebook[id]; toast('Đã bỏ khỏi Sổ tay.'); } else { addCard(L, k, 'user'); toast('Đã lưu vào Sổ tay.'); }
+  if (ST.notebook[id]) { delete ST.notebook[id]; toast('Đã bỏ khỏi Từ vựng.'); } else { addCard(L, k, 'user'); toast('Đã lưu vào Từ vựng.'); }
   save(); refreshPhrases();
 }
 function openPhrase(k, anchor) {
@@ -1466,7 +1470,7 @@ function openPhrase(k, anchor) {
     ${p.note ? `<div class="phx-sec"><b>Ghi chú</b>${esc(p.note)}</div>` : ''}
     ${exs.length ? `<div class="phx-sec"><b>Ví dụ</b>${exs.map(x => `<div class="phx-ex"><p>${x.py ? hanHTML(x.en, x.py) : esc(x.en)}</p><button class="ib" data-x="ex" aria-label="Nghe ví dụ">${I('spk')}</button>${x.vi ? `<small>${esc(x.vi)}</small>` : ''}</div>`).join('')}</div>` : ''}
     ${p._gi != null && L.flat[p._gi] ? `<div class="phx-sec"><b>Trong bài</b><div class="phx-ex"><p>${sentText(L.flat[p._gi])}</p><button class="ib" data-x="ctx" aria-label="Nghe câu trong bài">${I('spk')}</button>${L.flat[p._gi].vi ? `<small>${esc(L.flat[p._gi].vi)}</small>` : ''}</div></div>` : ''}
-    <div class="phx-acts half"><button class="btn sec" data-x="save">${I(isSaved(L.id, k) ? 'saved' : 'bookmark')}${isSaved(L.id, k) ? 'Đã lưu' : 'Lưu vào sổ'}</button><button class="btn" data-x="speak">${I('mic')}Luyện nói</button></div>
+    <div class="phx-acts half"><button class="btn sec" data-x="save">${I(isSaved(L.id, k) ? 'saved' : 'bookmark')}${isSaved(L.id, k) ? 'Đã lưu' : 'Lưu'}</button><button class="btn" data-x="speak">${I('mic')}Luyện nói</button></div>
     <div id="phx-res"></div>`;
   $$('.ph-u.open').forEach(x => x.classList.remove('open'));
   if (anchor && anchor.classList.contains('ph-u')) anchor.classList.add('open');
@@ -1484,7 +1488,7 @@ function openPhrase(k, anchor) {
     if (x === 'w') phraseAudio(k, 'w');
     if (x === 'ex') phraseAudio(k, 'ex');
     if (x === 'ctx') playSeq(L, p._gi, p._gi, { voice: LV.voice, rate: LV.rate });
-    if (x === 'save') { if (!isSaved(L.id, k)) { addCard(L, k, 'user'); save(); b.innerHTML = I('saved') + 'Đã lưu'; refreshPhrases(); } else { toggleSave(k); b.innerHTML = I('bookmark') + 'Lưu vào sổ'; } }
+    if (x === 'save') { if (!isSaved(L.id, k)) { addCard(L, k, 'user'); save(); b.innerHTML = I('saved') + 'Đã lưu'; refreshPhrases(); } else { toggleSave(k); b.innerHTML = I('bookmark') + 'Lưu'; } }
     if (x === 'speak') quickSpeak(p.w, $('#phx-res', box));
   };
 }
@@ -1548,7 +1552,7 @@ function newDrill(L, list, opts = {}) { return { L, list, pos: 0, phase: 'idle',
 function drillVoice(SH) { return SH.voice || LV.voice; }
 function renderSentenceMode(b) {
   const ex = $('#tab-extra');
-  if (ex) ex.innerHTML = `<label class="switch" title="Tự chạy"><input type="checkbox" id="auto-sw" ${LV.auto ? 'checked' : ''}><span>Tự động</span></label><span class="spacer"></span>${speedSegHTML()}${LV.auto ? `<button class="ib gearbtn" data-hf="settings" aria-label="Cài đặt tự chạy">${I('gear')}</button>` : ''}`;
+  if (ex) ex.innerHTML = `<label class="switch" title="Tự chuyển câu"><input type="checkbox" id="auto-sw" ${LV.auto ? 'checked' : ''}><span>Tự động</span></label><span class="spacer"></span>${speedSegHTML()}${LV.auto ? `<button class="ib gearbtn" data-hf="settings" aria-label="Cài đặt tự chuyển câu">${I('gear')}</button>` : ''}`;
   const sg = ex && $('.spdseg', ex); if (sg) sg.onclick = e => { const o = e.target.closest('[data-sr]'); if (o) setRate(+o.dataset.sr); };
   const sw = $('#auto-sw'); if (sw) sw.onchange = () => { LV.auto = sw.checked; if (LV.hf) LV.hf.abort = true; LV.hf = null; LV.drill = null; stopAll(); renderBody(); };
   const gs = ex && $('[data-hf=settings]', ex); if (gs) gs.onclick = () => hfSettingsPop(gs);
@@ -1561,7 +1565,7 @@ function renderSentenceMode(b) {
   b.innerHTML = '<div class="shw" id="shw"></div>'; drawDrill();
 }
 function speedSegHTML() {
-  return `<div class="spdseg" role="radiogroup" aria-label="Tốc độ">${I('speed', 'ic-s')}${SPEEDS.map(r => `<button role="radio" data-sr="${r}" aria-checked="${LV.rate === r}">${String(r).replace(/^0\./, '.')}${r === 1 ? 'x' : ''}</button>`).join('')}</div>`;
+  return `<div class="spdseg" role="radiogroup" aria-label="Tốc độ">${SPEEDS.map(r => `<button role="radio" data-sr="${r}" aria-checked="${LV.rate === r}">${String(r).replace(/^0\./, '.')}${r === 1 ? 'x' : ''}</button>`).join('')}</div>`;
 }
 function drawDrill(SH = LV.drill, host = $('#shw')) {
   if (!SH || !host) return;
@@ -1571,19 +1575,19 @@ function drawDrill(SH = LV.drill, host = $('#shw')) {
   const best = g => { const v = SH.best[g]; return v == null ? '' : scoreCls(v); };
   const canL = platform.canListen(), canR = platform.canRecord();
   const showVi = SH.showVi != null ? SH.showVi : LV.showVi;
-  const spk = L.multiSpk && s.speaker ? `<span class="spk c${(L.spkIdx[s.speaker] || 0) % 3}" style="font:600 12px var(--ui);text-transform:uppercase;letter-spacing:.04em">${esc(L.spkName(s.speaker))}</span> · ` : '';
+  const spk = L.multiSpk && s.speaker ? `<span class="spk c${(L.spkIdx[s.speaker] || 0) % 3}" >${esc(L.spkName(s.speaker))}</span> · ` : '';
   host.innerHTML = `<div class="sh-top"><span class="count">Câu ${SH.pos + 1}/${n}</span><div class="sh-dots">${SH.list.map((g, i) => `<i class="${i === SH.pos ? 'cur' : best(g)}" data-d="go" data-i="${i}" title="Câu ${i + 1}"></i>`).join('')}</div></div>
   <div class="card shcard">
     <p class="num">${spk}${s.srcTitle ? esc(s.srcTitle) : L.parts.length > 1 ? `${L.isFilm ? 'Cảnh' : 'Phần'} ${s.pi + 1}` : ''}</p>
     <p class="big">${L.virtual ? sentText(s) : sentInner(L, gi)}</p>
     ${showVi && s.vi ? `<p class="vi">${esc(s.vi)}</p>` : ''}
     <div class="sh-acts">
-      <button class="btn sec" data-d="model" aria-label="Nghe mẫu">${I('spk')}<span>Nghe mẫu</span></button>
+      <button class="btn sec" data-d="model" aria-label="Nghe mẫu">${I('spk')}</button>
       ${canL || canR ? `<button class="recbtn ${SH.phase === 'rec' ? 'on' : ''}" data-d="rec" aria-label="${SH.phase === 'rec' ? 'Dừng và chấm' : 'Ghi âm'}">${I(SH.phase === 'rec' ? 'stop' : 'mic')}</button>` : ''}
-      <button class="btn sec" data-d="slow" aria-label="Nghe chậm 0.75x">${I('speed')}<span>Nghe chậm</span></button>
+      <button class="btn sec" data-d="slow" aria-label="Nghe chậm 0.75x"><span>0.75x</span></button>
     </div>
-    ${canL ? `<p class="live">${esc(SH.phase === 'rec' ? (SH.live || 'Đang nghe… đọc theo câu trên. Bấm lại để chấm.') : r ? '' : 'Nghe mẫu, rồi bấm micro và đọc theo.')}</p>`
-      : `<div class="typed"><p class="small muted">${canR ? 'Nút micro dùng để ghi âm và nghe lại. Muốn chấm điểm, bấm vào ô dưới rồi nói bằng micro bàn phím.' : 'Bấm vào ô dưới, nói bằng micro bàn phím rồi bấm Chấm điểm.'}</p>
+    ${canL ? `<p class="live">${esc(SH.phase === 'rec' ? (SH.live || 'Đang nghe… Bấm lại để chấm.') : r ? '' : 'Nghe mẫu, rồi bấm micro và đọc theo.')}</p>`
+      : `<div class="typed"><p class="small muted">${canR ? 'Muốn chấm điểm, bấm vào ô dưới rồi nói bằng micro bàn phím.' : 'Bấm vào ô dưới, nói bằng micro bàn phím rồi bấm Chấm điểm.'}</p>
         <textarea class="input" id="said-in" placeholder="Nói hoặc gõ câu bạn vừa đọc" aria-label="Câu bạn vừa đọc">${esc(SH.said)}</textarea><div class="row"><button class="btn" data-d="typed">Chấm điểm</button></div></div>`}
     ${r ? `<div class="res ${r.pct >= 85 ? 'good' : r.pct >= 70 ? 'mid' : 'bad'}">
       <div class="sc"><b>${r.pct}</b><span>${r.pct >= 85 ? 'Rõ và đủ từ' : r.pct >= 70 ? 'Gần đúng' : 'Luyện thêm câu này'}</span></div>
@@ -1591,7 +1595,7 @@ function drawDrill(SH = LV.drill, host = $('#shw')) {
       ${r.wrong.length ? `<div class="fixes">${r.wrong.slice(0, 5).map(w => `<div class="fix"><b>${esc(w)}</b><span>${esc(wordHint(w))}</span><button class="ib sm" data-word="${esc(w)}" aria-label="Nghe ${esc(w)}">${I('spk')}</button><button class="ib sm" data-wslow="${esc(w)}" aria-label="Nghe chậm ${esc(w)}">${I('speed')}</button></div>`).join('')}</div>` : ''}
       ${r.said ? `<p class="heard">Máy nghe được: “${esc(r.said)}”</p>` : ''}
       <div class="row">${SH.blob ? `<button class="btn sec sm" data-d="mine">${I('play')}Giọng mình</button>` : ''}<button class="btn sec sm" data-d="again">${I('replay')}Thử lại</button><span class="spacer"></span><button class="btn sm" data-d="next">${SH.pos === n - 1 ? 'Xem kết quả' : 'Câu tiếp'}${I('right')}</button></div></div>` : ''}
-    <p class="note">Điểm cho biết máy nghe đúng bao nhiêu từ, chưa chấm được từng âm.</p>
+    ${r ? '<p class="note">Điểm tính theo từ, chưa chấm từng âm.</p>' : ''}
   </div>`;
   host.onclick = e => {
     const b = e.target.closest('[data-d],[data-word],[data-wslow]'); if (!b) return;
@@ -1663,10 +1667,10 @@ async function drillNext(SH) {
 function newHF(L, list, mode, extra = {}) { return { L, list: list.length ? list : L.flat.map(s => s.gi), mode, state: 'ready', pos: 0, ci: 0, phase: 'model', finals: [], win: {}, results: null, paused: false, abort: false, ...extra }; }
 function hfSettingsPop(anchor) {
   const p = prefs();
-  const box = openPop(anchor, `<p class="ph">Rảnh tay</p>
+  const box = openPop(anchor, `<p class="ph">Tự chuyển câu</p>
     <div class="sw"><span>Thời gian dừng</span><div class="seg">${[1, 1.2, 1.5].map(f => `<button data-f="${f}" aria-pressed="${p.pauseFactor === f}">×${f}</button>`).join('')}</div></div>
     <div class="sw"><span>Lặp mỗi câu</span><div class="seg">${[1, 2].map(f => `<button data-rp="${f}" aria-pressed="${p.repeat === f}">${f} lần</button>`).join('')}</div></div>
-    <label class="sw"><span>Phát tiếp ngay khi tôi nói xong</span><span class="switch"><input type="checkbox" id="hf-sil" ${p.advanceOnSilence ? 'checked' : ''} ${platform.canListen() ? '' : 'disabled'}></span></label>`, { below: true });
+    <label class="sw"><span>Chuyển câu khi tôi nói xong</span><span class="switch"><input type="checkbox" id="hf-sil" ${p.advanceOnSilence ? 'checked' : ''} ${platform.canListen() ? '' : 'disabled'}></span></label>`, { below: true });
   box.onclick = e => { const b = e.target.closest('[data-f],[data-rp]'); if (!b) return; if (b.dataset.f) p.pauseFactor = +b.dataset.f; if (b.dataset.rp) p.repeat = +b.dataset.rp; save(); $$('[data-f]', box).forEach(x => x.setAttribute('aria-pressed', String(+x.dataset.f === p.pauseFactor))); $$('[data-rp]', box).forEach(x => x.setAttribute('aria-pressed', String(+x.dataset.rp === p.repeat))); if (LV.hf?.state === 'ready') drawHF(); };
   $('#hf-sil', box).onchange = e => { p.advanceOnSilence = e.target.checked; save(); };
 }
@@ -1680,11 +1684,11 @@ function drawHF(H = LV.hf, host = H?.host || $('#shw')) {
   if (H.state === 'done') { host.innerHTML = resultsHTML(H.results); bindResults(host, H.results); return; }
   if (H.state === 'ready') {
     const flow = H.mode === 'flow';
-    host.innerHTML = `<div class="card hf-start"><h3>${flow ? 'Nói theo liền một lượt' : 'Nói theo từng câu, tự chạy'}</h3>
-      <ul>${flow ? `<li>Bài phát liền một mạch, bạn nói theo ngay sau người đọc.</li><li>Hết bài, máy chấm từng câu.</li>` : `<li>Máy phát một câu, tự dừng ×${p.pauseFactor} thời lượng câu để bạn nói lại.</li><li>Câu dài được chia thành đoạn ngắn.</li><li>Điểm hiện khi hết bài.</li>`}</ul>
+    host.innerHTML = `<div class="card hf-start"><h3>${flow ? 'Nói theo cả bài' : 'Nói theo từng câu'}</h3>
+      <ul>${flow ? `<li>Bài phát liền một mạch, bạn nói theo ngay sau người đọc.</li><li>Hết bài, máy chấm từng câu.</li>` : `<li>Máy đọc một câu, rồi dừng ×${p.pauseFactor} độ dài câu để bạn nói lại.</li><li>Điểm hiện khi hết bài.</li>`}</ul>
       ${!platform.canListen() ? `<p class="small" style="color:var(--mid)">Máy này chưa chấm được giọng nói. Bạn vẫn luyện được, chỉ không có điểm.</p>` : ''}
       ${platform.canRecord() ? `<p class="small muted">Giọng của bạn được ghi lại để so với giọng mẫu.</p>` : ''}
-      <p class="small muted">${H.list.length} câu${H.label ? ' · ' + esc(H.label) : ''} · Space để tạm dừng.</p>
+      
       <div class="row"><button class="btn lg" data-h="start">${I('play')}Bắt đầu</button>${flow ? '' : `<button class="btn ghost" data-h="settings">${I('gear')}Tuỳ chọn</button>`}</div></div>`;
   } else {
     const gi = H.list[Math.min(H.pos, H.list.length - 1)], s = L.flat[gi];
@@ -1699,7 +1703,7 @@ function drawHF(H = LV.hf, host = H?.host || $('#shw')) {
         <p class="stage">${H.paused ? 'Đã tạm dừng' : H.mode === 'flow' ? 'Nói theo' : you ? 'Đến lượt bạn' : 'Nghe mẫu'}</p>
         ${showText ? `<p class="big">${big}</p>` : `<p class="muted">Phụ đề đang tắt</p>`}
         ${LV.showVi && s.vi && H.mode !== 'flow' ? `<p class="vi">${esc(s.vi)}</p>` : ''}
-        ${nxt && showText ? `<p class="faint" style="font-family:var(--serif);font-size:17px">${esc(nxt)}</p>` : ''}
+        ${nxt && showText ? `<p class="faint" >${esc(nxt)}</p>` : ''}
         ${H.mode === 'flow' ? ringSVG(1, 'listen', 'mic') : ringSVG(you ? 1 : 0, you ? '' : 'idle', you ? 'mic' : 'headphones')}
         ${H.mode === 'step' ? `<div class="cdbar ${you ? 'on' : ''}"><i id="cd-fill"></i></div>` : ''}
         <p class="turn" id="hf-turn">${H.paused ? '' : you ? 'Nói lại câu trên' : H.mode === 'flow' ? (H.lisOn ? 'Đang nghe bạn nói' : '') : ''}</p>
@@ -1817,7 +1821,7 @@ function resultsHTML(R) {
   const low = scored.filter(r => r.pct < 70).length;
   const band = a == null ? 'na' : a >= 80 ? 'hi' : a >= 50 ? 'md' : 'lo';
   const C = 2 * Math.PI * 34;
-  return `<div class="card results"><div class="avg"><span class="scorering ${band}"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" class="bg"/><circle cx="40" cy="40" r="34" class="fg" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - (a || 0) / 100)}"/></svg><b>${a == null ? '–' : a}</b></span><span><b style="font-size:17px">Kết quả${R.label ? ' · ' + esc(R.label) : ''}</b><span class="muted small" style="display:block">${a == null ? 'Lần này không có điểm vì máy chưa nghe được giọng nói.' : low ? `${low} câu cần luyện thêm. Bấm một câu để nghe mẫu rồi giọng bạn.` : 'Tất cả các câu đều từ 70 điểm. Bấm một câu để nghe lại.'}</span></span></div>
+  return `<div class="card results"><div class="avg"><span class="scorering ${band}"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="34" class="bg"/><circle cx="40" cy="40" r="34" class="fg" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - (a || 0) / 100)}"/></svg><b>${a == null ? '–' : a}</b></span><span><b class="t3">Kết quả${R.label ? ' · ' + esc(R.label) : ''}</b><span class="muted small" style="display:block">${a == null ? 'Lần này không có điểm vì máy chưa nghe được giọng nói.' : low ? `${low} câu cần luyện thêm. Bấm một câu để nghe mẫu rồi giọng bạn.` : 'Tất cả các câu đều từ 70 điểm. Bấm một câu để nghe lại.'}</span></span></div>
     <div class="rlist">${rows.map((r, i) => `<button class="rrow" data-rr="${i}"><span class="i">${i + 1}</span><span><p>${sentText(L.flat[r.gi])}</p>${r.said ? `<small>Máy nghe: ${esc(r.said)}</small>` : ''}</span>${scoreChip(r.pct)}</button>`).join('')}</div>
     <div class="acts"><button class="btn sec sm" data-r="again">${I('redo')}Làm lại</button>${L.virtual ? '' : `<button class="btn ghost sm" data-r="listen">Về phần Nghe</button>`}</div>
     ${low ? `<div class="stickybar"><button class="btn" data-r="redo">${I('replay')}Luyện lại câu dưới 70</button><button class="btn sec" data-r="pin">${I('bookmark')}Lưu câu yếu</button></div>` : ''}</div>`;
@@ -1834,7 +1838,7 @@ function bindResults(host, R) {
     }
     const b = e.target.closest('[data-r]'); if (!b) return;
     const low = R.rows.filter(r => r.pct != null && r.pct < 70).map(r => r.gi);
-    if (b.dataset.r === 'pin') { R.rows.filter(r => r.pct != null && r.pct < 70).forEach(r => { const s = R.L.flat[r.gi]; const lid = s.srcLesson || R.L.id, g = s.srcGi ?? r.gi; const p = ST.progress[lid]; if (p?.sentences?.[g]) p.sentences[g].pinned = true; }); save(); toast(`Đã lưu ${low.length} câu vào Sổ tay › Câu cần luyện.`); b.disabled = true; return; }
+    if (b.dataset.r === 'pin') { R.rows.filter(r => r.pct != null && r.pct < 70).forEach(r => { const s = R.L.flat[r.gi]; const lid = s.srcLesson || R.L.id, g = s.srcGi ?? r.gi; const p = ST.progress[lid]; if (p?.sentences?.[g]) p.sentences[g].pinned = true; }); save(); toast(`Đã thêm ${low.length} câu vào mục Câu cần luyện.`); b.disabled = true; return; }
     if (R.restart) { R.restart(b.dataset.r, low); return; }
     if (b.dataset.r === 'listen') { setMode('listen'); return; }
     if (b.dataset.r === 'redo') { if (R.kind === 'drill') { LV.auto = false; LV.drill = newDrill(R.L, low); drawDrill(); } else { LV.hf = newHF(R.L, low, 'step'); LV.auto = true; renderBody(); hfRun(LV.hf); } return; }
@@ -1846,7 +1850,7 @@ function renderWholeMode(b) {
   const L = LV.L, p = prog(L.id), multi = L.parts.length > 1;
   if (LV.hf) { b.innerHTML = '<div class="shw" id="shw"></div>'; drawHF(); return; }
   const allDone = L.parts.every(pt => p.parts?.[pt.id]?.bestScore != null);
-  b.innerHTML = `<div class="shw"><div class="card hf-start"><h3>Nói theo cả bài</h3><p class="muted">Bài phát liền một mạch, bạn nói theo người đọc. Hết bài, máy chấm từng câu.${multi ? ' Làm xong từng phần thì mở được cả bài.' : ''}</p></div>
+  b.innerHTML = `<div class="shw"><div class="card hf-start"><h3>Nói theo cả bài</h3><p class="muted">Nói theo ngay sau người đọc. Hết bài mới chấm điểm.${multi ? '' : ''}</p></div>
     <div class="card parts" style="margin-top:12px">${L.parts.map((pt, i) => { const best = p.parts?.[pt.id]?.bestScore; return `<button class="p" data-wp="${i}"><span class="n">${i + 1}</span><span><b>${multi ? esc(pt.title || 'Phần ' + (i + 1)) : 'Cả bài'}</b><small>${pt.sentences.length} câu${best != null ? '' : ' · chưa làm'}</small></span><span class="r">${best != null ? scoreChip(best) : ''}${I('play', 'ic-s')}</span></button>`; }).join('')}
       ${multi ? `<button class="p" data-wp="all" ${allDone ? '' : 'disabled'}><span class="n">${I(allDone ? 'play' : 'lock', 'ic-xs')}</span><span><b>Cả bài một lượt</b><small>${allDone ? `${L.flat.length} câu` : 'Mở khi xong các phần'}</small></span><span class="r"></span></button>` : ''}</div></div>`;
   b.onclick = e => {
@@ -1890,6 +1894,51 @@ function lessonKey(e) {
 
 function applyPy() { document.documentElement.dataset.py = prefs().showPy === false ? 'off' : 'on'; }
 
+/* ================= tranh nhỏ có màu (48×48): cùng nét mực và màu nước với tranh bài học =================
+   Dùng cho mục chính, chủ đề, dòng cài đặt. Icon nét (ICONS) chỉ dùng trong nút và thao tác.
+   Màu lấy từ --p1…--p6, nét --pink, nên tự đổi theo giao diện sáng/tối. */
+const PW = '<path class="pw" d="M8 11C15 3 32 3 40 9c7 7 7 22 1 29-7 7-24 8-32 3C2 35 2 19 8 11z"/>';
+const PICS = {
+  today: [2, '<rect x="11" y="12.5" width="26" height="25" rx="5" class="f0"/><path d="M11 20.5v-3a5 5 0 0 1 5-5h16a5 5 0 0 1 5 5v3z" class="f3"/><path d="M17.5 9.5v5.5M30.5 9.5v5.5"/><path d="M18.5 29l4 4 7.5-8" class="k"/>'],
+  route: [4, '<path d="M12 39c14 0 22-2 22-8s-20-4-20-11 10-7 17-7" class="rd"/><path d="M12 39c14 0 22-2 22-8s-20-4-20-11 10-7 17-7" stroke-dasharray="2.5 4"/><path d="M33 21V7.5"/><path d="M33 8l-9 3.2 9 3.6z" class="f3"/><circle cx="12" cy="39" r="3" class="fa"/>'],
+  news: [1, '<path d="M34 16h4.5v19a3.5 3.5 0 0 1-3.5 3.5" class="f2"/><path d="M9.5 10H34v25a3.5 3.5 0 0 0 3.5 3.5H13A3.5 3.5 0 0 1 9.5 35z" class="f0"/><path d="M14 15.5h15.500" stroke-width="2.6"/><rect x="14" y="20.500" width="7.500" height="7.500" rx="1" class="f3"/><path d="M25 21.500h5M25 26h5M14 32.500h16"/>'],
+  film: [6, '<rect x="9.500" y="20" width="29" height="19" rx="3.500" class="f1"/><path d="M9.500 19.500l27.500-8.500 1.600 5-26 8z" class="f0"/><path d="M16 17.600l3.600 3.600M23 15.400l3.600 3.600M30 13.200l3.600 3.600"/><path d="M21.500 25.500v8.500l7-4.250z" class="f5"/>'],
+  library: [2, '<rect x="10" y="12" width="7.500" height="26" rx="1.800" class="f1"/><rect x="17.500" y="9" width="8" height="29" rx="1.800" class="f3"/><path d="M27.500 14.500l6.800-1.900 6 23-6.800 1.900z" class="f4"/><path d="M12.500 17h2.500M20 14h3M20 33h3M30.500 19l4-1"/><path d="M7 38.500h33"/>'],
+  vocab: [5, '<rect x="13" y="11" width="24" height="27" rx="4.500" transform="rotate(10 25 25)" class="f1"/><rect x="11" y="10.500" width="24" height="27" rx="4.500" transform="rotate(-5 23 24)" class="f0"/><text x="23" y="28.500" transform="rotate(-5 23 24)">__G__</text><circle cx="35.500" cy="10.500" r="3.200" class="fa"/>'],
+  pron: [3, '<path d="M7.500 25c4-6 8-9.500 11-9.500 2 0 2.800 1.500 4.500 1.500s2.500-1.500 4.500-1.500c3 0 7 3.500 11 9.500-4 6-9 9.500-15.500 9.500S11.500 31 7.500 25z" class="f3"/><path d="M12 25c4-2 7.500-2.500 11-2.500S30 23 34 25c-3.500 3-7 4-11 4s-7.500-1-11-4z" class="f0"/><path d="M40 12.500l2.500-3M36 9l1-3.500M43 17l3.200-1"/>'],
+  review: [4, '<rect x="15" y="14" width="18" height="21" rx="3.500" class="f0"/><path d="M20 24.500l3.200 3.200 5.300-6" class="k"/><path d="M9.500 28C8 17 14 8.500 24 8M38.500 20C40 31 34 39.500 24 40"/><path d="M20.500 4.500L24.500 8l-4 3.500M27.500 36.500L23.500 40l4 3.500"/>'],
+  work: [2, '<path d="M18 16v-3.500a2.500 2.500 0 0 1 2.500-2.500h7a2.500 2.500 0 0 1 2.500 2.500V16"/><rect x="8.500" y="16" width="31" height="22" rx="4" class="f2"/><path d="M8.500 25.500c10 4 21 4 31 0"/><rect x="21.500" y="24.500" width="5" height="5.500" rx="1.200" class="f5"/>'],
+  life: [3, '<path d="M11 19h22v11a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8z" class="f1"/><path d="M33 22h2.500a4.500 4.500 0 0 1 0 9.500H33"/><path d="M8 41h29"/><path d="M18 14.500c-2.500-2.500 2-4 0-7M25.500 14.500c-2.500-2.500 2-4 0-7"/>'],
+  talk: [1, '<path d="M14 28h20l-3 11H17z" class="f2"/><path d="M11.500 28h25"/><path d="M24 28v-8"/><rect x="20" y="8" width="8" height="13" rx="4" class="f3"/><path d="M33 12c1.500 1.500 1.500 4 0 5.500M37 9c3 3 3 8.500 0 11.500M15 12c-1.500 1.500-1.500 4 0 5.500M11 9c-3 3-3 8.500 0 11.500"/>'],
+  drama: [6, '<path d="M11 9h17a4 4 0 0 1 4 4v7.500a4 4 0 0 1-4 4H18l-5.500 4.500v-4.500H11a4 4 0 0 1-4-4V13a4 4 0 0 1 4-4z" class="f5"/><path d="M36 20.500h1a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4h-1v4.500l-5.500-4.500H22a4 4 0 0 1-4-4v-1.500" class="f1"/><path d="M13 14.500h12M13 19h7"/>'],
+  rhythm: [5, '<path d="M18.500 33V12.500L35 9v20.500"/><path d="M18.500 18L35 14.500"/><ellipse cx="14.500" cy="33.500" rx="5" ry="4" transform="rotate(-18 14.500 33.500)" class="f3"/><ellipse cx="31" cy="30" rx="5" ry="4" transform="rotate(-18 31 30)" class="f1"/><path d="M8 14l3 1.500M39.500 36l-3-1"/>'],
+  song: [5, '<path d="M18.500 33V12.500L35 9v20.500"/><path d="M18.500 18L35 14.500"/><ellipse cx="14.500" cy="33.500" rx="5" ry="4" transform="rotate(-18 14.500 33.500)" class="f3"/><ellipse cx="31" cy="30" rx="5" ry="4" transform="rotate(-18 31 30)" class="f1"/><path d="M8 14l3 1.500M39.500 36l-3-1"/>'],
+  schedule: [1, '<circle cx="24" cy="25" r="14" class="f0"/><path d="M24 25V11a14 14 0 0 1 14 14z" class="f5"/><path d="M24 16v9l6 3.500" stroke-width="2.200"/><path d="M11.500 12.500l4-3.500M36.500 12.500l-4-3.500"/>'],
+  level: [4, '<rect x="9" y="29" width="7.500" height="9.500" rx="1.500" class="f4"/><rect x="20" y="21" width="7.500" height="17.500" rx="1.500" class="f1"/><rect x="31" y="12" width="7.500" height="26.500" rx="1.500" class="f2"/><path d="M10 21l9-8M19.500 17v-4.500h-4.500"/>'],
+  test: [3, '<rect x="11" y="11" width="26" height="29" rx="4" class="f0"/><rect x="18" y="7.500" width="12" height="7" rx="2.500" class="f2"/><path d="M16 21.500l2 2 3.500-4M16 31l2 2 3.500-4" class="k"/><path d="M26 22h6M26 31.500h6"/>'],
+  lang: [1, '<path d="M12 9.500h24a5 5 0 0 1 5 5V29a5 5 0 0 1-5 5H24l-8 6.500V34h-4a5 5 0 0 1-5-5V14.500a5 5 0 0 1 5-5z" class="f0"/><text x="24" y="27.500" font-size="14">__G__</text>'],
+  voice: [6, '<path d="M9 20.500v8h5.500L24 36V13l-9.500 7.500z" class="f2"/><path d="M29.500 19.500c2.500 2.500 2.500 7.500 0 10M34 15c5 5 5 14 0 19"/>'],
+  translate: [5, '<rect x="8" y="9.500" width="32" height="13" rx="4" class="f0"/><rect x="8" y="26.500" width="32" height="13" rx="4" class="f1"/><path d="M13.500 16h21M13.500 33h14"/>'],
+  ear: [2, '<path d="M10 29v-5a14 14 0 0 1 28 0v5"/><rect x="7.500" y="26" width="8" height="13" rx="3.500" class="f3"/><rect x="32.500" y="26" width="8" height="13" rx="3.500" class="f3"/>'],
+  auto: [4, '<circle cx="24" cy="24" r="14.500" class="f0"/><path d="M20 17.500v13l10.500-6.500z" class="f2"/>'],
+  globe: [4, '<circle cx="24" cy="24" r="15" class="f1"/><path d="M9 24h30M24 9c4.500 4 6.500 9 6.500 15S28.500 35 24 39c-4.500-4-6.500-9-6.500-15S19.500 13 24 9z"/>'],
+  data: [2, '<path d="M9 21h30v14a4 4 0 0 1-4 4H13a4 4 0 0 1-4-4z" class="f2"/><path d="M9 21l4-7h5M39 21l-4-7h-5"/><path d="M24 7v17M19.500 20l4.500 4.500 4.500-4.500"/>'],
+  pinyin: [5, '<rect x="9.500" y="10" width="29" height="29" rx="5" class="f0"/><text x="24" y="33.500" font-size="15">拼</text><path d="M18 17l6-2.500 6 2.500"/>'],
+  me: [3, '<path d="M10 40c1-8.500 6.500-12.500 14-12.500S37 31.500 38 40z" class="f1"/><circle cx="24" cy="18" r="8.500" class="f2"/><path d="M15.500 17c0-7 4-10 9-10s8.500 3.500 8 9.500c-4 .5-8-1-10-4-1.500 2.500-4 4-7 4.500z" class="fk"/>']
+};
+PICS.film_s = PICS.film;
+const PIC = (n, cls = '') => { const p = PICS[n] || PICS.library; return `<svg class="pico ${cls}" viewBox="0 0 48 48" aria-hidden="true" style="--w:var(--p${p[0]})">${PW}${p[1].replace('__G__', P.glyph)}</svg>`; };
+Object.assign(ICONS, {
+  /* đổi bài: hai thẻ đổi chỗ cho nhau */
+  swap: '<rect x="3.500" y="3.500" width="7.500" height="7.500" rx="2"/><rect x="13" y="13" width="7.500" height="7.500" rx="2"/><path d="M14.500 5.500h2.300a2.700 2.700 0 0 1 2.700 2.700v2M17.400 8.300l2.100 2.100 2.100-2.100"/><path d="M9.500 18.500H7.200a2.700 2.700 0 0 1-2.700-2.700v-2M6.600 15.700l-2.100-2.100-2.100 2.100"/>',
+  /* phát âm: môi và sóng âm (bản cũ trông như con mắt) */
+  pron: '<path d="M3 13.500c2.200-3.400 4.300-5 6-5 1.100 0 1.500.7 2.500.7s1.400-.7 2.500-.7c1.700 0 3.800 1.600 6 5-2.200 3.400-4.900 5.200-8.500 5.200S5.200 16.900 3 13.500z"/><path d="M6.500 13.500c3.300 1 6.700 1 10 0"/><path d="M18 6.500l1.400-1.700M20.800 9l2-.8"/>',
+  /* từ vựng: xấp thẻ từ */
+  notebook: '<path d="M8 6.200V5.800A2.300 2.300 0 0 1 10.300 3.500h7.900a2.300 2.300 0 0 1 2.300 2.300v10a2.300 2.300 0 0 1-2.300 2.300h-.4"/><rect x="3.500" y="6.300" width="13" height="14.200" rx="2.600"/><path d="M7.200 16.200l2.800-6.400 2.800 6.400M8.100 14.200h3.800"/>',
+  cards: '<path d="M8 6.200V5.800A2.300 2.300 0 0 1 10.300 3.500h7.900a2.300 2.300 0 0 1 2.300 2.300v10a2.300 2.300 0 0 1-2.300 2.300h-.4"/><rect x="3.500" y="6.300" width="13" height="14.200" rx="2.600"/><path d="M6.900 13.500l2.300 2.300 4-4.400"/>',
+  lang: '<path d="M5.500 4.500h13a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4.200 3.300v-3.300H5.500a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"/>'
+});
+
 /* ================= round 2: brand, themes, i18n, nav, onboarding, profile, Mentor AI, news ================= */
 const MARK_T = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\">\n <defs><linearGradient id=\"mkg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#4B6BFF\"/><stop offset=\"1\" stop-color=\"#2440D8\"/></linearGradient></defs>\n <rect width=\"512\" height=\"512\" rx=\"120\" fill=\"url(#mkg)\"/>\n <path d=\"M118 150c0-22 18-40 40-40h196c22 0 40 18 40 40v136c0 22-18 40-40 40H246l-74 60v-60h-14c-22 0-40-18-40-40z\" fill=\"#fff\"/>\n <path d=\"M178 208l42 70 42-70\" fill=\"none\" stroke=\"#2F4FEA\" stroke-width=\"30\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n <path d=\"M296 186a62 62 0 0 1 0 84M330 160a100 100 0 0 1 0 136\" fill=\"none\" stroke=\"#2F4FEA\" stroke-width=\"22\" stroke-linecap=\"round\" opacity=\".9\"/>\n <circle cx=\"400\" cy=\"118\" r=\"38\" fill=\"#FF7A59\" stroke=\"#fff\" stroke-width=\"14\"/>\n</svg>"; let mkN = 0; const markSVG = () => MARK_T.replace(/mkg/g, 'mkg' + (++mkN));
 const ART_WELCOME = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 420\" preserveAspectRatio=\"xMidYMax slice\">\n<defs>\n <filter id=\"wInk\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"4\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.4\"/></filter>\n <filter id=\"wWash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"9\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter>\n</defs>\n<rect width=\"640\" height=\"420\" fill=\"#FBF8F1\"/>\n<g filter=\"url(#wWash)\" opacity=\".55\">\n <circle cx=\"512\" cy=\"86\" r=\"46\" fill=\"#F2D48A\"/>\n <path d=\"M40 150 h70 v200 h-70z M118 110 h62 v240 h-62z\" fill=\"#8FB3C9\"/>\n <path d=\"M470 160 h56 v190 h-56z M534 128 h70 v222 h-70z\" fill=\"#D9CBB0\"/>\n <path d=\"M188 196 h48 v154 h-48z\" fill=\"#B7C99A\"/>\n <ellipse cx=\"330\" cy=\"372\" rx=\"290\" ry=\"24\" fill=\"#D9CBB0\"/>\n <path d=\"M296 176 q34-14 64 0 l10 92 q-42 12 -84 0z\" fill=\"#E9B872\"/>\n <path d=\"M300 266 L270 354 L292 357 L318 284 L344 356 L368 356 L350 266z\" fill=\"#8FB3C9\"/>\n <path d=\"M366 168 l40 -22 l12 44 l-40 18z\" fill=\"#F2D48A\"/>\n <path d=\"M262 214 q-18 10 -20 40 q20 10 34 -2 l6 -36z\" fill=\"#D98C7A\"/>\n <circle cx=\"415\" cy=\"292\" r=\"16\" fill=\"#D98C7A\"/>\n</g>\n<g filter=\"url(#wInk)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n <path d=\"M24 352 Q330 340 616 354\" stroke-width=\"2.4\"/>\n <!-- city -->\n <path d=\"M40 350 V150 h70 v200 M118 350 V110 h62 v240 M188 350 V196 h48 v154\" stroke-width=\"2\"/>\n <path d=\"M54 172 h12 v14 h-12z M82 172 h12 v14 h-12z M54 206 h12 v14 h-12z M82 206 h12 v14 h-12z M54 240 h12 v14 h-12z M82 240 h12 v14 h-12z M132 130 h10 v12 h-10z M156 130 h10 v12 h-10z M132 162 h10 v12 h-10z M156 162 h10 v12 h-10z M132 194 h10 v12 h-10z M156 194 h10 v12 h-10z M200 214 h10 v12 h-10z M216 214 h10 v12 h-10z\" stroke-width=\"1.4\"/>\n <path d=\"M470 350 V160 h56 v190 M534 350 V128 h70 v222\" stroke-width=\"2\"/>\n <path d=\"M484 178 h10 v12 h-10z M504 178 h10 v12 h-10z M484 208 h10 v12 h-10z M504 208 h10 v12 h-10z M548 148 h12 v14 h-12z M576 148 h12 v14 h-12z M548 182 h12 v14 h-12z M576 182 h12 v14 h-12z M548 216 h12 v14 h-12z M576 216 h12 v14 h-12z\" stroke-width=\"1.4\"/>\n <path d=\"M512 30 v-10 M548 46 l8-8 M476 46 l-8-8 M566 86 h10 M448 86 h-10\" stroke-width=\"1.8\"/>\n <!-- lamp post -->\n <path d=\"M440 352 V214 q0-14 14-14 h10\" stroke-width=\"2.2\"/><path d=\"M462 196 h16 l-4 12 h-8z\" stroke-width=\"1.8\"/>\n <!-- woman walking: head -->\n <path d=\"M318 112 q2-30 30-30 q28 2 28 30 q0 26 -26 30 q-28 0 -32 -30z\" stroke-width=\"2.6\"/>\n <!-- hair -->\n <path d=\"M318 108 q4-34 36-32 q26 4 24 30 q-10-14 -30-16 q-14 8 -30 18z M374 104 q10 16 2 40 q-4 8 -12 10\" stroke-width=\"2.2\"/>\n <!-- face -->\n <path d=\"M334 116 q4 3 8 0 M352 116 q4 3 8 0 M342 130 q6 4 12 0 M348 118 q-2 6 1 8\" stroke-width=\"1.5\"/>\n <!-- headphones -->\n <path d=\"M314 116 q-4-46 36-48 q40 2 34 48\" stroke-width=\"3\"/>\n <rect x=\"306\" y=\"108\" width=\"14\" height=\"24\" rx=\"6\" stroke-width=\"2.6\"/><rect x=\"376\" y=\"108\" width=\"14\" height=\"24\" rx=\"6\" stroke-width=\"2.6\"/>\n <!-- music notes -->\n <path d=\"M412 96 v-22 l14 -4 v20 M412 96 q-6 -4 -10 2 q2 6 10 2 M426 90 q-6 -4 -10 2 q2 6 10 2\" stroke-width=\"1.8\"/>\n <path d=\"M282 88 v-16 l10 -3 v14 M282 88 q-5-3 -8 2 q2 5 8 1\" stroke-width=\"1.6\"/>\n <!-- neck, torso coat -->\n <path d=\"M340 142 v14 M356 142 v14\" stroke-width=\"2.2\"/>\n <path d=\"M300 170 q48-24 64 -2 l8 98 q-44 14 -86 0 z\" stroke-width=\"2.6\"/>\n <path d=\"M330 162 l12 22 l12 -22 M342 184 v80\" stroke-width=\"1.8\"/>\n <path d=\"M318 214 h10 M318 238 h10\" stroke-width=\"1.4\"/>\n <!-- arms: right arm holding phone up -->\n <path d=\"M362 176 q24 22 22 42 q-2 6 -10 4\" stroke-width=\"2.6\"/>\n <path d=\"M360 190 q16 14 14 30\" stroke-width=\"2\"/>\n <!-- phone/newspaper -->\n <path d=\"M366 168 l40 -22 l12 44 l-40 18z\" stroke-width=\"2.4\"/>\n <path d=\"M376 172 l24 -13 M379 182 l24 -13 M382 191 l18 -10\" stroke-width=\"1.4\"/>\n <!-- left arm swinging + bag strap -->\n <path d=\"M302 176 q-24 30 -18 66 q4 10 12 6\" stroke-width=\"2.6\"/>\n <path d=\"M312 168 q-30 30 -46 46\" stroke-width=\"1.8\"/>\n <path d=\"M262 214 q-18 10 -20 40 q20 10 34 -2 l6 -36z\" stroke-width=\"2.4\"/>\n <!-- legs, mid stride -->\n <path d=\"M300 266 L270 354 L292 357 L318 284 M328 284 L344 356 L368 356 L350 266\" stroke-width=\"2.6\"/><path d=\"M318 284 q5 -6 10 0\" stroke-width=\"2\"/>\n <path d=\"M266 362 q-4 -8 6 -8 h22 l-2 8z M342 362 q-2 -8 8 -8 h22 q8 4 0 8z\" stroke-width=\"2.2\"/>\n <!-- coffee cup on ground? speech bubble -->\n <path d=\"M222 70 h56 a12 12 0 0 1 12 12 v22 a12 12 0 0 1 -12 12 h-30 l-14 12 v-12 h-12 a12 12 0 0 1 -12 -12 v-22 a12 12 0 0 1 12 -12z\" stroke-width=\"2\"/>\n <path d=\"M226 90 h24 M226 100 h40\" stroke-width=\"1.6\"/>\n <!-- dog? small bird -->\n <path d=\"M430 60 q8 -6 14 0 q6 -6 14 0\" stroke-width=\"1.6\"/>\n <path d=\"M80 64 q8 -6 14 0 q6 -6 14 0\" stroke-width=\"1.6\"/>\n <!-- bench / plant -->\n <path d=\"M402 352 v-40 M415 276 v76 M415 292 q-14 -10 -10 -26 q12 4 10 26 M415 300 q14 -8 12 -24 q-12 4 -12 24\" stroke-width=\"2\"/>\n</g>\n<g stroke=\"#25221E\" stroke-width=\"1\" opacity=\".3\" filter=\"url(#wInk)\">\n <path d=\"M44 340 l16-16 M44 326 l16-16 M122 340 l14-14 M122 326 l14-14 M538 340 l16-16 M538 326 l16-16 M290 262 l10-10 M296 266 l12-12\"/>\n</g>\n</svg>";
@@ -1910,7 +1959,7 @@ Object.assign(ICONS, {
 
 /* ---------- themes (token swaps, see app.css) ---------- */
 const THEMES = [
-  { id: 'auto', name: 'Theo hệ thống', sw: ['#FBF8F3', '#2952E3', '#16181C', '#6F8BFF'] },
+  { id: 'auto', name: 'Theo máy', sw: ['#FBF8F3', '#2952E3', '#16181C', '#6F8BFF'] },
   { id: 'light', name: 'Sáng', sw: ['#FBF8F3', '#2952E3', '#FF7A59', '#FFC94D'] },
   { id: 'dark', name: 'Tối', sw: ['#16181C', '#6F8BFF', '#FF8A6B', '#E5B84A'] },
   { id: 'ocean', name: 'Biển', sw: ['#F2F8F8', '#0E8A93', '#FF8A5B', '#8FD3D0'] },
@@ -1929,7 +1978,7 @@ let LANG = 'vi';
 const EN = {};
 const EN_RX = [];
 function i18nAdd(dict, rx) { Object.assign(EN, dict); (rx || []).forEach(x => EN_RX.push(x)); }
-const SKIP_I18N = 'script,style,textarea,[data-c],.tr-body,.big,.phr-row .w,.phx-head h3,.ex-txt,.fc .ans,.fc .ex,.words,.heard,.res-i .words,.item .t,.trick b,.nrow .w,.rrow p,.vi,.vi-l,.msg';
+const SKIP_I18N = 'script,style,textarea,[data-c],.tr-body,.big,.phr-row .w,.phx-head h3,.ex-txt,.fc .ans,.fc .ex,.words,.heard,.res-i .words,.item .t,.trick b,.nrow .w,.rrow p,.vi,.vi-l';
 function trStr(s) {
   if (LANG === 'vi' || !s) return s;
   const k = s.replace(/\s+/g, ' ').trim(); if (!k || !/[À-ỹà-ỹ]|[A-Za-z]/.test(k)) return s;
@@ -1969,19 +2018,18 @@ function setLang(l) {
 
 /* ---------- header + nav ---------- */
 const NAV = [
-  { id: 'today', label: 'Hôm nay', icon: 'today' }, { id: 'roadmap', label: 'Lộ trình', icon: 'route' }, { id: 'news', label: 'Tin mới', icon: 'news' },
-  { id: 'library', label: 'Thư viện', icon: 'library' }, { id: 'notebook', label: 'Sổ tay', icon: 'notebook' }
+  { id: 'today', label: 'Hôm nay', icon: 'today', pic: 'today' }, { id: 'roadmap', label: 'Lộ trình', icon: 'route', pic: 'route' }, { id: 'news', label: 'Tin mới', icon: 'news', pic: 'news' },
+  { id: 'library', label: 'Thư viện', icon: 'library', pic: 'library' }, { id: 'notebook', label: 'Từ vựng', icon: 'notebook', pic: 'vocab' }
 ].filter(n => n.id !== 'news' || P.news);
 function renderNav(cur) {
   const tb = $('#tabbar'); if (!tb) return;
-  tb.innerHTML = NAV.map(n => `<a class="tab" href="#/${n.id}" ${cur === n.id ? 'aria-current="page"' : ''}>${I(n.icon)}<span>${n.label}</span></a>`).join('');
+  tb.innerHTML = NAV.map(n => `<a class="tab" href="#/${n.id}" ${cur === n.id ? 'aria-current="page"' : ''}>${cur === n.id ? PIC(n.pic) : I(n.icon)}<span>${n.label}</span></a>`).join('');
 }
 function renderHdr() {
   const el = $('#hdr-r'); if (!el) return;
-  const nm = (ST.profile.name || '').trim();
   const sk = streak();
   el.innerHTML = `<button class="hlang" data-hlang aria-label="Đổi tiếng đang học" data-c>${P.glyph}</button><span class="hstreak ${sk ? '' : 'zero'}" title="Chuỗi ngày học" aria-label="Chuỗi ${sk} ngày">${I('flame', 'flame')}${sk ? `<b>${sk}</b>` : ''}</span>
-    <a class="avatar" href="#/me" aria-label="Cá nhân">${nm ? esc(nm[0].toUpperCase()) : I('user')}</a>`;
+    <a class="mebtn" href="#/me" aria-label="Cá nhân và cài đặt" ${VIEW === 'me' ? 'aria-current="page"' : ''}>${PIC('me')}</a>`;
   const bm = $('#brandmark'); if (bm && !bm.innerHTML) bm.innerHTML = markSVG();
 }
 document.addEventListener('click', e => { if (e.target.closest('[data-hlang]')) langSheet(); });
@@ -2119,63 +2167,48 @@ function weekData() {
   for (let i = 6; i >= 0; i--) { const k = addDays(today, -i); const [y, m, d] = k.split('-').map(Number); const wd = new Date(y, m - 1, d).getDay(); out.push({ k, min: Math.round((ST.dayLog[k]?.sec || 0) / 60), label: wd === 0 ? 'CN' : 'T' + (wd + 1), today: i === 0 }); }
   return out;
 }
-function viewMe(V, seg) {
-  if (seg && seg[0] === 'settings') return viewSettings(V);
-  const p = ST.profile;
+/* Một trang duy nhất: chọn giao diện, cài đặt, rồi kết quả tuần. #/me/settings cũng mở trang này. */
+function themeSwatches() {
+  const on = prefs().theme || 'light', main = { light: '#BE2F36', dark: '#CE4448' };
+  return `<div class="swatches" role="radiogroup" aria-label="Giao diện">${THEMES.map(t => { const c = TARGET === 'zh' && main[t.id] ? main[t.id] : t.sw[1]; const c2 = t.id === 'auto' ? t.sw[2] : t.sw[0]; return `<button class="swt" role="radio" data-th="${t.id}" aria-checked="${on === t.id}" aria-label="${t.name}" title="${t.name}"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="${t.sw[0]}"/>${t.id === 'auto' ? `<path d="M24 3a21 21 0 0 1 0 42z" fill="${c2}"/>` : `<path d="M3.500 27C11 21 17 33 25 27s13-7 19.500-1A21 21 0 0 1 3.500 27z" fill="${c}"/><circle cx="31" cy="15" r="4.500" fill="${t.sw[2]}"/>`}<circle cx="24" cy="24" r="21" class="rim"/></svg></button>`; }).join('')}</div>`;
+}
+function meRefresh() { const V = $('#view'); if (VIEW !== 'me' || !V) return; const y = scrollY; renderHdr(); viewMe(V, []); i18nApply(V); scrollTo(0, y); }
+function viewMe(V) {
+  const p = ST.profile, s = ST.schedule, u = prefs();
   const totalSec = Object.values(ST.dayLog).reduce((a, d) => a + (d.sec || 0), 0);
   const totalMin = totalSec ? Math.max(1, Math.round(totalSec / 60)) : 0;
   const wk = weekData(), mx = Math.max(10, ...wk.map(x => x.min)), any = wk.some(x => x.min);
-  const lvNm = lvName(p.level);
-  const cs = cardStats();
-  V.innerHTML = `<div class="me">
-    <section class="phead"><a class="ib gearbtn settings-btn" href="#/me/settings" aria-label="Cài đặt">${I('gear')}</a>
-      <span class="av-big">${esc((p.name || 'B').trim()[0] || 'B').toUpperCase()}</span>
-      <h1>${esc(p.name || 'Bạn')}</h1><span class="lvchip lv lv${lvlN(p.level) + 1}">${CEFR[p.level]}${lvNm ? ' · ' + esc(lvNm) : ''}</span></section>
-    <div class="wrap">
-    <section class="card statcard">
-      <div class="pstats"><div><b>${streak()}</b><small>ngày liên tiếp</small></div><div><b>${totalMin}</b><small>phút</small></div><div><b>${ST.stats.sentences || 0}</b><small>câu đã nói</small></div></div>
-      <div class="weekhead"><span>7 ngày qua</span><span class="muted">${wk.reduce((a, x) => a + x.min, 0)} phút</span></div>
-      <div class="week ${any ? '' : 'empty'}" aria-label="Số phút học 7 ngày qua">${any ? '' : '<p class="wempty">Tuần này chưa học. Bắt đầu 5 phút nhé.</p>'}${wk.map(x => `<div class="wcol ${x.today ? 'today' : ''}"><span class="wv">${x.min || ''}</span><i style="height:${Math.max(6, x.min / mx * 64)}px" class="${x.min ? 'on' : ''}"></i><small>${x.label}</small></div>`).join('')}</div>
-    </section>
-    <section class="card statcard mini3"><a href="#/notebook/phrases"><b>${cs.active}</b><small>cụm đang học</small></a><a href="#/notebook/review"><b>${cs.due}</b><small>cần ôn hôm nay</small></a><a href="#/notebook/phrases"><b>${cs.retired}</b><small>đã thuộc</small></a></section>
-    ${D.placement?.shadowing?.length ? `<a class="srow solo" href="#/placement"><span class="sic coral">${I('mic')}</span><span class="sl">Bài kiểm tra trình độ<small>${p.pronScore != null ? `Phát âm ${p.pronScore}/100` : 'Nghe thử giọng bạn · 3 phút'}</small></span><span class="sv"></span>${I('right', 'chev-r')}</a>` : ''}
-    <p class="small faint" style="text-align:center;margin:24px 0 8px">VocabGo Shadowing 2.1</p>
-  </div></div>`;
-}
-function viewSettings(V) {
-  const p = ST.profile, s = ST.schedule, u = prefs();
   const theme = THEMES.find(x => x.id === (u.theme || 'light')) || THEMES[1];
-  const row = (act, icon, label, value, tone) => `<button class="srow" data-me="${act}"><span class="sic ${tone || ''}">${I(icon)}</span><span class="sl">${label}</span><span class="sv">${value || ''}</span>${I('right', 'chev-r')}</button>`;
-  const days = s.days.length === 7 ? 'Mỗi ngày' : `${s.days.length} ngày/tuần`;
-  V.innerHTML = `<div class="ubar"><a class="ib" href="#/me" aria-label="Quay lại" data-back>${I('back')}</a><h2>Cài đặt</h2></div><div class="wrap me">
-    <p class="sgroup">Học tập</p>
-    <div class="slist">
-      ${row('schedule', 'today', 'Lịch học', `${s.minutesPerDay} phút · ${days}`, 'blue')}
-      ${row('level', 'level', 'Trình độ', CEFR[p.level], 'sun')}
-      ${row('placement', 'mic', 'Bài kiểm tra trình độ', p.pronScore != null ? `${p.pronScore}/100` : 'Chưa làm', 'coral')}
-      ${row('learnlang', 'flag', 'Đang học', P.name_vi, 'blue')}
-    </div>
-    <p class="sgroup">Nghe & hiển thị</p>
-    <div class="slist">
-      ${row('voice', 'voice', 'Giọng đọc & tốc độ', `${voiceName(u.voice)} · ${u.speed}x`, 'blue')}
-      ${row('theme', 'palette', 'Giao diện', theme.name, 'coral')}
-      ${row('lang', 'globe', 'Ngôn ngữ hiển thị', LANG === 'en' ? 'English' : 'Tiếng Việt', 'green')}
-    </div>
-    <div class="slist" style="margin-top:20px">
-      <details class="adv" style="border-top:0"><summary class="srow"><span class="sic">${I('more')}</span><span class="sl">Nâng cao</span><span class="sv"></span>${I('chev', 'chev-r')}</summary>
-        <div class="advbody">
-          <label class="kv"><span>Lần đầu nghe chưa xem chữ</span><span class="switch"><input type="checkbox" id="me-blind" ${u.blindFirst ? 'checked' : ''}></span></label>
-          <label class="kv"><span>Hiện bản dịch mặc định</span><span class="switch"><input type="checkbox" id="me-vi" ${u.showVi ? 'checked' : ''}></span></label>
-          <label class="kv"><span>Tự chạy trên máy tính<small>Bật sẵn phần tự chạy khi nói theo</small></span><span class="switch"><input type="checkbox" id="me-auto" ${u.autoDesk ? 'checked' : ''}></span></label>
-          <a class="kv" href="design-system.html" target="_blank" rel="noopener"><span>Design system<small>Dành cho người làm app</small></span>${I('right', 'chev-r')}</a>
-          <p class="small muted" style="margin:12px 0 8px">${platform.inClaude ? (remoteDoc ? 'Dữ liệu lưu trên máy và đồng bộ với Claude.' : 'Dữ liệu lưu trên máy này.') : 'Kết quả học lưu trên máy này. Đổi máy thì bấm Xuất dữ liệu, rồi Nhập ở máy mới.'}</p>
-          <div class="row wrapx" style="margin-bottom:10px"><button class="btn sec sm" data-x="export">${I('down')}Xuất dữ liệu</button><button class="btn sec sm" data-x="import">${I('up')}Nhập dữ liệu</button></div>
-          <button class="btn ghost sm" data-x="reset" style="color:var(--bad);padding:0">Đặt lại toàn bộ</button><input type="file" id="me-file" accept="application/json,.json" hidden>
-        </div></details>
-    </div><div style="height:24px"></div></div>`;
-  $('#me-blind').onchange = e => { u.blindFirst = e.target.checked; save(); };
-  $('#me-vi').onchange = e => { u.showVi = e.target.checked; save(); };
-  $('#me-auto').onchange = e => { u.autoDesk = e.target.checked; save(); };
+  const row = (act, pic, label, value) => `<button class="srow" data-me="${act}">${PIC(pic)}<span class="sl">${label}</span><span class="sv">${value || ''}</span>${I('right', 'chev-r')}</button>`;
+  const tog = (id, pic, label, on) => `<label class="srow">${PIC(pic)}<span class="sl">${label}</span><span class="switch"><input type="checkbox" id="${id}" ${on ? 'checked' : ''}></span></label>`;
+  const days = s.days.length === 7 ? '' : ` · ${s.days.length} ngày/tuần`;
+  V.innerHTML = `<div class="wrap me">
+    <header class="mehead"><h1 data-c>${esc(p.name || trStr('Bạn'))}</h1><span class="lvmeta">${lvBadge(p.level)}<span>${esc(lvName(p.level))}</span></span></header>
+    <section class="mesec"><div class="sech"><h2>Giao diện</h2><span class="muted" id="th-name">${theme.name}</span></div>${themeSwatches()}</section>
+    <section class="mesec"><h2>Học tập</h2><div class="slist">
+      ${row('learnlang', 'lang', 'Tiếng đang học', P.name_vi)}
+      ${row('level', 'level', 'Trình độ', CEFR[p.level])}
+      ${row('schedule', 'schedule', 'Lịch học', `${s.minutesPerDay} phút${days}`)}
+      ${D.placement?.shadowing?.length ? row('placement', 'test', 'Kiểm tra trình độ', p.pronScore != null ? `${p.pronScore}/100` : '3 phút') : ''}
+    </div></section>
+    <section class="mesec"><h2>Nghe và đọc</h2><div class="slist">
+      ${row('voice', 'voice', 'Giọng đọc và tốc độ', P.voices.length > 1 ? `${esc(voiceName(u.voice))} · ${u.speed}x` : `${u.speed}x`)}
+      ${tog('me-vi', 'translate', 'Luôn hiện bản dịch', u.showVi)}
+      ${P.han ? tog('me-py', 'pinyin', 'Hiện pinyin', u.showPy !== false) : ''}
+      ${tog('me-blind', 'ear', 'Nghe trước, đọc sau', u.blindFirst)}
+      ${wideScreen() ? tog('me-auto', 'auto', 'Tự chuyển câu trên máy tính', u.autoDesk) : ''}
+    </div></section>
+    <section class="mesec"><h2>Ứng dụng</h2><div class="slist">
+      ${row('lang', 'globe', 'Ngôn ngữ hiển thị', LANG === 'en' ? 'English' : 'Tiếng Việt')}
+      ${row('data', 'data', 'Dữ liệu của bạn', '')}
+    </div></section>
+    <section class="mesec"><h2>Kết quả học tập</h2><div class="card statcard">
+      <div class="pstats"><div><b>${streak()}</b><small>ngày liên tiếp</small></div><div><b>${totalMin}</b><small>phút</small></div><div><b>${ST.stats.sentences || 0}</b><small>câu đã nói</small></div></div>
+      ${any ? `<div class="week" aria-label="Số phút học 7 ngày qua">${wk.map(x => `<div class="wcol ${x.today ? 'today' : ''}"><span class="wv">${x.min || ''}</span><i style="height:${Math.max(6, x.min / mx * 64)}px" class="${x.min ? 'on' : ''}"></i><small>${x.label}</small></div>`).join('')}</div>` : ''}
+    </div></section>
+    <input type="file" id="me-file" accept="application/json,.json" hidden></div>`;
+  const on = (id, f) => { const el = $(id); if (el) el.onchange = e => { f(e.target.checked); save(); }; };
+  on('#me-blind', v => { u.blindFirst = v; }); on('#me-vi', v => { u.showVi = v; }); on('#me-auto', v => { u.autoDesk = v; }); on('#me-py', v => { u.showPy = v; applyPy(); });
   $('#me-file').onchange = async e => {
     const f = e.target.files[0]; e.target.value = ''; if (!f) return;
     try { const j = JSON.parse(await f.text()); const st = j.state || j; if (!st || typeof st !== 'object' || !st.profile) throw new Error('bad');
@@ -2183,18 +2216,28 @@ function viewSettings(V) {
       ST = deepMerge(defaults(), st); ST.onboarded = true; save({ now: true }); applyTheme(); toast('Đã nhập dữ liệu.'); route();
     } catch { toast('File không đúng định dạng của VocabGo.'); }
   };
-  V.onclick = async e => {
+  V.onclick = e => {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+    if (d.th) { u.theme = d.th; save(); applyTheme(); $$('[data-th]', V).forEach(x => x.setAttribute('aria-checked', String(x === b))); $('#th-name').textContent = trStr(THEMES.find(t => t.id === d.th).name); return; }
     if (d.me === 'schedule') sheetSchedule();
     if (d.me === 'level') sheetLevel();
     if (d.me === 'placement') go('#/placement');
     if (d.me === 'voice') sheetVoice();
-    if (d.me === 'theme') sheetTheme();
     if (d.me === 'lang') sheetLang();
-    if (d.me === 'learnlang') { langSheet(); return; }
-    if (d.x === 'export') exportData();
-    if (d.x === 'import') $('#me-file').click();
-    if (d.x === 'reset') { if (await confirmBox('Đặt lại toàn bộ?', 'Tiến độ, sổ tay và lịch học trên máy này sẽ bị xoá. Nên xuất dữ liệu trước.', 'Xoá và đặt lại', true)) { LS.del(KEY); ST = defaults(); save({ now: true }); applyTheme(); OB.step = 0; OB.sched = null; go('#/welcome'); } }
+    if (d.me === 'learnlang') langSheet();
+    if (d.me === 'data') sheetData();
+  };
+}
+function sheetData() {
+  const box = openPop(null, `${sheetHead('Dữ liệu của bạn')}<p class="muted">${platform.inClaude ? (remoteDoc ? 'Dữ liệu lưu trên máy và đồng bộ với Claude.' : 'Dữ liệu lưu trên máy này.') : 'Kết quả học lưu trên máy này. Khi đổi máy, xuất dữ liệu rồi nhập ở máy mới.'}</p>
+    <div class="btns"><button class="btn sec" data-x="export">${I('up')}Xuất dữ liệu</button><button class="btn sec" data-x="import">${I('down')}Nhập dữ liệu</button></div>
+    <button class="btn ghost danger block" data-x="reset">Đặt lại toàn bộ</button>`, { sheet: true, label: 'Dữ liệu của bạn' });
+  i18nApply(box);
+  box.onclick = async e => {
+    const x = e.target.closest('[data-x]')?.dataset.x; if (!x) return;
+    if (x === 'export') { exportData(); return; }
+    if (x === 'import') { $('#me-file')?.click(); return; }
+    if (await confirmBox('Đặt lại toàn bộ?', 'Tiến độ, từ vựng và lịch học trên máy này sẽ bị xoá. Nên xuất dữ liệu trước.', 'Xoá và đặt lại', true)) { LS.del(KEY); ST = defaults(); save({ now: true }); applyTheme(); OB.step = 0; OB.sched = null; go('#/welcome'); }
   };
 }
 function sheetHead(title) { return `<div class="sh-head"><button class="ib" data-dismiss aria-label="Quay lại">${I('back')}</button><h3>${title}</h3><button class="ib" data-dismiss aria-label="Đóng">${I('close')}</button></div>`; }
@@ -2206,7 +2249,7 @@ function sheetSchedule() {
     <p class="ob-label" style="margin-top:18px">Ngày học</p><div class="days">${[1, 2, 3, 4, 5, 6, 7].map(d => `<button data-dd="${d}" aria-pressed="${s.days.includes(d)}">${d === 7 ? 'CN' : 'T' + (d + 1)}</button>`).join('')}</div>
     <div class="kv" style="margin-top:14px"><span>Giờ học</span>${timePicker('sc', s.time)}</div>
     ${platform.inClaude ? '' : `<label class="kv"><span>Nhắc tôi học<small>Cần cho phép thông báo</small></span><span class="switch"><input type="checkbox" id="sc-remind" ${s.remind ? 'checked' : ''}></span></label>`}`;
-  const box = openPop(null, draw(), { sheet: true, label: 'Lịch học', onClose: () => { if (VIEW === 'me') route(); } });
+  const box = openPop(null, draw(), { sheet: true, label: 'Lịch học', onClose: meRefresh });
   const bind = () => {
     ['#sc-h', '#sc-m'].forEach(sel => { const el = $(sel, box); if (el) el.onchange = () => { readTime('sc', s); ST.dayPlan = null; save(); }; });
     const rm = $('#sc-remind', box); if (rm) rm.onchange = e => { s.remind = e.target.checked; if (s.remind) askNotify(); save(); };
@@ -2219,24 +2262,18 @@ function sheetSchedule() {
 }
 function sheetLevel() {
   const p = ST.profile;
-  const box = openPop(null, `${sheetHead('Trình độ')}<div class="opts-list">${LEVELS.map(l => `<button class="srow" data-l="${l}"><span class="sic sun">${lvlBars(Math.min(4, lvlN(l) + 1))}</span><span class="sl">${CEFR[l]} · ${esc(lvName(l) || l)}</span><span class="sv">${p.level === l ? I('check') : ''}</span></button>`).join('')}</div><p class="small muted" style="margin-top:10px">Bài học được xếp lại theo cấp mới. Kết quả cũ vẫn còn.</p>`, { sheet: true, label: 'Trình độ' });
-  box.onclick = e => { const b = e.target.closest('[data-l]'); if (!b) return; const to = b.dataset.l; if (lvlN(to) > lvlN(p.level)) levelUp(to); else { p.level = to; ST.roadmap = null; ensureRoadmap(); save(); } closeLayer(); route(); };
+  const box = openPop(null, `${sheetHead('Trình độ')}<div class="opts-list">${LEVELS.map(l => `<button class="srow" data-l="${l}">${lvBadge(l, 'big')}<span class="sl">${esc(lvName(l) || l)}</span><span class="sv">${p.level === l ? I('check') : ''}</span></button>`).join('')}</div><p class="small muted" style="margin-top:10px">Bài học được xếp lại theo cấp mới. Kết quả cũ vẫn còn.</p>`, { sheet: true, label: 'Trình độ' });
+  box.onclick = e => { const b = e.target.closest('[data-l]'); if (!b) return; const to = b.dataset.l; if (lvlN(to) > lvlN(p.level)) levelUp(to); else { p.level = to; ST.roadmap = null; ensureRoadmap(); save(); } closeLayer(); meRefresh(); };
 }
 function sheetVoice() {
   const u = prefs();
-  const draw = () => `${sheetHead('Giọng đọc & tốc độ')}<div class="opts-list">${P.voices.map(v => `<button class="srow" data-v="${v}"><span class="sic blue">${I('voice')}</span><span class="sl">${VOICE_META[v].name}<small>${VOICE_META[v].desc}</small></span><span class="sv">${u.voice === v ? I('check') : ''}</span></button>`).join('')}</div>
+  const draw = () => `${sheetHead('Giọng đọc và tốc độ')}<div class="opts-list">${P.voices.map(v => `<button class="srow" data-v="${v}"><span class="sl">${VOICE_META[v].name}<small>${VOICE_META[v].desc}</small></span><span class="sv">${u.voice === v ? I('check') : ''}</span></button>`).join('')}</div>
     <p class="ob-label" style="margin-top:16px">Tốc độ mặc định</p><div class="seg" style="display:flex">${SPEEDS.map(r => `<button style="flex:1" data-sp="${r}" aria-pressed="${u.speed === r}">${r}x</button>`).join('')}</div>`;
-  const box = openPop(null, draw(), { sheet: true, label: 'Giọng đọc', onClose: () => { if (VIEW === 'me') route(); } });
+  const box = openPop(null, draw(), { sheet: true, label: 'Giọng đọc', onClose: meRefresh });
   box.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.v) u.voice = b.dataset.v; else if (b.dataset.sp) u.speed = +b.dataset.sp; else return; save(); box.innerHTML = draw(); i18nApply(box); };
 }
-function sheetTheme() {
-  const u = prefs();
-  const draw = () => `${sheetHead('Giao diện')}<div class="themes">${THEMES.map(th => `<button class="thcard ${(u.theme || 'light') === th.id ? 'on' : ''}" data-th="${th.id}" aria-pressed="${(u.theme || 'light') === th.id}">${(u.theme || 'light') === th.id ? `<span class="thcheck">${I('check')}</span>` : ''}<span class="thprev ${th.id === 'auto' ? 'auto' : ''}" style="background:${th.sw[0]}"><i style="background:${th.sw[1]}"></i><i style="background:${th.sw[2]}"></i><i style="background:${th.sw[3]}"></i><em style="background:${th.sw[1]}"></em></span><b>${th.name}</b></button>`).join('')}</div>`;
-  const box = openPop(null, draw(), { sheet: true, label: 'Giao diện', onClose: () => { if (VIEW === 'me') route(); } });
-  box.onclick = e => { const b = e.target.closest('[data-th]'); if (!b) return; u.theme = b.dataset.th; save(); applyTheme(); box.innerHTML = draw(); i18nApply(box); };
-}
 function sheetLang() {
-  const box = openPop(null, `${sheetHead('Ngôn ngữ hiển thị')}<div class="opts-list"><button class="srow" data-lg="vi"><span class="sic green">${I('globe')}</span><span class="sl">Tiếng Việt</span><span class="sv">${LANG === 'vi' ? I('check') : ''}</span></button><button class="srow" data-lg="en"><span class="sic green">${I('globe')}</span><span class="sl">English</span><span class="sv">${LANG === 'en' ? I('check') : ''}</span></button></div><p class="small muted" style="margin-top:10px">Chỉ đổi chữ trên các nút. Bài học giữ nguyên.</p>`, { sheet: true, label: 'Ngôn ngữ' });
+  const box = openPop(null, `${sheetHead('Ngôn ngữ hiển thị')}<div class="opts-list"><button class="srow" data-lg="vi"><span class="sl">Tiếng Việt</span><span class="sv">${LANG === 'vi' ? I('check') : ''}</span></button><button class="srow" data-lg="en"><span class="sl">English</span><span class="sv">${LANG === 'en' ? I('check') : ''}</span></button></div>`, { sheet: true, label: 'Ngôn ngữ' });
   box.onclick = e => { const b = e.target.closest('[data-lg]'); if (!b) return; closeLayer(); setLang(b.dataset.lg); };
 }
 
@@ -2328,13 +2365,13 @@ const lvBadge = (lv, extra = '') => `<span class="lv lv${lvlN(LEVELS.includes(lv
 const lvName = lv => P.level_names?.[lv] || (D.cur?.levels || []).find(x => x.id === lv)?.name_vi || '';
 
 /* ---------- roadmap: every level, many small stages ---------- */
-const TOPIC_VI = { travel: 'Du lịch', family: 'Gia đình', money: 'Tiền bạc', philosophy: 'Suy ngẫm', hr: 'Nhân sự', tech_ai: 'Công nghệ, AI', food: 'Ăn uống', meetings: 'Họp hành', vietnam: 'Việt Nam', health: 'Sức khoẻ', environment: 'Môi trường', email: 'Email', shopping: 'Mua sắm', friendship: 'Tình bạn', society: 'Xã hội', presenting: 'Thuyết trình', negotiation: 'Đàm phán', smalltalk: 'Bắt chuyện', chant: 'Nhịp điệu', doctor: 'Khám bệnh', banking: 'Ngân hàng', motivation: 'Động lực', culture: 'Văn hoá', product: 'Sản phẩm', feedback: 'Góp ý', interview: 'Phỏng vấn', office: 'Văn phòng', hello: 'Làm quen', music: 'Âm nhạc', daily: 'Hằng ngày', work: 'Công việc', friends: 'Bạn bè', weather: 'Thời tiết', city: 'Thành phố', learning: 'Học tập', standup: 'Họp nhanh', decision: 'Quyết định', housing: 'Nhà ở', neighbours: 'Hàng xóm', folk_song: 'Dân ca', career: 'Sự nghiệp', wellbeing: 'Sống khoẻ' };
+const TOPIC_VI = { travel: 'Du lịch', family: 'Gia đình', money: 'Chi tiêu', philosophy: 'Suy ngẫm', hr: 'Nhân sự', tech_ai: 'Công nghệ, AI', food: 'Ăn uống', meetings: 'Cuộc họp', vietnam: 'Việt Nam', health: 'Sức khoẻ', environment: 'Môi trường', email: 'Email', shopping: 'Mua sắm', friendship: 'Tình bạn', society: 'Xã hội', presenting: 'Thuyết trình', negotiation: 'Đàm phán', smalltalk: 'Bắt chuyện', chant: 'Nhịp điệu', doctor: 'Khám bệnh', banking: 'Ngân hàng', motivation: 'Động lực', culture: 'Văn hoá', product: 'Sản phẩm', feedback: 'Góp ý', interview: 'Phỏng vấn', office: 'Văn phòng', hello: 'Làm quen', music: 'Âm nhạc', daily: 'Hằng ngày', work: 'Công việc', friends: 'Bạn bè', weather: 'Thời tiết', city: 'Thành phố', learning: 'Học tập', standup: 'Họp nhanh', decision: 'Quyết định', housing: 'Nhà ở', neighbours: 'Hàng xóm', folk_song: 'Dân ca', career: 'Sự nghiệp', wellbeing: 'Sống khoẻ' };
 const STAGE_TOPIC = { news: 'Tin tức', work: 'Công việc', life: 'Đời sống', talk: 'Bài nói', drama: 'Hội thoại', rhythm: 'Nhịp điệu' };
 function buildRoadmap(level) {
   const avail = new Set(pronUnits().map(u => u.id));
   const stages = [];
   LEVELS.forEach(lv => {
-    const ls = D.index.filter(e => e.level === lv).sort((a, b) => a._ord - b._ord);
+    const ls = D.index.filter(e => e.level === lv && e.strand !== 'song').sort((a, b) => a._ord - b._ord);
     if (!ls.length) return;
     const rl = (D.cur?.roadmap?.levels || []).find(x => x.level === lv);
     let units = ((rl && rl.pron_units) || []).filter(u => avail.has(u));
@@ -2355,7 +2392,7 @@ function buildRoadmap(level) {
       stages.push({ level: lv, n: k + 1, title, items });
     });
   });
-  return { id: 'path-v4', level, sig: roadmapSig(), stages };
+  return { id: 'path-v5', level, sig: roadmapSig(), stages };
 }
 function stageState(s, si) {
   const ul = lvlN(ST.profile.level), sl = lvlN(s.level);
@@ -2373,60 +2410,65 @@ function currentStageIndex() {
 }
 
 /* ---------- Lộ trình tab ---------- */
-const PATH_X = [50, 70, 78, 70, 50, 30, 22, 30];
+/* mỗi chặng một hàng: tranh bên này, tên bên kia, đổi bên liên tục. Tên luôn hiện đủ (tối đa 2 dòng). */
+const ROW_H = 124;
+function stageImg(s) { const it = s.items.find(x => x.t === 'lesson'); const m = it && D.byId[it.id]; return m ? esc(imgFor(m)) : ''; }
 function viewRoadmap(V, seg) {
   ensureRoadmap();
   const sub = seg[0] === 'pron' ? 'pron' : 'path';
-  const ul = ST.profile.level, next = LEVELS[Math.min(LEVELS.length - 1, lvlN(ul) + 1)];
-  const st = ST.roadmap?.stages || [];
-  const ci = currentStageIndex(); const cs = st[ci];
-  const lvStages = st.filter(s => s.level === ul);
-  const lvDone = lvStages.filter(s => s.items.every(itemDone)).length;
+  const ul = ST.profile.level, st = ST.roadmap?.stages || [];
   V.innerHTML = `<div class="wrap rmwrap">
     <div class="page-h"><h1>Lộ trình</h1></div>
-    <div class="seg segfull" role="tablist"><a role="tab" class="segbtn" href="#/roadmap" aria-selected="${sub === 'path'}">${I('route', 'ic-s')}Lộ trình chính</a><a role="tab" class="segbtn" href="#/roadmap/pron" aria-selected="${sub === 'pron'}">${I('pron', 'ic-s')}Phát âm</a></div>
+    <div class="seg" role="tablist"><a role="tab" class="segbtn" href="#/roadmap" aria-selected="${sub === 'path'}">Bài học</a><a role="tab" class="segbtn" href="#/roadmap/pron" aria-selected="${sub === 'pron'}">Phát âm</a></div>
     <div id="rm-body"></div></div>`;
   const body = $('#rm-body');
-  if (sub === 'pron') { const box = document.createElement('div'); body.appendChild(box); viewPron(box, []); const h = $('.page-h', box); if (h) h.remove(); return; }
-  body.innerHTML = `
-    <section class="card rmhead">
-      <div class="row">${lvBadge(ul, 'big')}<span style="flex:1"><b>${esc(lvName(ul))}</b><small class="muted">${lvDone}/${lvStages.length} chặng cấp ${CEFR[ul]}</small></span></div>
-      <div class="bar" style="margin-top:12px"><i style="width:${lvStages.length ? lvDone / lvStages.length * 100 : 0}%;background:var(--lvc-${lvlN(ul) + 1})"></i></div>
-      ${cs ? `<p class="rmnow">Bạn ở đây: <b>Chặng ${cs.n} · ${esc(cs.title)}</b></p>` : ''}
-      <div class="row" style="margin-top:12px;gap:8px">${cs ? `<button class="btn sm" data-stage="${ci}">${I('play')}Học tiếp</button>` : ''}${next !== ul ? `<button class="btn sec sm" data-peek="${next}">${I('sparkle')}Thử cấp ${CEFR[next]}</button>` : ''}</div>
-    </section>
-    <div class="path">${LEVELS.map(lv => {
-      const ss = st.map((s, i) => ({ s, i })).filter(x => x.s.level === lv); if (!ss.length) return '';
-      const n = lvlN(lv) + 1, rowH = 128, H = ss.length * rowH + 30;
-      const pts = ss.map((x, k) => [PATH_X[k % PATH_X.length], 70 + k * rowH]);
-      let d = `M ${pts[0][0]} ${pts[0][1]}`; for (let k = 1; k < pts.length; k++) { const [x0, y0] = pts[k - 1], [x1, y1] = pts[k]; d += ` C ${x0} ${y0 + rowH / 2}, ${x1} ${y1 - rowH / 2}, ${x1} ${y1}`; }
-      const lessons = ss.reduce((a, x) => a + x.s.items.filter(it => it.t === 'lesson').length, 0);
-      const higher = lvlN(lv) > lvlN(ul), lower = lvlN(lv) < lvlN(ul);
-      return `<section class="plevel lvsec${n} ${higher ? 'is-locked' : ''}" id="lv-${lv}">
-        <div class="lvbanner">${lvBadge(lv, 'big')}<span><b>${esc(lvName(lv))}</b><small>${ss.length} chặng · ${lessons} bài${lv === ul ? ' · trình độ của bạn' : lower ? ' · đã qua' : ''}</small></span>${higher ? `<button class="btn ghost sm" data-peek="${lv}">Thử</button>` : ''}</div>
-        <div class="pnodes" style="height:${H}px"><svg class="pline" viewBox="0 0 100 ${H}" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" vector-effect="non-scaling-stroke"/></svg>
-        ${ss.map((x, k) => { const sst = stageState(x.s, x.i); const [px, py] = pts[k];
-          return `<button class="pnode ${sst.st}" style="left:${px}%;top:${py}px" data-stage="${x.i}" aria-label="Chặng ${x.s.n}: ${esc(x.s.title)}">
-            ${sst.st === 'current' ? '<span class="here">Bạn ở đây</span>' : ''}
-            <span class="dot">${sst.st === 'done' ? I('check') : sst.st === 'locked' ? I('lock') : `<b>${x.s.n}</b>`}</span>
-            <span class="plabel"><b>${esc(x.s.title)}</b><small>${sst.done}/${sst.total}</small></span></button>`; }).join('')}
+  if (sub === 'pron') { const box = document.createElement('div'); body.appendChild(box); viewPron(box, []); const h = $('.page-h', box); if (h) h.remove(); const w = $('.wrap', box); if (w) w.className = ''; return; }
+  const by = LEVELS.map(lv => ({ lv, ss: st.map((s, i) => ({ s, i })).filter(x => x.s.level === lv) })).filter(x => x.ss.length);
+  body.innerHTML = `<div class="lvstrip" id="lvstrip"><div class="lvs-row" role="group" aria-label="Chọn cấp độ">${by.map(({ lv }) => `<button class="lvs" data-goto="${lv}" style="--nc:var(--lvc-${lvlN(lv) + 1})" aria-label="${CEFR[lv]} ${esc(lvName(lv))}">${CEFR[lv]}</button>`).join('')}</div><p class="lvs-now" id="lvs-now" aria-live="polite"></p></div>
+    <div class="path">${by.map(({ lv, ss }) => {
+      const n = lvlN(lv) + 1, H = ss.length * ROW_H;
+      const pts = ss.map((x, k) => [k % 2 ? 83 : 17, ROW_H / 2 + k * ROW_H]);
+      let d = `M${pts[0][0]} ${pts[0][1]}`; for (let k = 1; k < pts.length; k++) { const [x0, y0] = pts[k - 1], [x1, y1] = pts[k]; d += ` C${x0} ${y0 + ROW_H * .62},${x1} ${y1 - ROW_H * .62},${x1} ${y1}`; }
+      const higher = lvlN(lv) > lvlN(ul);
+      return `<section class="plevel ${higher ? 'is-locked' : ''}" id="lv-${lv}" data-lv="${lv}" style="--nc:var(--lvc-${n})">
+        <div class="lvhead">${lvBadge(lv, 'big')}<h2>${esc(lvName(lv))}</h2>${higher ? `<button class="btn sec sm" data-peek="${lv}">Học thử</button>` : ''}</div>
+        <div class="pnodes" style="height:${H}px"><svg class="pline" viewBox="0 0 100 ${H}" preserveAspectRatio="none" aria-hidden="true"><path class="rd" d="${d}" vector-effect="non-scaling-stroke"/><path class="ds" d="${d}" vector-effect="non-scaling-stroke"/></svg>
+        ${ss.map((x, k) => { const q = stageState(x.s, x.i), t = stageTitle(x.s);
+          return `<button class="pnode ${q.st} ${k % 2 ? 'rt' : ''}" style="top:${k * ROW_H}px" data-stage="${x.i}" aria-label="Chặng ${x.s.n}: ${esc(t)}">
+            <span class="dot"><img src="${stageImg(x.s)}" alt="" loading="lazy" decoding="async"><i>${q.st === 'done' ? I('check') : x.s.n}</i></span>
+            <span class="plabel">${q.st === 'current' ? '<em>Bạn ở đây</em>' : ''}<b data-c>${esc(t)}</b>${q.done && q.st !== 'done' ? `<span class="pdots" role="img" aria-label="${q.done}/${q.total}">${Array.from({ length: q.total }, (_, j) => `<i class="${j < q.done ? 'on' : ''}"></i>`).join('')}</span>` : ''}</span></button>`; }).join('')}
         </div></section>`;
     }).join('')}</div>`;
-  body.onclick = e => {
-    const sb = e.target.closest('[data-stage]'); if (sb) { stageSheet(+sb.dataset.stage); return; }
-    const pk = e.target.closest('[data-peek]'); if (pk) { peekSheet(pk.dataset.peek); }
+  /* thanh cấp độ dính ở trên: sáng cấp đang xem, bấm để nhảy */
+  const strip = $('#lvstrip'), now = $('#lvs-now'), secs = $$('.plevel', body); let cur = '', tick = 0;
+  const sync = () => {
+    tick = 0; const line = strip.getBoundingClientRect().bottom + 60;
+    let s = secs[0]; for (const x of secs) if (x.getBoundingClientRect().top <= line) s = x;
+    if (!s) return; strip.classList.toggle('named', $('.lvhead', s).getBoundingClientRect().bottom < strip.getBoundingClientRect().bottom + 20);
+    if (s.dataset.lv === cur) return; cur = s.dataset.lv;
+    const ss = by.find(x => x.lv === cur).ss, dn = ss.filter(x => x.s.items.every(itemDone)).length;
+    $$('.lvs', strip).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.goto === cur)));
+    now.innerHTML = `<b data-c>${esc(trStr(lvName(cur)))}</b><span>${dn}/${ss.length} chặng</span>`;
   };
-  setTimeout(() => { const cur = $('.pnode.current'); if (cur) cur.scrollIntoView({ block: 'center' }); }, 60);
+  const onS = () => { if (!tick) tick = requestAnimationFrame(sync); };
+  addEventListener('scroll', onS, { passive: true }); onLeave(() => removeEventListener('scroll', onS));
+  body.onclick = e => {
+    const g = e.target.closest('[data-goto]'); if (g) { $('#lv-' + g.dataset.goto)?.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+    const sb = e.target.closest('[data-stage]'); if (sb) { stageSheet(+sb.dataset.stage); return; }
+    const pk = e.target.closest('[data-peek]'); if (pk) peekSheet(pk.dataset.peek);
+  };
+  sync();
+  setTimeout(() => { const c = $('.pnode.current'); const i = currentStageIndex(); if (c && i > 0) (st[i].n === 1 ? c.closest('.plevel') : c).scrollIntoView({ block: st[i].n === 1 ? 'start' : 'center' }); sync(); }, 60);
 }
 function stageSheet(si) {
   const s = ST.roadmap?.stages?.[si]; if (!s) return;
   const sst = stageState(s, si);
   const first = s.items.find(it => !itemDone(it)) || s.items[0];
-  const box = openPop(null, `${sheetHead(`Chặng ${s.n} · ${esc(s.title)}`)}
-    <div class="row" style="gap:8px;margin:-6px 0 12px">${lvBadge(s.level)}<span class="small muted">${sst.done}/${sst.total} mục · ${s.items.filter(x => x.t === 'lesson').length} bài, 1 bài phát âm, 1 ôn tập</span></div>
-    ${sst.st === 'locked' ? `<p class="peeknote">${I('bulb', 'ic-s')}<span>Chặng này thuộc cấp ${CEFR[s.level]}, cao hơn trình độ hiện tại. Bạn vẫn học thử được; nếu thấy khó, bật bản dịch và nghe 0.75x. Trình độ của bạn không đổi.</span></p>` : ''}
+  const box = openPop(null, `${sheetHead(`<span data-c>${esc(stageTitle(s))}</span>`)}
+    <p class="lvmeta shmeta">${lvBadge(s.level)}<span>Chặng ${s.n}</span><span>${sst.done}/${sst.total} mục</span></p>
+    ${sst.st === 'locked' ? `<p class="peeknote">${I('bulb', 'ic-s')}<span>Chặng này thuộc cấp ${CEFR[s.level]}, cao hơn trình độ của bạn. Thấy khó, bạn bật bản dịch và nghe 0.75x.</span></p>` : ''}
     <div class="tlist">${s.items.map(it => itemRow(it)).join('')}</div>
-    ${first && itemInfo(first) ? `<a class="btn lg block" style="margin-top:14px" href="${itemInfo(first).href}">${I('play')}${sst.done ? 'Học tiếp chặng này' : sst.st === 'locked' ? 'Học thử' : 'Bắt đầu chặng'}</a>` : ''}`, { sheet: true, label: 'Chặng ' + s.n });
+    ${first && itemInfo(first) ? `<div class="sheet-cta"><a class="btn lg block" href="${itemInfo(first).href}">${I('play')}${sst.done ? 'Học tiếp' : sst.st === 'locked' ? 'Học thử' : 'Bắt đầu'}</a></div>` : ''}`, { sheet: true, label: 'Chặng ' + s.n, noFocus: true });
   i18nApply(box);
 }
 function peekSheet(lv) {
@@ -2434,10 +2476,10 @@ function peekSheet(lv) {
   const first = st.find(s => s.level === lv);
   const ls = first ? first.items.filter(x => x.t === 'lesson').slice(0, 3) : [];
   const box = openPop(null, `${sheetHead(`Thử cấp ${CEFR[lv]}`)}
-    <p class="peeknote">${I('bulb', 'ic-s')}<span>Bạn có thể xem và học thử các bài cấp ${CEFR[lv]} mà không đổi trình độ. Bài sẽ nhanh và dài hơn; cứ thử, nghe 0.75x và bật bản dịch nếu cần.</span></p>
-    <p class="ob-label" style="margin-top:14px">Vài bài đầu của ${esc(lvName(lv))}</p>
+    <p class="peeknote">${I('bulb', 'ic-s')}<span>Học thử bài cấp ${CEFR[lv]}, trình độ của bạn vẫn giữ nguyên.</span></p>
+    <p class="ob-label">Bài mở đầu · ${esc(lvName(lv))}</p>
     <div class="tlist">${ls.map(it => itemRow(it)).join('') || '<p class="muted small">Chưa có bài ở cấp này.</p>'}</div>
-    <button class="btn sec block" style="margin-top:12px" data-goto="${lv}">${I('route')}Xem trên lộ trình</button>`, { sheet: true, label: 'Thử cấp ' + CEFR[lv] });
+    <button class="btn sec block" data-goto="${lv}">Xem trên lộ trình</button>`, { sheet: true, label: 'Thử cấp ' + CEFR[lv] });
   box.onclick = e => { const g = e.target.closest('[data-goto]'); if (!g) return; closeLayer(); if (VIEW !== 'roadmap') { location.hash = '#/roadmap'; setTimeout(() => $('#lv-' + g.dataset.goto)?.scrollIntoView({ block: 'start' }), 300); } else $('#lv-' + g.dataset.goto)?.scrollIntoView({ block: 'start', behavior: 'smooth' }); };
   i18nApply(box);
 }
@@ -2445,55 +2487,64 @@ function peekSheet(lv) {
 /* ---------- Hôm nay ---------- */
 function reviewStreak() { const r = ST.reviewDays || {}; let k = dayKey(), n = 0; if (!r[k]) k = addDays(k, -1); while (r[k]) { n++; k = addDays(k, -1); } return n; }
 const DECK_SVG = `<svg viewBox="0 0 120 96" aria-hidden="true"><g stroke="#25221E" stroke-width="1.8" stroke-linejoin="round"><rect x="26" y="18" width="62" height="70" rx="10" transform="rotate(-12 57 53)" fill="#8FB3C9"/><rect x="30" y="14" width="62" height="70" rx="10" transform="rotate(6 61 49)" fill="#F2D48A"/><rect x="28" y="10" width="62" height="70" rx="10" fill="#FBF8F1"/></g><text x="59" y="52" text-anchor="middle" font-family="Source Serif 4,Georgia,serif" font-size="22" font-weight="600" fill="#25221E">Aa</text><path d="M46 62h26" stroke="#E0B23A" stroke-width="2.4" stroke-linecap="round"/><circle cx="92" cy="14" r="6" fill="#FF7A59"/></svg>`;
-function todayLessonRow(it, idx) {
+const swapBtn = i => `<button class="ib swapbtn" data-swap="${i}" aria-label="Đổi bài" title="Đổi bài">${I('swap')}</button>`;
+const isDoneItem = it => it.t === 'lesson' ? lessonStatus(it.id) === 'done' : itemDone(it);
+function itemMedia(info) { return info.meta ? thumbHTML(info.meta, { done: false }) : `<div class="icon-tile ${info.cls}">${PIC(info.cls)}</div>`; }
+function itemMeta(it, info) { const m = info.meta; return `<small class="lvmeta">${it.again ? '<span class="tag gold">Học lại</span>' : ''}${m ? `${lvBadge(m.level)}<span>${fmtMin(m.duration_sec)}</span>` : `<span>${itemMinutes(it)} phút</span>`}</small>`; }
+function todayRow(it, idx) {
   const info = itemInfo(it); if (!info) return '';
-  const st = it.t === 'lesson' ? lessonStatus(it.id) : itemDone(it) ? 'done' : 'new';
-  const stLabel = { new: 'Chưa học', started: 'Đang học', done: 'Xong' }[st];
-  const m = info.meta;
-  const media = m ? thumbHTML(m, { done: false }) : `<div class="icon-tile ${info.cls}">${I(info.icon)}</div>`;
-  const sub = m ? `${lvBadge(m.level)}<span>${esc(strandName(m.strand, true))} · ${fmtMin(m.duration_sec)}</span>` : `<span>${esc(info.sub)}</span>`;
-  return `<div class="trow"><a class="titem" href="${info.href}">${media}<span><b>${esc(info.title)}${it.again ? ' <span class="tag gold">Học lại</span>' : ''}</b><small class="meta1 lvmeta">${sub}</small></span><span class="sglyph ${st}" role="img" aria-label="${stLabel}" title="${stLabel}">${st === 'done' ? I('check') : ''}</span></a>
-    ${it.t === 'lesson' && st !== 'done' ? `<button class="swapbtn ic-only" data-swap="${idx}" aria-label="Đổi bài" title="Đổi bài">${I('redo', 'ic-s')}</button>` : ''}</div>`;
+  const done = isDoneItem(it);
+  return `<div class="trow ${done ? 'is-done' : ''}"><a class="titem" href="${info.href}">${itemMedia(info)}<span><b>${esc(info.title)}</b>${itemMeta(it, info)}</span></a>${done ? `<span class="sglyph done" role="img" aria-label="Xong">${I('check')}</span>` : it.t === 'lesson' ? swapBtn(idx) : ''}</div>`;
+}
+/* đồng hồ tô đúng phần đã học trong mục tiêu ngày */
+function dayDial(mins, target) {
+  const f = clamp(mins / target, 0, 1), a = f * 2 * Math.PI, x = 20 + 16 * Math.sin(a), y = 20 - 16 * Math.cos(a);
+  return `<span class="dial" role="img" aria-label="${mins}/${target} phút"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" class="bg"/>${f >= 1 ? '<circle cx="20" cy="20" r="16" class="sl"/>' : f > 0 ? `<path class="sl" d="M20 20V4A16 16 0 ${f > .5 ? 1 : 0} 1 ${x.toFixed(1)} ${y.toFixed(1)}z"/>` : ''}<circle cx="20" cy="20" r="16" class="rim"/></svg><b>${Math.min(mins, 999)}/${target} phút</b></span>`;
+}
+/* thẻ lộ trình: con đường ký họa, tranh của chặng hiện tại ở giữa */
+function pathCard(cur, ci, stg) {
+  const q = stageState(cur, ci), prev = stg[ci - 1], next = stg[ci + 1];
+  const road = 'M-10 122C30 128 52 100 88 96S132 118 172 92S232 30 268 44S318 58 356 22';
+  return `<a class="card tpath" href="#/roadmap" aria-label="Lộ trình" style="--nc:var(--lvc-${lvlN(cur.level) + 1})">
+    <div class="tp-art"><svg viewBox="0 0 346 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path class="hill h1" d="M-10 86C40 40 84 66 120 74S210 24 262 60s70 14 100 6v80H-10z"/><path class="hill h2" d="M-10 124c60-26 110 8 172-4s120-40 200-22v52H-10z"/>
+      <circle class="sun" cx="52" cy="32" r="13"/><path class="ink" d="M52 12V6M66 18l4-4M38 18l-4-4M72 32h6M32 32h-6"/>
+      <path class="rd" d="${road}"/><path class="ds" d="${road}"/>
+      <path class="ink" d="M288 104v18M288 104c-9 0-11-6-9-11 1-6 5-9 9-9s8 3 9 9c2 5 0 11-9 11zM312 114v12M312 114c-6 0-8-4-6-8 1-4 3-6 6-6s5 2 6 6c2 4 0 8-6 8z"/>
+      <path class="ink" d="M262 20q5-4 9 0q4-4 9 0"/></svg>
+      ${prev ? `<i class="tp-n p">${stageState(prev, ci - 1).st === 'done' ? I('check') : prev.n}</i>` : ''}${next ? `<i class="tp-n x">${next.level === cur.level ? next.n : CEFR[next.level].replace(/^\D+ /, '')}</i>` : ''}
+      <span class="tp-pic"><img src="${stageImg(cur)}" alt=""></span></div>
+    <div class="tp-b"><span class="lvmeta">${lvBadge(cur.level)}<span>Chặng ${cur.n}</span></span><h2 data-c>${esc(stageTitle(cur))}</h2>
+      <span class="pdots" role="img" aria-label="${q.done}/${q.total}">${Array.from({ length: q.total }, (_, j) => `<i class="${j < q.done ? 'on' : ''}"></i>`).join('')}</span></div>${I('right', 'chev-r')}</a>`;
 }
 function viewToday(V) {
-  const nm = ST.profile.name || 'bạn', d = new Date();
+  const nm = ST.profile.name, d = new Date();
   const plan = todayPlan();
   const mins = Math.floor((ST.dayLog[dayKey()]?.sec || 0) / 60), target = ST.schedule.minutesPerDay;
-  const first = plan.find(it => !(it.t === 'lesson' ? lessonStatus(it.id) === 'done' : itemDone(it)));
+  const fi = plan.findIndex(it => !isDoneItem(it) && itemInfo(it)), first = plan[fi], finfo = first && itemInfo(first);
   const cs = cardStats(), rsk = reviewStreak();
-  const sess = (D.cur?.roadmap?.daily_sessions || {})[target >= 45 ? 45 : target >= 30 ? 30 : 15];
   const lu = ST.pendingLevelUp, rs = resurfaceDue(), prevMaterial = lessonsDone().length > 0;
   const stg = ST.roadmap?.stages || [], ci = currentStageIndex(), cur = stg[ci];
-  const stops = stg.slice(Math.max(0, ci - 1), Math.max(0, ci - 1) + 5);
-  const curSt = cur ? stageState(cur, ci) : null;
-  V.innerHTML = `<div class="wrap narrow today">
-    <div class="greet"><div><h1>Chào ${esc(nm)}</h1><p class="date">${WD[d.getDay()]}, ${pad2(d.getDate())}/${pad2(d.getMonth() + 1)}</p></div></div>
-    ${!D.index.length ? `<div class="empty" style="margin-top:16px"><b>Chưa tải được thư viện bài</b>Kiểm tra mạng rồi mở lại app.</div>` : ''}
-    ${lu ? `<a class="card pad review-card" href="#/review/levelup" style="margin-top:14px;border-color:var(--gold)"><span class="icon-tile review" style="width:48px;aspect-ratio:1">${I('route')}</span><span style="flex:1"><b>Ôn cuối cấp ${CEFR[lu.from]} → ${CEFR[lu.to]}</b><small class="muted" style="display:block">Câu còn yếu và cụm từ của cấp trước.</small></span>${I('right', 'faint')}</a>` : ''}
-    <section class="card pad tcard" aria-labelledby="t-today" style="margin-top:14px">
-      <div class="row"><h2 id="t-today">Hôm nay</h2><span class="spacer"></span><span class="small muted">${ST.schedule.mode === 'free' ? 'Tự chọn' : 'Theo lộ trình'}</span></div>
-      <div class="tprog"><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${target}" aria-valuenow="${Math.min(mins, target)}"><i style="width:${clamp(mins / target * 100, 0, 100)}%"></i></div><b>${Math.min(mins, 999)}/${target} phút</b></div>
-      <div class="tlist">${plan.map((it, i) => todayLessonRow(it, i)).join('') || '<p class="muted" style="padding:8px 6px">Bạn đã học hết bài trong lộ trình. Vào Thư viện chọn thêm nhé.</p>'}</div>
-      ${first ? `<a class="btn block lg" href="${itemInfo(first).href}">${I('play')}${plan.some(it => it.t === 'lesson' && lessonStatus(it.id) !== 'new') ? 'Học tiếp' : 'Bắt đầu'}</a>` : plan.length ? `<p class="small" style="color:var(--ok);font-weight:600">${I('check', 'ic-xs')} Xong kế hoạch hôm nay.</p>` : ''}
-      ${sess ? `<details style="margin-top:12px"><summary class="disc small muted">${I('chev', 'ic-s')}Gợi ý chia ${target} phút</summary><ul class="session">${sess.map(([a, x]) => `<li><span>${esc(a)}</span>${esc(x)}</li>`).join('')}</ul></details>` : ''}
-    </section>
-    ${P.news ? '<div id="today-news" style="margin-top:18px"></div>' : ''}
+  const rest = plan.map((it, i) => i === fi ? '' : todayRow(it, i)).join('');
+  V.innerHTML = `<div class="wrap today">
+    <header class="greet"><div><h1>${nm ? `Chào <span data-c>${esc(nm)}</span>` : 'Chào bạn'}</h1><p class="muted">${WD[d.getDay()]}, ${pad2(d.getDate())}/${pad2(d.getMonth() + 1)}</p></div>${dayDial(mins, target)}</header>
+    ${!D.index.length ? `<div class="empty"><b>Chưa tải được thư viện bài</b>Kiểm tra mạng rồi mở lại app.</div>` : ''}
+    ${lu ? `<a class="card rowcard" href="#/review/levelup">${PIC('review')}<b>Ôn cuối cấp ${CEFR[lu.from]}</b>${I('right', 'chev-r')}</a>` : ''}
+    ${plan.length ? `<section class="card tcard" aria-label="Hôm nay">
+      ${finfo ? `<div class="tfirst"><a href="${finfo.href}">${itemMedia(finfo)}<h2>${esc(finfo.title)}</h2>${itemMeta(first, finfo)}</a>${first.t === 'lesson' ? swapBtn(fi) : ''}</div>
+      <a class="btn block lg" href="${finfo.href}">${I('play')}${first.t === 'lesson' && lessonStatus(first.id) === 'started' ? 'Học tiếp' : 'Bắt đầu'}</a>` : `<p class="tdone">${PIC('today')}<b>Đã hoàn thành bài hôm nay</b></p>`}
+      ${rest ? `<div class="tlist">${rest}</div>` : ''}
+    </section>` : D.index.length ? '<div class="empty"><b>Bạn đã hoàn thành lộ trình</b><a class="link" href="#/library">Mở Thư viện</a></div>' : ''}
+    ${P.news ? '<div id="today-news"></div>' : ''}
     ${filmShelfHTML()}
-    ${cur && ST.schedule.mode !== 'free' ? `<a class="card tpath" href="#/roadmap" aria-label="Mở lộ trình">
-      <div class="row"><h2>Lộ trình</h2><span class="spacer"></span>${lvBadge(cur.level)}</div>
-      <p class="tp-now"><b>Chặng ${cur.n} · ${esc(cur.title)}</b><span class="muted small">${curSt.done}/${curSt.total} mục</span></p>
-      <div class="bar"><i style="width:${curSt.done / curSt.total * 100}%;background:var(--lvc-${lvlN(cur.level) + 1})"></i></div>
-      <div class="mpath">${stops.map(s => { const i = stg.indexOf(s); const x = stageState(s, i); return `<span class="mstop ${x.st}"><i>${x.st === 'done' ? I('check') : x.st === 'locked' ? I('lock') : s.n}</i><small>${esc(s.title)}</small></span>`; }).join('')}</div>
-      <span class="tp-cta">Mở lộ trình${I('right', 'ic-s')}</span></a>` : ST.schedule.mode === 'free' ? `<section class="card pad tcard"><h2>Gợi ý cho bạn</h2><div class="tlist">${suggestions(3).map(e => itemRow({ t: 'lesson', id: e.id })).join('')}</div></section>` : ''}
+    ${songShelfHTML()}
+    ${cur && ST.schedule.mode !== 'free' ? `<section><div class="sech"><h2>Lộ trình</h2></div>${pathCard(cur, ci, stg)}</section>` : ST.schedule.mode === 'free' ? `<section><div class="sech"><h2>Gợi ý cho bạn</h2></div><div class="card tcard"><div class="tlist">${suggestions(3).map(e => itemRow({ t: 'lesson', id: e.id })).join('')}</div></div></section>` : ''}
     ${cs.total ? `<section class="card rvcard">
       <div class="rv-art">${DECK_SVG}</div>
-      <div class="rv-body">
-        <h2>Ôn nhanh</h2>
-        ${cs.total ? `<p class="rv-big"><b>${cs.due}</b><span>${cs.due ? 'cụm cần ôn hôm nay' : 'Hôm nay đã ôn xong'}</span></p>
-          <p class="rv-meta">${rsk ? `<span class="rv-streak">${I('flame', 'flame')}Ôn ${rsk} ngày liên tiếp</span>` : ''}<span>${cs.active} đang học · ${cs.retired} đã thuộc</span></p>` :
-          `<p class="muted small" style="margin-top:6px">Chưa có gì cần ôn. Bấm vào chữ gạch chân trong bài để lưu.</p>`}
-      </div>
-      ${cs.due ? `<a class="btn block lg rv-cta" href="${prevMaterial ? '#/review/mix' : '#/notebook/review'}">${I('cards')}Ôn ${cs.due} cụm ngay</a>` : rs ? `<a class="btn sec block rv-cta" href="#/review/resurface">${I('sparkle')}Ôn tổng hợp sau ${rs} bài</a>` : ''}
+      <div class="rv-body"><h2>Củng cố từ vựng</h2>
+        <p class="rv-big">${cs.due ? `<b>${cs.due}</b><span>cụm cần ôn</span>` : '<span>Hôm nay đã ôn xong</span>'}</p>
+        ${rsk ? `<p class="rv-streak">${I('flame', 'flame')}${rsk} ngày liên tiếp</p>` : ''}</div>
+      ${cs.due ? `<a class="btn sec block rv-cta" href="${prevMaterial ? '#/review/mix' : '#/notebook/review'}">Ôn ${cs.due} cụm</a>` : rs ? `<a class="btn sec block rv-cta" href="#/review/resurface">Ôn tổng hợp sau ${rs} bài</a>` : ''}
     </section>` : ''}
   </div>`;
   V.onclick = e => { const sw = e.target.closest('[data-swap]'); if (sw) { e.preventDefault(); swapSheet(+sw.dataset.swap); } };
@@ -2513,10 +2564,10 @@ function replacePlanItem(idx, id) { if (!ST.dayPlan?.items?.[idx]) return; ST.da
 function swapSheet(idx) {
   const alts = swapAlternatives(idx); const cur = D.byId[ST.dayPlan?.items?.[idx]?.id];
   const box = openPop(null, `${sheetHead('Đổi bài hôm nay')}
-    ${cur ? `<p class="small muted" style="margin:-6px 0 10px">Thay cho “${esc(cur.title)}”. Bài gợi ý cùng chặng hoặc cùng trình độ.</p>` : ''}
-    <div class="tlist swaplist">${alts.map(e => `<button class="titem" data-pick="${esc(e.id)}">${thumbHTML(e, { done: false })}<span><b>${esc(e.title)}</b><small class="meta1 lvmeta">${lvBadge(e.level)}<span>${esc(strandName(e.strand, true))} · ${fmtMin(e.duration_sec)}</span></small></span><span class="pickic">${I('check')}</span></button>`).join('') || '<p class="muted small">Không còn bài khác cùng trình độ.</p>'}</div>
-    <a class="btn sec block" style="margin-top:12px" href="#/library?swap=${idx}">${I('library')}Chọn từ thư viện</a>`, { sheet: true, label: 'Đổi bài' });
-  box.onclick = e => { const p = e.target.closest('[data-pick]'); if (!p) return; replacePlanItem(idx, p.dataset.pick); closeLayer(); toast('Đã đổi bài trong kế hoạch hôm nay.'); if (VIEW === 'today') viewToday($('#view')); };
+    ${cur ? `<p class="small muted" data-c>${trStr('Thay cho')} “${esc(cur.title)}”</p>` : ''}
+    <div class="tlist swaplist">${alts.map(e => `<button class="titem" data-pick="${esc(e.id)}">${thumbHTML(e, { done: false })}<span><b>${esc(e.title)}</b><small class="lvmeta">${lvBadge(e.level)}<span>${fmtMin(e.duration_sec)}</span></small></span><span class="pickic">${I('swap')}</span></button>`).join('') || '<p class="muted small">Không còn bài khác cùng trình độ.</p>'}</div>
+    <a class="btn sec block" href="#/library?swap=${idx}">Chọn từ thư viện</a>`, { sheet: true, label: 'Đổi bài' });
+  box.onclick = e => { const p = e.target.closest('[data-pick]'); if (!p) return; replacePlanItem(idx, p.dataset.pick); closeLayer(); toast('Đã đổi bài.'); if (VIEW === 'today') viewToday($('#view')); };
   i18nApply(box);
 }
 
@@ -2535,10 +2586,9 @@ function libMatches() {
 }
 function lcardHTML(e) {
   if (e.kind === 'film') return filmLcardHTML(e);
-  const parts = e.parts?.length > 1 ? ` · ${e.parts.length} phần` : '';
   const tagAttr = LIB.swap != null ? `data-pick="${esc(e.id)}"` : '';
   return `<a class="lcard" href="#/lesson/${encodeURIComponent(e.id)}" ${tagAttr}>${thumbHTML(e)}<span><h3>${esc(e.title)}</h3><p class="vi">${esc(e.title_vi)}</p>
-    <p class="meta">${lvBadge(e.level)}${fmtMin(e.duration_sec)}${parts}${lessonStatus(e.id) === 'started' ? ' · <span style="color:var(--blue-ink)">Đang học</span>' : ''}</p>${e._hit ? `<span class="hit">Cụm: ${esc(e._hit)}</span>` : ''}</span></a>`;
+    <p class="lvmeta">${lvBadge(e.level)}<span>${fmtMin(e.duration_sec)}</span>${lessonStatus(e.id) === 'started' ? '<span class="on">Đang học</span>' : ''}</p>${e._hit ? `<span class="hit">Cụm: ${esc(e._hit)}</span>` : ''}</span></a>`;
 }
 const LIB_LABELS = {
   strand: { '': 'Chủ đề', ...Object.fromEntries(STRANDS.map(s => [s.id, s.name])), pron: 'Phát âm' },
@@ -2549,14 +2599,13 @@ function viewLibrary(V, seg, q = {}) {
   LIB.swap = q.swap != null && q.swap !== '' ? +q.swap : null;
   if (q.s && (LIB_LABELS.strand[q.s] || q.s === 'film')) { LIB.strand = q.s; try { history.replaceState(history.state, '', '#/library' + (LIB.swap != null ? '?swap=' + LIB.swap : '')); } catch { } q = { ...q, s: '' }; }
   const showShelf = !LIB.strand && !LIB.q.trim() && LIB.swap == null && D.films.length;
-  const tags = ['strand', 'level', 'len'].filter(k => LIB[k]);
   V.innerHTML = `<div class="wrap">
-    ${LIB.swap != null ? `<div class="swapbanner">${I('redo', 'ic-s')}<span>Chọn một bài để thay vào kế hoạch hôm nay</span><a class="link" href="#/today">Huỷ</a></div>` : ''}
+    ${LIB.swap != null ? `<div class="swapbanner">${I('swap')}<span>Chọn bài thay cho hôm nay</span><a class="link" href="#/today">Huỷ</a></div>` : ''}
     <div class="page-h"><h1>Thư viện</h1></div>
     <label class="search full">${I('search')}<input class="input" id="lib-q" type="search" placeholder="Tìm bài, cụm từ…" value="${esc(LIB.q)}" aria-label="Tìm bài, cụm từ"></label>
-    <div class="fbar">${['strand', 'level', 'len'].map(k => `<button class="fdd ${LIB[k] ? 'on' : ''}" data-drop="${k}" aria-haspopup="true"><span>${esc(LIB_LABELS[k][''])}</span>${I('chev', 'ic-s')}</button>`).join('')}</div>
-    ${tags.length ? `<div class="ftags">${tags.map(k => `<button class="ftag" data-clr="${k}" aria-label="Bỏ lọc ${esc(LIB_LABELS[k][LIB[k]])}">${k === 'level' ? lvBadge(LIB[k]) : esc(LIB_LABELS[k][LIB[k]])}${I('close', 'ic-xs')}</button>`).join('')}<span class="count" id="lib-count"></span></div>` : `<div class="ftags"><span class="count" id="lib-count"></span></div>`}
-    ${showShelf ? filmShelfHTML('Phim hoạt hình', `${D.films.length} phim, mỗi phim 4 đến 5 phút`) : ''}
+    <div class="topics" role="group" aria-label="Chủ đề">${[['film', 'film'], ...STRANDS.filter(s => s.id !== 'film').map(s => [s.id, s.id]), ['pron', 'pron']].filter(([k]) => k === 'pron' ? pronUnits().length && LIB.swap == null : k === 'film' ? D.films.length : D.index.some(e => e.strand === k)).map(([k, p]) => `<button class="topic" data-topic="${k}" aria-pressed="${LIB.strand === k}">${PIC(p)}<span>${esc(k === 'film' ? 'Phim ngắn' : LIB_LABELS.strand[k])}</span></button>`).join('')}</div>
+    <div class="fbar">${['level', 'len'].map(k => `<button class="fdd ${LIB[k] ? 'on' : ''}" data-drop="${k}" aria-haspopup="true"><span>${k === 'level' && LIB[k] ? CEFR[LIB[k]] : esc(LIB_LABELS[k][LIB[k]])}</span>${I('chev', 'ic-s')}</button>`).join('')}<span class="count" id="lib-count"></span></div>
+    ${showShelf ? filmShelfHTML() + songShelfHTML() : ''}
     ${showShelf ? `<h2 class="lib-sub">Bài học</h2>` : ''}
     <div class="grid" id="lib-grid"></div></div>`;
   drawLibGrid();
@@ -2564,9 +2613,9 @@ function viewLibrary(V, seg, q = {}) {
   qi.addEventListener('input', () => { LIB.q = qi.value; if (LIB.q.trim().length >= 2) buildPhraseIndex(); drawLibGrid(); });
   V.onclick = e => {
     const pk = e.target.closest('[data-pick]');
-    if (pk && LIB.swap != null) { e.preventDefault(); replacePlanItem(LIB.swap, pk.dataset.pick); LIB.swap = null; toast('Đã đổi bài trong kế hoạch hôm nay.'); location.hash = '#/today'; return; }
+    if (pk && LIB.swap != null) { e.preventDefault(); replacePlanItem(LIB.swap, pk.dataset.pick); LIB.swap = null; toast('Đã đổi bài.'); location.hash = '#/today'; return; }
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-    if (d.clr) { LIB[d.clr] = ''; viewLibrary(V, seg, q); return; }
+    if (d.topic) { LIB.strand = LIB.strand === d.topic ? '' : d.topic; const x = $('.topics').scrollLeft; viewLibrary(V, seg, q); $('.topics').scrollLeft = x; i18nApply(V); return; }
     if (d.drop) {
       const key = d.drop, opts = LIB_LABELS[key];
       const box = openPop(b, Object.entries(opts).map(([k, n]) => `<button class="opt" role="menuitemradio" aria-checked="${LIB[key] === k}" data-v="${k}">${k ? (key === 'level' ? `${lvBadge(k)} <span style="margin-left:6px">${esc(lvName(k))}</span>` : esc(n)) : 'Tất cả'}</button>`).join(''), { below: true });
@@ -2579,6 +2628,7 @@ function viewLibrary(V, seg, q = {}) {
 /* ---------- Tin mới: online newspaper ---------- */
 const SECTIONS = { money: 'Kinh tế', economy: 'Kinh tế', business: 'Kinh tế', finance: 'Kinh tế', tech: 'Công nghệ', tech_ai: 'Công nghệ', ai: 'Công nghệ', technology: 'Công nghệ', work: 'Việc làm', jobs: 'Việc làm', career: 'Việc làm', hr: 'Việc làm', health: 'Sức khoẻ', environment: 'Môi trường', climate: 'Môi trường', society: 'Xã hội', culture: 'Văn hoá', family: 'Đời sống', life: 'Đời sống', lifestyle: 'Đời sống', education: 'Giáo dục', vietnam: 'Việt Nam', world: 'Thế giới', science: 'Khoa học', travel: 'Du lịch', city: 'Đô thị' };
 const sectionOf = m => SECTIONS[String(m.topic || '').toLowerCase()] || 'Thời sự';
+const secTag = m => SECTIONS[String(m.topic || '').toLowerCase()] ? `<span class="nsec">${esc(sectionOf(m))}</span>` : '';
 const headVi = m => m.headline_vi || m._doc?.headline_vi || m.title_vi || '';
 const sapoVi = m => m.sapo_vi || m._doc?.sapo_vi || m.summary_vi || '';
 /* English lede: sapo_en, else the first one or two sentences of part 1 */
@@ -2589,16 +2639,16 @@ function ledeEn(m) {
 }
 const newsVi = () => !!prefs().showVi;
 function fullDate(k) { const [y, mo, d] = k.split('-').map(Number); return `${WD[new Date(y, mo - 1, d).getDay()]}, ${pad2(d)}/${pad2(mo)}/${y}`; }
-function storyMeta(m) { return `<span class="smeta">${lvBadge(m.level)}<span>${fmtMin(m.duration_sec)} nghe</span>${lessonStatus(m.id) === 'done' ? '<span class="okt">Đã học</span>' : ''}</span>`; }
+function storyMeta(m) { return `<span class="smeta">${lvBadge(m.level)}<span>${fmtMin(m.duration_sec)}</span>${lessonStatus(m.id) === 'done' ? '<span class="okt">Đã học</span>' : ''}</span>`; }
 async function viewNews(V) {
   const today = dayKey();
-  V.innerHTML = `<div class="wrap paper"><header class="masthead"><div class="mh-top"><span>${fullDate(today)}</span><span>Tin tiếng Anh</span></div><h1 class="mh-title">Tin mới</h1><p class="mh-sub">Nghe, đọc và nói theo</p></header><div id="news-body"><div class="nskel"></div><div class="nskel"></div></div></div>`;
+  V.innerHTML = `<div class="wrap paper"><header class="masthead"><p class="mh-date">${fullDate(today)}</p><h1>Tin mới</h1><p class="mh-sub">Thời sự mỗi ngày, bằng tiếng Anh</p></header><div id="news-body"><div class="nskel"></div><div class="nskel"></div></div></div>`;
   await loadNews();
   if (VIEW !== 'news') return;
   const body = $('#news-body'); if (!body) return;
   const all = D.news;
   if (!all.length) {
-    body.innerHTML = `<div class="nempty"><div class="nempty-art">${ART_WELCOME}</div><b>Chưa có bản tin nào</b><p class="muted">Mỗi sáng có tin mới. Trong lúc chờ, bạn học một bài trong Thư viện nhé.</p><a class="btn sec" href="#/library">${I('library')}Mở Thư viện</a></div>`;
+    body.innerHTML = `<div class="nempty">${PIC('news', 'xl')}<b>Chưa có tin</b><p class="muted">Tin mới lên mỗi sáng.</p><a class="btn sec" href="#/library">Mở Thư viện</a></div>`;
     i18nApply(body); return;
   }
   const lvls = [['', 'Tất cả'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1+']];
@@ -2607,11 +2657,11 @@ async function viewNews(V) {
   const groups = {}; rest.forEach(m => (groups[m.date] = groups[m.date] || []).push(m));
   const ready = lvlN(ST.profile.level) >= 2;
   const vi = newsVi();
-  body.innerHTML = `<div class="nfilters" role="group" aria-label="Trình độ">${lvls.map(([k, n]) => `<button class="nchip ${NEWSF.lv === k ? 'on' : ''}" data-nl="${k}" aria-pressed="${NEWSF.lv === k}">${n}</button>`).join('')}<span class="spacer"></span><button class="nchip ntx ${vi ? 'on' : ''}" data-nvi aria-pressed="${vi}" aria-label="Hiện bản dịch tiếng Việt">${I('translate', 'ic-s')}<span>Bản dịch</span></button></div>
-    ${ready ? '' : `<div class="ninfo">${I('bulb')}<span>Tin viết cho cấp B1 trở lên. Thấy khó thì bật bản dịch và nghe chậm 0.75x.</span></div>`}
+  body.innerHTML = `<div class="nfilters" role="group" aria-label="Trình độ">${lvls.map(([k, n]) => `<button class="ntab" data-nl="${k}" aria-pressed="${NEWSF.lv === k}">${n}</button>`).join('')}<span class="spacer"></span><button class="ib ntx" data-nvi aria-pressed="${vi}" aria-label="Hiện bản dịch tiếng Việt" title="Hiện bản dịch tiếng Việt">${I('translate')}</button></div>
+    ${ready ? '' : `<div class="ninfo">${I('bulb')}<span>Tin viết cho trình độ B1 trở lên. Thấy khó, bạn bật bản dịch và nghe 0.75x.</span></div>`}
     ${lead ? `<a class="lead" href="#/news/${encodeURIComponent(lead.id)}"><div class="thumb" data-s="news"><img src="${esc(imgFor(lead))}" alt=""><span class="ph">${esc(lead.title)}</span></div>
-      <span class="nsec">${esc(sectionOf(lead))} · ${esc(dateLabel(lead.date))}</span><h2 class="hl" lang="en" data-c>${esc(lead.title)}</h2>${vi && headVi(lead) ? `<p class="vi nvi">${esc(headVi(lead))}</p>` : ''}${ledeEn(lead) ? `<p class="sapo" lang="en" data-c>${esc(ledeEn(lead))}</p>` : ''}${vi && sapoVi(lead) ? `<p class="vi nvi">${esc(sapoVi(lead))}</p>` : ''}${storyMeta(lead)}</a>` : '<div class="empty"><b>Không có bản tin ở mức này</b></div>'}
-    ${Object.keys(groups).sort().reverse().map(k => `<h3 class="dayrule"><span>${esc(dateLabel(k))}</span><small>${fullDate(k)}</small></h3><div class="stories">${groups[k].map(m => `<a class="story" href="#/news/${encodeURIComponent(m.id)}"><span class="sbody"><span class="nsec">${esc(sectionOf(m))}</span><h4 lang="en" data-c>${esc(m.title)}</h4>${vi && headVi(m) ? `<p class="vi nvi">${esc(headVi(m))}</p>` : ''}${storyMeta(m)}</span><span class="thumb sthumb" data-s="news"><img src="${esc(imgFor(m))}" alt="" loading="lazy"><span class="ph"></span></span></a>`).join('')}</div>`).join('')}`;
+      ${secTag(lead)}<h2 class="hl" lang="en" data-c>${esc(lead.title)}</h2>${vi && headVi(lead) ? `<p class="vi nvi">${esc(headVi(lead))}</p>` : ''}${ledeEn(lead) ? `<p class="sapo" lang="en" data-c>${esc(ledeEn(lead))}</p>` : ''}${vi && sapoVi(lead) ? `<p class="vi nvi">${esc(sapoVi(lead))}</p>` : ''}${storyMeta(lead)}</a>` : '<div class="empty"><b>Chưa có tin ở trình độ này</b></div>'}
+    ${Object.keys(groups).sort().reverse().map(k => `<h3 class="dayrule"><span>${esc(dateLabel(k))}</span></h3><div class="stories">${groups[k].map(m => `<a class="story" href="#/news/${encodeURIComponent(m.id)}"><span class="sbody">${secTag(m)}<h4 lang="en" data-c>${esc(m.title)}</h4>${vi && headVi(m) ? `<p class="vi nvi">${esc(headVi(m))}</p>` : ''}${storyMeta(m)}</span><span class="thumb sthumb" data-s="news"><img src="${esc(imgFor(m))}" alt="" loading="lazy"><span class="ph"></span></span></a>`).join('')}</div>`).join('')}`;
   body.onclick = e => { if (e.target.closest('[data-nvi]')) { prefs().showVi = !newsVi(); save(); viewNews(V); return; } const b = e.target.closest('[data-nl]'); if (b) { NEWSF.lv = b.dataset.nl; viewNews(V); } };
   i18nApply(body);
 }
@@ -2620,20 +2670,20 @@ function newsHeadHTML(L, meta) {
   return `<header class="nhead"><p class="nsec">${esc(sectionOf(m))} · ${esc(fullDate(m.date || dayKey()))}</p>
     <h1 class="hl" lang="en" data-c>${esc(L.title)}</h1>${vi && headVi(m) ? `<p class="vi nvi">${esc(headVi(m))}</p>` : ''}
     ${lede ? `<p class="sapo" lang="en" data-c>${esc(lede)}</p>` : ''}${vi && sapoVi(m) ? `<p class="vi nvi">${esc(sapoVi(m))}</p>` : ''}
-    <p class="byline"><span>Ban biên tập VocabGo</span><span>${fmtMin(m.duration_sec)} đọc</span>${lvBadge(L.level)}</p>${listenPillHTML(m.duration_sec)}</header>`;
+    <p class="byline"><span>Ban biên tập VocabGo</span>${lvBadge(L.level)}</p>${listenPillHTML(m.duration_sec)}</header>`;
 }
 async function fillTodayNews() {
   const slot = $('#today-news'); if (!slot) return;
   const list = await loadNews(); const el = $('#today-news'); if (!el || !list?.length) return;
   const m = list[0];
-  el.innerHTML = `<a class="tnews" href="#/news/${encodeURIComponent(m.id)}"><div class="thumb" data-s="news"><img src="${esc(imgFor(m))}" alt=""><span class="ph">${esc(m.title)}</span></div><span class="tn-b"><span class="eyebrow">${I('news', 'ic-xs')} Bản tin ${dateLabel(m.date).toLowerCase()}</span><b lang="en" data-c>${esc(m.title)}</b><small class="lvmeta">${lvBadge(m.level)}<span>${fmtMin(m.duration_sec)} nghe</span></small></span>${I('right', 'faint')}</a>`;
+  el.innerHTML = `<div class="sech"><h2>Tin mới</h2><a class="link" href="#/news">Xem tất cả</a></div><a class="card tnews" href="#/news/${encodeURIComponent(m.id)}"><div class="thumb" data-s="news"><img src="${esc(imgFor(m))}" alt=""><span class="ph">${esc(m.title)}</span></div><span><b lang="en" data-c>${esc(m.title)}</b><small class="lvmeta">${lvBadge(m.level)}<span>${fmtMin(m.duration_sec)}</span></small></span></a>`;
   i18nApply(el);
 }
 
 /* ================= Phim: original short animated films (kind "film", 6 scenes) ================= */
 const GENRE_VI = { comedy: 'Hài', 'animated comedy': 'Hoạt hình hài', 'animated slice-of-life': 'Hoạt hình đời thường', 'warm comedy': 'Hài ấm áp', 'magical workplace comedy': 'Hài công sở',
   'animated fantasy comedy': 'Hoạt hình kỳ ảo', 'gentle comedy': 'Hài nhẹ nhàng', mystery: 'Bí ẩn', adventure: 'Phiêu lưu', 'workplace comedy': 'Hài công sở', 'action-thriller': 'Hành động',
-  heist: 'Trộm và cảnh sát', 'newsroom drama': 'Chuyện toà soạn', 'sci-fi': 'Khoa học viễn tưởng' };
+  heist: 'Phi vụ', 'newsroom drama': 'Chuyện toà soạn', 'sci-fi': 'Khoa học viễn tưởng' };
 const genreVi = g => GENRE_VI[String(g || '').toLowerCase()] || (g ? g[0].toUpperCase() + g.slice(1) : '');
 const isNarr = (L, id) => id === 'N' || /narrator/i.test(L.spkName(id));
 function spkCls(L, id) { if (isNarr(L, id)) return 'nar'; const i = L.speakers.findIndex(x => x.id === id); return 'sc' + ((i < 0 ? (L.spkIdx[id] || 0) : i) % 6); }
@@ -2653,13 +2703,9 @@ function cineHTML() {
       <button class="cine-big" data-l="hero-play" aria-label="Xem phim">${I(PL.playing ? 'pause' : 'play')}</button>
     </div>
     <div class="cine-subs" id="cine-subs">${cineSubHTML(LV.cur)}</div>
-    <div class="cine-ctrl">
-      <button class="lpill ${PL.playing ? 'on' : ''}" data-l="pill-play" aria-label="${PL.playing ? 'Tạm dừng' : 'Xem phim'}"><span class="pi">${I(PL.playing ? 'pause' : 'play')}</span><span class="pt">${PL.playing ? 'Tạm dừng' : 'Xem phim'}</span>${dur ? `<span class="pd">${fmtMin(dur)}</span>` : ''}</button>
-      <span class="spacer"></span>
-      <button class="cine-tg ${LV.cineEn ? 'on' : ''}" data-l="cine-en" aria-pressed="${LV.cineEn}" aria-label="Phụ đề tiếng Anh">${I('subs', 'ic-s')}<span>${P.han ? '中' : 'EN'}</span></button>
-      <button class="cine-tg ${LV.showVi ? 'on' : ''}" data-l="cine-vi" aria-pressed="${LV.showVi}" aria-label="Bản dịch tiếng Việt">${I('translate', 'ic-s')}<span>VI</span></button>
-    </div>
-    <div class="cine-chips" role="group" aria-label="Chọn cảnh">${L.parts.map((p, i) => `<button class="cchip ${i === pi ? 'on' : ''}" data-part="${i}" aria-pressed="${i === pi}" aria-label="Cảnh ${i + 1}: ${esc(p.title || '')}" title="${esc(p.title || '')}">${i + 1}</button>`).join('')}</div>
+    <div class="cine-ctrl"><div class="cine-chips" role="group" aria-label="Chọn cảnh">${L.parts.map((p, i) => `<button class="cchip ${i === pi ? 'on' : ''}" data-part="${i}" aria-pressed="${i === pi}" aria-label="Cảnh ${i + 1}: ${esc(p.title || '')}" title="${esc(p.title || '')}">${i + 1}</button>`).join('')}</div>
+      <button class="cine-tg ${LV.cineEn ? 'on' : ''}" data-l="cine-en" aria-pressed="${LV.cineEn}" aria-label="Phụ đề ${P.lang_vi}">${P.han ? '中' : 'EN'}</button>
+      <button class="cine-tg ${LV.showVi ? 'on' : ''}" data-l="cine-vi" aria-pressed="${LV.showVi}" aria-label="Bản dịch tiếng Việt">VI</button></div>
   </section>`;
 }
 function cineSubHTML(gi) {
@@ -2704,15 +2750,22 @@ function filmsForYou(n = 8) {
   const ul = lvlN(ST.profile.level);
   return D.films.map(e => ({ e, d: Math.abs(lvlN(e.level) - ul) + (lvlN(e.level) > ul ? 0.4 : 0) + (lessonStatus(e.id) === 'done' ? 10 : 0) })).sort((a, b) => a.d - b.d || a.e._ord - b.e._ord).slice(0, n).map(x => x.e);
 }
-function filmShelfHTML(title = 'Phim ngắn', sub = 'Mỗi phim 4 đến 5 phút') {
+function filmShelfHTML(title = 'Phim ngắn') {
   if (!D.films.length) return '';
-  return `<section class="fshelf" aria-labelledby="fs-h"><div class="row fs-head"><span><h2 id="fs-h">${esc(title)}</h2><small class="muted">${esc(sub)}</small></span><span class="spacer"></span><a class="link" href="#/library?s=film">Xem tất cả</a></div>
+  return `<section class="fshelf" aria-labelledby="fs-h"><div class="sech"><h2 id="fs-h">${esc(title)}</h2><a class="link" href="#/library?s=film">Xem tất cả</a></div>
     <div class="fs-row">${filmsForYou(8).map(filmCardHTML).join('')}</div></section>`;
 }
 function filmLcardHTML(e) {
   const tagAttr = LIB.swap != null ? `data-pick="${esc(e.id)}"` : '';
   return `<a class="lcard film" href="#/film/${encodeURIComponent(e.id)}" ${tagAttr}>${filmThumb(e)}<span><h3>${esc(e.title)}</h3><p class="vi">${esc(e.title_vi)}</p>
-    <p class="meta">${lvBadge(e.level)}${esc(genreVi(e.genre))}${lessonStatus(e.id) === 'started' ? ' · <span style="color:var(--blue-ink)">Đang xem</span>' : ''}</p>${e._hit ? `<span class="hit">Cụm: ${esc(e._hit)}</span>` : ''}</span></a>`;
+    <p class="lvmeta">${lvBadge(e.level)}<span>${esc(genreVi(e.genre))}</span>${lessonStatus(e.id) === 'started' ? '<span class="on">Đang xem</span>' : ''}</p>${e._hit ? `<span class="hit">Cụm: ${esc(e._hit)}</span>` : ''}</span></a>`;
+}
+
+/* ---------- Hát theo: out-of-copyright songs and classic poems ---------- */
+function songShelfHTML() {
+  const ls = D.index.filter(e => e.strand === 'song'); if (!ls.length) return '';
+  return `<section class="fshelf" aria-labelledby="sg-h"><div class="sech"><h2 id="sg-h">Hát theo</h2><a class="link" href="#/library?s=song">Xem tất cả</a></div>
+    <div class="fs-row songs">${ls.slice(0, 8).map(e => `<a class="scard2" href="#/lesson/${encodeURIComponent(e.id)}">${thumbHTML(e)}<b>${esc(e.title)}</b><small class="vi">${esc(e.title_vi)}</small></a>`).join('')}</div></section>`;
 }
 
 /* ---------- English UI dictionary (keys = Vietnamese source strings) ---------- */
@@ -2720,8 +2773,9 @@ function filmLcardHTML(e) {
 const WDX = { 'Chủ Nhật': 'Sunday', 'Thứ Hai': 'Monday', 'Thứ Ba': 'Tuesday', 'Thứ Tư': 'Wednesday', 'Thứ Năm': 'Thursday', 'Thứ Sáu': 'Friday', 'Thứ Bảy': 'Saturday' };
 const DAYS = { T2: 'Mon', T3: 'Tue', T4: 'Wed', T5: 'Thu', T6: 'Fri', T7: 'Sat', CN: 'Sun' };
 i18nAdd({
+  'Hát theo': 'Sing along', 'Có nhạc': 'With music', 'Nhạc đệm, lời chạy theo': 'Backing music with moving lyrics',
   'Đang học': 'Learning', 'Bạn học tiếng gì?': 'What do you want to learn?', 'Sắp có': 'Soon', 'Hiện pinyin': 'Show pinyin', 'Đổi tiếng đang học': 'Change language', 'Tiếng Anh': 'English', 'Tiếng Trung': 'Chinese', 'Tiếng Hàn': 'Korean', 'Tiếng Thái': 'Thai', 'Tiếng Pháp': 'French', 'Tiếng Đức': 'German', 'Tiếng Ý': 'Italian', 'Tiếng Tây Ban Nha': 'Spanish', 'Nhập môn': 'Starter', 'Kể chuyện': 'Stories', 'Thanh điệu': 'Tones', 'Âm': 'Sounds', 'Nói cả câu': 'Whole sentences',
-  'Hôm nay': 'Today', 'Tin mới': 'News', 'Thư viện': 'Library', 'Phát âm': 'Sounds', 'Sổ tay': 'Notebook', 'Cá nhân': 'Profile',
+  'Hôm nay': 'Today', 'Tin mới': 'News', 'Thư viện': 'Library', 'Phát âm': 'Sounds', 'Từ vựng': 'Notebook', 'Cá nhân': 'Profile',
   'Đang học': 'Learning language', 'Đang học: English': 'Learning language: English', 'sắp có': 'soon', 'Chuỗi ngày học': 'Day streak',
   'Điều hướng chính': 'Main navigation', 'Quay lại': 'Back', 'Đóng': 'Close', 'Huỷ': 'Cancel', 'Bỏ qua': 'Skip', 'Tiếp tục': 'Continue', 'Xong': 'Done',
   'Không mở được trang này': 'This page could not be opened', 'Thử tải lại trang.': 'Try reloading the page.',
@@ -2735,7 +2789,7 @@ i18nAdd({
   'Tiếng Anh của bạn đang ở đâu?': 'Where is your English now?', 'Chọn mức gần nhất, sau này đổi được.': 'Pick the closest level. You can change it later.',
   'Mới bắt đầu': 'Beginner', 'Hiểu câu ngắn, nói chậm': 'Short sentences, slow speech', 'Giao tiếp cơ bản': 'Everyday conversation', 'Nói được việc hằng ngày': 'Can talk about daily things',
   'Khá': 'Upper-intermediate', 'Theo được họp và bài nói': 'Can follow meetings and talks', 'Tốt': 'Advanced', 'Nghe tốc độ tự nhiên': 'Understands natural speed',
-  'Nghe thử giọng bạn · 3 phút': 'Try your voice · 3 minutes', 'Đọc theo 3 câu, app gợi ý mức phù hợp': 'Read 3 sentences aloud and get a level suggestion', 'Gợi ý từ giọng bạn:': 'Suggested from your voice:',
+  '3 phút': 'Try your voice · 3 minutes', 'Đọc theo 3 câu, app gợi ý mức phù hợp': 'Read 3 sentences aloud and get a level suggestion', 'Gợi ý từ giọng bạn:': 'Suggested from your voice:',
   'Mỗi ngày bạn dành bao nhiêu phút?': 'How many minutes a day?', 'Ít mà đều đặn hiệu quả hơn nhiều mà bỏ dở.': 'A little every day beats a lot now and then.',
   'phút': 'min', 'Nhẹ nhàng': 'Easy', 'Một bài ngắn': 'One short lesson', 'Vừa đủ': 'Steady', 'Một bài và ôn nhanh': 'A lesson and a quick review', 'Chăm chỉ': 'Committed', 'Thêm phát âm': 'Plus pronunciation', 'Tăng tốc': 'Fast track', 'Hai bài mỗi ngày': 'Two lessons a day',
   'Học vào lúc nào?': 'When will you study?', 'Một khung giờ quen thuộc giúp giữ chuỗi ngày học.': 'A regular time helps keep your streak.',
@@ -2744,7 +2798,7 @@ i18nAdd({
   'Lộ trình của bạn đã sẵn sàng': 'Your learning path is ready', 'Học bài đầu tiên': 'Start the first lesson', 'Xem Hôm nay': 'Go to Today',
   'Câu ngắn đời sống': 'Short everyday sentences', 'Tình huống công việc': 'Work situations', 'Đoạn hội thoại dài': 'Longer conversations',
   'Câu ngắn, nhịp chậm': 'Short sentences, slow pace', 'Câu dài hơn, nối ý': 'Longer sentences', 'Đoạn dài, nhiều ý': 'Long passages', 'Tốc độ tự nhiên': 'Natural speed',
-  'Nghe thử giọng bạn': 'Try your voice', '3 phút': '3 minutes', 'Thoát': 'Exit', 'Máy sẽ nhận giọng nói của bạn để chấm.': 'The app will recognise your voice to score it.',
+  'Kiểm tra trình độ': 'Try your voice', '3 phút': '3 minutes', 'Thoát': 'Exit', 'Máy sẽ nhận giọng nói của bạn để chấm.': 'The app will recognise your voice to score it.',
   'Trình duyệt này chưa nhận giọng nói. Bạn dùng micro trên bàn phím để đọc vào ô chữ.': 'This browser cannot recognise speech. Use your keyboard microphone to dictate into the box.',
   'Điểm dựa trên độ khớp từ, không đo được âm chuẩn tuyệt đối.': 'Scores measure word match, not perfect accent.',
   'Nghe câu mẫu': 'Hear the model', 'Nghe mẫu, rồi bấm micro và đọc theo.': 'Listen, then tap the red button and read along.', 'Bạn có thể thử lại 1 lần': 'You can try once more', 'Đã ghi điểm cao nhất': 'Best score saved',
@@ -2752,29 +2806,29 @@ i18nAdd({
   'Máy không phát được âm thanh. Đọc đoạn sau rồi trả lời:': 'Audio is unavailable. Read the text and answer:', 'Đoạn tiếp': 'Next clip', 'Xem kết quả': 'See results', 'Kết quả': 'Results',
   'Câu đọc theo': 'Read-aloud sentences', 'Tự chọn lại': 'Choose myself', 'Dùng kết quả này': 'Use this result', 'bỏ qua': 'skipped', 'Bài kiểm tra chưa sẵn sàng': 'The test is not ready yet',
   'Phát âm /100': 'Pronunciation, word match /100', 'Đã cập nhật trình độ.': 'Level updated.',
-  'Theo lộ trình': 'Following the path', 'Tự chọn': 'Free choice', 'Chưa học': 'Not started', 'Đang học': 'Learning', 'Học lại': 'Redo', 'Học tiếp': 'Continue', 'Xong kế hoạch hôm nay.': "Today's plan is done.",
-  'Lộ trình': 'Learning path', 'Xem lộ trình': 'View path', 'Gợi ý cho bạn': 'Suggested for you', 'Ôn nhanh': 'Quick review', 'Ôn ngay': 'Review now',
-  'cụm từ cần ôn hôm nay': 'phrases due today', 'Gặp lại các cụm đã thuộc': 'Revisit mastered phrases', 'Ôn tập tổng hợp': 'Mixed review', 'Câu điểm thấp và cụm từ các bài trước': 'Low-score sentences and phrases from earlier lessons',
-  'Bạn đã học hết bài trong lộ trình. Vào Thư viện chọn thêm nhé.': 'You have finished the path. Pick more lessons in the Library.',
+  'Theo lộ trình': 'Following the path', 'Tự chọn': 'Free choice', 'Chưa học': 'Not started', 'Đang học': 'Learning', 'Học lại': 'Redo', 'Học tiếp': 'Continue', 'Đã hoàn thành bài hôm nay': "Today's plan is done.",
+  'Lộ trình': 'Learning path', 'Xem lộ trình': 'View path', 'Gợi ý cho bạn': 'Suggested for you', 'Củng cố từ vựng': 'Quick review', 'Ôn ngay': 'Review now',
+  'cụm từ cần ôn hôm nay': 'phrases due today', 'Gặp lại các cụm đã thuộc': 'Revisit mastered phrases', 'Ôn tổng hợp': 'Mixed review', 'Câu điểm thấp và cụm từ các bài trước': 'Low-score sentences and phrases from earlier lessons',
+  'Bạn đã hoàn thành lộ trình. Mời chọn thêm bài trong Thư viện.': 'You have finished the path. Pick more lessons in the Library.',
   'Chưa tải được thư viện bài': 'Could not load the library', 'Kiểm tra mạng rồi mở lại app.': 'Check your connection and reload.',
   'Câu còn yếu và cụm từ của cấp trước.': 'Re-speak a few low-score sentences and phrases from the previous level.',
-  'Tìm bài, cụm từ…': 'Search lessons, phrases…', 'Tìm bài, cụm từ': 'Search lessons, phrases', 'Tất cả': 'All', 'Đọc báo hộ': 'News explained', 'Đời sống': 'Daily life', 'Bài nói': 'Talks', 'Hội thoại': 'Drama', 'Bài vè': 'Songs & chants',
+  'Tìm bài, cụm từ…': 'Search lessons, phrases…', 'Tìm bài, cụm từ': 'Search lessons, phrases', 'Tất cả': 'All', 'Đọc báo hộ': 'News explained', 'Đời sống': 'Daily life', 'Bài nói': 'Talks', 'Hội thoại': 'Drama', 'Đọc theo nhịp': 'Songs & chants',
   'Trình độ': 'Level', 'Độ dài': 'Length', 'Dưới 1 phút': 'Under 1 min', '1–3 phút': '1–3 min', 'Bài dài': 'Long', 'Bỏ lọc': 'Clear filters', 'Không có bài phù hợp': 'No matching lessons', 'Thử bỏ bớt bộ lọc.': 'Try removing a filter.',
   'Mảng': 'Strand', 'Bài học': 'Lesson',
   'Đang tải bài…': 'Loading lesson…', 'Không tìm thấy bài': 'Lesson not found', 'Bài này chưa có dữ liệu': 'This lesson has no data yet', 'Về Thư viện': 'Back to Library',
-  'Ý nghĩa': 'Why it matters', 'Đã học': 'Done', 'Phát bài': 'Play lesson', 'Đổi ảnh': 'Change image', 'Chế độ học': 'Study mode',
-  'Shadowing từng câu': 'Shadow by sentence', 'Từng câu': 'By sentence', 'Đọc từng câu': 'Practice read, sentence by sentence', 'Đọc thử': 'Practice read', 'Nghe bài': 'Listen', 'Tạm dừng': 'Pause', 'Bản dịch': 'Translation', 'Hiện bản dịch tiếng Việt': 'Show Vietnamese translation', 'Dịch câu này': 'Translate this sentence', 'Nói theo cả bài': 'Shadow the whole lesson', 'Cả bài': 'Whole', 'Tự động': 'Hands-free',
-  'Bấm': 'Tap', 'để nghe trước, phụ đề sẽ hiện theo.': 'to listen first; subtitles will follow.', 'Đọc trước': 'Read first',
-  'Lần đầu nghe chưa xem chữ': 'Blind first listen', 'Nghe trước, đoán xem bài nói gì.': 'Listen and guess the main idea before reading.', 'Phụ đề đang tắt': 'Subtitles off', 'Bật lại bằng nút phụ đề bên dưới.': 'Turn them on with the subtitle button in the player.', 'Hiện phụ đề': 'Show subtitles',
-  'Bật phụ đề và nghe lại?': 'Turn on subtitles and listen again?', 'Nghe lại một lần có chữ để xem chỗ nào chưa nghe ra.': 'You just listened without text. Listen again with subtitles to catch what you missed.',
+  'Điều đọng lại': 'Why it matters', 'Đã học': 'Done', 'Phát bài': 'Play lesson', 'Đổi ảnh': 'Change image', 'Chế độ học': 'Study mode',
+  'Shadowing từng câu': 'Shadow by sentence', 'Từng câu': 'By sentence', 'Nói theo từng câu': 'Practice read, sentence by sentence', 'Từng câu': 'Practice read', 'Nghe bài': 'Listen', 'Tạm dừng': 'Pause', 'Bản dịch': 'Translation', 'Hiện bản dịch tiếng Việt': 'Show Vietnamese translation', 'Dịch câu này': 'Translate this sentence', 'Nói theo cả bài': 'Shadow the whole lesson', 'Cả bài': 'Whole', 'Tự động': 'Hands-free',
+  'Bấm': 'Tap', 'để nghe trước, phụ đề sẽ hiện theo.': 'to listen first; subtitles will follow.', 'Xem chữ ngay': 'Read first',
+  'Nghe trước, đọc sau': 'Blind first listen', 'Thử đoán xem bài nói về điều gì.': 'Listen and guess the main idea before reading.', 'Phụ đề đang tắt': 'Subtitles off', 'Bật lại bằng nút phụ đề bên dưới.': 'Turn them on with the subtitle button in the player.', 'Hiện phụ đề': 'Show subtitles',
+  'Nghe lại, lần này có chữ?': 'Turn on subtitles and listen again?', 'Nghe lại một lần có chữ để xem chỗ nào chưa nghe ra.': 'You just listened without text. Listen again with subtitles to catch what you missed.',
   'Sang phần nói theo': 'Switch to shadowing', 'Nghe lại có phụ đề': 'Replay with subtitles',
   'Trình phát': 'Player', 'Câu trước': 'Previous sentence', 'Câu sau': 'Next sentence', 'Phát': 'Play', 'Tạm dừng': 'Pause', 'Vị trí trong bài': 'Position in lesson', 'Tốc độ': 'Speed', 'Giọng đọc': 'Voice', 'Phụ đề': 'Subtitles', 'Phím tắt': 'Shortcuts',
   'Hiện bản dịch': 'Show translation', 'Nghĩa tiếng Việt dưới mỗi câu': 'Vietnamese meaning under each sentence', 'Chưa có giọng đọc cho bài này.': 'No voice available for this lesson.',
   'Phát / dừng': 'Play / pause', 'Bắt đầu / dừng ghi âm': 'Start / stop recording', 'Câu trước / sau': 'Previous / next sentence', 'Câu tiếp, chấm điểm': 'Next sentence, confirm score', 'Bật/tắt phụ đề': 'Toggle subtitles', 'Bật/tắt bản dịch': 'Toggle translation', 'Tốc độ 0.5x đến 1.5x': 'Speed 0.5x to 1.5x', 'Đóng cửa sổ': 'Close dialog',
   'Giọng Mỹ · nữ': 'US · female', 'Giọng Mỹ · nam': 'US · male', 'Giọng Mỹ · nam trẻ': 'US · young male', 'Giọng Anh · nữ': 'UK · female', 'Nhiều vai': 'Cast', 'Mỗi người một giọng': 'One voice per character', 'Giọng máy': 'Device voice', 'Giọng có sẵn trên máy': 'Read live, no audio file needed', 'Giọng của Claude': 'Claude voice, read live',
-  'Cụm từ trong bài': 'Phrases in this lesson', 'Lưu tất cả vào sổ': 'Save all to notebook', 'Đã lưu tất cả': 'All saved', 'Lưu vào sổ': 'Save to notebook', 'Bỏ lưu': 'Unsave', 'Đã lưu': 'Saved', 'Luyện nói cụm này': 'Practise saying it',
-  'Nghĩa': 'Meaning', 'Ghi chú': 'Note', 'Ví dụ': 'Example', 'Nghe cụm từ': 'Hear phrase', 'Nghe ví dụ': 'Hear example', 'Đã lưu vào Sổ tay.': 'Saved to notebook.', 'Đã bỏ khỏi Sổ tay.': 'Removed from notebook.',
-  'Giải thích bài này': 'Explain this lesson', 'Ngữ pháp trong bài': 'Grammar in this lesson', 'Phát âm liên quan': 'Related pronunciation', 'Bạn hiểu bài chưa?': 'Comprehension check', 'Kể lại': 'Retell',
+  'Cụm từ trong bài': 'Phrases in this lesson', 'Lưu tất cả': 'Save all to notebook', 'Đã lưu tất cả': 'All saved', 'Lưu': 'Save to notebook', 'Bỏ lưu': 'Unsave', 'Đã lưu': 'Saved', 'Luyện nói cụm này': 'Practise saying it',
+  'Nghĩa': 'Meaning', 'Ghi chú': 'Note', 'Ví dụ': 'Example', 'Nghe cụm từ': 'Hear phrase', 'Nghe ví dụ': 'Hear example', 'Đã lưu vào Từ vựng.': 'Saved to notebook.', 'Đã bỏ khỏi Từ vựng.': 'Removed from notebook.',
+  'Giải thích bài này': 'Explain this lesson', 'Ngữ pháp trong bài': 'Grammar in this lesson', 'Phát âm trong bài': 'Related pronunciation', 'Câu hỏi hiểu bài': 'Comprehension check', 'Kể lại': 'Retell',
   'Kể lại bằng lời của bạn trong 30 đến 60 giây.': 'Speak for 30–60 seconds in your own words. Record to listen back.', 'Ghi âm kể lại': 'Record retelling', 'Dừng ghi': 'Stop', 'Đang ghi…': 'Recording…',
   'Đúng.': 'Correct.', 'Chưa đúng.': 'Not quite.', 'Nguồn:': 'Sources:',
   'Hỏi gì về bài cũng được.': 'Ask about the lesson: grammar, phrase usage, more examples.',
@@ -2782,56 +2836,56 @@ i18nAdd({
   'Chưa phát được câu này. Bạn thử lại nhé.': 'Could not play this sentence.', 'Chưa có âm thanh mẫu cho từ này.': 'No sample audio for this word.', 'Máy này chưa có giọng đọc.': 'This needs the browser or Claude voice.',
   'Đã bật phụ đề': 'Subtitles on', 'Đã tắt phụ đề': 'Subtitles off', 'Đã bật bản dịch': 'Translation on', 'Đã tắt bản dịch': 'Translation off',
   'Nghe mẫu': 'Model', 'Nghe chậm': 'Slow', 'Nghe chậm 0.75x': 'Slow 0.75x', 'Ghi âm': 'Record', 'Dừng và chấm': 'Stop and score', 'Chấm điểm': 'Score',
-  'Đang nghe… đọc theo câu trên. Bấm lại để chấm.': 'Listening… read the sentence. Tap again to score.', 'Câu bạn vừa đọc': 'What you just said', 'Nói hoặc gõ câu bạn vừa đọc': 'Speak or type what you just said',
+  'Đang nghe… Bấm lại để chấm.': 'Listening… read the sentence. Tap again to score.', 'Câu bạn vừa đọc': 'What you just said', 'Nói hoặc gõ câu bạn vừa đọc': 'Speak or type what you just said',
   'Bấm vào ô dưới, nói bằng micro bàn phím rồi bấm Chấm điểm.': 'This browser cannot recognise speech. Tap the box, use your keyboard microphone, then tap Score.',
-  'Nút micro dùng để ghi âm và nghe lại. Muốn chấm điểm, bấm vào ô dưới rồi nói bằng micro bàn phím.': 'This browser cannot recognise speech. The red button only records for playback; to score, dictate into the box with your keyboard microphone.',
+  'Muốn chấm điểm, bấm vào ô dưới rồi nói bằng micro bàn phím.': 'This browser cannot recognise speech. The red button only records for playback; to score, dictate into the box with your keyboard microphone.',
   'Rõ và đủ từ': 'Clear and complete', 'Gần đúng': 'Almost', 'Luyện thêm câu này': 'Practise this one more', 'Thử lại': 'Try again', 'Giọng mình': 'My voice',
-  'Điểm cho biết máy nghe đúng bao nhiêu từ, chưa chấm được từng âm.': 'The score measures how many words were recognised, not accent accuracy.',
+  'Điểm tính theo từ, chưa chấm từng âm.': 'The score measures how many words were recognised, not accent accuracy.',
   'Máy chưa nghe thấy gì. Nói to và rõ hơn một chút.': "Didn't catch anything. Speak a little louder and clearer.", 'Chưa mở được micro.': 'Could not open the microphone.',
   'Bạn chưa nói hay gõ gì.': "You haven't said or typed anything.", 'Nói bằng micro bàn phím hoặc gõ lại': 'Dictate with your keyboard mic, or type', 'Câu bạn vừa nói': 'What you said',
   'Máy chưa nghe thấy gì. Bấm lại và nói to hơn.': "Didn't catch anything. Tap again and speak louder.",
-  'Nói theo từng câu, tự chạy': 'Hands-free shadowing', 'Nói theo liền một lượt': 'Continuous shadowing', 'Câu dài được chia thành đoạn ngắn.': 'Sentences over 12 words are split into chunks.',
+  'Nói theo từng câu': 'Hands-free shadowing', 'Nói theo cả bài': 'Continuous shadowing', 'Câu dài được chia thành đoạn ngắn.': 'Sentences over 12 words are split into chunks.',
   'Điểm hiện khi hết bài.': 'No scores mid-way. Results appear at the end.', 'Bài phát liền một mạch, bạn nói theo ngay sau người đọc.': 'The audio plays continuously; you speak right behind the reader.',
   'Hết bài, máy chấm từng câu.': 'The whole run is recorded, then scored sentence by sentence.', 'Máy này chưa chấm được giọng nói. Bạn vẫn luyện được, chỉ không có điểm.': 'This browser cannot recognise speech: you can still practise, but without scores.',
   'Giọng của bạn được ghi lại để so với giọng mẫu.': 'Your voice is recorded so you can compare it with the model.', 'Tuỳ chọn': 'Options', 'Kết thúc': 'End',
   'Đã tạm dừng': 'Paused', 'Đến lượt bạn': 'Your turn', 'Nói lại câu trên': 'Say the sentence', 'Đang nghe bạn nói': 'Mic is on', 'Nói theo': 'Speak along',
-  'Rảnh tay': 'Hands-free', 'Thời gian dừng': 'Pause length', 'Lặp mỗi câu': 'Repeat each', 'Phát tiếp ngay khi tôi nói xong': 'Continue as soon as I finish', 'Cài đặt tự chạy': 'Hands-free options', 'Tự chạy': 'Hands-free mode',
+  'Tự chuyển câu': 'Hands-free', 'Thời gian dừng': 'Pause length', 'Lặp mỗi câu': 'Repeat each', 'Chuyển câu khi tôi nói xong': 'Continue as soon as I finish', 'Cài đặt tự chuyển câu': 'Hands-free options', 'Tự chạy': 'Hands-free mode',
   'Lần này không có điểm vì máy chưa nghe được giọng nói.': 'No scores: speech recognition is unavailable.', 'Luyện lại câu dưới 70': 'Redo sentences under 70', 'Lưu câu yếu vào sổ': 'Save weak sentences', 'Làm lại': 'Again', 'Về phần Nghe': 'Back to Listen',
-  'Bài phát liền một mạch, bạn nói theo người đọc. Hết bài, máy chấm từng câu.': 'The lesson plays non-stop while you speak along. The mic records the run and scores each sentence afterwards.',
+  'Nói theo ngay sau người đọc. Hết bài mới chấm điểm.': 'The lesson plays non-stop while you speak along. The mic records the run and scores each sentence afterwards.',
   'Cả bài một lượt': 'Whole lesson in one go', 'Mở khi xong các phần': 'Unlocks after all parts', 'chưa làm': 'not done',
   'Âm': 'Sounds', 'Nối từ, nhấn từ, lên xuống giọng': 'Linking, stress and intonation', 'Từ đọc khác chữ viết': 'Words that sound different from their spelling',
-  'Nên học trước': 'Recommended', 'Từ hay đọc sai': 'Commonly mispronounced', 'Hay đọc sai:': 'Often said as', 'Từ bài kiểm tra đầu vào': 'From your placement test', 'Cần luyện:': 'To practise:',
+  'Nên học trước': 'Recommended', 'Từ hay đọc sai': 'Commonly mispronounced', 'Hay đọc sai:': 'Often said as', 'Theo kết quả kiểm tra': 'From your placement test', 'Cần luyện:': 'To practise:',
   'Chưa có bài phát âm': 'No pronunciation units yet', 'Nội dung đang được chuẩn bị.': 'Content is on its way.', 'Luyện từng mục': 'Practise each item', 'Nghe, rồi bấm micro để nói và chấm': 'Listen, then tap the mic to speak and score',
-  'Đoạn luyện': 'Practice passage', 'Nghe đoạn': 'Play passage', 'Nói theo đoạn này': 'Shadow this passage', 'Danh sách từ hay đọc sai': 'Commonly mispronounced words', 'Học xong bài này': 'Mark as done', 'Đã học bài này': 'Unit done', 'Đã học xong bài phát âm.': 'Pronunciation unit recorded.',
+  'Đoạn luyện': 'Practice passage', 'Nghe đoạn': 'Play passage', 'Nói theo đoạn này': 'Shadow this passage', 'Từ hay đọc sai': 'Commonly mispronounced words', 'Hoàn thành': 'Mark as done', 'Đã hoàn thành': 'Unit done', 'Đã học xong bài phát âm.': 'Pronunciation unit recorded.',
   'Nói và chấm': 'Speak and score', 'Không tìm thấy bài phát âm': 'Unit not found', 'Về Phát âm': 'Back to Pronunciation',
-  'Cần ôn hôm nay': 'Due today', 'Đã thuộc': 'Mastered', 'Cụm từ': 'Phrases', 'Câu cần luyện': 'To practise', 'Ôn cụm từ': 'Review', 'Theo ngày lưu': 'By date', 'Theo bài': 'By lesson',
-  'tự thêm khi xong bài': 'added when lesson finished', 'Xoá khỏi sổ': 'Remove', 'Đã xoá khỏi Sổ tay.': 'Removed from notebook.',
-  'Chưa có cụm từ nào': 'No phrases yet', 'Bấm vào chữ gạch chân trong bài để lưu. Học xong bài nào, cụm từ của bài đó tự vào đây.': 'Tap an underlined phrase in a lesson and choose Save. Phrases from finished lessons are added automatically.',
+  'Cần ôn hôm nay': 'Due today', 'Đã thuộc': 'Mastered', 'Cụm từ': 'Phrases', 'Câu cần luyện': 'To practise', 'Ôn tập': 'Review', 'Theo ngày lưu': 'By date', 'Theo bài': 'By lesson',
+  'tự thêm khi xong bài': 'added when lesson finished', 'Xoá': 'Remove', 'Đã xoá khỏi Từ vựng.': 'Removed from notebook.',
+  'Chưa có cụm từ nào': 'No phrases yet', 'Bấm vào chữ gạch chân trong bài để lưu. Học xong bài, cụm từ tự vào đây.': 'Tap an underlined phrase in a lesson and choose Save. Phrases from finished lessons are added automatically.',
   'Luyện tất cả': 'Practise all', 'Chưa có câu nào cần luyện': 'No weak sentences yet', 'Câu dưới 70 điểm sẽ nằm ở đây.': 'Sentences scored under 70 in shadowing appear here.',
-  'Không có thẻ cần ôn hôm nay': 'Nothing due today', 'Bắt đầu ôn': 'Start review', 'Gặp lại thẻ đã thuộc': 'Revisit mastered cards', 'Ôn tổng hợp các bài trước': 'Mixed review of earlier lessons',
-  'Đã thuộc · gặp lại': 'Mastered · revisiting', 'Nói cụm tiếng Anh': 'Say it in English', 'Lật thẻ': 'Flip', 'Quên': 'Forgot', 'Hơi nhớ': 'Vague', 'Nhớ rõ': 'Got it', 'Sang phần nói câu': 'Go to sentences',
-  'Ôn cụm từ hôm nay': "Today's phrase review", 'Luyện câu điểm thấp': 'Practise weak sentences', 'Ôn tổng hợp': 'Mixed review', 'Trộn cụm cũ và cụm mới': 'Mastered phrases, old and new mixed',
+  'Hôm nay không có cụm cần ôn': 'Nothing due today', 'Bắt đầu ôn': 'Start review', 'Ôn lại cụm đã thuộc': 'Revisit mastered cards', 'Ôn tổng hợp các bài trước': 'Mixed review of earlier lessons',
+  'Đã thuộc · gặp lại': 'Mastered · revisiting', 'Nói cụm tiếng Anh': 'Say it in English', 'Lật thẻ': 'Flip', 'Quên': 'Forgot', 'Chưa chắc': 'Vague', 'Nhớ rõ': 'Got it', 'Luyện nói câu': 'Go to sentences',
+  'Ôn tập hôm nay': "Today's phrase review", 'Câu cần luyện': 'Practise weak sentences', 'Ôn tổng hợp': 'Mixed review', 'Trộn cụm cũ và cụm mới': 'Mastered phrases, old and new mixed',
   'Câu còn yếu và cụm từ của cấp trước': 'Re-speak weak sentences and phrases from the previous level', 'Từ những bài vừa học': 'Phrases and weak sentences from recent lessons',
   'Chưa có gì để ôn': 'Nothing to review yet', 'Học xong một bài là có cụm từ để ôn.': 'Learn more lessons and save phrases; the review deck grows on its own.', 'Xong buổi ôn.': 'Review finished.', 'Về Hôm nay': 'Back to Today', 'Đang chuẩn bị câu…': 'Preparing sentences…',
-  'Cụm này sẽ được ôn lại hằng ngày.': 'This phrase is back in the daily review.',
-  'Học tập': 'Learning', 'Nghe & hiển thị': 'Listening & display', 'Khác': 'Other', 'Lịch học': 'Schedule', 'Bài kiểm tra trình độ': 'Placement test', 'Chưa làm': 'Not taken',
-  'Giọng đọc & tốc độ': 'Voice & speed', 'Giao diện': 'Theme', 'Ngôn ngữ hiển thị': 'Display language', 'Nâng cao': 'Advanced',
+  'Cụm từ này sẽ được ôn lại hằng ngày.': 'This phrase is back in the daily review.',
+  'Học tập': 'Learning', 'Âm thanh và giao diện': 'Listening & display', 'Khác': 'Other', 'Lịch học': 'Schedule', 'Kiểm tra trình độ': 'Placement test', 'Chưa làm': 'Not taken',
+  'Giọng đọc và tốc độ': 'Voice & speed', 'Giao diện': 'Theme', 'Ngôn ngữ hiển thị': 'Display language', 'Nâng cao': 'Advanced',
   'ngày liên tiếp': 'day streak', 'phút đã học': 'minutes studied', 'câu đã nói': 'sentences spoken', 'Số phút học 7 ngày qua': 'Minutes studied in the last 7 days', 'Mỗi ngày': 'Every day',
-  'Lần nghe đầu ẩn chữ': 'First listen without subtitles', 'Hiện bản dịch mặc định': 'Show translation by default', 'Tự chạy trên máy tính': 'Hands-free on laptop', 'Bật sẵn phần tự chạy khi nói theo': 'Start shadowing in hands-free mode',
-  'Dữ liệu lưu trên máy này.': 'Data is stored on this device.', 'Dữ liệu lưu trên máy và đồng bộ với Claude.': 'Data is stored on this device and synced with Claude.', 'Kết quả học lưu trên máy này. Đổi máy thì bấm Xuất dữ liệu, rồi Nhập ở máy mới.': 'Data is stored on this device. Use Export to move it to another device.',
+  'Lần nghe đầu ẩn chữ': 'First listen without subtitles', 'Luôn hiện bản dịch': 'Show translation by default', 'Tự chuyển câu trên máy tính': 'Hands-free on laptop', 'Bật sẵn phần tự chạy khi nói theo': 'Start shadowing in hands-free mode',
+  'Dữ liệu lưu trên máy này.': 'Data is stored on this device.', 'Dữ liệu lưu trên máy và đồng bộ với Claude.': 'Data is stored on this device and synced with Claude.', 'Kết quả học lưu trên máy này. Khi đổi máy, xuất dữ liệu rồi nhập ở máy mới.': 'Data is stored on this device. Use Export to move it to another device.',
   'Xuất dữ liệu': 'Export data', 'Nhập dữ liệu': 'Import data', 'Đặt lại': 'Reset', 'Cách học': 'Study mode', 'Tự chọn bài': 'I choose lessons', 'Phút mỗi ngày': 'Minutes per day', 'Giờ học': 'Study time', 'Cần cho phép thông báo': 'Requires notification permission',
   'Bài học được xếp lại theo cấp mới. Kết quả cũ vẫn còn.': 'Your path is rebuilt for the new level; progress is kept.', 'Tốc độ mặc định': 'Default speed',
   'Chỉ đổi chữ trên các nút. Bài học giữ nguyên.': 'Only the interface text changes. Lessons and translations stay the same.',
   'Sáng': 'Light', 'Biển': 'Ocean', 'Hoàng hôn': 'Sunset', 'Rừng': 'Forest',
   'Nhập dữ liệu?': 'Import data?', 'Dữ liệu hiện tại trên máy này sẽ được thay bằng file vừa chọn.': 'Current data on this device will be replaced by the selected file.', 'Nhập': 'Import',
-  'Đặt lại toàn bộ?': 'Reset everything?', 'Tiến độ, sổ tay và lịch học trên máy này sẽ bị xoá. Nên xuất dữ liệu trước.': 'Progress, notebook and schedule on this device will be deleted. Export first.', 'Xoá và đặt lại': 'Delete and reset',
+  'Đặt lại toàn bộ?': 'Reset everything?', 'Tiến độ, từ vựng và lịch học trên máy này sẽ bị xoá. Nên xuất dữ liệu trước.': 'Progress, notebook and schedule on this device will be deleted. Export first.', 'Xoá và đặt lại': 'Delete and reset',
   'Đã xuất file dữ liệu.': 'Data file exported.', 'Đã nhập dữ liệu.': 'Data imported.', 'File không đúng định dạng của VocabGo.': 'This is not a VocabGo data file.',
   'Hỏi Mentor về bài này…': 'Ask Mentor about this lesson…', 'Gửi': 'Send', 'Câu hỏi': 'Question',
   'Tóm tắt bài này giúp tôi': 'Summarise this lesson for me', 'Giải thích câu khó nhất trong bài': 'Explain the hardest sentence', 'Cho tôi thêm ví dụ với các cụm từ trong bài': 'More examples with the phrases', 'Tôi nên luyện âm nào ở bài này?': 'Which sounds should I practise here?',
   'Mentor đang bận, thử lại sau một lát.': 'Mentor is busy, try again shortly.', 'Trang chưa được phép dùng Mentor AI.': 'This page is not allowed to use Mentor AI.',
-  'Mỗi ngày một bản tin: nghe, đọc và nói theo.': 'A news story every day: listen, read and speak along.', 'Chưa có bản tin nào': 'No news yet',
+  'Mỗi ngày một bản tin: nghe, đọc và nói theo.': 'A news story every day: listen, read and speak along.', 'Chưa có tin': 'No news yet',
   'Bản tin mới được cập nhật mỗi sáng. Trong lúc chờ, thử một bài Đọc báo hộ trong Thư viện.': 'New stories arrive every morning. Meanwhile, try a News explained lesson in the Library.', 'Mở Thư viện': 'Open Library',
-  'Tin viết cho cấp B1 trở lên. Thấy khó thì bật bản dịch và nghe chậm 0.75x.': 'News works best from B1. You can still read: turn on translation and listen at 0.75x.', 'Không có bản tin ở mức này': 'No stories at this level', 'Hôm qua': 'Yesterday'
+  'Tin viết cho trình độ B1 trở lên. Thấy khó, bạn bật bản dịch và nghe 0.75x.': 'News works best from B1. You can still read: turn on translation and listen at 0.75x.', 'Chưa có tin ở trình độ này': 'No stories at this level', 'Hôm qua': 'Yesterday'
 }, [
   [/^Chào bạn$/, 'Hi there'], [/^Chào ([^.]+)$/, 'Hi $1'],
   [/^(Chủ Nhật|Thứ Hai|Thứ Ba|Thứ Tư|Thứ Năm|Thứ Sáu|Thứ Bảy), (\d+\/\d+)$/, (m, d, x) => `${WDX[d]}, ${x}`],
@@ -2844,7 +2898,7 @@ i18nAdd({
   [/^Hộp (\d+) · (\d+)\/(\d+) lần đúng$/, 'Box $1 · $2/$3 correct'], [/^(\d+)\/(\d+) lần đúng$/, '$1/$2 correct'], [/^(\d+)n$/, '$1d'],
   [/^Gợi ý chia (\d+) phút$/, 'How to split $1 minutes'], [/^Ôn cuối cấp · (.+)$/, 'Level-up review · $1'], [/^Ôn cuối cấp (.+)$/, 'Level-up review $1'], [/^Ôn tổng hợp sau (\d+) bài$/, 'Mixed review after $1 lessons'],
   [/^Từ bài: (.+)$/, 'From: $1'], [/^Máy nghe được: (.+)$/, 'Heard: $1'], [/^Máy nghe: (.+)$/, 'Heard: $1'], [/^Cụm: (.+)$/, 'Phrase: $1'],
-  [/^Đã lưu (\d+) cụm vào Sổ tay\.$/, 'Saved $1 phrases to the notebook.'], [/^Đã lưu (\d+) câu vào Sổ tay › Câu cần luyện\.$/, 'Saved $1 sentences to Notebook › Weak sentences.'],
+  [/^Đã lưu (\d+) cụm vào Từ vựng\.$/, 'Saved $1 phrases to the notebook.'], [/^Đã lưu (\d+) câu vào Từ vựng › Câu cần luyện\.$/, 'Saved $1 sentences to Notebook › Weak sentences.'],
   [/^Đã thuộc “(.+)”\. Thẻ sẽ quay lại trong các buổi ôn tổng hợp\.$/, 'Mastered “$1”. It will come back in mixed reviews.'],
   [/^Xong (\d+) thẻ$/, '$1 cards done'], [/^(\d+) lần đọc đúng \(từ (\d+) điểm\)\. Mỗi cụm cần (\d+) lần đúng để vào nhóm Đã thuộc\.$/, '$1 correct reads (score $2+). Each phrase needs $3 correct reads to be mastered.'],
   [/^Phát âm (\d+)\/100$/, 'Pronunciation $1/100'], [/^Phát âm: (\d+)\/100(.*)$/, (m, a, r) => `Pronunciation: ${a}/100${r.replace('Cần luyện', 'To practise')}`],
@@ -2873,9 +2927,9 @@ i18nAdd({
   'Shadow lại bài mới không chữ, ghi âm lần 2': 'Shadow the new lesson without text, record again', 'Retell 30s / tự ghi chú 3 cụm mới': 'Retell for 30s / note 3 new phrases',
   'Bài mới strand công việc/tin tức': 'A new work or news lesson', 'Unit phát âm': 'Pronunciation unit', 'Bài thứ 2 strand Talk/Drama, chủ yếu nghe và shadow mù': 'A second talk/drama lesson, mostly listening and blind shadowing',
   'Retell 60s bài 1, ghi âm': 'Retell lesson 1 for 60s, recorded', 'Nghe thụ động bài cũ (tốc độ 1.1x)': 'Passive listening to an old lesson (1.1x)',
-  'Tuần này chưa học. Bắt đầu 5 phút nhé.': 'No study minutes this week yet. Study 5 minutes to fill the first bar.', 'VocabGo Shadowing, về Hôm nay': 'VocabGo Shadowing, go to Today', 'Ngôn ngữ': 'Language',
+  'Tuần này chưa có buổi học nào.': 'No study minutes this week yet. Study 5 minutes to fill the first bar.', 'VocabGo Shadowing, về Hôm nay': 'VocabGo Shadowing, go to Today', 'Ngôn ngữ': 'Language',
   'Nền tảng': 'Foundation', 'Đời thường': 'Everyday', 'Tiếng Anh đi làm': 'Working English', 'Chuyên nghiệp': 'Professional', 'Nâng cao': 'Advanced', 'Thành thạo': 'Mastery',
-  'Bài phát liền một mạch, bạn nói theo người đọc. Hết bài, máy chấm từng câu. Làm xong từng phần thì mở được cả bài.': 'The lesson plays non-stop while you speak along. The mic records the run and scores each sentence afterwards. Long lessons go part by part; finish all parts to unlock the whole lesson in one go.',
+  'Nói theo ngay sau người đọc. Hết bài mới chấm điểm. Làm xong từng phần thì mở được cả bài.': 'The lesson plays non-stop while you speak along. The mic records the run and scores each sentence afterwards. Long lessons go part by part; finish all parts to unlock the whole lesson in one go.',
   'Mặt trước là nghĩa tiếng Việt. Bạn nói cụm tiếng Anh, máy chấm; từ 85 điểm tính là một lần đọc đúng. 5 lần đúng thì thẻ vào nhóm Đã thuộc và chỉ quay lại trong các buổi ôn tổng hợp.': 'The front shows the Vietnamese meaning. Say the English phrase and get scored; 85+ counts as a correct read. After 5 correct reads the card is mastered and only returns in mixed reviews.',
   'Không có đúng sai, chỉ để chọn bài vừa sức. Phần 1: nghe rồi đọc theo 3 câu, khó dần (được thử lại 1 lần). Phần 2: nghe và trả lời câu hỏi.': 'No right or wrong, just to pick lessons that fit. Part 1: listen and read 3 sentences aloud, getting harder (one retry each). Part 2: listen and answer questions.'
 }, [
@@ -2888,13 +2942,13 @@ i18nAdd({
 i18nAdd({
   'Tin tức': 'Explained news', 'Tin tức': 'News', 'Cài đặt': 'Settings', 'Đang học': 'Learning language', '7 ngày qua': 'Last 7 days', 'cụm đang học': 'phrases learning', 'cần ôn hôm nay': 'due today', 'đã thuộc': 'mastered',
   'Dữ liệu': 'Data', 'Đặt lại toàn bộ': 'Reset everything', 'Dành cho người làm app': 'Interface documentation for the team', 'Theo hệ thống': 'System', 'Kiểm tra nhanh · 3 phút': 'Quick check · 3 minutes',
-  'Đọc theo vài câu, app gợi ý trình độ': 'Read a few sentences, get a level suggestion', 'Khách sạn, nhà hàng, giao tiếp': 'Hotels, restaurants, conversation', 'trên ảnh để nghe trước, phụ đề sẽ hiện theo.': 'on the image to listen first; subtitles will follow.',
+  'Đọc theo vài câu, app gợi ý trình độ': 'Read a few sentences, get a level suggestion', 'Khách sạn, nhà hàng, giao tiếp': 'Hotels, restaurants, conversation', 'để nghe trước.': 'on the image to listen first; subtitles will follow.',
   'Để sau': 'Later', 'Luyện nói': 'Practise', 'Trong bài': 'In the lesson', 'Hoàn tác': 'Undo', 'Ngày lưu': 'Date saved', 'Sắp xếp': 'Sort', 'Thêm': 'More', 'Cần ôn': 'Due', 'Ngày mai': 'Tomorrow',
   'Cụm đã thuộc': 'Revisit a mastered phrase', 'Nói cụm tiếng Anh có nghĩa': 'Say the English phrase that means', 'Nghe và nói': 'Word pairs and phrases', 'Nghe trước, rồi bấm micro': 'Listen, then tap the mic to speak', 'Luyện câu': 'Sentence practice', 'Giải thích chi tiết': 'Detailed explanation',
   'Nói vào micro, máy sẽ chấm': 'Your voice is recognised for scoring', 'Dùng micro trên bàn phím để nói': 'Scored via keyboard microphone in this browser', 'Vì sao?': 'Why?', 'Chấm điểm thế nào?': 'How is it scored?',
   'Máy ghi lại lời bạn nói thành chữ rồi so từng từ với câu mẫu.': 'The browser turns your voice into text and the app compares each word with the model.',
   'Bấm vào ô chữ, bật micro trên bàn phím rồi đọc. App so từng từ với câu mẫu.': 'This browser has no speech recognition. Tap the text box, choose the microphone on your phone keyboard and read; the app compares each word with the model.',
-  'Điểm cho biết máy nghe đúng bao nhiêu từ, chưa chấm được từng âm.': 'The score measures word match, not perfect accent.',
+  'Điểm tính theo từ, chưa chấm từng âm.': 'The score measures word match, not perfect accent.',
   'Phần 1/2 · Đọc theo': 'Part 1/2 · Read aloud', 'Phần 2/2 · Nghe hiểu': 'Part 2/2 · Listening', 'Tất cả các câu đều từ 70 điểm. Bấm một câu để nghe lại.': 'Every sentence scored 70 or more. Tap one to replay.', 'Lưu câu yếu': 'Save weak ones',
   'Chưa có cụm từ cần ôn. Lưu cụm từ khi học để ôn ở đây.': 'No phrases to review yet. Save phrases while learning to review them here.', 'Giờ': 'Hour', 'Phút': 'Minute', 'Mỹ': 'US', 'Anh': 'UK', 'Đã học': 'Done', 'Đã thuộc': 'Mastered', 'Giờ học': 'Study time', 'Giờ nhắc': 'Reminder time'
 }, [
@@ -2904,16 +2958,16 @@ i18nAdd({
   [/^Chuỗi (\d+) ngày$/, '$1-day streak'], [/^Phát âm (\d+)\/100$/, 'Pronunciation $1/100']
 ]);
 i18nAdd({
-  'Lộ trình chính': 'Main path', 'Học tiếp': 'Continue', 'Bạn ở đây': 'You are here', 'trình độ của bạn': 'your level', 'đã qua': 'passed', 'Thử': 'Try',
-  'Học tiếp chặng này': 'Continue this stage', 'Học thử': 'Try it', 'Bắt đầu chặng': 'Start stage', 'Xem trên lộ trình': 'See on the path', 'Ôn tập cuối chặng': 'End-of-stage review',
+  'Bài học': 'Main path', 'Học tiếp': 'Continue', 'Bạn ở đây': 'You are here', 'trình độ của bạn': 'your level', 'đã qua': 'passed', 'Thử': 'Try',
+  'Học tiếp': 'Continue this stage', 'Học thử': 'Try it', 'Bắt đầu': 'Start stage', 'Xem trên lộ trình': 'See on the path', 'Ôn tập cuối chặng': 'End-of-stage review',
   'Câu còn yếu và cụm từ của chặng': 'Low-score sentences and phrases from this stage', 'Mở lộ trình': 'Open path', 'Đổi bài': 'Swap', 'Đổi bài hôm nay': "Swap today's lesson",
-  'Chọn từ thư viện': 'Choose from library', 'Không còn bài khác cùng trình độ.': 'No other lessons at this level.', 'Đã đổi bài trong kế hoạch hôm nay.': "Lesson swapped in today's plan.",
-  'Chọn một bài để thay vào kế hoạch hôm nay': "Pick a lesson to put in today's plan", 'Chủ đề': 'Topic', 'Hôm nay đã ôn xong': 'All reviewed today',
+  'Chọn từ thư viện': 'Choose from library', 'Không còn bài khác cùng trình độ.': 'No other lessons at this level.', 'Đã đổi bài.': "Lesson swapped in today's plan.",
+  'Chọn bài thay cho hôm nay': "Pick a lesson to put in today's plan", 'Chủ đề': 'Topic', 'Hôm nay đã ôn xong': 'All reviewed today',
   'Chưa có gì cần ôn. Bấm vào chữ gạch chân trong bài để lưu.': 'Nothing to review yet. Tap an underlined phrase in a lesson and save it to review here.',
   'Xem lộ trình': 'View path', 'có thể bỏ qua': 'can skip', 'Bạn bắt đầu ở đây': 'You start here', 'Tin tiếng Anh': 'English news',
-  'Nghe, đọc và nói theo': 'Read the news in English every day · listen, read and speak along', 'Ban biên tập VocabGo': 'VocabGo editors',
+  'Thời sự mỗi ngày, bằng tiếng Anh': 'Read the news in English every day · listen, read and speak along', 'Ban biên tập VocabGo': 'VocabGo editors',
   'Kinh tế': 'Economy', 'Công nghệ': 'Technology', 'Việc làm': 'Jobs', 'Sức khoẻ': 'Health', 'Môi trường': 'Environment', 'Xã hội': 'Society', 'Văn hoá': 'Culture', 'Giáo dục': 'Education', 'Việt Nam': 'Vietnam', 'Thế giới': 'World', 'Khoa học': 'Science', 'Du lịch': 'Travel', 'Đô thị': 'Cities', 'Thời sự': 'Current affairs',
-  'Mỗi sáng có tin mới. Trong lúc chờ, bạn học một bài trong Thư viện nhé.': 'New stories arrive every morning. Meanwhile, try an Explained news lesson in the Library.',
+  'Tin mới lên mỗi sáng.': 'New stories arrive every morning. Meanwhile, try an Explained news lesson in the Library.',
   'Tổng hợp': 'Mixed', 'Hội thoại': 'Dialogue', 'Nhịp điệu': 'Rhythm', 'Lộ trình từ A1 đến C1+': 'Path from A1 to C1+', 'Mở lộ trình ': 'Open path'
 }, [
   [/^Chặng (\d+) · (.+)$/, (m, a, r) => `Stage ${a} · ${r.split(' & ').map(x => EN[x.replace(/ \d+$/, '')] ? EN[x.replace(/ \d+$/, '')] + (x.match(/ \d+$/) || [''])[0] : x).join(' & ')}`],
@@ -2931,19 +2985,42 @@ i18nAdd({
   [/^Bạn có thể xem và học thử các bài cấp (.+) mà không đổi trình độ\. .*$/, 'You can preview and try $1 lessons without changing your level. They are faster and longer; listen at 0.75x and turn on translation if needed.']
 ]);
 
-i18nAdd({ 'Gia đình': 'Family', 'Tiền bạc': 'Money', 'Suy ngẫm': 'Reflections', 'Nhân sự': 'HR', 'Công nghệ, AI': 'Tech, AI', 'Ăn uống': 'Food', 'Họp hành': 'Meetings', 'Email': 'Email', 'Mua sắm': 'Shopping', 'Tình bạn': 'Friendship', 'Thuyết trình': 'Presenting', 'Đàm phán': 'Negotiation', 'Bắt chuyện': 'Small talk', 'Khám bệnh': 'At the doctor', 'Ngân hàng': 'Banking', 'Động lực': 'Motivation', 'Sản phẩm': 'Product', 'Góp ý': 'Feedback', 'Phỏng vấn': 'Interviews', 'Văn phòng': 'Office', 'Làm quen': 'Introductions', 'Âm nhạc': 'Music', 'Hằng ngày': 'Daily life', 'Bạn bè': 'Friends', 'Thời tiết': 'Weather', 'Thành phố': 'City', 'Học tập': 'Learning', 'Họp nhanh': 'Stand-ups', 'Quyết định': 'Decisions', 'Nhà ở': 'Housing', 'Hàng xóm': 'Neighbours', 'Dân ca': 'Folk songs', 'Sự nghiệp': 'Career', 'Sống khoẻ': 'Wellbeing' }, [
+i18nAdd({ 'Gia đình': 'Family', 'Chi tiêu': 'Money', 'Suy ngẫm': 'Reflections', 'Nhân sự': 'HR', 'Công nghệ, AI': 'Tech, AI', 'Ăn uống': 'Food', 'Cuộc họp': 'Meetings', 'Email': 'Email', 'Mua sắm': 'Shopping', 'Tình bạn': 'Friendship', 'Thuyết trình': 'Presenting', 'Đàm phán': 'Negotiation', 'Bắt chuyện': 'Small talk', 'Khám bệnh': 'At the doctor', 'Ngân hàng': 'Banking', 'Động lực': 'Motivation', 'Sản phẩm': 'Product', 'Góp ý': 'Feedback', 'Phỏng vấn': 'Interviews', 'Văn phòng': 'Office', 'Làm quen': 'Introductions', 'Âm nhạc': 'Music', 'Hằng ngày': 'Daily life', 'Bạn bè': 'Friends', 'Thời tiết': 'Weather', 'Thành phố': 'City', 'Học tập': 'Learning', 'Họp nhanh': 'Stand-ups', 'Quyết định': 'Decisions', 'Nhà ở': 'Housing', 'Hàng xóm': 'Neighbours', 'Dân ca': 'Folk songs', 'Sự nghiệp': 'Career', 'Sống khoẻ': 'Wellbeing' }, [
   [/^(.+?)( (?:II|III|IV|V))?$/, (m, a, n) => { const parts = a.split(' & '); const tr = parts.map(x => EN[x]); return tr.every(Boolean) ? tr.join(' & ') + (n || '') : m; }]
 ]);
 /* Phim */
-i18nAdd({ 'Phim ngắn': 'Short films', 'Phim hoạt hình': 'Animated films', 'Mỗi phim 4 đến 5 phút': 'Original animated shorts, 6 scenes each', 'Xem tất cả': 'See all',
-  'Kịch bản': 'Script', 'Xem phim': 'Watch', 'Cảnh': 'Scene', 'Nhân vật': 'Cast', 'Phụ đề tiếng Anh': 'English subtitles', 'Bản dịch tiếng Việt': 'Vietnamese translation', 'Chọn cảnh': 'Choose a scene',
+i18nAdd({ 'Phim ngắn': 'Short films', 'Phim ngắn': 'Animated films', 'Mỗi phim 4 đến 5 phút': 'Original animated shorts, 6 scenes each', 'Xem tất cả': 'See all',
+  'Lời thoại': 'Script', 'Xem phim': 'Watch', 'Cảnh': 'Scene', 'Nhân vật': 'Cast', 'Phụ đề tiếng Anh': 'English subtitles', 'Bản dịch tiếng Việt': 'Vietnamese translation', 'Chọn cảnh': 'Choose a scene',
   'Phụ đề đang tắt. Bật EN hoặc VI để xem lời thoại.': 'Subtitles are off. Turn on EN or VI to read the lines.', 'Bài học': 'Lessons', 'Đã xem': 'Watched', 'Đang xem': 'Watching',
   'Không có phim phù hợp': 'No matching films', 'Hài': 'Comedy', 'Hoạt hình hài': 'Animated comedy', 'Hoạt hình đời thường': 'Slice of life', 'Hài ấm áp': 'Warm comedy', 'Hài công sở': 'Magical office comedy',
-  'Hoạt hình kỳ ảo': 'Fantasy', 'Hài nhẹ nhàng': 'Gentle comedy', 'Bí ẩn': 'Mystery', 'Phiêu lưu': 'Adventure', 'Hài công sở': 'Office comedy', 'Hành động': 'Action thriller', 'Trộm và cảnh sát': 'Heist',
+  'Hoạt hình kỳ ảo': 'Fantasy', 'Hài nhẹ nhàng': 'Gentle comedy', 'Bí ẩn': 'Mystery', 'Phiêu lưu': 'Adventure', 'Hài công sở': 'Office comedy', 'Hành động': 'Action thriller', 'Phi vụ': 'Heist',
   'Chuyện toà soạn': 'Newsroom drama', 'Khoa học viễn tưởng': 'Sci-fi' }, [
   [/^(\d+) phim$/, '$1 films'], [/^(\d+) cảnh$/, '$1 scenes'], [/^Cảnh (\d+)\/(\d+)$/, 'Scene $1/$2'], [/^Cảnh (\d+)$/, 'Scene $1'], [/^Cảnh (\d+): (.*)$/, 'Scene $1: $2'], [/^Cảnh (\d+) · (.*)$/, 'Scene $1 · $2'], [/^Phim: (.*)$/, 'Film: $1'],
   [/^(\d+) phim, mỗi phim 4 đến 5 phút$/, '$1 films, 4 to 5 minutes each']
 ]);
+/* v3 */
+i18nAdd({
+  'Chào': 'Hi', 'Chào bạn': 'Hello', 'Cá nhân và cài đặt': 'Profile and settings', 'Chọn cấp độ': 'Choose a level', 'Lộ trình của bạn': 'Your roadmap', 'Học thử': 'Try it', 'Lộ trình': 'Roadmap',
+  'Từ vựng': 'Vocabulary', 'Giao diện': 'Theme', 'Theo máy': 'Match device', 'Học tập': 'Learning', 'Nghe và đọc': 'Listening and reading', 'Ứng dụng': 'App', 'Kết quả học tập': 'Your progress',
+  'Tiếng đang học': 'Learning', 'Kiểm tra trình độ': 'Level test', 'Giọng đọc và tốc độ': 'Voice and speed', 'Luôn hiện bản dịch': 'Always show translation', 'Hiện pinyin': 'Show pinyin',
+  'Nghe trước, đọc sau': 'Listen first, read after', 'Tự chuyển câu trên máy tính': 'Auto-advance on desktop', 'Dữ liệu của bạn': 'Your data', 'Củng cố từ vựng': 'Strengthen vocabulary',
+  'cụm cần ôn': 'phrases to review', 'Hôm nay đã ôn xong': 'All reviewed today', 'Đã hoàn thành bài hôm nay': 'Today’s lessons are done', 'Bạn đã hoàn thành lộ trình': 'You finished the roadmap',
+  'Phim ngắn': 'Short films', 'Đọc theo nhịp': 'Rhythm', 'Hội thoại': 'Dialogue', 'Thời sự mỗi ngày, bằng tiếng Anh': 'Daily news in English', 'Hiện bản dịch tiếng Việt': 'Show Vietnamese translation',
+  'Điều đọng lại': 'Takeaway', 'Nói bằng tiếng Anh': 'Say it in English', 'Nói bằng tiếng Trung': 'Say it in Chinese', 'Nghe câu trong bài': 'Hear the sentence', 'Thay cho': 'Instead of', 'Lời thoại': 'Script', 'Từng câu': 'By sentence', 'Cả bài': 'Whole lesson',
+  'Chưa có tin': 'No news yet', 'Tin mới lên mỗi sáng.': 'New stories every morning.', 'Chưa có tin ở trình độ này': 'No stories at this level', 'Xem chữ ngay': 'Show the text now', 'Nghe lại, lần này có chữ?': 'Listen again with the text?',
+  'Đổi bài': 'Swap lesson', 'Đổi bài hôm nay': 'Swap today’s lesson', 'Đã đổi bài.': 'Lesson swapped.', 'Mở Thư viện': 'Open Library', 'Ngôn ngữ hiển thị': 'Display language'
+}, [
+  [/^Chặng (\d+)$/, 'Stage $1'], [/^(\d+)\/(\d+) chặng$/, '$1/$2 stages'], [/^(\d+)\/(\d+) mục$/, '$1/$2 items'], [/^Ôn (\d+) cụm$/, 'Review $1 phrases'], [/^(\d+) cụm cần ôn hôm nay$/, '$1 phrases to review today'],
+  [/^Ôn tổng hợp sau (\d+) bài$/, 'Mixed review after $1 lessons'], [/^Ôn cuối cấp (.+)$/, 'End-of-level review: $1'], [/^(\d+) phút · (\d+) ngày\/tuần$/, '$1 min · $2 days/week'],
+  [/^Phần (\d+) · (.+)$/, 'Part $1 · $2'], [/^Cảnh (\d+) · (.+)$/, 'Scene $1 · $2'],
+  [/^Chặng này thuộc cấp (\S+), cao hơn trình độ của bạn\..*$/, 'This stage is $1, above your level. If it feels hard, turn on the translation and listen at 0.75x.'],
+  [/^Bài cấp (.+), cao hơn trình độ của bạn\..*$/, 'This lesson is $1, above your level. If it feels hard, turn on the translation and listen at 0.75x.'],
+  [/^Học thử bài cấp (.+), trình độ của bạn vẫn giữ nguyên\.$/, 'Try $1 lessons. Your level stays the same.'], [/^Bài mở đầu · (.+)$/, (m, a) => 'First lessons · ' + trStr(a)],
+  [/^Nhìn nghĩa tiếng Việt, nói cụm .*Từ (\d+) điểm.*đủ (\d+) lần.*$/, 'See the Vietnamese meaning and say the phrase. $1 points counts as one correct answer; $2 correct answers and you know it.'],
+  [/^(A1|A2|B1|B2|C1\+?|HSK \d) (.+)$/, (m, a, b) => { const t = trStr(b); return t === b ? m : a + ' ' + t; }]
+]);
+EN_RX.unshift([/^Phần 1: đọc theo (\d+) câu\. Phần 2: nghe và trả lời câu hỏi\.$/, 'Part 1: read along with $1 sentences. Part 2: listen and answer.'], [/^Đã lưu (\d+) cụm vào Từ vựng\.$/, 'Saved $1 phrases.'], [/^Đã thêm (\d+) câu vào mục Câu cần luyện\.$/, 'Added $1 sentences to practise.']);
+i18nAdd({ 'Phần': 'Part', 'Cảnh': 'Scene', 'Đang học': 'Learning', 'Câu cần luyện': 'To practise', 'Ôn tập': 'Review', 'Lưu': 'Save', 'Đã lưu': 'Saved', 'Lưu tất cả': 'Save all', 'Nói': 'Speak', 'Bắt đầu': 'Start', 'Đã lưu vào Từ vựng.': 'Saved.', 'Đã bỏ khỏi Từ vựng.': 'Removed.', 'Đã xoá khỏi Từ vựng.': 'Removed.' });
 
 /* ================= onboarding v3: chào → ngôn ngữ → tên → trình độ → mục tiêu + phút → lộ trình =================
    Hàm cùng tên ở đây đè bản cũ trong e-round2.js. Cần: PACKS, P, TARGET, switchTarget (a1-packs.js); tranh art/hello.svg do build.py nhúng vào.
@@ -3025,7 +3102,7 @@ function viewWelcome(V, seg) {
     const first = flat.find(it => it.t === 'lesson' && it.si >= at && !itemDone(it)) || flat.find(it => it.t === 'lesson');
     const info = first && itemInfo(first);
     V.innerHTML = `<div class="ob ob-ready">
-      <h1>Xong rồi${nm ? `, <span data-c>${nm}</span>` : ''}</h1>
+      <h1>Đã sẵn sàng${nm ? `, <span data-c>${nm}</span>` : ''}</h1>
       <p class="ob-sub">${obClock(ST.schedule.minutesPerDay)}<span>${ST.schedule.minutesPerDay} phút mỗi ngày</span></p>
       <a class="ob-maplink" href="#/roadmap" aria-label="Xem lộ trình">${obMap()}<span class="link">Xem lộ trình${I('right')}</span></a>
       ${info && info.meta ? `<h2>Bài đầu tiên</h2><a class="ob-first" href="${esc(info.href)}">${thumbHTML(info.meta)}<span><b lang="${TARGET}" data-c>${esc(info.title)}</b><small>${itemMinutes(first)} phút</small></span></a>` : ''}
@@ -3043,7 +3120,7 @@ function viewWelcome(V, seg) {
       ${soon.length ? `<h3>Sắp có</h3><ul class="ob-soon">${soon.map(k => `<li lang="${k.code}" data-c><i>${k.glyph}</i><span>${k.name}</span></li>`).join('')}</ul>` : ''}`;
   } else if (st === 2) {
     body = `<div class="ob-greet"><div class="ob-who">${ART_HELLO.replace(/viewBox="[^"]*"/, 'viewBox="48 90 174 210"')}</div><p class="ob-bub" lang="${TARGET}" data-c><svg viewBox="0 0 24 22" aria-hidden="true"><path d="M22 2L2 15l20 4"/></svg><span id="ob-hello">${esc((OB_HELLO[TARGET] || OB_HELLO.en)(OB.name))}</span></p></div>
-      <h1><label for="ob-name">Bạn tên gì?</label></h1>
+      <h1><label for="ob-name">Tên của bạn là gì?</label></h1>
       <input class="input xl" id="ob-name" maxlength="24" autocomplete="given-name" enterkeyhint="next" placeholder="Tên của bạn" value="${esc(OB.name)}">`;
     next = OB.name ? 'Tiếp tục' : 'Để sau';
   } else if (st === 3) {
@@ -3057,7 +3134,7 @@ function viewWelcome(V, seg) {
     off = !OB.level;
   } else {
     body = `<h1>Bạn học để làm gì?</h1><div class="ob-goals">${OB_GOALS.map(([id, ic, t, w]) => `<button class="ob-opt ob-goal" data-goal="${id}" aria-pressed="${OB.goals.includes(id)}">${obPic(I(ic), w)}<b>${t}</b>${obTick()}</button>`).join('')}</div>
-      <h2 class="h1">Mỗi ngày mấy phút?</h2><div class="ob-mins">${OB_MINS.map(m => `<button class="ob-opt ob-min" data-min="${m}" aria-pressed="${OB.sched.minutesPerDay === m}" aria-label="${m} phút">${obClock(m)}<b>${m}</b></button>`).join('')}</div>`;
+      <h2 class="h1">Mỗi ngày bao nhiêu phút?</h2><div class="ob-mins">${OB_MINS.map(m => `<button class="ob-opt ob-min" data-min="${m}" aria-pressed="${OB.sched.minutesPerDay === m}" aria-label="${m} phút">${obClock(m)}<b>${m}</b></button>`).join('')}</div>`;
     next = 'Tạo lộ trình';
   }
   V.innerHTML = `<div class="ob ob-s${st}">
@@ -3106,11 +3183,11 @@ function bindOb(V) {
 i18nAdd({
   'Luyện nói, mỗi ngày một chút': 'Speak a little every day', 'Ôn lại': 'Review', 'Đọc tin': 'News',
   'Bạn nói': 'I speak', 'Bạn học': 'I’m learning', 'Sắp có': 'Coming soon', 'Tiếng Anh': 'English', 'Tiếng Trung': 'Chinese',
-  'Bạn tên gì?': 'What’s your name?', 'Bạn hiểu đến câu nào?': 'How far can you follow?', 'Gợi ý cho bạn:': 'Suggested for you:', 'Kiểm tra nhanh': 'Quick test',
-  'Nói được chút ít': 'Can get by', 
-  'Chưa biết gì': 'Brand new', 'Biết chút ít': 'Know a little', 'Nói được': 'Can hold a chat',
-  'Bạn học để làm gì?': 'Why are you learning?', 'Mỗi ngày mấy phút?': 'Minutes a day?',
-  'Xong rồi': 'All set', 'Xong rồi,': 'All set,', 'Lộ trình của bạn': 'Your roadmap', 'Bạn ở đây': 'You are here', 'Bài đầu tiên': 'First lesson', 'Vào học': 'Start learning'
+  'Tên của bạn là gì?': 'What’s your name?', 'Bạn hiểu đến câu nào?': 'How far can you follow?', 'Gợi ý cho bạn:': 'Suggested for you:', 'Kiểm tra nhanh': 'Quick test',
+  'Giao tiếp cơ bản': 'Can get by', 
+  'Chưa học bao giờ': 'Brand new', 'Biết cơ bản': 'Know a little', 'Nói được': 'Can hold a chat',
+  'Bạn học để làm gì?': 'Why are you learning?', 'Mỗi ngày bao nhiêu phút?': 'Minutes a day?',
+  'Đã sẵn sàng': 'All set', 'Xong rồi,': 'All set,', 'Lộ trình của bạn': 'Your roadmap', 'Bạn ở đây': 'You are here', 'Bài đầu tiên': 'First lesson', 'Vào học': 'Start learning'
 }, [[/^(\d+) phút mỗi ngày$/, '$1 minutes a day']]);
 
 /* ================= Pronunciation tab ================= */
@@ -3124,12 +3201,12 @@ function viewPron(V, seg) {
   if (seg[0]) return viewUnit(V, seg[0]);
   const units = pronUnits(), rec = recommendedUnits(), tr = trickyList();
   const ipaOf = u => { const m = String(u.title || '').match(/\/[^/]{1,9}\//) || String(u.title_vi || '').match(/\/[^/]{1,9}\//); return m ? m[0] : String(u.id).replace(/^[PZ]0?/, ''); };
-  const row = u => `<a class="card urow" href="#/pron/${u.id}"><span class="uid">${esc(ipaOf(u))}</span><span><b>${esc(LANG === 'en' ? (u.title || u.title_vi) : (u.title_vi || u.title))}</b><small>${esc(u.goal_vi || u.title || '')}</small></span><span class="row" style="gap:6px">${rec.includes(u.id) ? '<span class="tag gold">Nên học trước</span>' : ''}${ST.pronDone[u.id] ? `<span class="tag ok">${I('check', 'ic-xs')}</span>` : ''}</span></a>`;
+  const row = u => `<a class="card urow" href="#/pron/${u.id}"><span class="uid">${esc(ipaOf(u))}</span><span><b>${esc(LANG === 'en' ? (u.title || u.title_vi) : (u.title_vi || u.title))}</b></span><span class="row" style="gap:6px">${rec.includes(u.id) ? '<span class="tag gold">Nên học trước</span>' : ''}${ST.pronDone[u.id] ? `<span class="tag ok">${I('check', 'ic-xs')}</span>` : ''}</span></a>`;
   V.innerHTML = `<div class="wrap"><div class="page-h"><h1>Phát âm</h1><span class="small muted">${units.length} bài · ${Object.keys(ST.pronDone).length} đã học${ST.profile.pronScore != null ? ` · Điểm đầu vào ${ST.profile.pronScore}/100` : ''}</span></div>
     ${!units.length ? '<div class="empty"><b>Chưa có bài phát âm</b>Nội dung đang được chuẩn bị.</div>' : ''}
-    ${rec.length ? `<div class="card pad" style="margin-bottom:6px"><p class="eyebrow">Từ bài kiểm tra đầu vào</p><p style="margin-top:6px">Cần luyện: ${(ST.profile.weakSounds || []).map(soundVi).join(', ')}.</p></div>` : ''}
+    ${rec.length ? `<div class="card pad" style="margin-bottom:6px"><p class="eyebrow">Theo kết quả kiểm tra</p><p style="margin-top:6px">Cần luyện: ${(ST.profile.weakSounds || []).map(soundVi).join(', ')}.</p></div>` : ''}
     ${PGROUPS.map(g => { const us = units.filter(u => g.test(unitNum(u.id))); return us.length ? `<section class="pgroup"><h2>${g.title}</h2><div class="ulist">${us.map(row).join('')}</div></section>` : ''; }).join('')}
-    ${tr.length ? `<section class="pgroup"><h2>Từ hay đọc sai <span class="faint small" style="font-weight:500">${tr.length}</span></h2><div class="card pad" style="padding-top:4px;padding-bottom:4px">${trickyHTML(tr)}</div></section>` : ''}
+    ${tr.length ? `<section class="pgroup"><h2>Từ hay đọc sai <span class="faint small" style="font-weight:500">${tr.length}</span></h2><div class="card pad">${trickyHTML(tr)}</div></section>` : ''}
   </div>`;
   V.onclick = e => { const b = e.target.closest('[data-tw]'); if (b) trickyAudio(+b.dataset.tw); };
 }
@@ -3151,18 +3228,17 @@ function viewUnit(V, id) {
   if (!u) { V.innerHTML = `<div class="wrap"><div class="empty" style="margin-top:40px"><b>Không tìm thấy bài phát âm</b><a class="link" href="#/pron">Về Phát âm</a></div></div>`; return; }
   const isWords = !P.han && unitNum(u.id) >= 27; const tr = trickyList();
   const passS = u.passage?.en ? (u.passage.en.match(/[^.!?。！？]+[.!?。！？]+/g) || [u.passage.en]).map(x => x.trim()) : [];
-  V.innerHTML = `<div class="ubar"><a class="ib" href="#/pron" aria-label="Quay lại" data-back>${I('back')}</a><h2>${esc(LANG === 'en' ? u.title : (u.title_vi || u.title))}</h2></div>
-    <div class="wrap narrow"><div class="uhead">
-      <div class="row"><span class="tag blue">${esc(u.id)}</span>${recommendedUnits().includes(u.id) ? '<span class="tag gold">Nên học trước</span>' : ''}</div>
-      <h1 style="margin-top:8px">${esc(u.title_vi || u.title)}</h1>${u.goal_vi ? `<p class="usum" data-c>${esc(u.goal_vi)}</p>` : ''}</div>
-    <div class="sec-h"><h2>Nghe và nói</h2><span class="small muted">Nghe trước, rồi bấm micro</span></div>
-    <div class="card pad" style="padding-top:4px;padding-bottom:4px"><div class="items">${u.items.map((it, i) => `<div class="item"><span><span class="t">${esc(it.text)}</span>${it.ipa ? ` <span class="ipa">${esc(it.ipa)}</span>` : ''}${it.note_vi ? `<span class="ipa" style="display:block">${esc(it.note_vi)}</span>` : ''}</span>
+  V.innerHTML = `<div class="ubar"><a class="ib" href="#/pron" aria-label="Quay lại" data-back>${I('back')}</a></div>
+    <div class="wrap"><div class="uhead">
+      <h1>${esc(LANG === 'en' ? u.title : (u.title_vi || u.title))}</h1>${u.goal_vi ? `<p class="usum" data-c>${esc(u.goal_vi)}</p>` : ''}</div>
+    <div class="sech"><h2>Nghe và nói</h2></div>
+    <div class="card pad"><div class="items">${u.items.map((it, i) => `<div class="item"><span><span class="t">${esc(it.text)}</span>${it.ipa ? ` <span class="ipa">${esc(it.ipa)}</span>` : ''}${it.note_vi ? `<span class="ipa" style="display:block">${esc(it.note_vi)}</span>` : ''}</span>
       <span class="acts">${ST.pronScores?.[u.id + ':' + i] != null ? scoreChip(ST.pronScores[u.id + ':' + i]) : ''}<button class="ib" data-it="${i}" aria-label="Nghe">${I('spk')}</button><button class="ib" data-sp="${i}" aria-label="Nói và chấm">${I('mic')}</button></span><div class="res-i" id="it-res-${i}"></div></div>`).join('')}</div></div>
-    ${passS.length ? `<div class="sec-h"><h2>Luyện câu</h2></div><div class="card pad"><p class="ex-txt" style="font-size:19px">${sentText(u.passage)}</p>${u.passage.vi ? `<p class="muted" style="margin-top:6px">${esc(u.passage.vi)}</p>` : ''}
+    ${passS.length ? `<div class="sech"><h2>Luyện câu</h2></div><div class="card pad"><p class="ex-txt" >${sentText(u.passage)}</p>${u.passage.vi ? `<p class="muted" style="margin-top:6px">${esc(u.passage.vi)}</p>` : ''}
       <div class="row" style="margin-top:14px"><button class="btn sec" data-pass="play">${I('spk')}Nghe đoạn</button><button class="btn" data-pass="shadow">${I('mic')}Nói theo đoạn này</button></div><div id="pass-drill" style="margin-top:14px"></div></div>` : ''}
     ${u.explain_vi || u.tips_vi.length ? `<details class="card lsec" style="margin:20px 0 0"><summary>${I('bulb', 'faint')}Giải thích chi tiết${I('chev', 'chev')}</summary><div class="body">${u.explain_vi ? `<p class="ex-txt">${esc(u.explain_vi)}</p>` : ''}${u.tips_vi.length ? `<ul class="tips">${u.tips_vi.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}</div></details>` : ''}
-    ${isWords && tr.length ? `<div class="sec-h"><h2>Danh sách từ hay đọc sai</h2></div><div class="card pad" style="padding-top:4px;padding-bottom:4px">${trickyHTML(tr)}</div>` : ''}
-    <div class="row" style="margin:24px 0 10px"><button class="btn ${ST.pronDone[u.id] ? 'sec' : ''}" data-done>${I('check')}${ST.pronDone[u.id] ? 'Đã học bài này' : 'Học xong bài này'}</button></div>
+    ${isWords && tr.length ? `<div class="sech"><h2>Từ hay đọc sai</h2></div><div class="card pad">${trickyHTML(tr)}</div>` : ''}
+    <div class="row" style="margin:24px 0 10px"><button class="btn ${ST.pronDone[u.id] ? 'sec' : ''}" data-done>${I('check')}${ST.pronDone[u.id] ? 'Đã hoàn thành' : 'Hoàn thành'}</button></div>
   </div>`;
   const passLesson = () => {
     const tm = D.timing['pron-' + u.id]?.heart?.items;
@@ -3177,7 +3253,7 @@ function viewUnit(V, id) {
     if (d.sp) { const i = +d.sp; quickSpeak(u.items[i].text.replace(/[–—]/g, ' '), $('#it-res-' + i), r => { ST.pronScores = ST.pronScores || {}; ST.pronScores[u.id + ':' + i] = Math.max(ST.pronScores[u.id + ':' + i] || 0, r.pct); ST.stats.sentences++; logDay({ sentences: 1 }); save(); }); return; }
     if (d.pass === 'play') { const N = passLesson(); playSeq(N, 0, N.flat.length - 1, { voice: 'heart', rate: 1 }); return; }
     if (d.pass === 'shadow') { const N = passLesson(); const SH = newDrill(N, N.flat.map(s => s.gi), { host: $('#pass-drill'), voice: 'heart', showVi: false }); drawDrill(SH, SH.host); return; }
-    if (d.done !== undefined) { ST.pronDone[u.id] = dayKey(); logDay({ lesson: 'pron-' + u.id }); save(); b.className = 'btn sec'; b.innerHTML = I('check') + 'Đã học bài này'; toast('Đã học xong bài phát âm.'); }
+    if (d.done !== undefined) { ST.pronDone[u.id] = dayKey(); logDay({ lesson: 'pron-' + u.id }); save(); b.className = 'btn sec'; b.innerHTML = I('check') + 'Đã hoàn thành'; toast('Đã học xong bài phát âm.'); }
   };
 }
 
@@ -3195,7 +3271,7 @@ function renderFlash(host, ids, opt = {}) {
   const intervalLabel = (c, q) => { const b = c.srs?.box || 0; if (q === 'forgot') return 'Hôm nay'; const n = q === 'vague' ? SRS_DAYS[b] : SRS_DAYS[Math.min(SRS_DAYS.length - 1, b + 1)]; return n === 1 ? 'Ngày mai' : `${n} ngày nữa`; };
   const draw = () => {
     if (FC.i >= FC.ids.length) {
-      host.innerHTML = `<div class="card fc"><span class="icon-tile review" style="width:56px;aspect-ratio:1">${I('check')}</span><p class="front">Xong ${FC.done} thẻ</p><p class="muted">${FC.good} lần đọc đúng (từ ${MASTER_PCT} điểm). Mỗi cụm cần ${MASTER_READS} lần đúng để vào nhóm Đã thuộc.</p>${opt.doneBtn || ''}</div>`;
+      host.innerHTML = `<div class="card fc">${PIC('review', 'xl')}<p class="front">Đã ôn ${FC.done} cụm</p><p class="muted">${FC.good} lần đúng (từ ${MASTER_PCT} điểm). Đủ ${MASTER_READS} lần là thuộc một cụm.</p>${opt.doneBtn || ''}</div>`;
       opt.onDone && opt.onDone({ done: FC.done, good: FC.good });
       return;
     }
@@ -3203,9 +3279,9 @@ function renderFlash(host, ids, opt = {}) {
     const src = D.byId[c.lessonId];
     host.innerHTML = `<div class="fc-wrap"><div class="sh-top"><span class="count">Thẻ ${FC.i + 1}/${FC.ids.length}</span><div class="sh-dots">${FC.ids.map((_, j) => `<i class="${j < FC.i ? 'hi' : j === FC.i ? 'cur' : ''}"></i>`).join('')}</div></div>
       <div class="card fc">
-        <p class="eyebrow">${c.retired ? 'Cụm đã thuộc' : `Nói cụm ${P.lang_vi} có nghĩa`}</p>
+        <p class="eyebrow">${c.retired ? 'Cụm đã thuộc' : `Nói bằng ${P.lang_vi}`}</p>
         <p class="front">${esc(c.vi || '…')}</p>
-        ${c.ctx ? `<p class="ex" style="font-size:16px">${blankCtx(c.ctx, c.w)}</p>` : ''}
+        ${c.ctx ? `<p class="ex">${blankCtx(c.ctx, c.w)}</p>` : ''}
         ${FC.flipped ? `<div style="border-top:1px solid var(--line);width:100%;padding-top:14px;margin-top:4px;display:flex;flex-direction:column;align-items:center;gap:8px">
             <div class="row" style="justify-content:center"><span class="ans">${esc(c.w)}</span><button class="ib" data-f="say" aria-label="Nghe">${I('spk')}</button></div>
             ${c.ipa ? `<p class="ipa">${esc(c.ipa)}</p>` : ''}${c.note ? `<p class="small muted" style="max-width:440px">${esc(c.note)}</p>` : ''}
@@ -3214,7 +3290,7 @@ function renderFlash(host, ids, opt = {}) {
         <div id="fc-res" style="width:100%;text-align:left">${r ? resMini(r) : ''}</div>
         ${!FC.flipped ? `<div class="row wrapx" style="justify-content:center;margin-top:6px"><button class="btn" data-f="speak">${I('mic')}Nói</button><button class="btn sec" data-f="flip">Lật thẻ</button></div>` : ''}
       </div>
-      ${FC.flipped ? `<div class="fc-acts"><button class="btn forgot" data-q="forgot">Quên<small>${intervalLabel(c, 'forgot')}</small></button><button class="btn vague" data-q="vague">Hơi nhớ<small>${intervalLabel(c, 'vague')}</small></button><button class="btn clear" data-q="clear" ${r && r.pct >= MASTER_PCT ? 'style="box-shadow:0 0 0 2px var(--ok)"' : ''}>Nhớ rõ<small>${intervalLabel(c, 'clear')}</small></button></div>` : ''}
+      ${FC.flipped ? `<div class="fc-acts"><button class="btn forgot" data-q="forgot">Quên<small>${intervalLabel(c, 'forgot')}</small></button><button class="btn vague" data-q="vague">Chưa chắc<small>${intervalLabel(c, 'vague')}</small></button><button class="btn clear" data-q="clear" ${r && r.pct >= MASTER_PCT ? 'style="box-shadow:0 0 0 2px var(--ok)"' : ''}>Nhớ rõ<small>${intervalLabel(c, 'clear')}</small></button></div>` : ''}
       <p class="fc-prog small muted">${c.retired ? 'Đã thuộc' : `Đã nói đúng ${c.correct || 0}/${MASTER_READS} lần`}</p></div>`;
     if (FC.flipped && FC.autoPlay) { FC.autoPlay = false; cardAudio(c, 'w'); }
   };
@@ -3250,12 +3326,12 @@ function buildReviewPlan(kind) {
   const due = all.filter(c => !c.retired && (c.srs?.due || t) <= t).sort((a, b) => (a.srs?.due || '').localeCompare(b.srs?.due || '')).map(c => c.id);
   const done = lessonsDone();
   let cards = [], sents = [], title = 'Ôn tập', sub = '';
-  if (kind === 'daily') { cards = due.slice(0, 20); title = 'Ôn cụm từ hôm nay'; }
-  else if (kind === 'weak') { sents = weakSentences().slice(0, 12); title = 'Luyện câu điểm thấp'; }
+  if (kind === 'daily') { cards = due.slice(0, 20); title = 'Ôn tập hôm nay'; }
+  else if (kind === 'weak') { sents = weakSentences().slice(0, 12); title = 'Câu cần luyện'; }
   else if (kind === 'resurface') {
     const round = (ST.resurfaceRounds || 0) + 1;
     cards = uniq([...sampleRetired(8, round), ...due.slice(0, 4)]);
-    sents = weakSentences().slice(0, 6); title = 'Ôn tổng hợp'; sub = 'Trộn cụm cũ và cụm mới';
+    sents = weakSentences().slice(0, 6); title = 'Ôn tổng hợp'; sub = '';
   } else if (kind === 'levelup') {
     const from = ST.pendingLevelUp?.from || LEVELS[Math.max(0, lvlN(ST.profile.level) - 1)];
     cards = shuffle(all.filter(c => c.level === from).map(c => c.id)).slice(0, 10);
@@ -3265,14 +3341,14 @@ function buildReviewPlan(kind) {
       for (const [id, p] of Object.entries(ST.progress)) if (D.byId[id]?.level === from) for (const [gi, s] of Object.entries(p.sentences || {})) extra.push({ lessonId: id, gi: +gi, best: s.best ?? 0, wrong: s.wrongWords || [] });
       sents = uniq([...sents, ...extra.sort((a, b) => a.best - b.best)]).slice(0, 6);
     }
-    title = `Ôn cuối cấp · ${CEFR[from]}`; sub = 'Câu còn yếu và cụm từ của cấp trước';
+    title = `Ôn cuối cấp · ${CEFR[from]}`; sub = '';
   } else {
     const prev = done.slice(-3);
     const fromPrev = all.filter(c => prev.includes(c.lessonId) && !c.retired && !due.includes(c.id)).map(c => c.id).slice(0, 6);
     cards = uniq([...due.slice(0, 12), ...fromPrev, ...sampleRetired(3, ST.resurfaceRounds || 0)]);
     sents = weakSentences(id => prev.includes(id)).slice(0, 8);
     if (sents.length < 4) sents = uniq([...sents, ...weakSentences()]).slice(0, 8);
-    title = 'Ôn tập tổng hợp'; sub = prev.length ? 'Từ những bài vừa học' : '';
+    title = 'Ôn tổng hợp'; sub = '';
   }
   return { kind, title, sub, cards: shuffle(cards), sents };
 }
@@ -3292,8 +3368,7 @@ async function viewReview(V, seg) {
   const kind = seg[0] || 'mix', itemId = seg[1] || null;
   const plan = buildReviewPlan(kind);
   const steps = [plan.cards.length ? 'cards' : null, plan.sents.length ? 'sents' : null].filter(Boolean);
-  const head = (cur) => `<div class="ubar"><a class="ib" href="#/notebook" aria-label="Quay lại" data-back>${I('back')}</a><h2>${esc(plan.title)}</h2></div><div class="page-h" style="padding-bottom:6px">${plan.sub ? `<p class="muted small">${esc(plan.sub)}</p>` : ''}</div>
-    <div class="row" style="margin-bottom:16px;gap:6px">${steps.map((s, i) => `<span class="tag ${s === cur ? 'blue' : i < steps.indexOf(cur) || cur === 'done' ? 'ok' : ''}">${i + 1}. ${s === 'cards' ? `Cụm từ (${plan.cards.length})` : `Câu (${plan.sents.length})`}</span>`).join('')}</div>`;
+  const head = (cur) => `<div class="ubar"><a class="ib" href="#/notebook" aria-label="Quay lại" data-back>${I('back')}</a><h2>${esc(plan.title)}</h2></div><div class="row rvsteps">${steps.map((s, i) => `<span class="tag ${s === cur ? 'blue' : i < steps.indexOf(cur) || cur === 'done' ? 'ok' : ''}">${i + 1}. ${s === 'cards' ? `Cụm từ (${plan.cards.length})` : `Câu (${plan.sents.length})`}</span>`).join('')}</div>`;
   const finish = () => {
     if (itemId) ST.reviewDone[itemId] = dayKey();
     if (kind === 'resurface') { ST.lastResurface = Math.floor(lessonsDone().length / 5) * 5; ST.resurfaceRounds = (ST.resurfaceRounds || 0) + 1; }
@@ -3301,7 +3376,7 @@ async function viewReview(V, seg) {
     logDay({ lesson: 'review' }); save();
   };
   if (!steps.length) {
-    V.innerHTML = `<div class="wrap narrow">${head('')}<div class="empty"><b>Chưa có gì để ôn</b>Học xong một bài là có cụm từ để ôn.</div></div>`;
+    V.innerHTML = `<div class="wrap narrow">${head('')}<div class="empty">${PIC('review', 'xl')}<b>Chưa có gì để ôn</b>Học xong một bài là có cụm từ để ôn.</div></div>`;
     if (kind === 'levelup') { ST.pendingLevelUp = null; save(); }
     return;
   }
@@ -3319,7 +3394,7 @@ async function viewReview(V, seg) {
     V.innerHTML = `<div class="wrap narrow">${head('cards')}<div id="rv-host"></div></div>`;
     renderFlash($('#rv-host'), plan.cards, {
       resurfacing: kind === 'resurface' || kind === 'levelup',
-      doneBtn: steps.includes('sents') ? `<button class="btn" id="rv-next">Sang phần nói câu${I('right')}</button>` : `<a class="btn" href="#/today">Về Hôm nay</a>`,
+      doneBtn: steps.includes('sents') ? `<button class="btn" id="rv-next">Luyện nói câu${I('right')}</button>` : `<a class="btn" href="#/today">Về Hôm nay</a>`,
       onDone: () => { if (!steps.includes('sents')) finish(); const nb = $('#rv-next'); if (nb) nb.onclick = runSents; }
     });
   } else runSents();
@@ -3329,9 +3404,9 @@ async function viewReview(V, seg) {
 function viewNotebook(V, seg) {
   const tab = ['phrases', 'sentences', 'review'].includes(seg[0]) ? seg[0] : 'phrases';
   const cs = cardStats();
-  V.innerHTML = `<div class="wrap narrow"><div class="page-h"><h1>Sổ tay</h1></div>
+  V.innerHTML = `<div class="wrap"><div class="page-h"><h1>Từ vựng</h1></div>
     <div class="nstats"><div class="card"><b>${cs.active}</b><small>Đang học</small></div><div class="card"><b>${cs.due}</b><small>Cần ôn</small></div><div class="card"><b>${cs.retired}</b><small>Đã thuộc</small></div></div>
-    <div class="seg ntabs" role="tablist" style="display:flex;max-width:520px"><a role="tab" class="segbtn" href="#/notebook/phrases" aria-selected="${tab === 'phrases'}">Cụm từ</a><a role="tab" class="segbtn" href="#/notebook/sentences" aria-selected="${tab === 'sentences'}">Câu cần luyện</a><a role="tab" class="segbtn" href="#/notebook/review" aria-selected="${tab === 'review'}">Ôn cụm từ${cs.due ? ` <span class="badge">${cs.due}</span>` : ''}</a></div>
+    <div class="seg" role="tablist"><a role="tab" class="segbtn" href="#/notebook/phrases" aria-selected="${tab === 'phrases'}">Cụm từ</a><a role="tab" class="segbtn" href="#/notebook/sentences" aria-selected="${tab === 'sentences'}">Câu cần luyện</a><a role="tab" class="segbtn" href="#/notebook/review" aria-selected="${tab === 'review'}">Ôn tập${cs.due ? ` <span class="badge">${cs.due}</span>` : ''}</a></div>
     <div id="nb"></div></div>`;
   const nb = $('#nb');
   if (tab === 'phrases') {
@@ -3340,29 +3415,29 @@ function viewNotebook(V, seg) {
     const row = c => `<div class="nrow"><span class="w">${esc(c.w)}</span><span class="m">${esc(c.vi)}</span><span class="src">${by === 'date' ? esc(D.byId[c.lessonId]?.title || '') + ' · ' : ''}${new Date(c.savedAt || Date.now()).toLocaleDateString('vi-VN')} · ${c.retired ? '<b style="color:var(--ok)">Đã thuộc</b>' : `${c.correct || 0}/${MASTER_READS} lần đúng`}</span>
       <span class="acts"><button class="ib sm" data-cs="${esc(c.id)}" aria-label="Nghe">${I('spk')}</button><button class="ib sm" data-cm="${esc(c.id)}" aria-label="Thêm">${I('more')}</button></span></div>`;
     let body;
-    if (!cards.length) body = `<div class="empty"><b>Chưa có cụm từ nào</b>Bấm vào chữ gạch chân trong bài để lưu. Học xong bài nào, cụm từ của bài đó tự vào đây.</div>`;
+    if (!cards.length) body = `<div class="empty">${PIC('vocab', 'xl')}<b>Chưa có cụm từ nào</b>Bấm vào chữ gạch chân trong bài để lưu. Học xong bài, cụm từ tự vào đây.</div>`;
     else if (by === 'lesson') { const g = {}; cards.forEach(c => (g[c.lessonId] = g[c.lessonId] || []).push(c)); body = Object.entries(g).map(([lid, cs2]) => `<p class="eyebrow" style="margin:18px 0 6px">${esc(D.byId[lid]?.title || lid)}</p><div class="card">${cs2.map(row).join('')}</div>`).join(''); }
     else body = `<div class="card">${cards.map(row).join('')}</div>`;
-    nb.innerHTML = `<div class="row" style="margin-bottom:12px"><button class="sortbtn" data-sortmenu>Sắp xếp: ${by === 'date' ? 'Ngày lưu' : 'Theo bài'}${I('chev', 'ic-s')}</button><span class="spacer"></span><span class="small muted">${cards.length} cụm</span></div>${body}`;
+    nb.innerHTML = !cards.length ? body : `<div class="row nbar"><button class="btn sec sm" data-sortmenu>${by === 'date' ? 'Ngày lưu' : 'Theo bài'}${I('chev', 'ic-s')}</button><span class="spacer"></span><span class="small muted">${cards.length} cụm</span></div>${body}`;
   } else if (tab === 'sentences') {
     const ws = weakSentences();
-    nb.innerHTML = ws.length ? `<div class="row" style="margin-bottom:12px"><span class="small muted">${ws.length} câu dưới 70 điểm hoặc đã lưu</span><span class="spacer"></span><a class="btn sm" href="#/review/weak">${I('mic')}Luyện tất cả</a></div><div class="card" id="ws-list">${ws.map((w, i) => `<a class="nrow" href="#/lesson/${encodeURIComponent(w.lessonId)}?m=sentence&s=${w.gi}" style="text-decoration:none;color:inherit"><span class="w" style="font-weight:400" data-wsi="${i}">…</span><span class="src">${esc(D.byId[w.lessonId]?.title || w.lessonId)}${w.wrong.length ? ' · từ cần luyện: ' + esc(w.wrong.slice(0, 4).join(', ')) : ''}</span><span class="acts">${scoreChip(w.best)}${I('right', 'faint')}</span></a>`).join('')}</div>`
-      : `<div class="empty"><b>Chưa có câu nào cần luyện</b>Câu dưới 70 điểm sẽ nằm ở đây.</div>`;
+    nb.innerHTML = ws.length ? `<div class="row nbar"><span class="small muted">${ws.length} câu</span><span class="spacer"></span><a class="btn sm" href="#/review/weak">${I('mic')}Luyện tất cả</a></div><div class="card" id="ws-list">${ws.map((w, i) => `<a class="nrow" href="#/lesson/${encodeURIComponent(w.lessonId)}?m=sentence&s=${w.gi}" style="text-decoration:none;color:inherit"><span class="w" style="font-weight:400" data-wsi="${i}">…</span><span class="src">${esc(D.byId[w.lessonId]?.title || w.lessonId)}${w.wrong.length ? ' · từ cần luyện: ' + esc(w.wrong.slice(0, 4).join(', ')) : ''}</span><span class="acts">${scoreChip(w.best)}${I('right', 'faint')}</span></a>`).join('')}</div>`
+      : `<div class="empty">${PIC('talk', 'xl')}<b>Chưa có câu nào cần luyện</b>Câu dưới 70 điểm sẽ nằm ở đây.</div>`;
     ws.forEach(async (w, i) => { const L = await getLesson(w.lessonId); const el = $(`[data-wsi="${i}"]`); if (el && L) el.textContent = L.flat[w.gi]?.en || ''; });
   } else {
     const t = dayKey(); const due = cardsAll().filter(c => !c.retired && (c.srs?.due || t) <= t);
     if (ST.nbReviewing && due.length) { renderFlash(nb, due.map(c => c.id).slice(0, 20), { onDone: () => { ST.nbReviewing = false; } }); }
-    else nb.innerHTML = `<div class="card pad stack" style="text-align:center;align-items:center;padding:32px 20px"><span class="icon-tile review" style="width:56px;aspect-ratio:1">${I('cards')}</span>
-      <p style="font-size:18px;font-weight:600">${due.length ? `${due.length} thẻ cần ôn hôm nay` : 'Không có thẻ cần ôn hôm nay'}</p>
-      <p class="muted small" style="max-width:420px">Mặt trước là nghĩa tiếng Việt. Bạn nói cụm ${P.lang_vi}, máy chấm; từ ${MASTER_PCT} điểm tính là một lần đọc đúng. ${MASTER_READS} lần đúng thì thẻ vào nhóm Đã thuộc và chỉ quay lại trong các buổi ôn tổng hợp.</p>
-      <div class="row wrapx" style="justify-content:center">${due.length ? `<button class="btn lg" data-rv="start">${I('cards')}Bắt đầu ôn</button>` : ''}${cs.retired ? `<a class="btn sec" href="#/review/resurface">${I('sparkle')}Gặp lại thẻ đã thuộc</a>` : ''}${lessonsDone().length ? `<a class="btn ghost" href="#/review/mix">Ôn tổng hợp các bài trước</a>` : ''}</div></div>`;
+    else nb.innerHTML = `<div class="card pad stack" style="text-align:center;align-items:center;padding:32px 20px">${PIC('review', 'xl')}
+      <p class="t3">${due.length ? `${due.length} cụm cần ôn hôm nay` : 'Hôm nay không có cụm cần ôn'}</p>
+      <p class="muted small">Nhìn nghĩa tiếng Việt, nói cụm ${P.lang_vi}. Từ ${MASTER_PCT} điểm là một lần đúng, đủ ${MASTER_READS} lần là thuộc.</p>
+      <div class="row wrapx" style="justify-content:center">${due.length ? `<button class="btn lg" data-rv="start">${I('cards')}Bắt đầu ôn</button>` : ''}${cs.retired ? `<a class="btn sec" href="#/review/resurface">${I('sparkle')}Ôn lại cụm đã thuộc</a>` : ''}${lessonsDone().length ? `<a class="btn ghost" href="#/review/mix">Ôn tổng hợp các bài trước</a>` : ''}</div></div>`;
   }
   V.onclick = e => {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
     if (d.sort) { ST.nbSort = d.sort; save(); viewNotebook(V, seg); }
     if (d.cs) cardAudio(ST.notebook[d.cs], 'w');
     if (d.sortmenu !== undefined) { const box = openPop(b, `<p class="ph">Sắp xếp</p><button class="opt" aria-checked="${(ST.nbSort || 'date') === 'date'}" data-sort="date">Ngày lưu</button><button class="opt" aria-checked="${ST.nbSort === 'lesson'}" data-sort="lesson">Theo bài</button>`, { below: true }); box.onclick = ev => { const o = ev.target.closest('[data-sort]'); if (!o) return; ST.nbSort = o.dataset.sort; save(); closeLayer(); viewNotebook(V, seg); }; return; }
-    if (d.cm) { const id = d.cm; const box = openPop(b, `<button class="opt" data-del style="color:var(--bad)">${I('trash', 'ic-s')}Xoá khỏi sổ</button>`, { below: true }); box.onclick = ev => { if (!ev.target.closest('[data-del]')) return; closeLayer(); const keep = ST.notebook[id]; delete ST.notebook[id]; save(); viewNotebook(V, seg); undoToast('Đã xoá khỏi Sổ tay.', () => { ST.notebook[id] = keep; save(); viewNotebook(V, seg); }); }; return; }
+    if (d.cm) { const id = d.cm; const box = openPop(b, `<button class="opt" data-del style="color:var(--bad)">${I('trash', 'ic-s')}Xoá</button>`, { below: true }); box.onclick = ev => { if (!ev.target.closest('[data-del]')) return; closeLayer(); const keep = ST.notebook[id]; delete ST.notebook[id]; save(); viewNotebook(V, seg); undoToast('Đã xoá khỏi Từ vựng.', () => { ST.notebook[id] = keep; save(); viewNotebook(V, seg); }); }; return; }
     if (d.rv === 'start') { ST.nbReviewing = true; viewNotebook(V, seg); }
   };
 }
@@ -3385,7 +3460,7 @@ function checkReminder() {
     const [h, m] = (s.time || '21:00').split(':').map(Number); if (now.getHours() * 60 + now.getMinutes() < h * 60 + m) return;
     if ((ST.dayLog[k]?.sec || 0) >= 60) return;
     ST.hints['rem' + k] = 1; save();
-    const body = `Hôm nay bạn chưa học. ${s.minutesPerDay} phút là đủ giữ chuỗi ${streak()} ngày.`;
+    const body = `Dành ${s.minutesPerDay} phút hôm nay để giữ chuỗi ${streak()} ngày.`;
     if (navigator.serviceWorker?.controller) navigator.serviceWorker.ready.then(r => r.showNotification('VocabGo Shadowing', { body, icon: 'icon-192.png', tag: 'remind' })).catch(() => { });
     else new Notification('VocabGo Shadowing', { body, icon: 'icon-192.png' });
   } catch { }
@@ -3432,7 +3507,7 @@ async function boot() {
     if (!platform.inClaude && top && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js', { scope: './' }).catch(() => { });
   } catch { }
 }
-window.VG = { ICONS, I, markSVG, THEMES, version: '2.1', debug: () => ({ LV, ST, PL, AUD, D }) };
+window.VG = { ICONS, I, PICS, PIC, markSVG, THEMES, version: '3.0', debug: () => ({ LV, ST, PL, AUD, D }) };
 if (window.__VG_DS) return;
 boot();
 })();
