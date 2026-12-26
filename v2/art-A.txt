@@ -1,0 +1,31 @@
+a1-life-01
+a2-news-03
+a2-life-04
+b1-news-03
+b1-work-05
+b1-talk-01
+b2-news-05
+b2-work-07
+c1-news-03
+a1-life-02
+a2-news-04
+a2-life-05
+b1-news-04
+b1-work-06
+b1-talk-02
+b2-news-06
+b2-work-08
+c1-work-01
+a1-work-01
+a2-news-05
+a2-life-06
+b1-news-05
+b1-work-07
+b1-talk-03
+b2-news-07
+b2-life-01
+c1-work-02
+legacy-hello: two adults meeting and shaking hands at a casual networking event
+legacy-music: a young woman with headphones listening to music by a rainy window
+legacy-daily: a woman with a coffee mug planning her morning at a small desk
+legacy-work: a team of three in a modern office around a laptop

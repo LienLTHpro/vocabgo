@@ -1,0 +1,130 @@
+{
+ "units": [
+  {
+   "id": "P01",
+   "title": "Final stops /p t k/",
+   "title_vi": "Âm cuối /p t k/",
+   "goal_vi": "Giữ âm cuối /p t k/ và nối sang nguyên âm sau.",
+   "explain_vi": "Tiếng Việt có âm cuối p, t, c nhưng thường nuốt hẳn. Trong tiếng Anh, bạn không cần bật hơi mạnh nhưng phải đóng miệng đúng chỗ, và khi từ sau bắt đầu bằng nguyên âm thì nối sang: cut it out nghe như cu-ti-tout.",
+   "tips_vi": [
+    "Đóng môi với /p/, chạm đầu lưỡi lợi trên với /t/, nâng cuống lưỡi với /k/.",
+    "Từ sau bắt đầu bằng nguyên âm: nối luôn, đừng ngắt.",
+    "Nói chậm trước, rồi tăng dần tốc độ."
+   ],
+   "items": [
+    {
+     "text": "cap, cat, back",
+     "ipa": "/kæp kæt bæk/"
+    },
+    {
+     "text": "cut it out",
+     "ipa": "/kʌt ɪt aʊt/",
+     "note_vi": "nối t với i"
+    },
+    {
+     "text": "stop it"
+    },
+    {
+     "text": "I like it"
+    },
+    {
+     "text": "a black cat"
+    },
+    {
+     "text": "Keep it up"
+    }
+   ],
+   "passage": {
+    "en": "I like it a lot. Keep it up. Don't stop it now.",
+    "vi": "Tôi rất thích. Cứ thế phát huy. Đừng dừng lại lúc này."
+   }
+  },
+  {
+   "id": "P02",
+   "title": "Final -s",
+   "title_vi": "Đuôi -s /s z ɪz/",
+   "goal_vi": "Không bỏ đuôi -s ở danh từ số nhiều và động từ ngôi ba.",
+   "explain_vi": "Tiếng Việt không đổi hình thức từ nên người Việt hay bỏ -s. Có ba cách đọc: /s/ sau âm vô thanh, /z/ sau âm hữu thanh, /ɪz/ sau âm gió.",
+   "tips_vi": [
+    "works, costs: /s/",
+    "plans, days: /z/",
+    "changes, offices: /ɪz/"
+   ],
+   "items": [
+    {
+     "text": "She works in HR."
+    },
+    {
+     "text": "It costs a lot."
+    },
+    {
+     "text": "He plans his days."
+    }
+   ],
+   "passage": {
+    "en": "She works in HR. She plans her days and checks her messages.",
+    "vi": "Cô ấy làm nhân sự. Cô ấy lên kế hoạch cho ngày và kiểm tra tin nhắn."
+   }
+  },
+  {
+   "id": "P07",
+   "title": "TH sounds",
+   "title_vi": "Âm /θ ð/",
+   "goal_vi": "Đặt đầu lưỡi giữa hai răng.",
+   "explain_vi": "Không thay /θ/ bằng /t/ hay /s/.",
+   "tips_vi": [
+    "Lưỡi chạm nhẹ răng trên."
+   ],
+   "items": [
+    {
+     "text": "three things"
+    },
+    {
+     "text": "with the team"
+    }
+   ]
+  },
+  {
+   "id": "P28",
+   "title": "Words that sound different",
+   "title_vi": "Từ đọc khác mặt chữ",
+   "goal_vi": "Đọc đúng các từ hay sai.",
+   "explain_vi": "Một số từ có cách đọc khác hẳn chữ viết.",
+   "tips_vi": [],
+   "items": [
+    {
+     "text": "comfortable"
+    },
+    {
+     "text": "Wednesday"
+    }
+   ]
+  }
+ ],
+ "tricky": [
+  {
+   "w": "comfortable",
+   "ipa": "/ˈkʌmftərbəl/",
+   "wrong_vi": "com-for-ta-ble",
+   "note_vi": "Ba âm tiết, chữ or gần như câm."
+  },
+  {
+   "w": "Wednesday",
+   "ipa": "/ˈwɛnzdeɪ/",
+   "wrong_vi": "uét-nét-đây",
+   "note_vi": "Chữ d đầu tiên câm."
+  },
+  {
+   "w": "colleague",
+   "ipa": "/ˈkɑliɡ/",
+   "wrong_vi": "cô-li-gơ",
+   "note_vi": "Hai âm tiết, nhấn âm đầu."
+  },
+  {
+   "w": "schedule",
+   "ipa": "/ˈskɛdʒul/",
+   "wrong_vi": "sờ-chê-đun",
+   "note_vi": "Mỹ: sked-jool; Anh: shed-yool."
+  }
+ ]
+}

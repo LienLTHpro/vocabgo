@@ -1,0 +1,31 @@
+a1-news-01
+a2-work-01
+a2-talk-01
+b1-news-06
+b1-work-08
+b1-drama-01
+b2-news-08
+b2-life-02
+c1-talk-01
+a1-life-03
+a2-work-02
+a2-talk-02
+b1-news-07
+b1-work-09
+b1-drama-02
+b2-work-01
+b2-talk-01
+c1-talk-02
+a1-news-02
+a2-work-03
+a2-drama-01
+b1-news-08
+b1-life-01
+b1-rhythm-01
+b2-work-02
+b2-talk-02
+c1-drama-01
+legacy-friends: two friends laughing at a street cafe in Hanoi
+legacy-family: a three-generation family having dinner together
+legacy-travel: a traveller with a backpack and suitcase at an airport window
+legacy-food: a person enjoying a bowl of pho at a street stall

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter>
+ <filter id="wash" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="14"/><feGaussianBlur stdDeviation="1.6"/></filter>
+</defs>
+<rect width="640" height="360" fill="#FBF8F1"/>
+<!-- washes (colour, under the ink) -->
+<g filter="url(#wash)" opacity=".55">
+ <ellipse cx="320" cy="318" rx="270" ry="22" fill="#D9CBB0"/>
+ <path d="M150 150 h150 v150 h-150z" fill="#E9B872"/>
+ <path d="M372 168 q32-30 64 0 v118 h-64z" fill="#8FB3C9"/>
+ <path d="M446 188 q24-22 48 0 v98 h-48z" fill="#D98C7A"/>
+ <circle cx="520" cy="92" r="38" fill="#F2D48A"/>
+ <path d="M188 92 h40 l12 30 h-64z" fill="#B7C99A"/>
+</g>
+<!-- ink lines -->
+<g filter="url(#ink)" fill="none" stroke="#25221E" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M60 300 Q320 292 590 302" stroke-width="2.4"/>
+ <!-- house -->
+ <path d="M140 300 V158 L225 96 L310 158 V300" stroke-width="3"/>
+ <path d="M128 166 L225 88 L322 166" stroke-width="2.2"/>
+ <path d="M200 300 v-62 h50 v62" stroke-width="2.2"/>
+ <path d="M160 190 h36 v34 h-36z M254 190 h36 v34 h-36z M178 190 v34 M272 190 v34" stroke-width="1.8"/>
+ <!-- parents + child -->
+ <circle cx="404" cy="140" r="20" stroke-width="2.6"/>
+ <path d="M396 138 q3 3 6 0 M410 138 q3 3 6 0 M398 151 q6 4 12 0" stroke-width="1.6"/>
+ <path d="M404 160 v14 M372 186 q32-30 64 0 l-4 100 M376 186 l-4 100" stroke-width="2.6"/>
+ <path d="M436 200 q22 6 30 -6" stroke-width="2.2"/>
+ <circle cx="470" cy="164" r="17" stroke-width="2.6"/>
+ <path d="M464 162 q3 3 6 0 M476 162 q3 3 6 0 M466 174 q5 -3 10 0" stroke-width="1.6"/>
+ <path d="M453 160 q17-24 34 0" stroke-width="2"/>
+ <path d="M446 206 q24-22 48 0 l-2 80 M448 206 l-2 80" stroke-width="2.6"/>
+ <circle cx="420" cy="232" r="11" stroke-width="2.2"/>
+ <path d="M420 243 v30 M410 286 l10-13 l10 13 M408 256 h24" stroke-width="2.2"/>
+ <!-- coins & note -->
+ <ellipse cx="540" cy="282" rx="22" ry="7" stroke-width="2"/><path d="M518 282 v-10 M562 282 v-10" stroke-width="2"/><ellipse cx="540" cy="272" rx="22" ry="7" stroke-width="2"/>
+ <ellipse cx="542" cy="258" rx="20" ry="6" stroke-width="2"/>
+ <path d="M500 92 q20-40 40 0 q20 40 40 0" stroke-width="1.6" opacity=".6"/>
+ <path d="M520 70 v-14 M548 74 l8-10 M492 74 l-8-10" stroke-width="2"/>
+ <!-- question marks -->
+ <path d="M342 92 q0-14 12-14 q12 0 12 12 q0 8-12 12 v8 M354 120 v1" stroke-width="2.4"/>
+</g>
+<!-- hatching -->
+<g stroke="#25221E" stroke-width="1" opacity=".35" filter="url(#ink)">
+ <path d="M146 296 l20-20 M146 286 l20-20 M146 276 l20-20 M290 296 l14-14 M296 270 l8-8"/>
+</g>
+</svg>

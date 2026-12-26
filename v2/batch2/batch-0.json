@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-life-04",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "food",
+  "title": "At the Fruit Market",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Mua xoài, cam ở chợ: hỏi giá, nói số lượng, mặc cả nhẹ nhàng, cảm ơn người bán."
+ },
+ {
+  "id": "a1-work-05",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "work",
+  "topic": "food",
+  "title": "Lunch With My Colleagues",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Rủ đồng nghiệp đi ăn trưa, chọn món, chia tiền, quay lại văn phòng đúng giờ."
+ },
+ {
+  "id": "a2-life-07",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Buying a Train Ticket",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Mua vé tàu đi Huế: hỏi giờ tàu, giường nằm hay ghế ngồi, giá vé, sân ga số mấy."
+ },
+ {
+  "id": "a2-work-07",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "customer",
+  "title": "A Customer Can't Log In",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Nghe điện thoại khách hàng không đăng nhập được, hỏi từng bước và hướng dẫn đặt lại mật khẩu."
+ },
+ {
+  "id": "a2-news-10",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "sports",
+  "title": "Why Everyone Is Playing Pickleball",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Môn pickleball nở rộ: dễ chơi, hợp mọi lứa tuổi, nhưng sân thiếu và ồn."
+ },
+ {
+  "id": "b1-work-10",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "customer",
+  "title": "Handling an Angry Customer Call",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Khách hàng gọi đến bực tức vì bảng lương tính sai; lắng nghe, xin lỗi, hẹn thời gian xử lý."
+ },
+ {
+  "id": "b1-news-09",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "science",
+  "title": "Why Do We Dream?",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Các giả thuyết khoa học về giấc mơ: xử lý ký ức, cảm xúc; vì sao ta hay quên giấc mơ."
+ },
+ {
+  "id": "b1-life-07",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "doctor",
+  "title": "At the Dentist",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đi khám răng vì ê buốt: mô tả triệu chứng, nghe giải thích, hỏi chi phí và bảo hiểm."
+ },
+ {
+  "id": "b1-drama-04",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "drama",
+  "topic": "decision",
+  "title": "Moving Back Home",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Con gái 30 tuổi định chuyển về sống cùng bố mẹ để tiết kiệm; bố mẹ vừa mừng vừa lo."
+ },
+ {
+  "id": "b2-news-14",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "sports",
+  "title": "Can Gaming Be a Real Career?",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Thể thao điện tử thành nghề: thu nhập, áp lực, tuổi nghề ngắn, cái nhìn của phụ huynh."
+ },
+ {
+  "id": "b2-work-15",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "email",
+  "title": "Writing an Escalation Email",
+  "target_length_sec": 245,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đọc to email báo vấn đề lên cấp trên: bối cảnh, tác động, việc đã làm, quyết định cần có."
+ },
+ {
+  "id": "b2-drama-05",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "drama",
+  "topic": "decision",
+  "title": "The Interview Panel",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Hai người phỏng vấn tranh luận nên chọn ứng viên giỏi chuyên môn hay ứng viên hợp văn hóa."
+ },
+ {
+  "id": "c1-news-09",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "sports",
+  "title": "The Real Cost of Hosting the Games",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Đăng cai Thế vận hội, World Cup: lời hứa kinh tế, sân bỏ hoang, và những thành phố làm khác đi."
+ },
+ {
+  "id": "c1-talk-07",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "nature",
+  "title": "Nature Does Not Hurry",
+  "target_length_sec": 320,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Học nhịp chậm từ thiên nhiên: cây lớn, mùa màng, sông chảy; áp vào cuộc sống vội vã ở thành phố."
+ },
+ {
+  "id": "c2-work-03",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Merging Two Cultures",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Sau sáp nhập, giám đốc nhân sự nói chuyện với hai nhóm có văn hóa trái ngược; lắng nghe và đặt nguyên tắc chung."
+ }
+]

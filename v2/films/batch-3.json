@@ -1,0 +1,536 @@
+[
+ {
+  "id": "film-07-dragon-chef",
+  "level": "L3",
+  "cefr": "B1",
+  "genre": "animated fantasy comedy",
+  "title": "The Dragon Who Was Afraid of Fire",
+  "title_vi": "Chú rồng sợ lửa",
+  "logline_vi": "Rồng con Ember mơ làm đầu bếp ở quán mì, nhưng lại sợ chính ngọn lửa của mình; cô chủ quán giúp nó tìm cách nấu ăn theo kiểu riêng.",
+  "word_budget": [
+   450,
+   600
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 50,
+    "voice_hint": "soft, magical"
+   },
+   {
+    "id": "A",
+    "name": "Ember",
+    "gender": "m",
+    "age": 12,
+    "voice_hint": "young dragon, sweet, nervous, hiccups smoke"
+   },
+   {
+    "id": "B",
+    "name": "Auntie Sen",
+    "gender": "f",
+    "age": 60,
+    "voice_hint": "noodle shop owner, strict and funny"
+   },
+   {
+    "id": "C",
+    "name": "Lord Blaze",
+    "gender": "m",
+    "age": 300,
+    "voice_hint": "famous old dragon chef, deep and proud"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "A Dragon With a Dream",
+    "setting": "A mountain village with a small noodle shop",
+    "beats": [
+     "Ember loves the smell of noodle soup from Auntie Sen's shop.",
+     "Every dragon can breathe fire, but Ember is afraid of it.",
+     "When he is nervous, he only hiccups little clouds of smoke."
+    ]
+   },
+   {
+    "scene_title": "Hired by Mistake",
+    "setting": "The noodle shop kitchen",
+    "beats": [
+     "Auntie Sen's stove breaks on the busiest day.",
+     "She sees a dragon at the door and shouts: You! Light my fire!",
+     "Ember tries, hiccups smoke, and the whole kitchen turns grey."
+    ]
+   },
+   {
+    "scene_title": "Smoke Is a Talent",
+    "setting": "The kitchen after the smoke clears",
+    "beats": [
+     "Auntie Sen coughs, then tastes the meat hanging in the smoke.",
+     "It is the most delicious smoked meat she has ever tried.",
+     "She gives Ember an apron and a job."
+    ]
+   },
+   {
+    "scene_title": "The Great Contest",
+    "setting": "The village square, banners and a crowd",
+    "beats": [
+     "The village holds a cooking contest, and Lord Blaze comes to judge.",
+     "Other dragons cook with huge flames and burn half their food.",
+     "Ember is scared and wants to go home."
+    ]
+   },
+   {
+    "scene_title": "Slow and Smoky",
+    "setting": "A cooking station in the square",
+    "beats": [
+     "Auntie Sen reminds him: Cook your way, not their way.",
+     "Ember smokes the meat slowly while she makes the broth.",
+     "Lord Blaze tastes the soup and closes his eyes for a long time."
+    ]
+   },
+   {
+    "scene_title": "A New Kind of Fire",
+    "setting": "The noodle shop, a new sign above the door",
+    "beats": [
+     "Lord Blaze says: Real fire is the love you put in the bowl.",
+     "The shop wins first prize, and the queue reaches the mountain path.",
+     "Ember finally breathes a tiny real flame, just to light a candle."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-08-friendly-ghost",
+  "level": "L3",
+  "cefr": "B1",
+  "genre": "gentle comedy",
+  "title": "The Ghost Who Wanted a Roommate",
+  "title_vi": "Con ma muốn có bạn cùng phòng",
+  "logline_vi": "Cô nhân viên văn phòng Thao thuê được căn hộ rẻ bất ngờ ở phố cổ, rồi phát hiện ở đó có một con ma lịch sự, cô đơn và rất mê phim truyền hình.",
+  "word_budget": [
+   450,
+   600
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 48,
+    "voice_hint": "calm, playful"
+   },
+   {
+    "id": "A",
+    "name": "Thao",
+    "gender": "f",
+    "age": 27,
+    "voice_hint": "practical, tired after work, brave"
+   },
+   {
+    "id": "B",
+    "name": "Mr. Vinh",
+    "gender": "m",
+    "age": 80,
+    "voice_hint": "polite old-fashioned ghost, formal English, lonely"
+   },
+   {
+    "id": "C",
+    "name": "Mrs. Hoa",
+    "gender": "f",
+    "age": 65,
+    "voice_hint": "landlady, talks too much, hides things"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "Too Cheap to Be True",
+    "setting": "A narrow old house in the Old Quarter",
+    "beats": [
+     "Thao finds a lovely flat for half the normal price.",
+     "Mrs. Hoa talks very fast and doesn't answer any questions about the last tenant.",
+     "Thao signs the contract anyway."
+    ]
+   },
+   {
+    "scene_title": "Something in the Kitchen",
+    "setting": "The flat at night, rain outside",
+    "beats": [
+     "Thao hears someone making tea at two in the morning.",
+     "She finds an old man in a white shirt who is not quite solid.",
+     "He bows and says: Good evening. I am Mr. Vinh. I live here. Sort of."
+    ]
+   },
+   {
+    "scene_title": "House Rules",
+    "setting": "The living room, the next evening",
+    "beats": [
+     "Thao is scared but too tired to move again.",
+     "They make rules: no ghost noises after eleven, and he must not read her messages.",
+     "In return, he can watch TV with her."
+    ]
+   },
+   {
+    "scene_title": "A Very Good Roommate",
+    "setting": "The flat over several weeks",
+    "beats": [
+     "Mr. Vinh tells her when the rice is burning and when it will rain.",
+     "They watch a long drama series together and argue about the characters.",
+     "Thao stops feeling lonely after work."
+    ]
+   },
+   {
+    "scene_title": "The Landlady's Secret",
+    "setting": "Mrs. Hoa's ground-floor shop",
+    "beats": [
+     "Thao learns that Mr. Vinh was Mrs. Hoa's father.",
+     "Mrs. Hoa misses him but is afraid of seeing him.",
+     "Thao invites her upstairs for tea."
+    ]
+   },
+   {
+    "scene_title": "Tea for Three",
+    "setting": "The flat on the evening of the Mid-Autumn Festival",
+    "beats": [
+     "Mrs. Hoa and her father meet again and talk for hours.",
+     "Mr. Vinh says he can rest now, but he will visit on festival nights.",
+     "Thao lights a lantern, and the flat feels warm, not empty."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-12-night-train",
+  "level": "L4",
+  "cefr": "B2",
+  "genre": "mystery",
+  "title": "Mystery on the Night Train",
+  "title_vi": "Bí ẩn trên chuyến tàu đêm",
+  "logline_vi": "Trên chuyến tàu Bắc Nam qua đêm, cây vĩ cầm quý của một nhạc công biến mất; một giáo viên về hưu thích đọc truyện trinh thám tự mình điều tra trước khi tàu tới Huế.",
+  "word_budget": [
+   600,
+   750
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 55,
+    "voice_hint": "smooth, classic mystery tone"
+   },
+   {
+    "id": "A",
+    "name": "Mrs. Nga",
+    "gender": "f",
+    "age": 66,
+    "voice_hint": "retired teacher, sharp, polite, notices everything"
+   },
+   {
+    "id": "B",
+    "name": "Daniel",
+    "gender": "m",
+    "age": 33,
+    "voice_hint": "British violinist, upset, emotional"
+   },
+   {
+    "id": "C",
+    "name": "Phong",
+    "gender": "m",
+    "age": 45,
+    "voice_hint": "train attendant, helpful, a little too nervous"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "All Aboard",
+    "setting": "Hanoi station at night, a sleeper carriage",
+    "beats": [
+     "Mrs. Nga shares a four-bed cabin with Daniel, a violinist going to a concert in Hue.",
+     "He shows her his violin, a gift from his late teacher and very valuable.",
+     "Phong checks their tickets and admires the violin a little too long."
+    ]
+   },
+   {
+    "scene_title": "The Empty Case",
+    "setting": "The cabin at two in the morning",
+    "beats": [
+     "Daniel wakes up and finds the case empty.",
+     "The door was locked and only four people had been in the cabin.",
+     "Mrs. Nga puts on her glasses: We have until Hue."
+    ]
+   },
+   {
+    "scene_title": "Questions in the Corridor",
+    "setting": "The narrow train corridor, lights flickering",
+    "beats": [
+     "She questions the passengers politely, one by one.",
+     "Phong says he saw nothing, but his shoes are wet, though it isn't raining inside.",
+     "A businessman in the next cabin had argued with Daniel about noise."
+    ]
+   },
+   {
+    "scene_title": "The Clue in the Dining Car",
+    "setting": "The dining car, tea and a plate of sticky rice",
+    "beats": [
+     "Mrs. Nga notices rosin dust, the powder violinists use, on the dining car door.",
+     "She remembers that the businessman's suitcase has a music school sticker.",
+     "She realizes two people are involved, but not in the way everyone thinks."
+    ]
+   },
+   {
+    "scene_title": "The Reveal",
+    "setting": "The cabin, everyone gathered as dawn breaks",
+    "beats": [
+     "The businessman is the teacher's son, who believes the violin belongs to his family.",
+     "Phong helped him hide it in the water tank because he was promised money.",
+     "The violin is found wrapped in plastic, wet but safe."
+    ]
+   },
+   {
+    "scene_title": "Arriving in Hue",
+    "setting": "Hue station in the morning sun",
+    "beats": [
+     "Daniel and the son agree to talk with a lawyer instead of stealing from each other.",
+     "Daniel invites Mrs. Nga to the concert as his guest of honor.",
+     "She smiles and opens a new detective novel for the trip home."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-18-memory-broker",
+  "level": "L6",
+  "cefr": "C1+",
+  "genre": "sci-fi",
+  "title": "The Memory Broker",
+  "title_vi": "Kẻ môi giới ký ức",
+  "logline_vi": "Ở thành phố tương lai nơi ký ức có thể mua bán, một môi giới ký ức nhận ra món hàng mới nhất là ký ức bị đánh cắp từ chính tuổi thơ mình.",
+  "word_budget": [
+   700,
+   850
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 45,
+    "voice_hint": "cool, reflective"
+   },
+   {
+    "id": "A",
+    "name": "Sol",
+    "gender": "m",
+    "age": 40,
+    "voice_hint": "memory broker, cynical, quietly broken"
+   },
+   {
+    "id": "B",
+    "name": "Iris",
+    "gender": "f",
+    "age": 32,
+    "voice_hint": "memory engineer, idealistic, sharp"
+   },
+   {
+    "id": "C",
+    "name": "Madame Ren",
+    "gender": "f",
+    "age": 65,
+    "voice_hint": "head of a memory corporation, elegant, ruthless"
+   },
+   {
+    "id": "D",
+    "name": "Old Tobi",
+    "gender": "m",
+    "age": 78,
+    "voice_hint": "street vendor who has sold most of his memories, gentle and confused"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "The Market",
+    "setting": "A neon night market in a future Saigon, rain on glass",
+    "beats": [
+     "People sell memories in small glowing vials: a first kiss, a perfect summer.",
+     "Sol buys cheap memories from the poor and sells them to the rich.",
+     "Old Tobi sells his last memory of his wife for a week's rent."
+    ]
+   },
+   {
+    "scene_title": "A Familiar Memory",
+    "setting": "Sol's apartment, a headset on the table",
+    "beats": [
+     "Sol tests a new vial before selling it: a boy flying a kite on a beach with his mother.",
+     "He recognizes the kite, the beach and the mother's voice; it is his own childhood.",
+     "He has no idea when it was taken."
+    ]
+   },
+   {
+    "scene_title": "The Engineer",
+    "setting": "A clinic hidden behind a noodle shop",
+    "beats": [
+     "Iris, who once designed memory extraction, examines the vial.",
+     "She explains that memories from orphanage children were harvested decades ago, with fake consent.",
+     "Madame Ren's corporation built its fortune on them."
+    ]
+   },
+   {
+    "scene_title": "The Tower",
+    "setting": "The top floor of a glass tower, the city below",
+    "beats": [
+     "Sol meets Madame Ren, pretending to sell the vial.",
+     "She offers him a fortune to forget everything, literally.",
+     "He realizes she remembers him; he was one of the children."
+    ]
+   },
+   {
+    "scene_title": "The Leak",
+    "setting": "The night market, screens on every wall",
+    "beats": [
+     "Iris and Sol hack the market network and broadcast the stolen memories to their owners.",
+     "Across the city, strangers suddenly remember their own childhoods.",
+     "Madame Ren's security forces close in."
+    ]
+   },
+   {
+    "scene_title": "What We Keep",
+    "setting": "A beach at dawn, an old kite in the sand",
+    "beats": [
+     "Madame Ren is arrested as her investors run.",
+     "Sol returns Old Tobi's memory of his wife and watches him smile.",
+     "Sol keeps his kite memory but sells nothing else ever again."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-20-the-courier",
+  "level": "L6",
+  "cefr": "C1+",
+  "genre": "action-thriller",
+  "title": "The Courier",
+  "title_vi": "Người đưa tin",
+  "logline_vi": "Một nữ phiên dịch viên tự do ở Singapore bị cuốn vào cuộc truy đuổi khi một khách hàng lạ nhét vào tay cô chiếc ổ cứng chứa bằng chứng tham nhũng.",
+  "word_budget": [
+   700,
+   850
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 40,
+    "voice_hint": "tight, fast-paced"
+   },
+   {
+    "id": "A",
+    "name": "Linh",
+    "gender": "f",
+    "age": 33,
+    "voice_hint": "Vietnamese interpreter, multilingual, resourceful"
+   },
+   {
+    "id": "B",
+    "name": "Marcus",
+    "gender": "m",
+    "age": 45,
+    "voice_hint": "journalist on the run, wounded, intense"
+   },
+   {
+    "id": "C",
+    "name": "Inspector Raj",
+    "gender": "m",
+    "age": 50,
+    "voice_hint": "Singaporean detective, calm, ambiguous loyalty"
+   },
+   {
+    "id": "D",
+    "name": "The Man in Grey",
+    "gender": "m",
+    "age": 40,
+    "voice_hint": "hired pursuer, few words, cold"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "A Routine Job",
+    "setting": "A luxury hotel conference room in Singapore",
+    "beats": [
+     "Linh interprets at a business meeting between a shipping firm and a government official.",
+     "She notices the numbers in the contract do not match what the official says aloud.",
+     "After the meeting, a stranger, Marcus, presses a small drive into her hand and vanishes."
+    ]
+   },
+   {
+    "scene_title": "The Chase Begins",
+    "setting": "A hawker center, then the subway",
+    "beats": [
+     "A man in grey follows her through the crowded food stalls.",
+     "She uses three languages to talk her way past security staff and onto a train.",
+     "A message arrives from Marcus: Don't go home. Don't trust the police."
+    ]
+   },
+   {
+    "scene_title": "The Journalist",
+    "setting": "A rooftop garden above Chinatown",
+    "beats": [
+     "Marcus explains the drive proves officials in three countries took bribes to hide unsafe ships.",
+     "He is injured and needs Linh to deliver it to an editor before midnight.",
+     "She wants to refuse, but the man in grey has already found her apartment."
+    ]
+   },
+   {
+    "scene_title": "The Inspector",
+    "setting": "A police station interview room",
+    "beats": [
+     "Linh goes to Inspector Raj anyway, thinking he might help.",
+     "He is polite but asks too many questions about the drive.",
+     "She realizes he is reporting to someone, and escapes during a shift change."
+    ]
+   },
+   {
+    "scene_title": "Midnight at the Harbor",
+    "setting": "A container port at night, cranes and floodlights",
+    "beats": [
+     "The man in grey corners her between containers.",
+     "Linh uses her interpreting skills to reveal, over his own radio, that his employer plans to abandon him.",
+     "He hesitates, and Marcus arrives with the editor and live cameras."
+    ]
+   },
+   {
+    "scene_title": "The Story Breaks",
+    "setting": "A newsroom screen, then a quiet morning cafe",
+    "beats": [
+     "The story goes global, and arrests follow in three countries.",
+     "Inspector Raj resigns before the investigation reaches him.",
+     "Linh returns to work, but now she listens to every sentence twice."
+    ]
+   }
+  ],
+  "originality": "original"
+ }
+]

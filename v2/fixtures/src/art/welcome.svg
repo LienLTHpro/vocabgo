@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" preserveAspectRatio="xMidYMax slice">
+<defs>
+ <filter id="wInk" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
+ <filter id="wWash" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="9"/><feDisplacementMap in="SourceGraphic" scale="14"/><feGaussianBlur stdDeviation="1.6"/></filter>
+</defs>
+<rect width="640" height="420" fill="#FBF8F1"/>
+<g filter="url(#wWash)" opacity=".55">
+ <circle cx="512" cy="86" r="46" fill="#F2D48A"/>
+ <path d="M40 150 h70 v200 h-70z M118 110 h62 v240 h-62z" fill="#8FB3C9"/>
+ <path d="M470 160 h56 v190 h-56z M534 128 h70 v222 h-70z" fill="#D9CBB0"/>
+ <path d="M188 196 h48 v154 h-48z" fill="#B7C99A"/>
+ <ellipse cx="330" cy="372" rx="290" ry="24" fill="#D9CBB0"/>
+ <path d="M296 176 q34-14 64 0 l10 92 q-42 12 -84 0z" fill="#E9B872"/>
+ <path d="M300 266 L270 354 L292 357 L318 284 L344 356 L368 356 L350 266z" fill="#8FB3C9"/>
+ <path d="M366 168 l40 -22 l12 44 l-40 18z" fill="#F2D48A"/>
+ <path d="M262 214 q-18 10 -20 40 q20 10 34 -2 l6 -36z" fill="#D98C7A"/>
+ <circle cx="415" cy="292" r="16" fill="#D98C7A"/>
+</g>
+<g filter="url(#wInk)" fill="none" stroke="#25221E" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M24 352 Q330 340 616 354" stroke-width="2.4"/>
+ <!-- city -->
+ <path d="M40 350 V150 h70 v200 M118 350 V110 h62 v240 M188 350 V196 h48 v154" stroke-width="2"/>
+ <path d="M54 172 h12 v14 h-12z M82 172 h12 v14 h-12z M54 206 h12 v14 h-12z M82 206 h12 v14 h-12z M54 240 h12 v14 h-12z M82 240 h12 v14 h-12z M132 130 h10 v12 h-10z M156 130 h10 v12 h-10z M132 162 h10 v12 h-10z M156 162 h10 v12 h-10z M132 194 h10 v12 h-10z M156 194 h10 v12 h-10z M200 214 h10 v12 h-10z M216 214 h10 v12 h-10z" stroke-width="1.4"/>
+ <path d="M470 350 V160 h56 v190 M534 350 V128 h70 v222" stroke-width="2"/>
+ <path d="M484 178 h10 v12 h-10z M504 178 h10 v12 h-10z M484 208 h10 v12 h-10z M504 208 h10 v12 h-10z M548 148 h12 v14 h-12z M576 148 h12 v14 h-12z M548 182 h12 v14 h-12z M576 182 h12 v14 h-12z M548 216 h12 v14 h-12z M576 216 h12 v14 h-12z" stroke-width="1.4"/>
+ <path d="M512 30 v-10 M548 46 l8-8 M476 46 l-8-8 M566 86 h10 M448 86 h-10" stroke-width="1.8"/>
+ <!-- lamp post -->
+ <path d="M440 352 V214 q0-14 14-14 h10" stroke-width="2.2"/><path d="M462 196 h16 l-4 12 h-8z" stroke-width="1.8"/>
+ <!-- woman walking: head -->
+ <path d="M318 112 q2-30 30-30 q28 2 28 30 q0 26 -26 30 q-28 0 -32 -30z" stroke-width="2.6"/>
+ <!-- hair -->
+ <path d="M318 108 q4-34 36-32 q26 4 24 30 q-10-14 -30-16 q-14 8 -30 18z M374 104 q10 16 2 40 q-4 8 -12 10" stroke-width="2.2"/>
+ <!-- face -->
+ <path d="M334 116 q4 3 8 0 M352 116 q4 3 8 0 M342 130 q6 4 12 0 M348 118 q-2 6 1 8" stroke-width="1.5"/>
+ <!-- headphones -->
+ <path d="M314 116 q-4-46 36-48 q40 2 34 48" stroke-width="3"/>
+ <rect x="306" y="108" width="14" height="24" rx="6" stroke-width="2.6"/><rect x="376" y="108" width="14" height="24" rx="6" stroke-width="2.6"/>
+ <!-- music notes -->
+ <path d="M412 96 v-22 l14 -4 v20 M412 96 q-6 -4 -10 2 q2 6 10 2 M426 90 q-6 -4 -10 2 q2 6 10 2" stroke-width="1.8"/>
+ <path d="M282 88 v-16 l10 -3 v14 M282 88 q-5-3 -8 2 q2 5 8 1" stroke-width="1.6"/>
+ <!-- neck, torso coat -->
+ <path d="M340 142 v14 M356 142 v14" stroke-width="2.2"/>
+ <path d="M300 170 q48-24 64 -2 l8 98 q-44 14 -86 0 z" stroke-width="2.6"/>
+ <path d="M330 162 l12 22 l12 -22 M342 184 v80" stroke-width="1.8"/>
+ <path d="M318 214 h10 M318 238 h10" stroke-width="1.4"/>
+ <!-- arms: right arm holding phone up -->
+ <path d="M362 176 q24 22 22 42 q-2 6 -10 4" stroke-width="2.6"/>
+ <path d="M360 190 q16 14 14 30" stroke-width="2"/>
+ <!-- phone/newspaper -->
+ <path d="M366 168 l40 -22 l12 44 l-40 18z" stroke-width="2.4"/>
+ <path d="M376 172 l24 -13 M379 182 l24 -13 M382 191 l18 -10" stroke-width="1.4"/>
+ <!-- left arm swinging + bag strap -->
+ <path d="M302 176 q-24 30 -18 66 q4 10 12 6" stroke-width="2.6"/>
+ <path d="M312 168 q-30 30 -46 46" stroke-width="1.8"/>
+ <path d="M262 214 q-18 10 -20 40 q20 10 34 -2 l6 -36z" stroke-width="2.4"/>
+ <!-- legs, mid stride -->
+ <path d="M300 266 L270 354 L292 357 L318 284 M328 284 L344 356 L368 356 L350 266" stroke-width="2.6"/><path d="M318 284 q5 -6 10 0" stroke-width="2"/>
+ <path d="M266 362 q-4 -8 6 -8 h22 l-2 8z M342 362 q-2 -8 8 -8 h22 q8 4 0 8z" stroke-width="2.2"/>
+ <!-- coffee cup on ground? speech bubble -->
+ <path d="M222 70 h56 a12 12 0 0 1 12 12 v22 a12 12 0 0 1 -12 12 h-30 l-14 12 v-12 h-12 a12 12 0 0 1 -12 -12 v-22 a12 12 0 0 1 12 -12z" stroke-width="2"/>
+ <path d="M226 90 h24 M226 100 h40" stroke-width="1.6"/>
+ <!-- dog? small bird -->
+ <path d="M430 60 q8 -6 14 0 q6 -6 14 0" stroke-width="1.6"/>
+ <path d="M80 64 q8 -6 14 0 q6 -6 14 0" stroke-width="1.6"/>
+ <!-- bench / plant -->
+ <path d="M402 352 v-40 M415 276 v76 M415 292 q-14 -10 -10 -26 q12 4 10 26 M415 300 q14 -8 12 -24 q-12 4 -12 24" stroke-width="2"/>
+</g>
+<g stroke="#25221E" stroke-width="1" opacity=".3" filter="url(#wInk)">
+ <path d="M44 340 l16-16 M44 326 l16-16 M122 340 l14-14 M122 326 l14-14 M538 340 l16-16 M538 326 l16-16 M290 262 l10-10 M296 266 l12-12"/>
+</g>
+</svg>

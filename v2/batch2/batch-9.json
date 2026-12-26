@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-work-04",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "work",
+  "topic": "tech_ai",
+  "title": "My Laptop Is Very Slow",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Gọi bộ phận IT: máy chạy chậm, không vào được mạng, được hướng dẫn khởi động lại."
+ },
+ {
+  "id": "a1-rhythm-03",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "Three Thin Thieves (chant)",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Chant vui luyện âm /θ/ và /ð/ (P07): three, thin, this, that, together."
+ },
+ {
+  "id": "a2-work-06",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "Booking a Meeting Room",
+  "target_length_sec": 55,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đặt phòng họp cho khách nước ngoài: số người, máy chiếu, nước uống, đổi giờ khi phòng bận."
+ },
+ {
+  "id": "a2-news-09",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "food",
+  "title": "Street Food Goes Global",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Bánh mì, phở có mặt ở nhiều thành phố trên thế giới; vì sao món ăn đường phố hấp dẫn khách nước ngoài."
+ },
+ {
+  "id": "a2-rhythm-03",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "Rain on the Train (chant)",
+  "target_length_sec": 50,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Chant luyện nguyên âm đôi /eɪ/, /oʊ/ (P16): rain, train, late, go, home."
+ },
+ {
+  "id": "b1-work-19",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "negotiation",
+  "title": "Asking for a Raise",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đề nghị tăng lương với sếp: dẫn kết quả công việc, đưa con số, chuẩn bị phương án dự phòng."
+ },
+ {
+  "id": "b1-life-06",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Changing a Flight",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Gọi hãng bay đổi chuyến vì công việc thay đổi: hỏi phí, giờ bay khác, hành lý."
+ },
+ {
+  "id": "b1-drama-03",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "drama",
+  "topic": "family",
+  "title": "The Broken Vase",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Hai anh em về nhà bố mẹ, làm vỡ chiếc bình quý của mẹ; tranh cãi nên nói thật hay giấu."
+ },
+ {
+  "id": "b2-news-13",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "tech_ai",
+  "title": "Deepfakes: When Seeing Is No Longer Believing",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Video giả bằng AI dùng để lừa đảo, bôi nhọ; cách nhận biết và trách nhiệm của các nền tảng."
+ },
+ {
+  "id": "b2-work-14",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "negotiation",
+  "title": "Negotiating With a Vendor",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đàm phán hợp đồng với nhà cung cấp phần mềm: giá, SLA, điều khoản thoát, đổi điều kiện lấy điều kiện."
+ },
+ {
+  "id": "b2-drama-04",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Selling the Family House",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Ba anh chị em bàn chuyện bán căn nhà cũ của bố mẹ; tiền bạc và ký ức va chạm."
+ },
+ {
+  "id": "c1-news-08",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "health",
+  "title": "Inside the Longevity Industry",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Ngành kinh doanh sống lâu: xét nghiệm, chế độ ăn, thuốc thử nghiệm; khoa học vững tới đâu, ai được hưởng."
+ },
+ {
+  "id": "c1-talk-06",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "career",
+  "title": "The Second Career",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Đổi nghề ở tuổi 45: nỗi sợ, cái giá phải trả, và tài sản kinh nghiệm mang theo."
+ },
+ {
+  "id": "c2-work-02",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "The Crisis Press Conference",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "CEO một công ty phần mềm nhân sự họp báo sau vụ rò rỉ dữ liệu, đối đáp phóng viên gay gắt."
+ },
+ {
+  "id": "c2-drama-04",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Three Sisters, One Mother",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Ba chị em gái tranh luận ai sẽ chăm người mẹ mắc chứng sa sút trí nhớ; chồng lời, nhiều lớp cảm xúc."
+ }
+]

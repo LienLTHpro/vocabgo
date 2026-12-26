@@ -1,0 +1,278 @@
+{
+ "id": "news-2026-12-23-hanoi-low-emission-zone",
+ "kind": "news",
+ "date": "2026-12-23",
+ "level": "L3",
+ "cefr": "B1",
+ "strand": "news",
+ "topic": "environment-transport",
+ "title": "Hanoi's Old Quarter Says Goodbye to Petrol Ride-Hailing Bikes",
+ "title_vi": "Phố cổ Hà Nội nói lời tạm biệt xe ôm công nghệ chạy xăng",
+ "headline_vi": "Từ 1/1/2027, Hà Nội mở rộng vùng phát thải thấp, cấm xe máy xăng chạy xe ôm công nghệ",
+ "sapo_vi": "Vùng phát thải thấp của Hà Nội sẽ mở rộng ra hai phường Hoàn Kiếm và Cửa Nam từ đầu năm 2027, xe máy chạy xăng dùng cho xe ôm công nghệ và giao hàng không được vào. Thành phố đã đổi xe buýt điện, miễn vé nhiều tuyến, nhưng chỗ sạc và đổi pin cho tài xế vẫn còn thiếu.",
+ "sapo_en": "From January first, 2027, ride hailing and delivery riders will no longer be allowed to use petrol motorbikes in Hanoi's Old Quarter, as the city's low emission zone gets much bigger. The city has switched to electric buses and made many routes free, but drivers still do not have enough places to charge or swap batteries.",
+ "summary_vi": "Từ 1/1/2027, tài xế xe ôm công nghệ và giao hàng không được chạy xe máy xăng trong khu Hoàn Kiếm, Cửa Nam. Bài nói thành phố đã chuẩn bị gì, ai được lợi, ai phải gánh chi phí.",
+ "message_vi": "Không khí sạch là chuyện chung, nhưng chi phí đổi xe lại rơi vào vai từng tài xế.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "f"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "What changes in January",
+   "title_vi": "Tháng Một có gì thay đổi",
+   "sentences": [
+    {
+     "en": "If you book a bike ride to Hoan Kiem Lake next month, what will arrive?",
+     "vi": "Nếu tháng sau bạn đặt xe ôm ra hồ Hoàn Kiếm, chiếc xe nào sẽ tới đón?",
+     "speaker": "N"
+    },
+    {
+     "en": "From January first, 2027, Hanoi will make its low-emission zone much bigger.",
+     "vi": "Từ ngày 1/1/2027, Hà Nội sẽ mở rộng đáng kể vùng phát thải thấp.",
+     "speaker": "N"
+    },
+    {
+     "en": "The zone will cover Hoan Kiem and Cua Nam wards, including the busy Old Quarter.",
+     "vi": "Vùng này bao gồm phường Hoàn Kiếm và Cửa Nam, trong đó có khu phố cổ đông đúc.",
+     "speaker": "N"
+    },
+    {
+     "en": "Ride-hailing and delivery riders will no longer be allowed to use petrol motorbikes there.",
+     "vi": "Tài xế xe ôm công nghệ và giao hàng sẽ không được dùng xe máy chạy xăng trong khu vực này nữa.",
+     "speaker": "N"
+    },
+    {
+     "en": "Cars that do not meet emission standard level four will also face new limits.",
+     "vi": "Ô tô không đạt tiêu chuẩn khí thải mức bốn cũng sẽ bị hạn chế.",
+     "speaker": "N"
+    },
+    {
+     "en": "To help people get around, every bus route inside the zone now runs on clean energy.",
+     "vi": "Để người dân dễ đi lại, mọi tuyến xe buýt trong vùng giờ đều chạy năng lượng xanh.",
+     "speaker": "N"
+    },
+    {
+     "en": "Many bus trips in the city center will also be free until June 2027.",
+     "vi": "Nhiều chuyến xe buýt trong nội đô cũng được miễn vé đến tháng 6/2027.",
+     "speaker": "N"
+    },
+    {
+     "en": "The city has prepared parking lots and transfer points on the edge of the zone.",
+     "vi": "Thành phố đã chuẩn bị bãi đỗ xe và điểm trung chuyển ở rìa vùng.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Who wins and who pays",
+   "title_vi": "Ai được, ai phải trả giá",
+   "sentences": [
+    {
+     "en": "Supporters say cleaner streets will make the Old Quarter healthier and nicer for visitors.",
+     "vi": "Bên ủng hộ cho rằng đường phố sạch hơn sẽ giúp phố cổ trong lành và dễ chịu hơn với du khách.",
+     "speaker": "N"
+    },
+    {
+     "en": "Seven stations in and around the zone will measure the air to see if it works.",
+     "vi": "Bảy trạm trong và quanh vùng sẽ đo chất lượng không khí để xem chính sách có hiệu quả không.",
+     "speaker": "N"
+    },
+    {
+     "en": "But many riders earn a living on old petrol bikes and cannot easily buy electric ones.",
+     "vi": "Nhưng nhiều tài xế kiếm sống bằng chiếc xe xăng cũ và không dễ gì mua ngay xe điện.",
+     "speaker": "N"
+    },
+    {
+     "en": "Local officials also admit there are not enough safe places to charge or swap batteries.",
+     "vi": "Chính quyền địa phương cũng thừa nhận chưa có đủ chỗ an toàn để sạc hoặc đổi pin.",
+     "speaker": "N"
+    },
+    {
+     "en": "So far, only about half of the planned battery swapping stations are up and running.",
+     "vi": "Đến nay, mới khoảng một nửa số trạm đổi pin theo kế hoạch đi vào hoạt động.",
+     "speaker": "N"
+    },
+    {
+     "en": "For drivers, a new bike is a real cost, even if everyone gets cleaner air.",
+     "vi": "Với tài xế, mua xe mới là một khoản chi thật, dù ai cũng được hưởng không khí sạch hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "Other motorbike owners are encouraged, but not required, to switch to cleaner vehicles for now.",
+     "vi": "Những người đi xe máy khác hiện chỉ được khuyến khích, chưa bị bắt buộc chuyển sang xe sạch hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "In 2028, the zone is planned to grow again and cover the whole first ring road.",
+     "vi": "Năm 2028, vùng này dự kiến tiếp tục mở rộng ra toàn bộ đường vành đai một.",
+     "speaker": "N"
+    },
+    {
+     "en": "Would you switch to an electric bike if your job depended on it?",
+     "vi": "Nếu công việc phụ thuộc vào chuyện đó, bạn có chuyển sang xe điện không?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "no longer be allowed to",
+   "ipa": "/noʊ ˈlɔːŋɡər bi əˈlaʊd tuː/",
+   "vi": "không còn được phép",
+   "note": "No longer nghĩa là trước đây có, từ nay thì không. Đặt sau will: will no longer be allowed to + động từ.",
+   "example": "Staff will no longer be allowed to park in front of the office.",
+   "example_vi": "Nhân viên sẽ không còn được đỗ xe trước cửa văn phòng."
+  },
+  {
+   "w": "face new limits",
+   "ipa": "/feɪs nuː ˈlɪmɪts/",
+   "vi": "bị hạn chế mới",
+   "note": "Face + danh từ chỉ khó khăn: face limits, face delays, face higher costs. Không cần giới từ sau face.",
+   "example": "Small shops may face higher costs next year.",
+   "example_vi": "Cửa hàng nhỏ có thể phải chịu chi phí cao hơn vào năm tới."
+  },
+  {
+   "w": "get around",
+   "ipa": "/ɡɛt əˈraʊnd/",
+   "vi": "đi lại, di chuyển",
+   "note": "Cụm động từ rất thông dụng khi nói về giao thông, du lịch. How do you get around? là câu hỏi hay gặp khi đi công tác.",
+   "example": "It's easy to get around Da Nang by bike.",
+   "example_vi": "Ở Đà Nẵng đi lại bằng xe đạp rất dễ."
+  },
+  {
+   "w": "earn a living",
+   "ipa": "/ɜːrn ə ˈlɪvɪŋ/",
+   "vi": "kiếm sống",
+   "note": "Earn a living + by V-ing hoặc on + phương tiện. Đừng nói earn a life.",
+   "example": "My uncle earns a living by fixing phones.",
+   "example_vi": "Chú tôi kiếm sống bằng nghề sửa điện thoại."
+  },
+  {
+   "w": "up and running",
+   "ipa": "/ʌp ən ˈrʌnɪŋ/",
+   "vi": "đã đi vào hoạt động",
+   "note": "Dùng cho hệ thống, máy móc, dự án đã chạy được. Rất hay dùng trong họp dự án phần mềm.",
+   "example": "The new HR system should be up and running by March.",
+   "example_vi": "Hệ thống nhân sự mới sẽ chạy được trước tháng Ba."
+  },
+  {
+   "w": "encouraged, but not required",
+   "ipa": "/ɪnˈkɜːrɪdʒd bət nɑːt rɪˈkwaɪərd/",
+   "vi": "được khuyến khích nhưng không bắt buộc",
+   "note": "Cách nói rõ ràng, lịch sự khi thông báo chính sách nội bộ. Nhớ đọc rõ đuôi -ed ở cả hai từ.",
+   "example": "Wearing a uniform on Fridays is encouraged, but not required.",
+   "example_vi": "Thứ Sáu mặc đồng phục được khuyến khích nhưng không bắt buộc."
+  },
+  {
+   "w": "switch to",
+   "ipa": "/swɪtʃ tuː/",
+   "vi": "chuyển sang",
+   "note": "Switch to + công cụ, phương tiện, cách làm mới. Thân mật và phổ biến hơn change to.",
+   "example": "Our team switched to a new chat app last month.",
+   "example_vi": "Tháng trước nhóm mình đã chuyển sang ứng dụng chat mới."
+  },
+  {
+   "w": "depended on",
+   "ipa": "/dɪˈpɛndɪd ɑːn/",
+   "vi": "phụ thuộc vào",
+   "note": "Luôn đi với on, không dùng depend of. It depends on... là câu trả lời rất tiện khi chưa chắc.",
+   "example": "The final price will depend on the number of users.",
+   "example_vi": "Giá cuối cùng sẽ phụ thuộc vào số người dùng."
+  }
+ ],
+ "explainer_vi": "Vùng phát thải thấp là khu vực thành phố hạn chế các phương tiện xả nhiều khói bụi để giảm ô nhiễm không khí. Hà Nội thí điểm giai đoạn một quanh hồ Hoàn Kiếm từ tháng 7/2026, chủ yếu tuyên truyền, vận động. Từ 1/1/2027, giai đoạn hai bắt đầu ở phường Hoàn Kiếm và Cửa Nam, khoảng 3,6 km² với chừng 137.000 dân. Xe máy xăng chạy xe ôm công nghệ và giao hàng bị cấm vào vùng, ô tô dưới chuẩn khí thải mức 4 bị hạn chế. Người đi xe máy cá nhân chưa bị bắt buộc đổi xe. Điểm khó là hạ tầng: trong 21 điểm đổi pin đã thống nhất, mới 10 điểm hoạt động. Năm 2028 và 2029, vùng sẽ phủ toàn bộ vành đai 1.",
+ "grammar_points": [
+  {
+   "pattern": "Bị động với will: will no longer be allowed to",
+   "vi": "Dùng bị động tương lai khi nói một quy định sắp áp dụng cho ai đó.",
+   "example": "Ride-hailing and delivery riders will no longer be allowed to use petrol motorbikes there."
+  },
+  {
+   "pattern": "Câu điều kiện loại 2: If + past, would + V",
+   "vi": "Hỏi người nghe sẽ làm gì trong một tình huống giả định.",
+   "example": "Would you switch to an electric bike if your job depended on it?"
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P11",
+   "words": [
+    "visitors",
+    "vehicles",
+    "delivery",
+    "will"
+   ],
+   "note_vi": "Phân biệt /v/ và /w/: /v/ chạm răng trên vào môi dưới (visitors, vehicles), /w/ tròn môi, không chạm răng (will)."
+  },
+  {
+   "unit_id": "P03",
+   "words": [
+    "allowed",
+    "prepared",
+    "encouraged",
+    "required"
+   ],
+   "note_vi": "Đuôi -ed sau âm hữu thanh đọc /d/ nhẹ, không thêm âm ợt: allowed là ờ-lao-d, không phải ờ-lao-ợt."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "Who will not be allowed to use petrol motorbikes in the zone?",
+   "options": [
+    "All tourists",
+    "Ride-hailing and delivery riders",
+    "Bus drivers",
+    "Police officers"
+   ],
+   "answer": 1,
+   "explain_vi": "Quy định mới nhắm vào tài xế xe ôm công nghệ và giao hàng dùng xe máy xăng."
+  },
+  {
+   "q": "What has the city done to help people get around?",
+   "options": [
+    "Built a new airport",
+    "Banned all cars",
+    "Made buses greener and many trips free",
+    "Closed the Old Quarter"
+   ],
+   "answer": 2,
+   "explain_vi": "Mọi tuyến buýt trong vùng chạy năng lượng xanh, nhiều chuyến miễn vé đến tháng 6/2027."
+  },
+  {
+   "q": "What problem do drivers face?",
+   "options": [
+    "Too many charging stations",
+    "Electric bikes cost money and charging places are limited",
+    "Buses are too slow",
+    "The rules start in 2030"
+   ],
+   "answer": 1,
+   "explain_vi": "Tài xế phải tự bỏ tiền mua xe điện, trong khi chỗ sạc và đổi pin vẫn còn thiếu."
+  }
+ ],
+ "retell_prompt": "Explain what will change in Hanoi's Old Quarter from January 2027 and give one reason people support it and one reason drivers worry.",
+ "source_notes": "Từ 1/1/2027 mở rộng vùng phát thải thấp ra phường Hoàn Kiếm và Cửa Nam; cấm xe máy xăng chạy dịch vụ công nghệ; ô tô phải đạt chuẩn khí thải mức 4; 6 xe buýt diesel thay bằng xe điện, mọi tuyến trong vùng chạy năng lượng xanh; miễn vé đến 6/2027 cho chuyến trong vành đai 1 trên 45 tuyến; 220 điểm đỗ, 4 điểm trung chuyển, 10 bãi trung chuyển ngoại vi; 7 điểm quan trắc không khí; 78 tổ tuần tra; 2028 và 2029 phủ toàn vành đai 1 (Vietnam+ 23/12/2026: https://en.vietnamplus.vn/hanoi-widens-low-emission-zone-from-january-1-2027-post357703.vnp ; The Star 23/12/2026: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/vietnam-capital-widens-low-emission-zone-from-january-1-2027). Diện tích 3,6 km², khoảng 137.000 dân; giai đoạn 1 từ 7/2026 chủ yếu vận động; người đi xe máy khác chỉ được khuyến khích; 10 trên 21 điểm đổi pin đang hoạt động; phường Hoàn Kiếm nêu thiếu điện và an toàn cho sạc, đổi pin (TNGlobal 22/12/2026: https://technode.global/2026/12/22/vietnams-hanoi-to-expand-low-emission-zone-barring-petrol-ride-hailing-motorbikes-from-january-2027/).",
+ "sources": [
+  {
+   "title": "Hanoi widens low-emission zone from January 1, 2027 (Vietnam+, 23/12/2026)",
+   "url": "https://en.vietnamplus.vn/hanoi-widens-low-emission-zone-from-january-1-2027-post357703.vnp"
+  },
+  {
+   "title": "Vietnam capital widens low-emission zone from January 1, 2027 (The Star)",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/vietnam-capital-widens-low-emission-zone-from-january-1-2027"
+  },
+  {
+   "title": "Hanoi to expand low-emission zone, barring petrol ride-hailing motorbikes (TNGlobal)",
+   "url": "https://technode.global/2026/12/22/vietnams-hanoi-to-expand-low-emission-zone-barring-petrol-ride-hailing-motorbikes-from-january-2027/"
+  }
+ ],
+ "originality": "original",
+ "img_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\">\n<defs>\n <filter id=\"ink\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter>\n <filter id=\"wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter>\n</defs>\n<rect width=\"640\" height=\"360\" fill=\"#FBF8F1\"/>\n<g filter=\"url(#wash)\" opacity=\".55\">\n <ellipse cx=\"320\" cy=\"320\" rx=\"285\" ry=\"22\" fill=\"#D9CBB0\"/>\n <path d=\"M40 300 v-150 l30 -20 l30 20 v150z\" fill=\"#E9B872\"/>\n <path d=\"M100 300 v-130 l28 -18 l28 18 v130z\" fill=\"#D98C7A\"/>\n <path d=\"M390 200 h200 v80 h-200z\" fill=\"#B7C99A\"/>\n <path d=\"M222 214 q22-20 44 0 v40 h-44z\" fill=\"#8FB3C9\"/>\n <circle cx=\"300\" cy=\"80\" r=\"30\" fill=\"#8FB3C9\" opacity=\".7\"/>\n <path d=\"M352 250 h28 v-50 h-28z\" fill=\"#B7C99A\"/>\n</g>\n<g filter=\"url(#ink)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n <path d=\"M30 300 Q320 292 610 302\" stroke-width=\"2.4\"/>\n <!-- shophouses -->\n <path d=\"M40 300 v-150 l30 -20 l30 20 v150 M100 300 v-130 l28 -18 l28 18 v130\" stroke-width=\"2.2\"/>\n <path d=\"M52 170 h36 v26 h-36z M52 220 h36 v26 h-36z M112 186 h32 v24 h-32z M112 232 h32 v24 h-32z M60 300 v-36 h20 v36 M118 300 v-30 h20 v30\" stroke-width=\"1.6\"/>\n <!-- charging post -->\n <path d=\"M352 298 v-98 h28 v98\" stroke-width=\"2.4\"/>\n <path d=\"M370 214 l-8 14 h10 l-8 14\" stroke-width=\"2\"/>\n <path d=\"M352 240 q-24 0 -30 20 q-4 14 -18 14\" stroke-width=\"1.8\"/>\n <!-- rider on electric scooter with delivery box -->\n <circle cx=\"244\" cy=\"186\" r=\"15\" stroke-width=\"2.6\"/>\n <path d=\"M228 182 q16 -22 32 0 l2 6\" stroke-width=\"2.2\"/>\n <path d=\"M238 186 q3 3 6 0 M249 186 q3 3 6 0 M240 196 q5 4 10 0\" stroke-width=\"1.6\"/>\n <path d=\"M244 201 l-6 32 l26 6 M240 212 l26 6 l8 -8\" stroke-width=\"2.4\"/>\n <path d=\"M206 202 h28 v28 h-28z\" stroke-width=\"2.2\"/>\n <circle cx=\"220\" cy=\"282\" r=\"16\" stroke-width=\"2.4\"/><circle cx=\"300\" cy=\"282\" r=\"16\" stroke-width=\"2.4\"/>\n <path d=\"M220 282 l14 -36 h40 l26 36 M274 246 l8 -24 h12\" stroke-width=\"2.4\"/>\n <path d=\"M246 262 l6 -10 h-8 l6 -10\" stroke-width=\"1.8\"/>\n <!-- crossed-out petrol bike with smoke -->\n <circle cx=\"330\" cy=\"160\" r=\"40\" stroke-width=\"2.4\"/>\n <path d=\"M302 132 l56 56\" stroke-width=\"3\"/>\n <circle cx=\"314\" cy=\"176\" r=\"8\" stroke-width=\"2\"/><circle cx=\"346\" cy=\"176\" r=\"8\" stroke-width=\"2\"/>\n <path d=\"M314 176 l8 -18 h16 l8 18 M336 158 l4 -10\" stroke-width=\"2\"/>\n <path d=\"M304 172 q-10 -2 -10 -10 q-8 -2 -6 -10\" stroke-width=\"1.6\"/>\n <!-- electric bus -->\n <path d=\"M390 280 v-80 h196 q8 0 8 10 v70z\" stroke-width=\"2.6\"/>\n <path d=\"M404 214 h36 v30 h-36z M450 214 h36 v30 h-36z M496 214 h36 v30 h-36z M548 214 h34 v50 h-34z\" stroke-width=\"1.8\"/>\n <circle cx=\"424\" cy=\"284\" r=\"13\" stroke-width=\"2.4\"/><circle cx=\"552\" cy=\"284\" r=\"13\" stroke-width=\"2.4\"/>\n <path d=\"M396 196 h40 v-8\" stroke-width=\"1.6\"/>\n <path d=\"M470 186 q8 -18 20 -6 q-6 16 -20 6z M480 186 l6 -8\" stroke-width=\"1.8\"/>\n <!-- passenger smiling in window -->\n <circle cx=\"468\" cy=\"226\" r=\"8\" stroke-width=\"1.8\"/><path d=\"M464 229 q4 3 8 0\" stroke-width=\"1.4\"/>\n</g>\n<g stroke=\"#25221E\" stroke-width=\"1\" opacity=\".35\" filter=\"url(#ink)\">\n <path d=\"M46 296 l14-14 M46 284 l14-14 M106 296 l12-12 M396 276 l12-12 M412 276 l12-12\"/>\n</g>\n</svg>\n"
+}

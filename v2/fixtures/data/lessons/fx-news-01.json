@@ -1,0 +1,310 @@
+{
+ "id": "fx-news-01",
+ "level": "L4",
+ "cefr": "B2",
+ "strand": "news",
+ "topic": "society",
+ "title": "Should We Work Fewer Days?",
+ "title_vi": "Có nên làm việc ít ngày hơn?",
+ "summary_vi": "Tuần làm bốn ngày đang được thử ở nhiều nước. Bài điểm lại kết quả, hai luồng ý kiến và điều thực sự đáng học cho văn phòng ở Việt Nam.",
+ "message_vi": "Đo công việc bằng kết quả, không bằng số giờ ngồi ở bàn.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "f"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "The question",
+   "title_vi": "Câu hỏi mở đầu",
+   "sentences": [
+    {
+     "en": "Should a normal working week be four days instead of five?",
+     "vi": "Một tuần làm việc bình thường nên là bốn ngày thay vì năm?",
+     "speaker": "N"
+    },
+    {
+     "en": "A few years ago, this idea sounded like a dream.",
+     "vi": "Vài năm trước, ý tưởng này nghe như một giấc mơ.",
+     "speaker": "N"
+    },
+    {
+     "en": "Today, a growing number of companies are testing it.",
+     "vi": "Ngày nay, ngày càng nhiều công ty đang thử nghiệm nó.",
+     "speaker": "N"
+    },
+    {
+     "en": "Some of them say their staff are happier and just as productive.",
+     "vi": "Một số nói nhân viên vui hơn mà năng suất vẫn như cũ.",
+     "speaker": "N"
+    },
+    {
+     "en": "Others worry that customers will not wait an extra day.",
+     "vi": "Số khác lo khách hàng sẽ không chờ thêm một ngày.",
+     "speaker": "N"
+    },
+    {
+     "en": "So what do we actually know so far?",
+     "vi": "Vậy đến nay chúng ta thực sự biết gì?",
+     "speaker": "N"
+    },
+    {
+     "en": "Let's start with the trials that have already finished.",
+     "vi": "Hãy bắt đầu với các thử nghiệm đã kết thúc.",
+     "speaker": "N"
+    },
+    {
+     "en": "In several countries, hundreds of firms took part.",
+     "vi": "Ở nhiều nước, hàng trăm công ty đã tham gia.",
+     "speaker": "N"
+    },
+    {
+     "en": "Most of them decided to keep the shorter week afterwards.",
+     "vi": "Phần lớn quyết định giữ tuần làm việc ngắn hơn sau đó.",
+     "speaker": "N"
+    },
+    {
+     "en": "That is a surprising result for many managers.",
+     "vi": "Đó là kết quả bất ngờ với nhiều nhà quản lý.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Two points of view",
+   "title_vi": "Hai góc nhìn",
+   "sentences": [
+    {
+     "en": "Supporters argue that people waste a lot of time at work.",
+     "vi": "Người ủng hộ cho rằng mọi người lãng phí nhiều thời gian ở chỗ làm.",
+     "speaker": "N"
+    },
+    {
+     "en": "Fewer meetings and clearer goals can make up for the lost day.",
+     "vi": "Ít họp hơn và mục tiêu rõ hơn có thể bù cho ngày nghỉ.",
+     "speaker": "N"
+    },
+    {
+     "en": "They also point out that rested people make fewer mistakes.",
+     "vi": "Họ cũng chỉ ra rằng người được nghỉ ngơi ít mắc lỗi hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "Critics, on the other hand, say it depends on the job.",
+     "vi": "Ngược lại, người phản đối nói điều đó tùy công việc.",
+     "speaker": "N"
+    },
+    {
+     "en": "A hospital or a factory cannot simply close on Fridays.",
+     "vi": "Bệnh viện hay nhà máy không thể đơn giản đóng cửa vào thứ Sáu.",
+     "speaker": "N"
+    },
+    {
+     "en": "For them, the shorter week may mean longer days instead.",
+     "vi": "Với họ, tuần ngắn hơn có thể đồng nghĩa với ngày làm dài hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "And longer days can be just as tiring.",
+     "vi": "Và ngày làm dài cũng mệt không kém.",
+     "speaker": "N"
+    },
+    {
+     "en": "There is also the question of pay.",
+     "vi": "Còn có câu hỏi về lương.",
+     "speaker": "N"
+    },
+    {
+     "en": "Will workers keep the same salary for less time?",
+     "vi": "Người lao động có giữ nguyên lương khi làm ít giờ hơn không?",
+     "speaker": "N"
+    },
+    {
+     "en": "In most trials, the answer was yes.",
+     "vi": "Trong phần lớn thử nghiệm, câu trả lời là có.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "What it means for us",
+   "title_vi": "Điều này có ý nghĩa gì với chúng ta",
+   "sentences": [
+    {
+     "en": "In Vietnam, many offices still work on Saturday mornings.",
+     "vi": "Ở Việt Nam, nhiều văn phòng vẫn làm sáng thứ Bảy.",
+     "speaker": "N"
+    },
+    {
+     "en": "So a four day week may feel very far away.",
+     "vi": "Vì vậy tuần bốn ngày có thể còn rất xa.",
+     "speaker": "N"
+    },
+    {
+     "en": "But the real lesson is not about the number of days.",
+     "vi": "Nhưng bài học thật không nằm ở số ngày.",
+     "speaker": "N"
+    },
+    {
+     "en": "It is about how we measure good work.",
+     "vi": "Mà ở cách chúng ta đo lường công việc tốt.",
+     "speaker": "N"
+    },
+    {
+     "en": "If we count results instead of hours, things start to change.",
+     "vi": "Nếu đếm kết quả thay vì số giờ, mọi thứ bắt đầu thay đổi.",
+     "speaker": "N"
+    },
+    {
+     "en": "Teams talk more about priorities and less about being busy.",
+     "vi": "Các nhóm nói nhiều hơn về ưu tiên và ít hơn về sự bận rộn.",
+     "speaker": "N"
+    },
+    {
+     "en": "That shift is possible in any company, of any size.",
+     "vi": "Thay đổi đó khả thi ở mọi công ty, mọi quy mô.",
+     "speaker": "N"
+    },
+    {
+     "en": "It does not need a new law or a big budget.",
+     "vi": "Nó không cần luật mới hay ngân sách lớn.",
+     "speaker": "N"
+    },
+    {
+     "en": "So here is a question to think about today.",
+     "vi": "Vậy đây là câu hỏi để bạn nghĩ hôm nay.",
+     "speaker": "N"
+    },
+    {
+     "en": "If you had one more free day each week, what would you do with it?",
+     "vi": "Nếu mỗi tuần có thêm một ngày rảnh, bạn sẽ làm gì?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "a growing number of",
+   "ipa": "/ə ˈɡroʊɪŋ ˈnʌmbər əv/",
+   "vi": "ngày càng nhiều",
+   "note": "Đi với danh từ số nhiều và động từ số nhiều: a growing number of people are…",
+   "example": "A growing number of parents are choosing online classes.",
+   "example_vi": "Ngày càng nhiều phụ huynh chọn lớp học trực tuyến."
+  },
+  {
+   "w": "took part",
+   "ipa": "/tʊk pɑrt/",
+   "vi": "tham gia",
+   "note": "take part in + hoạt động. Trang trọng hơn join một chút.",
+   "example": "Twenty teams took part in the hackathon.",
+   "example_vi": "Hai mươi đội đã tham gia cuộc thi lập trình."
+  },
+  {
+   "w": "on the other hand",
+   "ipa": "/ɑn ði ˈʌðər hænd/",
+   "vi": "mặt khác, ngược lại",
+   "note": "Dùng để đưa ra ý đối lập. Đứng đầu câu hoặc sau chủ ngữ, có dấu phẩy.",
+   "example": "The flat is small. On the other hand, it is close to work.",
+   "example_vi": "Căn hộ nhỏ. Nhưng mặt khác, nó gần chỗ làm."
+  },
+  {
+   "w": "make up for",
+   "ipa": "/meɪk ʌp fɔr/",
+   "vi": "bù đắp cho",
+   "note": "Phrasal verb rất hay dùng ở công sở khi nói về thời gian hay sai sót.",
+   "example": "I'll stay late tomorrow to make up for today.",
+   "example_vi": "Mai tôi sẽ ở lại muộn để bù cho hôm nay."
+  },
+  {
+   "w": "point out",
+   "ipa": "/pɔɪnt aʊt/",
+   "vi": "chỉ ra",
+   "note": "point out that + mệnh đề. Lịch sự hơn nói thẳng là ai đó sai.",
+   "example": "She pointed out a small error in the report.",
+   "example_vi": "Cô ấy chỉ ra một lỗi nhỏ trong báo cáo."
+  },
+  {
+   "w": "it depends on",
+   "ipa": "/ɪt dɪˈpɛndz ɑn/",
+   "vi": "còn tùy vào",
+   "note": "Không nói depends of. Có thể trả lời ngắn: It depends.",
+   "example": "It depends on the budget.",
+   "example_vi": "Còn tùy vào ngân sách."
+  },
+  {
+   "w": "instead of",
+   "ipa": "/ɪnˈstɛd əv/",
+   "vi": "thay vì",
+   "note": "Sau instead of là danh từ hoặc V-ing.",
+   "example": "Let's walk instead of taking a taxi.",
+   "example_vi": "Mình đi bộ thay vì đi taxi nhé."
+  }
+ ],
+ "explainer_vi": "Tuần làm bốn ngày không phải chuyện mới, nhưng vài năm gần đây nhiều nước đã thử nghiệm quy mô lớn với hàng trăm công ty. Điểm chung của các thử nghiệm là giữ nguyên lương và yêu cầu giữ nguyên kết quả. Phần lớn công ty tham gia chọn tiếp tục sau khi kết thúc. Tuy vậy, kết quả này chủ yếu đến từ công việc văn phòng; các ngành vận hành liên tục như y tế hay sản xuất khó áp dụng hơn. Bài nghe mở bằng một câu hỏi, đưa dữ kiện, rồi đặt hai góc nhìn cạnh nhau trước khi quay về điều có thể áp dụng ngay: đo công việc bằng kết quả.",
+ "grammar_points": [
+  {
+   "pattern": "a growing number of + N số nhiều",
+   "vi": "Diễn tả xu hướng tăng; động từ chia số nhiều.",
+   "example": "Today, a growing number of companies are testing it."
+  },
+  {
+   "pattern": "If + quá khứ đơn, would + V",
+   "vi": "Câu điều kiện loại 2: giả định không có thật ở hiện tại.",
+   "example": "If you had one more free day each week, what would you do with it?"
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P02",
+   "words": [
+    "companies",
+    "days",
+    "results"
+   ],
+   "note_vi": "Giữ đuôi -s rõ ràng."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "What happened after most trials ended?",
+   "options": [
+    "Most firms kept the shorter week",
+    "Most firms went back to five days",
+    "Workers asked for more pay",
+    "Customers complained"
+   ],
+   "answer": 0,
+   "explain_vi": "Câu 9 phần 1: Most of them decided to keep the shorter week afterwards."
+  },
+  {
+   "q": "Why do critics doubt the idea?",
+   "options": [
+    "It is too expensive",
+    "It depends on the type of job",
+    "Workers do not like it",
+    "It needs a new law"
+   ],
+   "answer": 1,
+   "explain_vi": "Critics say it depends on the job, ví dụ bệnh viện hay nhà máy."
+  },
+  {
+   "q": "What is the real lesson, according to the speaker?",
+   "options": [
+    "Work on Saturdays",
+    "Count results instead of hours",
+    "Hold more meetings",
+    "Hire more people"
+   ],
+   "answer": 1,
+   "explain_vi": "If we count results instead of hours, things start to change."
+  }
+ ],
+ "retell_prompt": "In about forty seconds, explain what the trials found and give one argument for and one against.",
+ "originality": "original"
+}

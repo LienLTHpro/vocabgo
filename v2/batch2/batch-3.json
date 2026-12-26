@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-life-07",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "housing",
+  "title": "This Is My Flat",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Giới thiệu căn hộ nhỏ của mình: có mấy phòng, cửa sổ nhìn ra đâu, thích góc nào nhất."
+ },
+ {
+  "id": "a1-news-05",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "news",
+  "topic": "sports",
+  "title": "Football Night on Our Street",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Cả phố cùng xem đội tuyển đá bóng: tiếng hò reo, cờ đỏ, niềm vui chung."
+ },
+ {
+  "id": "a2-life-10",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "beauty_wellness",
+  "title": "At the Hair Salon",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đi cắt tóc: mô tả kiểu muốn cắt, ngắn bao nhiêu, nhuộm hay không, hỏi giá gội sấy."
+ },
+ {
+  "id": "a2-work-10",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "Our App in One Minute",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Giới thiệu sản phẩm phần mềm trong một phút: dành cho ai, giải quyết việc gì, vì sao dễ dùng."
+ },
+ {
+  "id": "a2-talk-04",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "talk",
+  "topic": "motivation",
+  "title": "My First Trip Alone",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Lần đầu đi du lịch một mình: sợ hãi lúc đầu, rồi tự tin dần lên."
+ },
+ {
+  "id": "b1-work-13",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "email",
+  "title": "Introducing Yourself to a Partner Abroad",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đọc to email tự giới thiệu với đối tác nước ngoài mới: vai trò, dự án chung, đề nghị gọi họp."
+ },
+ {
+  "id": "b1-news-12",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "beauty_wellness",
+  "title": "The Skincare Boom",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Chăm sóc da bùng nổ, cả nam giới cũng dùng: lợi ích, quảng cáo phóng đại, chi tiêu bao nhiêu là đủ."
+ },
+ {
+  "id": "b1-life-10",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "food",
+  "title": "Something's Wrong With My Order",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Nhà hàng mang sai món và quá lâu; phàn nàn lịch sự và được xử lý chu đáo."
+ },
+ {
+  "id": "b1-rhythm-02",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "A Lot of People (chant)",
+  "target_length_sec": 80,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Chant luyện dạng yếu (P21): a lot of, cup of tea, to the, and, can."
+ },
+ {
+  "id": "b2-news-17",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "food",
+  "title": "The Hidden Life of a Grain of Rice",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Hành trình hạt gạo từ ruộng đến bàn ăn: nước, khí thải từ ruộng lúa, gạo Việt trên thị trường thế giới."
+ },
+ {
+  "id": "b2-talk-03",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "wellbeing",
+  "title": "In Defense of Boredom",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Vì sao những lúc buồn chán lại cần thiết cho sáng tạo, trong thời ai cũng lướt điện thoại."
+ },
+ {
+  "id": "b2-life-04",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "life",
+  "topic": "housing",
+  "title": "Getting Your Deposit Back",
+  "target_length_sec": 245,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Chủ nhà giữ tiền cọc vì \"hư hỏng\"; thương lượng bằng ảnh chụp, hợp đồng, và sự bình tĩnh."
+ },
+ {
+  "id": "c1-work-05",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Managing a Restructuring Honestly",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Giám đốc nhân sự thông báo tái cấu trúc: minh bạch lý do, hỗ trợ người ra đi, giữ niềm tin người ở lại."
+ },
+ {
+  "id": "c1-drama-04",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "drama",
+  "topic": "friendship",
+  "title": "Last Night at the Restaurant",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Hai người bạn cùng mở nhà hàng đóng cửa đêm cuối; ôn lại mười năm, trách móc và biết ơn."
+ },
+ {
+  "id": "c2-talk-02",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "talk",
+  "topic": "culture_arts",
+  "title": "The Dignity of Craft",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Người thợ sơn mài và bài học về sự tỉ mỉ, kiên nhẫn trong thời mọi thứ đều nhanh và dùng một lần."
+ }
+]

@@ -1,0 +1,339 @@
+{
+ "stages": {
+  "en": {
+   "L1-1": {
+    "vi": "Chào hỏi và gọi cà phê",
+    "en": "Say Hello, Order Coffee"
+   },
+   "L1-2": {
+    "vi": "Giới thiệu gia đình",
+    "en": "Introduce Your Family"
+   },
+   "L1-3": {
+    "vi": "Đi chợ và đi taxi",
+    "en": "Shop and Take a Taxi"
+   },
+   "L1-4": {
+    "vi": "Tả phố xá và thời tiết",
+    "en": "Describe Your City"
+   },
+   "L1-5": {
+    "vi": "Kể việc hằng ngày",
+    "en": "Talk About Your Day"
+   },
+   "L1-6": {
+    "vi": "Nói chuyện ở văn phòng",
+    "en": "Talk at the Office"
+   },
+   "L1-7": {
+    "vi": "Hỏi thăm bạn và gia đình",
+    "en": "Catch Up with People"
+   },
+   "L1-8": {
+    "vi": "Hỏi đường và mua đồ",
+    "en": "Ask the Way and Shop"
+   },
+   "L2-1": {
+    "vi": "Nói về giá cả và Tết",
+    "en": "Discuss Prices and Tet"
+   },
+   "L2-2": {
+    "vi": "Xin nghỉ và dời lịch họp",
+    "en": "Ask for a Day Off"
+   },
+   "L2-3": {
+    "vi": "Trả hàng và từ chối",
+    "en": "Return Items and Say No"
+   },
+   "L2-4": {
+    "vi": "Kể chuyện hôm qua",
+    "en": "Talk About Yesterday"
+   },
+   "L2-5": {
+    "vi": "Thuê nhà và đi cắt tóc",
+    "en": "Rent an Apartment"
+   },
+   "L2-6": {
+    "vi": "Hỏi và nêu lý do",
+    "en": "Ask Why, Give Reasons"
+   },
+   "L2-7": {
+    "vi": "Kể thói quen và sở thích",
+    "en": "Share Habits and Hobbies"
+   },
+   "L2-8": {
+    "vi": "Báo lỗi và giúp khách",
+    "en": "Report and Fix Problems"
+   },
+   "L2-9": {
+    "vi": "Phỏng vấn và gặp đối tác",
+    "en": "Interview, Meet Partners"
+   },
+   "L2-10": {
+    "vi": "Kể về người thân và bạn",
+    "en": "Describe Family, Friends"
+   },
+   "L3-1": {
+    "vi": "Bàn về lương và lối sống",
+    "en": "Discuss Pay and Living"
+   },
+   "L3-2": {
+    "vi": "Báo cáo số liệu và dự án",
+    "en": "Report on a Project"
+   },
+   "L3-3": {
+    "vi": "Nói khi không đồng ý",
+    "en": "Disagree Politely"
+   },
+   "L3-4": {
+    "vi": "Gặp chủ nhà và đi khám",
+    "en": "See a Landlord, a Doctor"
+   },
+   "L3-5": {
+    "vi": "Kể chuyện gia đình",
+    "en": "Tell Family Stories"
+   },
+   "L3-6": {
+    "vi": "Đổi vé và ký hợp đồng",
+    "en": "Rebook and Sign a Lease"
+   },
+   "L3-7": {
+    "vi": "Đổi món và đăng ký học",
+    "en": "Fix Orders, Join Classes"
+   },
+   "L3-8": {
+    "vi": "Bàn về các trào lưu",
+    "en": "Discuss Trends"
+   },
+   "L3-9": {
+    "vi": "Kể kinh nghiệm bản thân",
+    "en": "Share Your Experience"
+   },
+   "L3-10": {
+    "vi": "Chủ trì một cuộc họp",
+    "en": "Lead a Meeting"
+   },
+   "L3-11": {
+    "vi": "Đề nghị tăng lương",
+    "en": "Ask for a Raise"
+   },
+   "L4-1": {
+    "vi": "Bàn về nhà ở và việc làm",
+    "en": "Discuss Housing and Jobs"
+   },
+   "L4-2": {
+    "vi": "Thuyết phục sếp và khách",
+    "en": "Persuade Boss and Client"
+   },
+   "L4-3": {
+    "vi": "Báo tin xấu và khiếu nại",
+    "en": "Give Bad News, Complain"
+   },
+   "L4-4": {
+    "vi": "Nghỉ việc và tạm biệt",
+    "en": "Resign and Say Goodbye"
+   },
+   "L4-5": {
+    "vi": "Đòi tiền cọc và thuê xe",
+    "en": "Get Your Deposit Back"
+   },
+   "L4-6": {
+    "vi": "Tranh luận về công nghệ",
+    "en": "Debate Technology"
+   },
+   "L4-7": {
+    "vi": "Bàn về cách nghỉ ngơi",
+    "en": "Discuss Rest and Travel"
+   },
+   "L4-8": {
+    "vi": "Làm việc với khách hàng",
+    "en": "Work with Clients"
+   },
+   "L4-9": {
+    "vi": "Thương lượng với đối tác",
+    "en": "Negotiate with Vendors"
+   },
+   "L5-1": {
+    "vi": "Bàn về dữ liệu và đồ rẻ",
+    "en": "Discuss Data and Prices"
+   },
+   "L5-2": {
+    "vi": "Bàn về tuổi tác và đổi ý",
+    "en": "Discuss Age and Change"
+   },
+   "L5-3": {
+    "vi": "Nói về bệnh và thừa kế",
+    "en": "Discuss Health and Wills"
+   },
+   "L5-4": {
+    "vi": "Bàn về AI và bằng cấp",
+    "en": "Discuss AI and Degrees"
+   },
+   "L5-5": {
+    "vi": "Bàn về tiền và thời gian",
+    "en": "Discuss Money and Time"
+   },
+   "L5-6": {
+    "vi": "Đổi nghề và đàm phán lại",
+    "en": "Switch Jobs, Renegotiate"
+   },
+   "L5-7": {
+    "vi": "Xử lý xung đột nội bộ",
+    "en": "Handle Team Conflict"
+   },
+   "L6-1": {
+    "vi": "Tranh cãi và đàm phán",
+    "en": "Argue and Negotiate"
+   },
+   "L6-2": {
+    "vi": "Bàn việc chăm cha mẹ",
+    "en": "Discuss Care for Parents"
+   },
+   "L6-3": {
+    "vi": "Bàn về gen và khí hậu",
+    "en": "Debate Genes and Climate"
+   },
+   "L6-4": {
+    "vi": "Nhận sai trước đám đông",
+    "en": "Admit Mistakes in Public"
+   },
+   "L6-5": {
+    "vi": "Gọi vốn và sáp nhập",
+    "en": "Raise Funds, Merge Teams"
+   }
+  },
+  "zh": {}
+ },
+ "ui": {
+  "Ôn nhanh": "Củng cố từ vựng",
+  "Lần đầu nghe chưa xem chữ": "Nghe trước, đọc sau",
+  "Nghe trước, đoán xem bài nói gì.": "Thử đoán xem bài nói về điều gì.",
+  "Nghe, đọc và nói theo": "Thời sự mỗi ngày, bằng tiếng Anh",
+  "Sổ tay": "Từ vựng",
+  "Đã lưu vào Sổ tay.": "Đã lưu vào Từ vựng.",
+  "Đã bỏ khỏi Sổ tay.": "Đã bỏ khỏi Từ vựng.",
+  "Đã xoá khỏi Sổ tay.": "Đã xoá khỏi Từ vựng.",
+  "Đã lưu ${LV.L.phrases.length} cụm vào Sổ tay.": "Đã lưu ${LV.L.phrases.length} cụm vào Từ vựng.",
+  "Đã lưu ${low.length} câu vào Sổ tay › Câu cần luyện.": "Đã thêm ${low.length} câu vào mục Câu cần luyện.",
+  "Tiến độ, sổ tay và lịch học trên máy này sẽ bị xoá. Nên xuất dữ liệu trước.": "Tiến độ, từ vựng và lịch học trên máy này sẽ bị xoá. Nên xuất dữ liệu trước.",
+  "Xoá khỏi sổ": "Xoá",
+  "Lưu tất cả vào sổ": "Lưu tất cả",
+  "Lưu vào sổ": "Lưu",
+  "Nghe & hiển thị": "Âm thanh và giao diện",
+  "<span class=\"sl\">Nâng cao</span>": "<span class=\"sl\">Tuỳ chọn thêm</span>",
+  "Giọng đọc & tốc độ": "Giọng đọc và tốc độ",
+  "'flag', 'Đang học'": "'flag', 'Ngôn ngữ đang học'",
+  "Bài kiểm tra trình độ": "Kiểm tra trình độ",
+  "Hiện bản dịch mặc định": "Luôn hiện bản dịch",
+  "Tự chạy trên máy tính": "Tự chuyển câu trên máy tính",
+  "Cài đặt tự chạy": "Cài đặt tự chuyển câu",
+  "title=\"Tự chạy\"": "title=\"Tự chuyển câu\"",
+  "Rảnh tay": "Tự chuyển câu",
+  "Nói theo từng câu, tự chạy": "Nói theo từng câu",
+  "Nói theo liền một lượt": "Nói theo cả bài",
+  "Phát tiếp ngay khi tôi nói xong": "Chuyển câu khi tôi nói xong",
+  "Đọc từng câu": "Nói theo từng câu",
+  "Đọc thử": "Từng câu",
+  "trên ảnh để nghe trước, phụ đề sẽ hiện theo.": "để nghe trước.",
+  "Đọc trước": "Xem chữ ngay",
+  "Bật phụ đề và nghe lại?": "Nghe lại, lần này có chữ?",
+  "<span>Nghe mẫu</span>": "<span>Mẫu</span>",
+  "<span>Nghe chậm</span>": "<span>Chậm</span>",
+  "Ý nghĩa": "Điều đọng lại",
+  "Phát âm liên quan": "Phát âm trong bài",
+  "Bạn hiểu bài chưa?": "Câu hỏi hiểu bài",
+  "'Kịch bản'": "'Lời thoại'",
+  "Đang nghe… đọc theo câu trên. Bấm lại để chấm.": "Đang nghe… Bấm lại để chấm.",
+  "Nút micro dùng để ghi âm và nghe lại. Muốn chấm điểm, bấm vào ô dưới rồi nói bằng micro bàn phím.": "Muốn chấm điểm, bấm vào ô dưới rồi nói bằng micro bàn phím.",
+  "Điểm cho biết máy nghe đúng bao nhiêu từ, chưa chấm được từng âm.": "Điểm tính theo từ, chưa chấm từng âm.",
+  "Bài phát liền một mạch, bạn nói theo người đọc. Hết bài, máy chấm từng câu.": "Nói theo ngay sau người đọc. Hết bài mới chấm điểm.",
+  "Máy phát một câu, tự dừng ×${p.pauseFactor} thời lượng câu để bạn nói lại.": "Máy đọc một câu, rồi dừng ×${p.pauseFactor} độ dài câu để bạn nói lại.",
+  "Bài cấp ${CEFR[L.level]}, cao hơn trình độ hiện tại của bạn. Cứ học thử: bật bản dịch và nghe 0.75x nếu thấy khó. Trình độ của bạn không thay đổi.": "Bài cấp ${CEFR[L.level]}, cao hơn trình độ của bạn. Thấy khó, bạn bật bản dịch và nghe 0.75x.",
+  "Chặng này thuộc cấp ${CEFR[s.level]}, cao hơn trình độ hiện tại. Bạn vẫn học thử được; nếu thấy khó, bật bản dịch và nghe 0.75x. Trình độ của bạn không đổi.": "Chặng này thuộc cấp ${CEFR[s.level]}, cao hơn trình độ của bạn. Thấy khó, bạn bật bản dịch và nghe 0.75x.",
+  "Bạn có thể xem và học thử các bài cấp ${CEFR[lv]} mà không đổi trình độ. Bài sẽ nhanh và dài hơn; cứ thử, nghe 0.75x và bật bản dịch nếu cần.": "Học thử bài cấp ${CEFR[lv]}, trình độ của bạn vẫn giữ nguyên.",
+  "Vài bài đầu của ${esc(lvName(lv))}": "Bài mở đầu · ${esc(lvName(lv))}",
+  "Lộ trình chính": "Bài học",
+  "Học tiếp chặng này": "Học tiếp",
+  "Bắt đầu chặng": "Bắt đầu",
+  "Cụm này sẽ được ôn lại hằng ngày.": "Cụm từ này sẽ được ôn lại hằng ngày.",
+  "Đã thuộc “${c.w}”. Thẻ sẽ quay lại trong các buổi ôn tổng hợp.": "Đã thuộc “${c.w}”.",
+  "Ôn cụm từ hôm nay": "Ôn tập hôm nay",
+  "Ôn cụm từ": "Ôn tập",
+  "Luyện câu điểm thấp": "Câu cần luyện",
+  "Ôn tập tổng hợp": "Ôn tổng hợp",
+  "Sang phần nói câu": "Luyện nói câu",
+  "Hơi nhớ": "Chưa chắc",
+  "Gặp lại thẻ đã thuộc": "Ôn lại cụm đã thuộc",
+  "Không có thẻ cần ôn hôm nay": "Hôm nay không có cụm cần ôn",
+  "${due.length} thẻ cần ôn hôm nay": "${due.length} cụm cần ôn hôm nay",
+  "Xong ${FC.done} thẻ": "Đã ôn ${FC.done} cụm",
+  "${FC.good} lần đọc đúng (từ ${MASTER_PCT} điểm). Mỗi cụm cần ${MASTER_READS} lần đúng để vào nhóm Đã thuộc.": "${FC.good} lần đúng (từ ${MASTER_PCT} điểm). Đủ ${MASTER_READS} lần là thuộc một cụm.",
+  "Mặt trước là nghĩa tiếng Việt. Bạn nói cụm ${P.lang_vi}, máy chấm; từ ${MASTER_PCT} điểm tính là một lần đọc đúng. ${MASTER_READS} lần đúng thì thẻ vào nhóm Đã thuộc và chỉ quay lại trong các buổi ôn tổng hợp.": "Nhìn nghĩa tiếng Việt, nói cụm ${P.lang_vi}. Từ ${MASTER_PCT} điểm là một lần đúng, đủ ${MASTER_READS} lần là thuộc.",
+  "Nói cụm ${P.lang_vi} có nghĩa": "Nói bằng ${P.lang_vi}",
+  "Bấm vào chữ gạch chân trong bài để lưu. Học xong bài nào, cụm từ của bài đó tự vào đây.": "Bấm vào chữ gạch chân trong bài để lưu. Học xong bài, cụm từ tự vào đây.",
+  "${ws.length} câu dưới 70 điểm hoặc đã lưu": "${ws.length} câu",
+  "Từ bài kiểm tra đầu vào": "Theo kết quả kiểm tra",
+  "Danh sách từ hay đọc sai": "Từ hay đọc sai",
+  "Học xong bài này": "Hoàn thành",
+  "Đã học bài này": "Đã hoàn thành",
+  "Xong kế hoạch hôm nay.": "Đã hoàn thành bài hôm nay",
+  "Bạn đã học hết bài trong lộ trình. Vào Thư viện chọn thêm nhé.": "Bạn đã hoàn thành lộ trình. Mời chọn thêm bài trong Thư viện.",
+  "Ôn ${cs.due} cụm ngay": "Ôn ${cs.due} cụm",
+  "Thay cho “${esc(cur.title)}”. Bài gợi ý cùng chặng hoặc cùng trình độ.": "Thay cho “${esc(cur.title)}”",
+  "Đã đổi bài trong kế hoạch hôm nay.": "Đã đổi bài.",
+  "Chọn một bài để thay vào kế hoạch hôm nay": "Chọn bài thay cho hôm nay",
+  "Bài vè": "Đọc theo nhịp",
+  "Phim hoạt hình": "Phim ngắn",
+  "'Trộm và cảnh sát'": "'Phi vụ'",
+  "'Tiền bạc'": "'Chi tiêu'",
+  "'Họp hành'": "'Cuộc họp'",
+  "Chưa có bản tin nào": "Chưa có tin",
+  "Mỗi sáng có tin mới. Trong lúc chờ, bạn học một bài trong Thư viện nhé.": "Tin mới lên mỗi sáng.",
+  "Tin viết cho cấp B1 trở lên. Thấy khó thì bật bản dịch và nghe chậm 0.75x.": "Tin viết cho trình độ B1 trở lên. Thấy khó, bạn bật bản dịch và nghe 0.75x.",
+  "Không có bản tin ở mức này": "Chưa có tin ở trình độ này",
+  "Bản tin ${dateLabel(m.date).toLowerCase()}": "Tin ${dateLabel(m.date).toLowerCase()}",
+  "Tuần này chưa học. Bắt đầu 5 phút nhé.": "Tuần này chưa có buổi học nào.",
+  "Nghe thử giọng bạn · 3 phút": "3 phút",
+  "Nghe thử giọng bạn": "Kiểm tra trình độ",
+  "Không có đúng sai, chỉ để chọn bài vừa sức. Phần 1: nghe rồi đọc theo ${sh.length} câu, khó dần (được thử lại 1 lần). Phần 2: nghe và trả lời câu hỏi.": "Phần 1: đọc theo ${sh.length} câu. Phần 2: nghe và trả lời câu hỏi.",
+  "data-pt=\"why\">Vì sao?": "data-pt=\"why\">Chấm điểm thế nào?",
+  "Bạn tên gì?": "Tên của bạn là gì?",
+  "Mỗi ngày mấy phút?": "Mỗi ngày bao nhiêu phút?",
+  "'Chưa biết gì'": "'Chưa học bao giờ'",
+  "'Biết chút ít'": "'Biết cơ bản'",
+  "'Nói được chút ít'": "'Giao tiếp cơ bản'",
+  "Nghe tốc độ thường": "Nghe tốc độ tự nhiên",
+  "'Xong rồi'": "'Đã sẵn sàng'",
+  "<h1>Xong rồi": "<h1>Đã sẵn sàng",
+  "${soon.dataset.soon} đang được chuẩn bị. Hiện có tiếng Anh.": "${soon.dataset.soon} đang được chuẩn bị.",
+  "Kết quả học lưu trên máy này. Đổi máy thì bấm Xuất dữ liệu, rồi Nhập ở máy mới.": "Kết quả học lưu trên máy này. Khi đổi máy, xuất dữ liệu rồi nhập ở máy mới.",
+  "Hôm nay bạn chưa học. ${s.minutesPerDay} phút là đủ giữ chuỗi ${streak()} ngày.": "Dành ${s.minutesPerDay} phút hôm nay để giữ chuỗi ${streak()} ngày."
+ },
+ "remove": [
+  "Mỗi phim 4 đến 5 phút",
+  "${D.films.length} phim, mỗi phim 4 đến 5 phút",
+  "<span>Tin tiếng Anh</span>",
+  "<span>Bản dịch</span>",
+  "<span>${fmtMin(m.duration_sec)} đọc</span>",
+  "Bật lại bằng nút phụ đề bên dưới.",
+  "Nghe lại một lần có chữ để xem chỗ nào chưa nghe ra.",
+  "Nghĩa tiếng Việt dưới mỗi câu",
+  "Hỏi gì về bài cũng được.",
+  "Câu dài được chia thành đoạn ngắn.",
+  " · Space để tạm dừng.",
+  " Làm xong từng phần thì mở được cả bài.",
+  "Nghe trước, rồi bấm micro",
+  "Câu còn yếu và cụm từ của cấp trước.",
+  "Câu còn yếu và cụm từ của cấp trước",
+  "Câu còn yếu và cụm từ của chặng",
+  "Trộn cụm cũ và cụm mới",
+  "Từ những bài vừa học",
+  " · ${s.items.filter(x => x.t === 'lesson').length} bài, 1 bài phát âm, 1 ôn tập",
+  "<span class=\"small muted\">${ST.schedule.mode === 'free' ? 'Tự chọn' : 'Theo lộ trình'}</span>",
+  "<span class=\"tp-cta\">Mở lộ trình${I('right', 'ic-s')}</span>",
+  "Gợi ý chia ${target} phút",
+  "Bật sẵn phần tự chạy khi nói theo",
+  "Chỉ đổi chữ trên các nút. Bài học giữ nguyên.",
+  "Dành cho người làm app"
+ ]
+}

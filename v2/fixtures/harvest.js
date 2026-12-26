@@ -1,0 +1,18 @@
+// Collect Vietnamese UI text still visible in English mode across screens
+const { chromium } = require('playwright'); const fs = require('fs');
+(async () => {
+  const b = await chromium.launch(); const c = await b.newContext({ viewport: { width: 390, height: 844 } });
+  await c.addInitScript(`window.SpeechRecognition=undefined;window.webkitSpeechRecognition=undefined;if(!localStorage.getItem('h')){localStorage.setItem('h','1');localStorage.setItem('vg2.state', JSON.stringify({onboarded:true, updatedAt:1, profile:{name:'Li',level:'L3',pronScore:70,weakSounds:['final_s'],uiPrefs:{lang:'en'}}}));}`);
+  const p = await c.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
+  const out = new Set();
+  const grab = async () => { const a = await p.evaluate(() => { const o = []; const skip = 'script,style,textarea,[data-c],.tr-body,.big,.phr-row .w,.phr-row .m,.phx-head h3,.phx-sec,.phx-ex,.ex-txt,.fc .ans,.fc .ex,.fc .front,.words,.heard,.item,.trick,.nrow .w,.nrow .m,.rrow p,.vi,.vi-l,.msg,.tips,.gp,.q,.urow small,.uhead,.retell,.lcard,.titem b,.tnews b,.ncard,.why,.fix span,.rd-stages,.pt-card .big,.lvbadge,.stage-names'; const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n; while ((n = tw.nextNode())) { const v = n.nodeValue.trim(); if (v && /[à-ỹÀ-Ỹđ]/.test(v) && !n.parentElement.closest(skip)) o.push(v); } document.querySelectorAll('[aria-label],[placeholder]').forEach(el => { if (el.closest(skip)) return; [el.getAttribute('aria-label'), el.getAttribute('placeholder')].forEach(v => v && /[à-ỹÀ-Ỹđ]/.test(v) && o.push('@' + v)); }); return o; }); a.forEach(x => out.add(x)); };
+  const R = ['today', 'news', 'news/news-2026-12-24-green-roofs', 'library', 'lesson/fx-news-01', 'lesson/fx-news-01?m=sentence', 'lesson/fx-news-01?m=whole', 'lesson/fx-drama-01', 'pron', 'pron/P01', 'pron/P28', 'notebook', 'notebook/sentences', 'notebook/review', 'review/mix', 'me', 'me/settings', 'placement', 'roadmap', 'roadmap/pron', 'welcome'];
+  for (const r of R) { await p.goto('http://localhost:8811/#/' + r); await p.waitForTimeout(900); await grab();
+    if (r === 'lesson/fx-news-01') { await p.click('[data-l=read-first]'); await p.evaluate(() => { document.querySelector('#explain').open = true; }); await grab(); await p.click('[data-p=speed]'); await grab(); await p.keyboard.press('Escape'); await p.click('[data-p=voice]'); await grab(); await p.keyboard.press('Escape'); await p.click('[data-p=aa]'); await grab(); await p.keyboard.press('Escape'); await p.click('#tr .ph-u'); await p.waitForTimeout(300); await grab(); await p.keyboard.press('Escape'); }
+    if (r === 'me/settings') { for (const k of ['schedule', 'level', 'voice', 'theme', 'lang']) { await p.click(`[data-me=${k}]`); await p.waitForTimeout(300); await grab(); await p.keyboard.press('Escape'); await p.waitForTimeout(200); } await p.evaluate(() => document.querySelector('details.adv').open = true); await grab(); }
+    if (r === 'welcome') { for (let i = 0; i < 5; i++) { const n = await p.$('[data-ob=next]'); if (!n) break; const d = await n.isDisabled(); if (d) { const g = await p.$('[data-goal],[data-lvl]'); if (g) await g.click(); } await p.click('[data-ob=next]'); await p.waitForTimeout(400); await grab(); } }
+    if (r === 'lesson/fx-news-01?m=sentence') { await p.fill('#said-in', 'should a normal week be four days'); await p.click('[data-d=typed]'); await p.waitForTimeout(300); await grab(); }
+  }
+  fs.writeFileSync('/tmp/untranslated.json', JSON.stringify([...out], null, 1)); console.log([...out].join('\n')); console.log('errors', errs);
+  await b.close();
+})();

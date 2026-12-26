@@ -1,0 +1,529 @@
+[
+ {
+  "id": "film-01-robot-barista",
+  "level": "L2",
+  "cefr": "A2",
+  "genre": "animated comedy",
+  "title": "Bolt Makes Coffee",
+  "title_vi": "Bolt pha cà phê",
+  "logline_vi": "Một robot pha chế vụng về được đưa về quán cà phê nhỏ ở Hà Nội; nó làm hỏng mọi thứ cho đến khi học được rằng khách cần nụ cười hơn là tốc độ.",
+  "word_budget": [
+   450,
+   600
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 40,
+    "voice_hint": "warm, slow storyteller"
+   },
+   {
+    "id": "A",
+    "name": "Bolt",
+    "gender": "m",
+    "age": 1,
+    "voice_hint": "bright robotic voice, eager, a little too loud"
+   },
+   {
+    "id": "B",
+    "name": "Mai",
+    "gender": "f",
+    "age": 34,
+    "voice_hint": "cafe owner, kind but tired"
+   },
+   {
+    "id": "C",
+    "name": "Mr. Hung",
+    "gender": "m",
+    "age": 70,
+    "voice_hint": "regular customer, dry humor, slow"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "A Box at the Door",
+    "setting": "A tiny cafe on a quiet Hanoi street, early morning",
+    "beats": [
+     "Mai opens a huge box and finds Bolt, a shiny robot barista.",
+     "Bolt wakes up and says he can make one hundred coffees an hour.",
+     "Mai is happy: her old helper has moved away and she is very busy."
+    ]
+   },
+   {
+    "scene_title": "Too Fast, Too Much",
+    "setting": "Behind the cafe counter, first customers arriving",
+    "beats": [
+     "Bolt makes coffee so fast that milk flies everywhere.",
+     "He puts ten spoons of sugar in Mr. Hung's coffee.",
+     "Mr. Hung drinks it, makes a funny face, and asks for water."
+    ]
+   },
+   {
+    "scene_title": "The Ice Problem",
+    "setting": "The cafe at noon, hot day, long queue",
+    "beats": [
+     "A customer asks for iced coffee and Bolt fills the whole cup with ice.",
+     "Bolt tries to fix it and the ice machine runs all over the floor.",
+     "Mai slips, laughs, and sends Bolt to the corner to think."
+    ]
+   },
+   {
+    "scene_title": "Lessons From an Old Man",
+    "setting": "A small table by the window, quiet afternoon",
+    "beats": [
+     "Mr. Hung tells Bolt that good coffee is slow, like a good conversation.",
+     "He shows Bolt how to wait for the drip filter, drop by drop.",
+     "Bolt learns to ask: How is your day? before he makes a drink."
+    ]
+   },
+   {
+    "scene_title": "The Big Order",
+    "setting": "The cafe in the evening, a tour group walks in",
+    "beats": [
+     "Twenty tourists come in at once and Mai panics.",
+     "Bolt stays calm, smiles, and talks to each guest while the coffee drips.",
+     "The tourists take photos with Bolt and leave good reviews."
+    ]
+   },
+   {
+    "scene_title": "Same Time Tomorrow",
+    "setting": "The cafe at closing time, lights going off",
+    "beats": [
+     "Mai thanks Bolt and gives him a name tag with a small heart.",
+     "Mr. Hung orders his usual coffee: one spoon of sugar, no more.",
+     "Bolt says goodnight and switches to sleep mode with a happy beep."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-02-cat-bakery",
+  "level": "L2",
+  "cefr": "A2",
+  "genre": "animated slice-of-life",
+  "title": "The Cat Who Ran a Bakery",
+  "title_vi": "Chú mèo mở tiệm bánh",
+  "logline_vi": "Mỗi đêm khi ông chủ tiệm bánh già ngủ say, chú mèo Miso lén nướng bánh; cả phố mê bánh mới mà không ai biết người làm là ai.",
+  "word_budget": [
+   450,
+   600
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 50,
+    "voice_hint": "gentle, cozy storyteller"
+   },
+   {
+    "id": "A",
+    "name": "Miso",
+    "gender": "m",
+    "age": 5,
+    "voice_hint": "cat, soft and clever, a bit proud"
+   },
+   {
+    "id": "B",
+    "name": "Uncle Tam",
+    "gender": "m",
+    "age": 72,
+    "voice_hint": "old baker, sleepy, warm"
+   },
+   {
+    "id": "C",
+    "name": "Linh",
+    "gender": "f",
+    "age": 9,
+    "voice_hint": "neighbor girl, curious, quick"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "A Tired Baker",
+    "setting": "A small bakery with a green door, late evening",
+    "beats": [
+     "Uncle Tam is old and his back hurts.",
+     "He bakes fewer loaves every week and customers stop coming.",
+     "His cat Miso watches from the shelf and worries."
+    ]
+   },
+   {
+    "scene_title": "Miso's Secret Night",
+    "setting": "The bakery kitchen at midnight, moonlight on flour",
+    "beats": [
+     "Miso climbs onto the table and opens the recipe book.",
+     "He mixes flour, butter and milk with his small paws.",
+     "The first bread is burnt, the second is too flat, the third is perfect."
+    ]
+   },
+   {
+    "scene_title": "The Morning Surprise",
+    "setting": "The bakery at six in the morning",
+    "beats": [
+     "Uncle Tam finds golden fish-shaped buns on the counter.",
+     "He thinks he baked them in his sleep and laughs.",
+     "Customers love the fish buns and the queue goes down the street."
+    ]
+   },
+   {
+    "scene_title": "Linh Is Watching",
+    "setting": "The street outside, night, a girl at the window",
+    "beats": [
+     "Linh can't sleep and sees a cat wearing a tiny apron.",
+     "She knocks softly; Miso freezes with flour on his nose.",
+     "Miso asks her to keep the secret, and she agrees, for one free bun a day."
+    ]
+   },
+   {
+    "scene_title": "Too Much Work",
+    "setting": "The bakery, a rainy weekend with a big order",
+    "beats": [
+     "A wedding orders five hundred buns.",
+     "Miso is too tired, so Linh comes at night to help him.",
+     "Uncle Tam wakes up early and sees them both in the kitchen."
+    ]
+   },
+   {
+    "scene_title": "A Team of Three",
+    "setting": "The bakery on a sunny morning, new sign on the door",
+    "beats": [
+     "Uncle Tam is not angry; he is very happy.",
+     "He teaches Linh and Miso his oldest recipe.",
+     "The new sign says: Three Bakers, One Cat, and Miso sits proudly on top."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-09-lighthouse-message",
+  "level": "L4",
+  "cefr": "B2",
+  "genre": "mystery",
+  "title": "The Lighthouse Keeper's Last Message",
+  "title_vi": "Thông điệp cuối của người gác hải đăng",
+  "logline_vi": "Một nhà báo trẻ về hòn đảo nhỏ điều tra vụ người gác hải đăng mất tích; đèn hải đăng vẫn nhấp nháy mỗi đêm theo một mã bí ẩn.",
+  "word_budget": [
+   600,
+   750
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 45,
+    "voice_hint": "low, suspenseful"
+   },
+   {
+    "id": "A",
+    "name": "Minh Anh",
+    "gender": "f",
+    "age": 29,
+    "voice_hint": "journalist, curious, fast thinker"
+   },
+   {
+    "id": "B",
+    "name": "Old Sau",
+    "gender": "m",
+    "age": 68,
+    "voice_hint": "fisherman, few words, knows more than he says"
+   },
+   {
+    "id": "C",
+    "name": "Tuan",
+    "gender": "m",
+    "age": 40,
+    "voice_hint": "island official, smooth and nervous"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "The Light That Shouldn't Shine",
+    "setting": "A ferry crossing to a small island at dusk",
+    "beats": [
+     "Minh Anh travels to the island after a strange email from a reader.",
+     "The lighthouse keeper disappeared a month ago, yet the light still flashes every night.",
+     "Tuan meets her at the pier and insists there is no story."
+    ]
+   },
+   {
+    "scene_title": "Nobody Wants to Talk",
+    "setting": "A fishing village, nets drying in the wind",
+    "beats": [
+     "Villagers change the subject whenever she mentions the keeper.",
+     "Old Sau quietly tells her to count the flashes, not just watch them.",
+     "That night she writes the pattern down: short, long, short."
+    ]
+   },
+   {
+    "scene_title": "A Code in the Dark",
+    "setting": "Her guesthouse room, papers everywhere",
+    "beats": [
+     "She realizes the flashes spell out coordinates in Morse code.",
+     "The location is a cave on the far side of the island.",
+     "Someone slides a note under her door: Go home."
+    ]
+   },
+   {
+    "scene_title": "The Cave",
+    "setting": "A sea cave at low tide, torchlight on wet rock",
+    "beats": [
+     "Old Sau agrees to take her by boat before the tide rises.",
+     "Inside, they find crates of illegally caught coral and rare shells.",
+     "They also find the keeper, injured but alive, hiding on a ledge."
+    ]
+   },
+   {
+    "scene_title": "Tuan's Choice",
+    "setting": "The lighthouse, a storm coming in",
+    "beats": [
+     "The keeper explains he discovered the smuggling and set the light on a timer to call for help.",
+     "Tuan arrives and admits he was paid to look away, but never wanted anyone hurt.",
+     "Minh Anh persuades him to call the coast guard."
+    ]
+   },
+   {
+    "scene_title": "Morning After the Storm",
+    "setting": "The pier at sunrise, a coast guard boat",
+    "beats": [
+     "The smugglers are caught as they return for the crates.",
+     "The keeper thanks the stranger who read his message.",
+     "Minh Anh files her story, and the lighthouse finally goes dark at dawn, as it should."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-13-storm-pass",
+  "level": "L4",
+  "cefr": "B2",
+  "genre": "adventure",
+  "title": "Storm on the Pass",
+  "title_vi": "Bão trên đèo",
+  "logline_vi": "Một nhóm khách du lịch đi xe máy qua cung đèo vùng núi phía Bắc thì bão ập đến; hướng dẫn viên trẻ phải đưa cả nhóm an toàn xuống núi.",
+  "word_budget": [
+   600,
+   750
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 42,
+    "voice_hint": "tense, clear"
+   },
+   {
+    "id": "A",
+    "name": "Sinh",
+    "gender": "m",
+    "age": 26,
+    "voice_hint": "local tour guide, calm, quietly brave"
+   },
+   {
+    "id": "B",
+    "name": "Claire",
+    "gender": "f",
+    "age": 38,
+    "voice_hint": "French traveler, confident, ignores advice"
+   },
+   {
+    "id": "C",
+    "name": "Mr. Lu",
+    "gender": "m",
+    "age": 60,
+    "voice_hint": "homestay owner in the valley, strong and kind"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "The Road North",
+    "setting": "A mountain road above clouds, motorbikes in a line",
+    "beats": [
+     "Sinh leads six travelers on a four-day motorbike loop.",
+     "Claire keeps riding ahead to take photos.",
+     "The sky over the next valley turns dark purple."
+    ]
+   },
+   {
+    "scene_title": "The Warning",
+    "setting": "A roadside tea stall on the pass",
+    "beats": [
+     "A local woman warns Sinh about landslides in heavy rain.",
+     "Claire wants to continue to reach a famous viewpoint.",
+     "Sinh decides to turn back, and the group is divided."
+    ]
+   },
+   {
+    "scene_title": "The Landslide",
+    "setting": "A narrow mountain road in heavy rain",
+    "beats": [
+     "Rocks and mud fall onto the road just behind the last rider.",
+     "Claire's bike slides and she hurts her ankle.",
+     "Phone signal disappears."
+    ]
+   },
+   {
+    "scene_title": "Shelter",
+    "setting": "A cave-like overhang beside the road, wind howling",
+    "beats": [
+     "Sinh finds shelter and checks everyone for injuries.",
+     "He wraps Claire's ankle and makes a plan to walk to a village he knows.",
+     "Claire apologizes; Sinh tells her mistakes are for later, safety is for now."
+    ]
+   },
+   {
+    "scene_title": "The Long Walk",
+    "setting": "A muddy path down to the valley, torches in the dark",
+    "beats": [
+     "The group walks for two hours, holding a rope Sinh ties between them.",
+     "Claire leans on Sinh and tells him about her daughter at home.",
+     "They see lights from Mr. Lu's homestay."
+    ]
+   },
+   {
+    "scene_title": "Morning in the Valley",
+    "setting": "A wooden homestay, sun after the storm",
+    "beats": [
+     "Mr. Lu serves hot corn wine and rice porridge.",
+     "A rescue team clears the road, and the group cheers for Sinh.",
+     "Claire writes in the guestbook: Best guide, worst weather, no regrets."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-15-zero-hour",
+  "level": "L5",
+  "cefr": "C1",
+  "genre": "action-thriller",
+  "title": "Zero Hour",
+  "title_vi": "Giờ số không",
+  "logline_vi": "Một bệnh viện lớn bị tấn công mã độc tống tiền giữa đêm; nữ trưởng nhóm công nghệ có sáu giờ để khôi phục hệ thống trước khi bệnh nhân gặp nguy hiểm.",
+  "word_budget": [
+   700,
+   850
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 45,
+    "voice_hint": "urgent, cinematic"
+   },
+   {
+    "id": "A",
+    "name": "Dr. Hien",
+    "gender": "f",
+    "age": 44,
+    "voice_hint": "chief of IT security, controlled, decisive"
+   },
+   {
+    "id": "B",
+    "name": "Long",
+    "gender": "m",
+    "age": 31,
+    "voice_hint": "network engineer, brilliant, guilt-ridden"
+   },
+   {
+    "id": "C",
+    "name": "Director Khai",
+    "gender": "m",
+    "age": 60,
+    "voice_hint": "hospital director, under pressure, wants to pay"
+   },
+   {
+    "id": "D",
+    "name": "The Voice",
+    "gender": "m",
+    "age": 0,
+    "voice_hint": "attacker on a call, distorted, calm and taunting"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "Midnight",
+    "setting": "A city hospital, the server room humming",
+    "beats": [
+     "Every screen in the hospital freezes with a ransom demand and a countdown.",
+     "Patient records, lab results and the medicine system are locked.",
+     "Dr. Hien is called from home and arrives in the rain."
+    ]
+   },
+   {
+    "scene_title": "The War Room",
+    "setting": "A meeting room turned into a crisis center",
+    "beats": [
+     "Director Khai wants to pay immediately to protect the patients.",
+     "Dr. Hien argues that paying guarantees nothing and funds the next attack.",
+     "They agree on a deadline: if systems are not back in six hours, they pay."
+    ]
+   },
+   {
+    "scene_title": "Patient Zero",
+    "setting": "The network control room, maps of infected machines",
+    "beats": [
+     "Long traces the infection to a phishing email he opened a week ago.",
+     "He freezes; Dr. Hien tells him blame can wait and asks him to isolate the network.",
+     "They switch the emergency ward to paper charts."
+    ]
+   },
+   {
+    "scene_title": "The Voice on the Line",
+    "setting": "The war room, a speakerphone on the table",
+    "beats": [
+     "The attackers call and reveal they know the hospital's backup schedule.",
+     "Dr. Hien realizes someone inside sold information.",
+     "She keeps the attacker talking while Long tracks the connection."
+    ]
+   },
+   {
+    "scene_title": "The Clean Backup",
+    "setting": "A cold basement archive with offline tapes",
+    "beats": [
+     "Dr. Hien remembers an offline backup she insisted on keeping, despite budget cuts.",
+     "They race to restore systems one ward at a time, starting with intensive care.",
+     "With ten minutes left, the medicine system comes back online."
+    ]
+   },
+   {
+    "scene_title": "Morning Light",
+    "setting": "The hospital lobby at dawn",
+    "beats": [
+     "The countdown stops; nothing is paid.",
+     "Police arrest a contractor who sold access, using Long's tracking data.",
+     "Long apologizes; Dr. Hien hands him the next security training: You'll teach it."
+    ]
+   }
+  ],
+  "originality": "original"
+ }
+]

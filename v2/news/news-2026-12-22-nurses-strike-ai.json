@@ -1,0 +1,279 @@
+{
+ "id": "news-2026-12-22-nurses-strike-ai",
+ "kind": "news",
+ "date": "2026-12-22",
+ "level": "L3",
+ "cefr": "B1",
+ "strand": "news",
+ "topic": "health",
+ "title": "Trust Nurses, Not AI? A Hospital Strike in California",
+ "title_vi": "Tin điều dưỡng hay tin AI? Cuộc đình công ở California",
+ "headline_vi": "Khoảng 25.000 điều dưỡng Kaiser ở California đình công hai ngày vì lo ngại AI trong bệnh viện",
+ "sapo_vi": "Từ ngày 21/12 (giờ Mỹ), khoảng 25.000 điều dưỡng của hệ thống y tế Kaiser Permanente tại 22 cơ sở ở bang California đình công 48 giờ, đòi giới hạn việc dùng AI trong chăm sóc người bệnh. Kaiser cho rằng AI không thay thế được điều dưỡng và gọi thời điểm đình công giữa mùa cúm là thiếu trách nhiệm.",
+ "sapo_en": "About twenty five thousand nurses at Kaiser Permanente in California have started a two-day strike over how AI is used in their hospitals. They want protection for patient data and the right to refuse AI tools they think are unsafe, while Kaiser says AI will never replace nursing care.",
+ "summary_vi": "Bài kể vì sao hàng chục nghìn điều dưỡng ở California đình công vì AI, phía bệnh viện nói gì, và chuyện này liên quan gì đến mọi nơi làm việc đang đưa AI vào.",
+ "message_vi": "Đưa AI vào chỗ làm thì nên hỏi ý người làm trước đã.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "m"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "Nurses walk out",
+   "title_vi": "Điều dưỡng nghỉ việc phản đối",
+   "sentences": [
+    {
+     "en": "Would you feel comfortable if a computer helped decide how a nurse cares for you?",
+     "vi": "Bạn có thấy yên tâm không nếu máy tính góp phần quyết định điều dưỡng chăm sóc bạn thế nào?",
+     "speaker": "N"
+    },
+    {
+     "en": "In California, thousands of nurses are saying that hospitals are moving too fast with AI.",
+     "vi": "Ở California, hàng nghìn điều dưỡng đang lên tiếng rằng bệnh viện đưa AI vào quá vội.",
+     "speaker": "N"
+    },
+    {
+     "en": "This week, about twenty five thousand nurses at Kaiser Permanente started a two-day strike.",
+     "vi": "Tuần này, khoảng hai mươi lăm nghìn điều dưỡng của Kaiser Permanente bắt đầu cuộc đình công kéo dài hai ngày.",
+     "speaker": "N"
+    },
+    {
+     "en": "Kaiser is one of the largest health care groups in the United States.",
+     "vi": "Kaiser là một trong những hệ thống y tế lớn nhất nước Mỹ.",
+     "speaker": "N"
+    },
+    {
+     "en": "The strike covers twenty two hospitals and medical centers across the state.",
+     "vi": "Cuộc đình công diễn ra ở hai mươi hai bệnh viện và trung tâm y tế trên khắp bang.",
+     "speaker": "N"
+    },
+    {
+     "en": "The nurses' union says many AI tools at work are unproven, untested, and unregulated.",
+     "vi": "Công đoàn điều dưỡng cho rằng nhiều công cụ AI đang dùng chưa được chứng minh, chưa được thử nghiệm và chưa có quy định quản lý.",
+     "speaker": "N"
+    },
+    {
+     "en": "It wants stronger protection for patient data and the right to refuse unsafe AI.",
+     "vi": "Công đoàn muốn dữ liệu người bệnh được bảo vệ chặt hơn và điều dưỡng có quyền từ chối AI không an toàn.",
+     "speaker": "N"
+    },
+    {
+     "en": "Nurses also say the money should go to hiring more staff, not new technology.",
+     "vi": "Điều dưỡng cũng nói tiền nên dành để tuyển thêm người, chứ không phải mua công nghệ mới.",
+     "speaker": "N"
+    },
+    {
+     "en": "Outside the hospitals, some nurses carried signs that said, trust nurses, not AI.",
+     "vi": "Bên ngoài bệnh viện, một số điều dưỡng giơ biểu ngữ ghi, hãy tin điều dưỡng, đừng tin AI.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Two sides of the story",
+   "title_vi": "Câu chuyện từ hai phía",
+   "sentences": [
+    {
+     "en": "Kaiser says it supports the responsible use of AI in health care.",
+     "vi": "Kaiser nói họ ủng hộ việc dùng AI có trách nhiệm trong y tế.",
+     "speaker": "N"
+    },
+    {
+     "en": "It says AI does not replace nursing care or a nurse's own judgment.",
+     "vi": "Họ khẳng định AI không thay thế việc chăm sóc của điều dưỡng hay óc phán đoán của chính người điều dưỡng.",
+     "speaker": "N"
+    },
+    {
+     "en": "The company also called the strike irresponsible during the holidays and a busy flu season.",
+     "vi": "Kaiser cũng gọi cuộc đình công là thiếu trách nhiệm khi đang mùa lễ và mùa cúm cao điểm.",
+     "speaker": "N"
+    },
+    {
+     "en": "It says its hospitals will stay open, with backup plans to look after patients.",
+     "vi": "Họ cho biết các bệnh viện vẫn mở cửa, có phương án dự phòng để chăm sóc người bệnh.",
+     "speaker": "N"
+    },
+    {
+     "en": "The two sides have been talking since July, without much progress so far.",
+     "vi": "Hai bên đã đàm phán từ tháng Bảy nhưng đến nay chưa tiến triển được bao nhiêu.",
+     "speaker": "N"
+    },
+    {
+     "en": "This story matters far beyond hospitals, because AI is arriving in almost every workplace.",
+     "vi": "Chuyện này có ý nghĩa vượt xa phạm vi bệnh viện, vì AI đang có mặt ở gần như mọi nơi làm việc.",
+     "speaker": "N"
+    },
+    {
+     "en": "Workers want a say in how new tools are used, and who is responsible for mistakes.",
+     "vi": "Người lao động muốn có tiếng nói về cách dùng công cụ mới, và về việc ai chịu trách nhiệm khi có sai sót.",
+     "speaker": "N"
+    },
+    {
+     "en": "Employers want to save time and money, and they see AI as part of the answer.",
+     "vi": "Người sử dụng lao động muốn tiết kiệm thời gian và tiền bạc, và họ coi AI là một phần lời giải.",
+     "speaker": "N"
+    },
+    {
+     "en": "If AI arrived in your office tomorrow, what rules would you want in place first?",
+     "vi": "Nếu ngày mai AI có mặt ở văn phòng bạn, bạn muốn có sẵn những quy định nào trước tiên?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "feel comfortable",
+   "ipa": "/fiːl ˈkʌmftərbəl/",
+   "vi": "thấy yên tâm, thoải mái",
+   "note": "Feel comfortable + if hoặc with, dùng khi hỏi ý kiến người khác một cách nhẹ nhàng. Comfortable đọc ba âm tiết KUMF-tər-bəl.",
+   "example": "Do you feel comfortable presenting this to the director?",
+   "example_vi": "Bạn có thấy thoải mái khi trình bày việc này với giám đốc không?"
+  },
+  {
+   "w": "moving too fast",
+   "ipa": "/ˈmuːvɪŋ tuː fæst/",
+   "vi": "làm quá vội, đi quá nhanh",
+   "note": "Dùng để góp ý một kế hoạch đang triển khai vội. Nói We're moving too fast nghe nhẹ hơn This is rushed.",
+   "example": "I think we're moving too fast with the new process.",
+   "example_vi": "Mình nghĩ chúng ta đang triển khai quy trình mới hơi vội."
+  },
+  {
+   "w": "the right to refuse",
+   "ipa": "/ðə raɪt tə rɪˈfjuːz/",
+   "vi": "quyền từ chối",
+   "note": "The right to + động từ nguyên mẫu nói về một quyền. Refuse nhấn âm thứ hai: ri-FYOOZ.",
+   "example": "Every employee has the right to refuse unsafe work.",
+   "example_vi": "Mọi nhân viên đều có quyền từ chối công việc không an toàn."
+  },
+  {
+   "w": "look after",
+   "ipa": "/lʊk ˈæftər/",
+   "vi": "chăm sóc, trông nom",
+   "note": "Gần nghĩa take care of, dùng cho người, khách hàng, cả dự án. Đừng nhầm với look for là tìm.",
+   "example": "Who will look after our key clients while you're away?",
+   "example_vi": "Khi bạn đi vắng, ai sẽ lo cho các khách hàng chính?"
+  },
+  {
+   "w": "so far",
+   "ipa": "/soʊ fɑːr/",
+   "vi": "cho đến nay",
+   "note": "Hay đi với thì hiện tại hoàn thành hoặc cuối câu báo cáo tiến độ. Rất hữu ích trong họp cập nhật dự án.",
+   "example": "So far, we have finished three of the five steps.",
+   "example_vi": "Cho đến nay, chúng tôi đã xong ba trên năm bước."
+  },
+  {
+   "w": "far beyond",
+   "ipa": "/fɑːr bɪˈjɑːnd/",
+   "vi": "vượt xa",
+   "note": "Far nhấn mạnh mức độ của beyond. Dùng khi muốn nói một vấn đề ảnh hưởng rộng hơn người ta nghĩ.",
+   "example": "This change affects far beyond the HR team.",
+   "example_vi": "Thay đổi này ảnh hưởng vượt xa phạm vi phòng nhân sự."
+  },
+  {
+   "w": "a say in",
+   "ipa": "/ə seɪ ɪn/",
+   "vi": "có tiếng nói, có quyền góp ý",
+   "note": "Say ở đây là danh từ. Thường nói have a say in hoặc want a say in, rất hay khi bàn về quyết định chung.",
+   "example": "Employees should have a say in the new working hours.",
+   "example_vi": "Nhân viên nên được góp tiếng nói về giờ làm việc mới."
+  },
+  {
+   "w": "in place",
+   "ipa": "/ɪn pleɪs/",
+   "vi": "có sẵn, đã được áp dụng",
+   "note": "Have something in place là đã có sẵn quy định, hệ thống. Dùng nhiều trong quản lý và quy trình.",
+   "example": "We need clear rules in place before we use the tool.",
+   "example_vi": "Cần có quy định rõ ràng trước khi dùng công cụ này."
+  }
+ ],
+ "explainer_vi": "Kaiser Permanente là hệ thống bệnh viện và bảo hiểm y tế lớn ở Mỹ. Công đoàn Điều dưỡng California đại diện cho khoảng 25.000 điều dưỡng và điều dưỡng hành nghề của Kaiser. Cuộc đình công kéo dài 48 giờ từ sáng thứ Hai 21/12 theo giờ Mỹ, tại 22 cơ sở ở Bắc, Trung và Nam California. Hai bên đàm phán hợp đồng từ tháng 7 nhưng bế tắc. Công đoàn đòi điều khoản bảo vệ dữ liệu người bệnh, giới hạn trách nhiệm của điều dưỡng khi AI gây hại, và quyền từ chối dùng AI mà họ thấy không an toàn. Kaiser cho rằng AI chỉ hỗ trợ, không thay thế phán đoán lâm sàng, và các bệnh viện vẫn mở cửa. Đây là ví dụ rõ về câu hỏi chung của nhiều ngành: ai được quyết định cách đưa AI vào công việc.",
+ "grammar_points": [
+  {
+   "pattern": "Present perfect continuous: have been + V-ing + since",
+   "vi": "Diễn tả việc bắt đầu từ quá khứ và vẫn đang tiếp diễn đến nay.",
+   "example": "The two sides have been talking since July, without much progress so far."
+  },
+  {
+   "pattern": "Câu điều kiện loại 2: If + quá khứ, would + V",
+   "vi": "Dùng để hỏi về một tình huống giả định, rất hay khi xin ý kiến người khác.",
+   "example": "If AI arrived in your office tomorrow, what rules would you want in place first?"
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P08",
+   "words": [
+    "judgment",
+    "much",
+    "protection"
+   ],
+   "note_vi": "Phân biệt /dʒ/ trong judgment, /tʃ/ trong much và /ʃ/ trong protection. Âm /dʒ/ và /tʃ/ bật mạnh, môi tròn nhẹ, không đọc thành ch tiếng Việt."
+  },
+  {
+   "unit_id": "P20",
+   "words": [
+    "trust nurses, not AI"
+   ],
+   "note_vi": "Câu khẩu hiệu nhấn vào từ mang ý đối lập: TRUST NURSES, NOT A-I. Từ not đọc rõ và mạnh vì là từ phủ định chính."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "How long is the nurses' strike?",
+   "options": [
+    "One day",
+    "Two days",
+    "One week",
+    "Until July"
+   ],
+   "answer": 1,
+   "explain_vi": "Cuộc đình công kéo dài hai ngày, tức 48 giờ."
+  },
+  {
+   "q": "What do the nurses want?",
+   "options": [
+    "Fewer patients",
+    "Protection for patient data and the right to refuse unsafe AI",
+    "Longer holidays",
+    "New hospitals"
+   ],
+   "answer": 1,
+   "explain_vi": "Công đoàn đòi bảo vệ dữ liệu người bệnh và quyền từ chối AI không an toàn."
+  },
+  {
+   "q": "What does Kaiser say about AI?",
+   "options": [
+    "It will replace nurses",
+    "It does not replace nursing care or judgment",
+    "It is too expensive",
+    "It is banned"
+   ],
+   "answer": 1,
+   "explain_vi": "Kaiser nói AI không thay thế việc chăm sóc và óc phán đoán của điều dưỡng."
+  }
+ ],
+ "retell_prompt": "Say why the Kaiser nurses went on strike, what Kaiser said in reply, and what rules you would want before AI comes to your workplace.",
+ "source_notes": "Công đoàn Điều dưỡng California (CNA), khoảng 25.000 điều dưỡng và điều dưỡng hành nghề tại 22 cơ sở Kaiser ở Bắc, Trung California và Los Angeles, đình công 48 giờ bắt đầu thứ Hai (21/12/2026, giờ Mỹ); công đoàn nói các công cụ AI unproven, untested, unregulated; đòi bảo vệ dữ liệu, giới hạn trách nhiệm của điều dưỡng khi AI gây hại, quyền từ chối AI không an toàn; đàm phán từ tháng 7 gần như không tiến triển; biểu ngữ Trust nurses, not AI; Kaiser gọi đình công giữa mùa lễ và mùa virus hô hấp là thiếu trách nhiệm, ủng hộ dùng AI có trách nhiệm, AI không thay chăm sóc điều dưỡng và phán đoán lâm sàng, bệnh viện vẫn mở cửa; mùa cúm ở California đến sớm và nặng (AP qua ABC7 News 22/12/2026: https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/). Đình công từ 7 giờ sáng thứ Hai đến 7 giờ sáng thứ Tư; CNA muốn Kaiser chi tiền cho nhân sự thay vì AI (KION 21/12/2026: https://kioncentralcoast.com/news/2026/12/21/25000-kaiser-nurses-across-california-launch-2-day-strike-over-workplace-ai-concerns/). Tóm tắt AI Weekly 22/12/2026: https://aiweekly.co/ai-news-today/edition/2026-12-22 .",
+ "sources": [
+  {
+   "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns (AP via ABC7 News, 22/12/2026)",
+   "url": "https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/"
+  },
+  {
+   "title": "25,000 Kaiser nurses across California launch 2-day strike over workplace AI concerns (KION, 21/12/2026)",
+   "url": "https://kioncentralcoast.com/news/2026/12/21/25000-kaiser-nurses-across-california-launch-2-day-strike-over-workplace-ai-concerns/"
+  },
+  {
+   "title": "AI news for Tuesday, December 22, 2026 (AI Weekly)",
+   "url": "https://aiweekly.co/ai-news-today/edition/2026-12-22"
+  }
+ ],
+ "originality": "original",
+ "img_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\">\n<defs>\n <filter id=\"ink\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter>\n <filter id=\"wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter>\n</defs>\n<rect width=\"640\" height=\"360\" fill=\"#FBF8F1\"/>\n<g filter=\"url(#wash)\" opacity=\".55\">\n <ellipse cx=\"320\" cy=\"322\" rx=\"280\" ry=\"22\" fill=\"#D9CBB0\"/>\n <path d=\"M70 120 h150 v180 h-150z\" fill=\"#D9CBB0\"/>\n <path d=\"M128 80 h34 v34 h-34z\" fill=\"#D98C7A\"/>\n <path d=\"M300 184 q28-24 56 0 v104 h-56z\" fill=\"#8FB3C9\"/>\n <path d=\"M420 184 q28-24 56 0 v104 h-56z\" fill=\"#8FB3C9\"/>\n <path d=\"M330 70 h130 v70 h-130z\" fill=\"#F2D48A\"/>\n <rect x=\"520\" y=\"200\" width=\"70\" height=\"50\" fill=\"#B7C99A\"/>\n</g>\n<g filter=\"url(#ink)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n <path d=\"M40 300 Q320 292 600 302\" stroke-width=\"2.4\"/>\n <!-- hospital -->\n <path d=\"M70 300 V120 h150 v180\" stroke-width=\"3\"/>\n <path d=\"M138 84 h14 v10 h10 v14 h-10 v10 h-14 v-10 h-10 v-14 h10z\" stroke-width=\"2.2\"/>\n <path d=\"M90 150 h30 v26 h-30z M170 150 h30 v26 h-30z M90 200 h30 v26 h-30z M170 200 h30 v26 h-30z M125 300 v-50 h40 v50\" stroke-width=\"1.8\"/>\n <!-- sign -->\n <path d=\"M330 70 h130 v70 h-130z\" stroke-width=\"2.6\"/>\n <path d=\"M352 96 q20 -14 40 0 q20 14 40 0 M352 116 h86\" stroke-width=\"1.6\" opacity=\".55\"/>\n <path d=\"M372 140 v60 M420 140 v60\" stroke-width=\"2.4\"/>\n <!-- nurse 1 -->\n <circle cx=\"328\" cy=\"150\" r=\"18\" stroke-width=\"2.6\"/>\n <path d=\"M314 138 h28 l-4 -10 h-20z M326 134 h4\" stroke-width=\"1.8\"/>\n <path d=\"M320 150 l5 0 M333 150 l5 0 M321 161 h13\" stroke-width=\"1.8\"/>\n <path d=\"M328 168 v14 M300 186 q28-24 56 0 l-2 102 M302 186 l-4 102\" stroke-width=\"2.6\"/>\n <path d=\"M352 196 q12 -2 20 -6 M304 200 q-10 30 0 50\" stroke-width=\"2.2\"/>\n <!-- nurse 2 -->\n <circle cx=\"448\" cy=\"150\" r=\"18\" stroke-width=\"2.6\"/>\n <path d=\"M430 146 q2 -24 20 -22 q18 2 16 24 M466 146 q8 14 2 26\" stroke-width=\"2\"/>\n <path d=\"M440 148 q3 3 6 0 M452 148 q3 3 6 0 M442 160 q6 -4 12 0\" stroke-width=\"1.6\"/>\n <path d=\"M448 168 v14 M420 186 q28-24 56 0 l2 102 M422 186 l-4 102\" stroke-width=\"2.6\"/>\n <path d=\"M432 194 q-8 -6 -12 -22 M474 200 q14 30 6 50\" stroke-width=\"2.2\"/>\n <!-- monitor with heartbeat -->\n <path d=\"M520 200 h70 v50 h-70z M555 250 v18 M538 268 h34\" stroke-width=\"2.2\"/>\n <path d=\"M528 226 h12 l6 -14 l8 26 l6 -12 h22\" stroke-width=\"2\"/>\n <path d=\"M600 186 l-90 74\" stroke-width=\"2.4\" opacity=\".7\"/>\n</g>\n<g stroke=\"#25221E\" stroke-width=\"1\" opacity=\".35\" filter=\"url(#ink)\"><path d=\"M76 296 l20-20 M76 280 l20-20 M200 296 l16-16 M302 284 l14-14 M424 284 l14-14\"/></g>\n</svg>"
+}

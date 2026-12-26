@@ -1,0 +1,65 @@
+[
+ {
+  "id": "fx-news-01",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "society",
+  "title": "Should We Work Fewer Days?",
+  "title_vi": "Có nên làm việc ít ngày hơn?",
+  "summary_vi": "Tuần làm bốn ngày đang được thử ở nhiều nước. Bài điểm lại kết quả, hai luồng ý kiến và điều thực sự đáng học cho văn phòng ở Việt Nam.",
+  "img": "img/fx-news-01.svg",
+  "duration_sec": 125,
+  "word_count": 360,
+  "n_sentences": 30,
+  "parts": [
+   {
+    "id": "p1",
+    "title": "The question",
+    "title_vi": "Câu hỏi mở đầu",
+    "duration_sec": 32
+   },
+   {
+    "id": "p2",
+    "title": "Two points of view",
+    "title_vi": "Hai góc nhìn",
+    "duration_sec": 36
+   },
+   {
+    "id": "p3",
+    "title": "What it means for us",
+    "title_vi": "Điều này có ý nghĩa gì với chúng ta",
+    "duration_sec": 39
+   }
+  ],
+  "voices": [
+   "heart",
+   "michael"
+  ]
+ },
+ {
+  "id": "fx-drama-01",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "drama",
+  "topic": "decision",
+  "title": "The Job Offer",
+  "title_vi": "Lời mời làm việc",
+  "summary_vi": "Mai nhận được lời mời làm việc ở nước ngoài và kể với đồng nghiệp thân. Cảnh ngắn luyện ngữ điệu khi chia sẻ tin vui lẫn băn khoăn.",
+  "img": "img/fx-drama-01.svg",
+  "duration_sec": 42,
+  "word_count": 85,
+  "n_sentences": 10,
+  "parts": [
+   {
+    "id": "p1",
+    "title": "Big news",
+    "title_vi": "Tin lớn",
+    "duration_sec": 42
+   }
+  ],
+  "voices": [
+   "cast"
+  ]
+ }
+]

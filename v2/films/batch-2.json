@@ -1,0 +1,536 @@
+[
+ {
+  "id": "film-05-wrong-wedding",
+  "level": "L3",
+  "cefr": "B1",
+  "genre": "comedy",
+  "title": "The Wrong Wedding",
+  "title_vi": "Đi nhầm đám cưới",
+  "logline_vi": "Anh nhân viên văn phòng Duc đến dự đám cưới đồng nghiệp nhưng vào nhầm sảnh bên cạnh; anh không dám nói thật và bị cuốn vào đám cưới của người lạ.",
+  "word_budget": [
+   450,
+   600
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 40,
+    "voice_hint": "amused, clear"
+   },
+   {
+    "id": "A",
+    "name": "Duc",
+    "gender": "m",
+    "age": 29,
+    "voice_hint": "polite, nervous, talks fast when worried"
+   },
+   {
+    "id": "B",
+    "name": "Mrs. Phuong",
+    "gender": "f",
+    "age": 58,
+    "voice_hint": "bride's mother, loud and generous"
+   },
+   {
+    "id": "C",
+    "name": "Vy",
+    "gender": "f",
+    "age": 27,
+    "voice_hint": "guest at the wrong wedding, sharp and funny"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "Hall A or Hall B?",
+    "setting": "A huge wedding center with many halls, Saturday evening",
+    "beats": [
+     "Duc arrives late with an envelope for his colleague's wedding.",
+     "Two halls are full of red flowers and music; he chooses Hall B.",
+     "He doesn't see one face he knows."
+    ]
+   },
+   {
+    "scene_title": "Welcome, Dear Guest",
+    "setting": "A banquet table with ten guests",
+    "beats": [
+     "Mrs. Phuong hugs him and says: You must be from the groom's office!",
+     "Duc is too polite to say no.",
+     "He sits down next to Vy, who asks how he knows the couple."
+    ]
+   },
+   {
+    "scene_title": "The Story He Invents",
+    "setting": "The same table, the food arriving",
+    "beats": [
+     "Duc invents a story about working with the groom.",
+     "Vy knows the groom well and realizes Duc is lying.",
+     "She decides to have fun and asks him more and more questions."
+    ]
+   },
+   {
+    "scene_title": "Karaoke Trouble",
+    "setting": "The stage, microphones, colorful lights",
+    "beats": [
+     "Mrs. Phuong asks the office friend to sing a song for the couple.",
+     "Duc goes up and sings very badly, but with all his heart.",
+     "Everyone cheers, and the bride cries with laughter."
+    ]
+   },
+   {
+    "scene_title": "The Truth Comes Out",
+    "setting": "The hall entrance, the couple greeting guests",
+    "beats": [
+     "His real colleague calls: Where are you? We're in Hall A!",
+     "Duc confesses to the couple and gives them a small gift anyway.",
+     "They laugh and say his song was the best part of the night."
+    ]
+   },
+   {
+    "scene_title": "Two Weddings, One New Friend",
+    "setting": "The parking area outside, late at night",
+    "beats": [
+     "Duc runs to Hall A just as the party ends.",
+     "Vy follows him out and returns the envelope he left on the table.",
+     "She gives him her number: For the next wedding, I'll help you find the right hall."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-06-office-plant",
+  "level": "L3",
+  "cefr": "B1",
+  "genre": "magical workplace comedy",
+  "title": "The Plant on Desk Nine",
+  "title_vi": "Chậu cây ở bàn số chín",
+  "logline_vi": "Thực tập sinh nhút nhát Ngan phát hiện chậu cây trên bàn biết nói; nó giúp cô vượt qua tuần đầu đi làm, nhưng cũng có bí mật riêng.",
+  "word_budget": [
+   450,
+   600
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 42,
+    "voice_hint": "light, friendly"
+   },
+   {
+    "id": "A",
+    "name": "Ngan",
+    "gender": "f",
+    "age": 22,
+    "voice_hint": "shy intern, soft voice, gets braver"
+   },
+   {
+    "id": "B",
+    "name": "Fern",
+    "gender": "f",
+    "age": 100,
+    "voice_hint": "talking office plant, old-fashioned and bossy"
+   },
+   {
+    "id": "C",
+    "name": "Quang",
+    "gender": "m",
+    "age": 35,
+    "voice_hint": "team lead, busy, kind underneath"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "Desk Nine",
+    "setting": "An open-plan office of a software company, Monday morning",
+    "beats": [
+     "Ngan starts her internship and gets the desk nobody wants, next to a dusty plant.",
+     "She whispers: I'm so scared.",
+     "The plant whispers back: Then water me, and I'll help you."
+    ]
+   },
+   {
+    "scene_title": "Fern's Rules",
+    "setting": "Desk nine, coffee cups and sticky notes",
+    "beats": [
+     "Fern says she has watched this office for ten years.",
+     "She knows who likes tea, who hates long emails, and when Quang is in a bad mood.",
+     "Ngan writes everything down in a notebook."
+    ]
+   },
+   {
+    "scene_title": "The First Meeting",
+    "setting": "A glass meeting room",
+    "beats": [
+     "Quang asks Ngan for her opinion about a new screen design.",
+     "She freezes, then remembers Fern: Speak slowly and start with one good thing.",
+     "Her idea is simple and useful, and Quang nods."
+    ]
+   },
+   {
+    "scene_title": "A Dry Week",
+    "setting": "Desk nine, Friday, the plant looks yellow",
+    "beats": [
+     "Ngan gets busy and forgets to water Fern.",
+     "Fern stops talking, and Ngan feels lost in a big meeting.",
+     "She realizes she has learned more than she thinks."
+    ]
+   },
+   {
+    "scene_title": "Saving Fern",
+    "setting": "The office kitchen and a plant shop at lunch",
+    "beats": [
+     "Ngan carries Fern to a plant shop and buys good soil.",
+     "Quang sees her and tells her his first boss also loved that plant.",
+     "Fern wakes up and whispers: Took you long enough."
+    ]
+   },
+   {
+    "scene_title": "A New Intern",
+    "setting": "Desk nine, three months later",
+    "beats": [
+     "Ngan is now a junior designer with her own desk.",
+     "A nervous new intern sits at desk nine.",
+     "Ngan smiles and says: Water the plant. Trust me."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-11-launch-day",
+  "level": "L4",
+  "cefr": "B2",
+  "genre": "workplace comedy",
+  "title": "Launch Day",
+  "title_vi": "Ngày ra mắt",
+  "logline_vi": "Nhóm sản phẩm của một công ty phần mềm Hà Nội có đúng mười hai giờ để ra mắt ứng dụng mới trước khách hàng Nhật; mọi thứ có thể hỏng đều hỏng.",
+  "word_budget": [
+   600,
+   750
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 38,
+    "voice_hint": "quick, witty"
+   },
+   {
+    "id": "A",
+    "name": "Thu Ha",
+    "gender": "f",
+    "age": 36,
+    "voice_hint": "product manager, organized, close to panic"
+   },
+   {
+    "id": "B",
+    "name": "Kien",
+    "gender": "m",
+    "age": 27,
+    "voice_hint": "developer, brilliant, zero sleep, deadpan"
+   },
+   {
+    "id": "C",
+    "name": "Mr. Sato",
+    "gender": "m",
+    "age": 55,
+    "voice_hint": "Japanese client, very polite, hard to read"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "Eight A.M.: Everything Is Fine",
+    "setting": "A software office decorated with balloons",
+    "beats": [
+     "Thu Ha checks her launch list: app ready, demo ready, cake ordered.",
+     "Kien arrives with three coffees and announces the login page is broken.",
+     "The client demo is at eight P.M."
+    ]
+   },
+   {
+    "scene_title": "Eleven A.M.: The Bug Hunt",
+    "setting": "Developers' corner, screens full of code",
+    "beats": [
+     "Kien finds the bug but fixing it breaks the payment screen.",
+     "Thu Ha calls the designer, who is on a beach with bad signal.",
+     "They decide to fix one thing at a time and stop blaming."
+    ]
+   },
+   {
+    "scene_title": "Two P.M.: The Translation",
+    "setting": "A meeting room with a whiteboard",
+    "beats": [
+     "The Japanese text on the welcome screen is accidentally a joke about tired cats.",
+     "Thu Ha has to call Mr. Sato's assistant to ask for help without revealing the panic.",
+     "The assistant laughs and fixes it in five minutes."
+    ]
+   },
+   {
+    "scene_title": "Five P.M.: The Power Cut",
+    "setting": "The whole office in darkness, laptops glowing",
+    "beats": [
+     "A storm knocks out power in the building.",
+     "The team moves to a cafe across the street with good wifi.",
+     "Kien codes next to a pile of milk tea while the owner cheers him on."
+    ]
+   },
+   {
+    "scene_title": "Eight P.M.: The Demo",
+    "setting": "A video call with Mr. Sato's team, the cafe as background",
+    "beats": [
+     "Thu Ha presents from the cafe, apologizing for the music behind her.",
+     "Halfway through, the app crashes; she calmly explains what happened and what they will do.",
+     "Kien restarts it, and the rest of the demo works perfectly."
+    ]
+   },
+   {
+    "scene_title": "Nine P.M.: The Verdict",
+    "setting": "The cafe, the team waiting in silence",
+    "beats": [
+     "Mr. Sato says the app is good, but he was more impressed by how they handled problems.",
+     "He signs the contract and asks for the name of the cafe.",
+     "The cake finally arrives, slightly melted, and nobody cares."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-17-deadline",
+  "level": "L5",
+  "cefr": "C1",
+  "genre": "newsroom drama",
+  "title": "Deadline",
+  "title_vi": "Hạn chót",
+  "logline_vi": "Một nữ tổng biên tập phải quyết định trong một đêm có đăng bộ tài liệu rò rỉ về một tập đoàn quyền lực hay không, khi nguồn tin có thể gặp nguy hiểm.",
+  "word_budget": [
+   700,
+   850
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 50,
+    "voice_hint": "measured, serious"
+   },
+   {
+    "id": "A",
+    "name": "Chau",
+    "gender": "f",
+    "age": 52,
+    "voice_hint": "editor-in-chief, principled, weary"
+   },
+   {
+    "id": "B",
+    "name": "Nam",
+    "gender": "m",
+    "age": 28,
+    "voice_hint": "investigative reporter, passionate, impatient"
+   },
+   {
+    "id": "C",
+    "name": "Mr. Quyen",
+    "gender": "m",
+    "age": 58,
+    "voice_hint": "newspaper owner, pragmatic, worried about money"
+   },
+   {
+    "id": "D",
+    "name": "Source",
+    "gender": "f",
+    "age": 35,
+    "voice_hint": "anonymous whistleblower, frightened, on the phone"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "The Files",
+    "setting": "A newsroom at nine P.M., half empty",
+    "beats": [
+     "Nam drops a hard drive on Chau's desk: internal files showing a construction giant falsified safety tests.",
+     "A bridge they built is already carrying traffic.",
+     "Chau asks the only question that matters: Are they real?"
+    ]
+   },
+   {
+    "scene_title": "Verification",
+    "setting": "Glass-walled editor's office, coffee going cold",
+    "beats": [
+     "The team checks signatures, dates and engineering data against public records.",
+     "An independent engineer confirms the numbers are dangerous.",
+     "But one document contains details only the source could know."
+    ]
+   },
+   {
+    "scene_title": "The Owner Calls",
+    "setting": "Chau's office, phone on speaker",
+    "beats": [
+     "Mr. Quyen reveals the company is the paper's largest advertiser.",
+     "He asks her to wait a week; she asks how many people cross the bridge in a week.",
+     "He hangs up without answering."
+    ]
+   },
+   {
+    "scene_title": "The Source",
+    "setting": "A rooftop, the city lights below",
+    "beats": [
+     "The source calls Nam in tears; security guards came to her office today.",
+     "She begs them to remove anything that identifies her.",
+     "Nam wants to publish everything; Chau insists on protecting her."
+    ]
+   },
+   {
+    "scene_title": "Rewrite at Midnight",
+    "setting": "The newsroom, reporters around one screen",
+    "beats": [
+     "They rebuild the story using only documents that can be independently confirmed.",
+     "They give the company two hours to respond; the company threatens to sue.",
+     "At three A.M., Chau presses publish."
+    ]
+   },
+   {
+    "scene_title": "The Morning Edition",
+    "setting": "A traffic jam near a closed bridge, then the newsroom",
+    "beats": [
+     "Authorities close the bridge for urgent inspection by eight A.M.",
+     "Mr. Quyen loses the advertiser but keeps the readers, and thousands subscribe.",
+     "The source sends a single message: Thank you for keeping your word."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-19-far-side-signal",
+  "level": "L6",
+  "cefr": "C1+",
+  "genre": "sci-fi",
+  "title": "Signal From the Far Side",
+  "title_vi": "Tín hiệu từ mặt khuất",
+  "logline_vi": "Ba nhà khoa học trên trạm nghiên cứu ở mặt khuất Mặt Trăng nhận được tín hiệu lặp lại có cấu trúc; họ phải chọn giữa tuân lệnh trái đất và trả lời.",
+  "word_budget": [
+   700,
+   850
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 50,
+    "voice_hint": "deep, calm, cosmic"
+   },
+   {
+    "id": "A",
+    "name": "Commander Asha",
+    "gender": "f",
+    "age": 47,
+    "voice_hint": "Indian astrophysicist, disciplined, curious"
+   },
+   {
+    "id": "B",
+    "name": "Viktor",
+    "gender": "m",
+    "age": 39,
+    "voice_hint": "engineer, skeptical, dark humor"
+   },
+   {
+    "id": "C",
+    "name": "Dr. Mai",
+    "gender": "f",
+    "age": 34,
+    "voice_hint": "Vietnamese linguist, intuitive, brave"
+   },
+   {
+    "id": "D",
+    "name": "Mission Control",
+    "gender": "m",
+    "age": 55,
+    "voice_hint": "voice from Earth, delayed and formal"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "The Quietest Place",
+    "setting": "A research station on the far side of the Moon",
+    "beats": [
+     "The far side is shielded from Earth's radio noise, perfect for listening to space.",
+     "The three-person crew is in month five of a nine-month mission.",
+     "At three fourteen station time, the antenna picks up a pulse that repeats every eleven minutes."
+    ]
+   },
+   {
+    "scene_title": "Not Noise",
+    "setting": "The control module, data scrolling across screens",
+    "beats": [
+     "Viktor assumes it is equipment failure and replaces parts all night.",
+     "The signal remains, and it contains prime numbers.",
+     "Dr. Mai notices the pattern changes slightly each time, as if waiting for something."
+    ]
+   },
+   {
+    "scene_title": "Orders From Earth",
+    "setting": "A video link with heavy delay",
+    "beats": [
+     "Mission Control orders total silence while governments debate.",
+     "Commander Asha obeys but records everything.",
+     "Viktor argues that replying could put humanity at risk; Mai argues that silence is also a reply."
+    ]
+   },
+   {
+    "scene_title": "The Storm",
+    "setting": "The station during a solar storm, red warning lights",
+    "beats": [
+     "A solar storm cuts the link to Earth for seventy-two hours.",
+     "The signal begins to weaken, as if its source is losing patience or power.",
+     "The crew must decide alone."
+    ]
+   },
+   {
+    "scene_title": "The Reply",
+    "setting": "The antenna dish at the crater's edge, suits and helmets",
+    "beats": [
+     "They agree on a minimal answer: the next prime number, nothing about Earth's location.",
+     "Viktor makes the final connection by hand under the dish in his suit.",
+     "Eleven minutes later, the signal changes into a long, complex image."
+    ]
+   },
+   {
+    "scene_title": "What Comes Next",
+    "setting": "The station, Earth link restored",
+    "beats": [
+     "The image appears to be a map of stars, with one marked point.",
+     "Mission Control is furious, then silent, then asks for everything.",
+     "Commander Asha writes in her log: We did not start the conversation. We only refused to end it."
+    ]
+   }
+  ],
+  "originality": "original"
+ }
+]

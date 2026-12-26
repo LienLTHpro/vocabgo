@@ -1,0 +1,262 @@
+1|Khi máy thay người quyết định
+2|Máy móc đang quyết định ai được vay tiền, ai được mời phỏng vấn, phim chụp nào cần bác sĩ xem kỹ. Qua những chuyện có thật ở Hà Lan, Thụy Điển, New York và luật mới ở châu Âu, Việt Nam, bài hỏi: khi máy sai thì ai chịu trách nhiệm, và thế nào mới là giám sát thật?
+4|Ngày càng nhiều quyết định được giao cho thuật toán: chấm điểm để cho vay, lọc hồ sơ xin việc, đọc phim chụp y khoa. Bài dựa vào hai câu chuyện có thật. Ở Hà Lan, một hệ thống chấm điểm rủi ro đã quy cho hàng nghìn gia đình tội gian lận tiền trợ cấp trông trẻ, nhiều người trong số đó mang hai quốc tịch. Vụ việc khiến cả chính phủ từ chức năm 2021. Ở Thụy Điển thì ngược lại. Một thử nghiệm lớn cho thấy khi có AI hỗ trợ, việc sàng lọc ung thư vú tìm ra nhiều ca hơn, còn lượng phim bác sĩ phải đọc giảm gần một nửa. Luật pháp đang tìm cách dung hòa. Đạo luật AI của Liên minh châu Âu xếp tuyển dụng và cho vay vào nhóm rủi ro cao. Người bị ảnh hưởng có quyền được giải thích, dù một số thời hạn có thể bị lùi. Thành phố New York buộc các công cụ tuyển dụng tự động phải được kiểm tra hằng năm xem có thiên vị không. Việt Nam có Luật Trí tuệ nhân tạo, hiệu lực từ tháng 3/2026, cũng chia hệ thống theo mức rủi ro. Với người làm phần mềm nhân sự, câu hỏi rất thực tế: nếu phần mềm gợi ý loại một ứng viên, ai sẽ giải thích lý do cho người đó?
+5|Nghĩa là nhìn thẳng vào mắt ai. Thường dùng khi nói về sự trung thực, dám chịu trách nhiệm.
+6|Dùng khi một việc xảy ra nhanh và dễ đến mức không ai thấy nó diễn ra thế nào. Đôi khi có ý mỉa nhẹ.
+7|Answer for something là chịu trách nhiệm về việc gì, kể cả hậu quả. Khác với answer the question là trả lời câu hỏi.
+9|Dùng khi một nhóm bị ảnh hưởng nhiều hơn hẳn so với tỷ lệ của họ. Từ dài, nhấn vào POR.
+10|Dùng với evidence hay data khi bằng chứng cho thấy điều ngược với dự đoán.
+13|Nghĩa là duyệt cho có, không xem xét thật. Dùng khi chê trách.
+14|Hold somebody to account là buộc ai phải giải thích và chịu hậu quả. Hay gặp trong tin tức và chính trị.
+15|Rất quen trong ngành AI, chỉ người có quyền xem và sửa kết quả của máy. Keep me in the loop thì nghĩa là nhớ báo tin cho tôi.
+16|Work out là tìm ra cách giải quyết hoặc bàn cho ra chi tiết. Still being worked out rất hợp khi nói một việc chưa chốt.
+17|… are calculated, … are raised, and … appear
+18|Dùng ba vế có cấu trúc giống nhau để câu có nhịp và ý mạnh hơn.
+19|What made X so… was…
+20|Dùng khi muốn nhấn vào nguyên nhân của một chuyện.
+21|Seen this way, …
+22|Dùng để mở đầu câu với ý "nếu nhìn theo cách này". Hay gặp khi viết hoặc thuyết trình.
+23|had learned (had + V3)
+24|Dùng had + V3 cho việc xảy ra trước một việc khác trong quá khứ.
+25|since 2023 … have had to + V
+26|Dùng khi nói một việc bắt buộc phải làm từ một mốc trong quá khứ và đến nay vẫn phải làm.
+27|Từ có đuôi -tion nhấn vào âm ngay trước đuôi: autoMAtion, innoVAtion. Disproportionately nhấn vào POR, algorithm nhấn âm đầu: AL-go-rithm.
+28|Các câu ngắn lặp cấu trúc nên đọc chậm, xuống giọng dứt khoát ở cuối. Câu hỏi chọn một trong hai ở cuối bài thì lên giọng ở vế đầu, xuống giọng ở vế sau.
+29|Hệ thống học từ dữ liệu tuyển dụng cũ, chủ yếu là nam, nên lặp lại định kiến đó.
+33|Từ năm 2023, công cụ tuyển dụng tự động ở New York phải được kiểm tra hằng năm xem có thiên vị không, công bố kết quả và báo trước cho ứng viên.
+34|Ta nợ gì chính mình thời trẻ?
+36|Hãy thông cảm cho mình thời trẻ, như với một người bạn vẫn đang học.
+37|Ta thường nghĩ về tương lai: lập kế hoạch, đặt mục tiêu, hứa sẽ sống tốt hơn. Bài nói này nhìn ngược lại và hỏi ta nợ gì con người mình thời trẻ, người đã phải quyết định nhiều việc lớn khi biết rất ít. Người nói chia lá thư làm hai nửa. Nửa đầu là lời cảm ơn. Điều đáng giữ hóa ra không phải thành tích hay chức danh, mà là sự tò mò, lòng can đảm và những tình bạn lâu năm. Nửa sau là những điều nên buông, như cố làm vừa lòng mọi người, coi mỗi sai lầm là bằng chứng mình kém cỏi, hay làm đến kiệt sức. Cô ví sai lầm như học phí, một hình ảnh rất đáng nhớ. Sau đó cô rủ bạn bè cùng viết và nhận ra thư của mọi người giống nhau đến lạ. Cuối cùng cô viết thêm một lá thư cho chính mình năm sáu mươi lăm tuổi. Bài có vài kiểu câu hay để học: Rarely do we và Not once did I để nhấn mạnh ý "hiếm khi", "chưa một lần", should have để nói điều lẽ ra nên làm.
+39|On someone's behalf là thay mặt ai. Hay gặp trong email công việc, như on behalf of the team.
+40|Dùng cho kết quả cuối cùng, thường ngoài dự tính. Đi với nơi chốn, V-ing hoặc tính từ: end up in, end up doing, end up tired.
+41|Dùng khi chọn cái này chứ không phải cái kia. Nghe lịch sự hơn instead of một chút.
+42|Dùng khi ai hoặc điều gì giúp mình vượt qua giai đoạn khó khăn. Đó có thể là một người, niềm tin hay thói quen.
+43|Dùng để mở đầu câu khi nhìn lại chuyện cũ. Sau cụm này có dấu phẩy.
+44|Nghĩa như depends on nhưng dùng khi viết hoặc lập luận, như the whole plan rests on one assumption.
+45|Nghĩa là buông tay, thôi níu giữ. Dùng được cho đồ vật lẫn cơn giận, thói quen, kỳ vọng.
+46|Với nghĩa bằng chứng, không nói a proof. Khi cần động từ thì dùng prove.
+47|Sau as if dùng were với mọi chủ ngữ để nói điều không có thật. Khi nói chuyện, nhiều người cũng dùng was.
+49|Dùng để mở đầu khi kể điều làm mình ấn tượng sau một cuộc họp, chuyến đi hay buổi phỏng vấn. Struck là quá khứ của strike.
+50|Rarely do we + V / Not once did I + V
+51|Dùng khi muốn nhấn mạnh ý "hiếm khi" hoặc "chưa một lần". Đưa Rarely, Not once lên đầu câu, rồi đến do, did.
+52|What I want to share is…
+53|Dùng khi muốn người nghe chú ý vào ý chính. Ý đó nằm sau is.
+54|should have / should not have / might have + V3
+55|Dùng khi nói điều lẽ ra nên làm, không nên làm, hoặc có thể đã xảy ra.
+56|had thanked (had + V3)
+57|Dùng cho việc xảy ra trước một việc khác trong quá khứ, để người nghe rõ chuyện nào trước.
+58|Khi nói nhanh, have trong should have, might have chỉ còn nghe như "ợv", đọc dính vào từ trước: SHU-đợv, MAI-tợv. Đừng đọc rõ từng chữ have.
+59|Nhấn và hơi kéo dài Rarely, Not once ở đầu câu. Có dấu phẩy thì ngắt, rồi đọc liền phần còn lại.
+65|AI tuyển dụng: công bằng hay thiên vị?
+66|Ngày càng nhiều công ty giao cho AI lọc hồ sơ vòng đầu vì nhanh và rẻ, nhưng AI học từ dữ liệu tuyển dụng cũ nên có thể lặp lại sự thiên vị của quá khứ. Bài kể hai vụ việc có thật, ba thói quen giúp HR giữ quyền quyết định và những câu nên hỏi nhà cung cấp phần mềm.
+68|Một tin tuyển dụng giờ có thể nhận hàng nghìn CV, nên nhiều công ty dùng AI để lọc vòng đầu. Vấn đề là AI học thế nào là ứng viên tốt từ chính những người từng được tuyển. Nếu trước đây tuyển thiên vị, máy cũng thiên vị theo, chỉ nhanh hơn và rộng hơn. Năm 2018, báo chí đưa tin một tập đoàn bán lẻ trực tuyến lớn của Mỹ bỏ công cụ thử nghiệm vì nó chấm thấp những hồ sơ có từ ngữ gắn với phụ nữ. Tháng 5/2025, một ứng viên trên 40 tuổi kiện vì bị phân biệt tuổi tác, và tòa án liên bang Mỹ cho vụ này đi tiếp dưới dạng kiện tập thể. Đến giữa năm 2026, vụ việc vẫn chưa ngã ngũ. Châu Âu xếp AI dùng trong tuyển dụng vào nhóm rủi ro cao. Việt Nam thông qua Luật Trí tuệ nhân tạo ngày 10/12/2025, có hiệu lực từ 1/3/2026. Luật cũng chia theo mức rủi ro và yêu cầu báo cho người dùng biết khi họ đang làm việc với AI. Áp dụng thế nào cho công cụ tuyển dụng thì còn chờ hướng dẫn chi tiết. Với HR, việc làm được ngay là kiểm tra định kỳ, có người thật duyệt lại và nói rõ với ứng viên.
+70|Dùng khi nói điều thường xảy ra nhưng không phải lúc nào cũng vậy. Rất hay gặp trong tin tức và báo cáo.
+72|Dùng để nói kết quả của điều vừa kể. Thường đứng đầu câu, sau đó có dấu phẩy.
+73|Mark down là hạ điểm hoặc hạ giá. Marked đọc như "makt", nhớ bật nhẹ âm t ở cuối.
+76|Hay gặp trong tin tức, như experts urge caution. Khi nói chuyện thường dùng be careful.
+77|Dùng khi chỉ ra một điều người khác có thể chưa để ý: point out that + một câu. Đọc nối thành "poin-tao".
+78|Dùng khi đề xuất cách làm ở giữa, không nghiêng hẳn về bên nào. Cũng nói a middle ground.
+79|Dùng khi luật, quy định, chính sách bắt đầu có hiệu lực. Đừng nhầm effect với affect, động từ nghĩa là ảnh hưởng.
+81|tends to + V / seems to have + V3 / reportedly
+82|Dùng khi thông tin chưa chắc chắn, để không nói quá lên.
+83|claimed that he had been rejected (had been + V3)
+84|Dùng khi kể lại lời ai đó nói rằng họ đã bị hoặc được làm gì trước đó.
+86|Worth + V-ing nghĩa là đáng làm, rất tiện khi gợi ý trong cuộc họp.
+87|As a result, … / In the end, … / First, … Second, … Third, …
+88|Dùng để người nghe theo kịp từng ý khi bạn thuyết trình.
+89|Từ có đuôi -tion nhấn vào âm ngay trước đuôi, như appli-CA-tions. Từ có đuôi -ity, -ogy nhấn vào âm thứ ba tính từ cuối, như responsi-BIL-ity, tech-NOL-ogy.
+90|Nhấn vào từ mang ý chính, như But there is a CATCH, and it lies in the DATA. Các từ nhỏ như there, is, a, in đọc lướt qua.
+92|AI học từ dữ liệu tuyển dụng cũ, dữ liệu thiên vị thì công cụ cũng thiên vị theo.
+94|Bài khuyên nói rõ với ứng viên, ngược hẳn với việc giấu chuyện dùng AI.
+95|Nhà cung cấp trả lời mập mờ thì đó đã là dấu hiệu đáng ngại.
+96|Dám sống bình thường
+97|Một người đàn ông chạy theo danh hiệu đến kiệt sức, rồi về ngồi cạnh người cha sửa xe đạp ở một góc phố Hà Nội. Nhìn cuộc đời bình thường mà tử tế của cha, anh đổi cách làm việc và nhận ra giá trị một con người không nằm ở chỗ bao nhiêu người biết đến mình.
+98|Sống bình thường không có nghĩa là sống nhỏ bé.
+99|Bài nói về một áp lực rất quen với người trẻ ở thành phố lớn. Lướt mạng thấy bạn bè thăng chức, lập công ty, nhận giải, rồi tự thấy mình tụt lại. Người nói làm việc đến kiệt sức, tiếng Anh gọi là burnout, rồi về sống cạnh người cha sửa xe đạp ở Hà Nội. Anh không chống lại tham vọng, vì anh vẫn thích làm việc chăm chỉ. Anh chỉ không đồng ý rằng cuộc đời phải có nhiều người biết đến mới đáng giá. Câu quan trọng nhất là ordinary, but not small. Một cuộc sống bình thường vẫn có thể rất lớn nếu đo bằng niềm tin, lòng tốt và những lời hứa được giữ. Khi đi làm lại, cuối ngày anh không hỏi mình có nổi bật không nữa, mà hỏi mình có giúp được ai không. Câu hỏi cuối bài để bạn tự nghĩ: nếu không còn ai vỗ tay, bạn vẫn muốn sống thế nào?
+100|Dùng khi chậm tiến độ công việc, học tập, hoặc thấy mình thua kém người khác. Hay gặp fall behind on something.
+101|Measure your worth by something là lấy điều gì đó để đánh giá bản thân. Cuối từ worth, đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi.
+102|Dùng khi kiệt sức cả người lẫn tinh thần, nặng hơn mệt thông thường. Burn out là động từ, burnout là danh từ.
+103|Dùng khi ghé qua chốc lát, không hẹn trước. Rất hay dùng hằng ngày và ở văn phòng.
+104|Short of + danh từ là thiếu cái gì. Cũng hay gặp short of time, short of staff.
+109|Nói hoặc đọc thành tiếng, trái với nghĩ thầm. Đây cũng chính là việc bạn làm khi luyện nói theo.
+110|Dùng khi điều gì làm mình tự ái, thấy bị coi thường. Cũng hay gặp wounded pride.
+111|Không thêm at phía trước. Rất hay dùng khi hẹn việc: I'll send it first thing tomorrow.
+112|has repaired … for almost forty years (have + V3) / have never + V3
+113|Dùng for khi việc kéo dài từ trước đến nay, dùng never khi chưa từng làm việc gì.
+114|had carried (had + V3)
+115|Dùng cho việc xảy ra trước một việc khác trong quá khứ.
+116|If nobody ever applauded…, what would you…?
+117|Dùng khi hỏi hoặc nói về chuyện tưởng tượng, không có thật ở hiện tại.
+119|Dùng khi làm việc này thay cho việc kia. Sau instead of là V-ing hoặc danh từ.
+120|Đuôi -ed trong believed, burned, repaired đọc như âm d nhẹ, cổ có rung. Trong noticed đọc như âm t nhẹ, chỉ bật hơi. Đọc nhẹ nhưng đừng bỏ.
+121|Ngắt sau ordinary, rồi nhấn mạnh not small và xuống giọng dứt khoát. Đây là câu chốt của bài.
+128|Một người mới chuyển vào Sài Gòn, cô đơn giữa thành phố đông đúc, cho đến khi ông bán vé số ở trạm xe buýt che ô cho anh. Từ chuyện đó, anh kể về các nghiên cứu về trò chuyện với người lạ, vì sao người quen sơ lại có ích, và một thử thách nhỏ cho người nghe.
+129|Hỏi han người lạ một câu, có khi cả hai cùng vui cả ngày.
+130|Bài nói dựa trên hai nhóm nghiên cứu có thật. Nhóm thứ nhất là các thí nghiệm của nhà tâm lý học Nicholas Epley và Juliana Schroeder ở Chicago năm 2014. Người đi tàu được yêu cầu bắt chuyện với người lạ. Trước đó ai cũng đoán sẽ ngượng, nhưng kết quả là họ thấy chuyến đi vui hơn. Các nghiên cứu sau của Gillian Sandstrom cũng cho thấy những lần trò chuyện nhỏ trong ngày làm người ta thấy hạnh phúc và gần gũi với người khác hơn. Nhóm thứ hai là ý tưởng của nhà xã hội học Mark Granovetter, đưa ra năm 1973, rằng quen sơ cũng có sức mạnh riêng. Người quen sơ thường mang lại thông tin và cơ hội mới, như việc làm, vì họ có những mối quan hệ khác ta. Người kể là nhân vật hư cấu, nhưng câu chuyện nói đúng điều nhiều người thành phố đang gặp: sống giữa đám đông mà vẫn cô đơn, vì điện thoại và sự tiện lợi đã lấy đi những câu chuyện vặt hằng ngày.
+131|Dùng khi đang trải qua giai đoạn khó khăn: go through a divorce, go through a tough time. Thường gặp ở dạng be going through.
+132|Dùng khi kết quả không nằm trong dự định: end up + V-ing hoặc nơi chốn. Rất hay gặp khi nói chuyện.
+133|Dùng khi sắp kể một điều khiến người nghe bất ngờ. Rất hợp khi kể chuyện hay thuyết trình.
+135|Dùng khi bắt chuyện với người lạ hoặc người mới gặp. Đừng nói make a conversation.
+136|Dùng khi nói ai làm trước. Trong họp: Who wants to go first?
+138|Khi là danh từ (cái cớ), excuse đọc với âm s ở cuối, chỉ thổi hơi. Khi là động từ (thứ lỗi), cuối từ là âm z, cổ có rung.
+139|Dùng cho cái giá mà ta không nhận ra ngay, bằng tiền hoặc không. Khi nói, nhấn vào hidden.
+140|Dùng cho khuôn mặt, ánh mắt sáng lên khi ai đó vui hoặc hào hứng. Lit up là quá khứ của light up.
+141|Dùng để nói rõ mục đích thật khi người khác hiểu sai ý mình. The point ở đây là mục đích chính.
+142|What fascinated me wasn't…, but…
+143|Dùng khi muốn nói điều đáng chú ý không phải cái này mà là cái kia.
+144|as if I were + V-ing
+145|Dùng khi so sánh với điều không có thật, nghĩa là "như thể". Dùng were với mọi chủ ngữ.
+146|I'd never have heard if I'd kept…
+147|Dùng khi nói "nếu hồi đó làm khác thì đã không có chuyện này". I'd đầu là I would, I'd sau là I had.
+148|Đọc nối âm cuối của từ trước vào từ sau: ended up thành "en-đi-đấp", lit up thành "li-tấp". Người Mỹ thường đọc âm t ở đây rất nhẹ, nghe gần như đ.
+149|Khi kể một loạt thứ, đọc theo từng cụm. Lên giọng nhẹ ở cuối mỗi cụm, xuống giọng ở cụm cuối để người nghe biết đã hết.
+151|Bài nói những người trò chuyện thấy chuyến đi dễ chịu hơn.
+152|Người quen sơ nối ta với những nơi khác, nên mang lại điều mới mà bạn thân ít khi mang tới.
+153|Bài nói điện thoại cho ta cái cớ hoàn hảo để không bao giờ nhìn sang người bên cạnh.
+154|Người nói tự đặt thử thách mỗi ngày trò chuyện ngắn, thân thiện với một người lạ, suốt một tháng.
+156|Doanh nghiệp nói sẽ tuyển theo kỹ năng, AI làm thay nhiều việc của người mới ra trường, vậy bằng đại học còn giá trị đến đâu? Bài điểm lại số liệu tuyển dụng, hai luồng ý kiến và những điều người đi học, đi làm nên chuẩn bị.
+158|Ở Việt Nam, vào đại học từ lâu được coi là con đường chắc chắn nhất để có việc ổn định. Nhưng vài năm gần đây, ở Mỹ nổi lên xu hướng tuyển theo kỹ năng. Nhiều doanh nghiệp và chính quyền bang bỏ yêu cầu bằng cử nhân khỏi tin tuyển dụng. Một khảo sát năm 2025 cho thấy khoảng một phần tư nhà tuyển dụng định bỏ yêu cầu này cho một số vị trí. Tuy vậy, nghiên cứu của Harvard và Viện Burning Glass năm 2024 cho thấy thực tế tuyển dụng thay đổi rất ít, vì người đọc hồ sơ vẫn giữ thói quen cũ. Cùng lúc, AI đang làm thay nhiều việc của người mới vào nghề, nên sinh viên ra trường lo khó tìm việc đầu tiên. Bài đặt hai ý kiến cạnh nhau. Một bên nói người có bằng vẫn thu nhập cao hơn trung bình, và cần bằng để xin thị thực. Bên kia nói giá trị tấm bằng chênh nhau rất nhiều giữa các ngành, và có bằng mà không chứng minh được mình làm được việc thì vẫn chưa đủ.
+160|Nghĩa là tạo cơ hội. Hay gặp dạng open doors for someone.
+161|Dùng khi thứ gì đó trông ổn trên giấy tờ nhưng thực tế có thể khác.
+163|Rung là một bậc của chiếc thang, cả cụm chỉ công việc đầu tiên trong nghề. Hay gặp trong tin về việc làm cho người trẻ.
+165|Make a case for something là đưa ra lý lẽ để ủng hộ điều gì. Rất hữu ích khi trình bày đề xuất với sếp.
+166|Dùng khi công sức hay tiền bỏ ra cuối cùng có kết quả. Hay gặp: All that hard work paid off.
+167|Nghĩa gốc là vạch đích trong cuộc đua, hay dùng cho giai đoạn cuối của dự án. Ngược lại là the starting line.
+168|Dùng khi quen dần với điều mới, kể cả điều khó. Sau with là danh từ hoặc V-ing.
+170|Behind all that effort lies…
+171|Dùng khi muốn nhấn vào điều nằm phía sau một chuyện. Đưa Behind… lên đầu câu, rồi đến lies, sau đó mới đến điều muốn nói. Hay gặp khi viết.
+172|What seems clear is that…
+173|Dùng khi muốn nhấn vào kết luận của mình, rất hợp ở cuối bài thuyết trình.
+174|whatever employers say about…
+175|Dùng khi muốn nói "ai nói gì thì nói", kết luận vẫn vậy.
+176|Từ có đuôi -ity, -tion, -cial nhấn vào âm ngay trước đuôi: uni-VER-sity, quali-fi-CA-tion, arti-FI-cial, edu-CA-tion.
+177|Chia câu dài thành từng cụm ý, ngừng ngắn sau mỗi cụm. Lên giọng nhẹ ở on paper để báo là còn nói tiếp, xuống giọng ở cuối câu kết luận.
+183|Vì sao nhiều nhà cho con đi du học
+184|Số người Việt du học đang cao nhất từ trước tới nay, dù chi phí rất lớn và chính sách visa ngày càng khó đoán. Bài giải thích các gia đình thực sự trả tiền cho điều gì, con có về không, và nên tính trước những gì.
+186|Theo Bộ Giáo dục và Đào tạo, năm 2025 có gần 250.000 người Việt đang học ở nước ngoài, cao nhất từ trước tới nay. Chỉ khoảng 4.000 người học bằng ngân sách nhà nước, còn lại chủ yếu do gia đình chi trả. Hàn Quốc, Nhật Bản, Úc và Mỹ là bốn nơi đông du học sinh Việt nhất. Riêng ở Mỹ, học phí trung bình của đại học tư năm học 2026 đến 2027 khoảng 47.000 USD, tức hơn một tỷ đồng mỗi năm. Chính sách thực tập và visa lao động của Mỹ thay đổi liên tục từ năm 2025. Vì vậy nhiều nhà nhìn sang Singapore, Hồng Kông, nơi có trường mạnh mà gần nhà hơn. Một số ít đại học Mỹ cam kết hỗ trợ đủ phần tiền còn thiếu cho sinh viên quốc tế đã trúng tuyển, nhưng vào được các trường này rất khó. Chuyện con có về hay không cũng có hai cách nhìn. Có người lo chảy máu chất xám. Có người lại nghĩ các bạn trẻ này sẽ mang kỹ năng và quan hệ quốc tế về cho một nền kinh tế đang lớn nhanh.
+188|Nghĩa là đại đa số, mạnh hơn most. Động từ chia theo danh từ phía sau, ví dụ the vast majority of users are.
+189|Dùng để nhấn mạnh "nhất, bỏ xa phần còn lại", như by far the best, by far the most expensive.
+191|Nghĩa là tạo cơ hội nghề nghiệp. Dùng open doors for someone hoặc open doors to something.
+192|Hay dùng trong báo cáo khi nói về những thứ khó đo bằng con số, như sự hài lòng hay văn hóa.
+193|Dùng khi điều gì ngày càng khó đoán, hay gặp trong tin kinh tế và chính sách. Nhấn vào âm DIC.
+194|Nghĩa gốc là gần nhà hơn, cũng dùng khi chọn thứ quen thuộc, gần gũi hơn.
+195|Dùng khi nhiều người giỏi rời đất nước, tiếng Việt gọi là chảy máu chất xám. Nhấn vào brain.
+196|Nghĩa là mãi mãi, luôn. Hay đi với leave, stay, come home, không liên quan đến nghĩa "tốt" của good.
+197|Dùng khi khuyên ai đừng chỉ nhìn bề ngoài hay cái tên. Ví dụ look beyond the price, look beyond the CV.
+198|Dùng để động viên ai thử một việc chưa chắc thành công. Có thể nói gọn It's worth a try.
+199|are paid for by… (be + V3)
+200|Dùng khi nói một khoản do ai trả. Nhớ giữ for, vì gốc là pay for something.
+201|However, … / As a result, …
+202|Dùng However khi chuyển sang ý ngược lại, As a result khi nói kết quả.
+204|Dùng để khuyên nhẹ nhàng, mềm hơn you should.
+205|If you had…, would you…?
+206|Dùng khi mời người nghe thử đặt mình vào một tình huống tưởng tượng.
+207|Nhấn đúng âm viết hoa: indePENdence, comPEtitive, preDICtable, interNAtional. Các âm còn lại đọc nhẹ và ngắn, gần như "ơ".
+208|Hai danh từ đi liền nhau thường nhấn từ đầu, như BRAIN drain, STARTing point. Riêng life SAVings nhấn từ sau.
+214|Bảo tàng có kéo được người trẻ quay lại?
+217|Không riêng Việt Nam, bảo tàng khắp nơi đều đau đầu vì ít khách trẻ. Vài năm gần đây, bảo tàng trong nước bắt đầu đổi cách làm. Bảo tàng Mỹ thuật Việt Nam mở chương trình Đêm ở bảo tàng từ cuối tháng Mười năm 2025. Khách cầm đèn pin xem tranh, nghe nhạc sống và tự tay làm vài món. Hỏa Lò có tour đêm. Bảo tàng Lịch sử Quân sự mới dùng trình chiếu và âm thanh để tái hiện trận đánh. Đầu năm 2026, Bộ Chính trị ra nghị quyết về phát triển văn hóa, trong đó có nhắc đến thiết chế văn hóa số và bảo tàng mở. Điều gây tranh luận là công nghệ giúp kéo khách vào cửa, nhưng nếu lạm dụng thì người xem chỉ chụp ảnh mà không hiểu gì. Bài đi theo kiểu tin giải thích: nêu câu hỏi, đưa số liệu và sự việc, trình bày hai ý kiến, rồi để bạn tự nghĩ.
+219|Dùng cho khó khăn kéo dài, không phải một lần. Sau with là danh từ hoặc V-ing.
+220|Dùng khi một nơi khai trương hoặc bắt đầu đón khách. Hay gặp trong tin tức.
+221|Dùng cho việc tự tay làm, học qua thực hành: hands-on training, hands-on experience. Nhớ gạch nối khi đứng trước danh từ.
+222|Dùng cho sự kiện đã lên kế hoạch. Không nói is taken place.
+223|Nghĩa là không bị lỗi thời, vẫn còn được cần đến. Hay dùng cho sản phẩm, kỹ năng, thương hiệu: stay relevant in the market.
+224|Dùng để nêu một sự thật hay vấn đề mà người khác có thể chưa thấy: point out that + một câu.
+225|Dùng để phân biệt hai thứ hay bị coi là một. Nhớ dùng as, không dùng with.
+226|Dùng khi thấy cả hai ý kiến trái ngược đều có phần đúng. Hữu ích trong họp để làm dịu tranh luận.
+228|have struggled / have started (have + V3)
+229|Dùng cho việc bắt đầu từ trước và còn kéo dài đến nay, thường đi với for years, over the past two years.
+230|Critics, however, … / also / meanwhile
+231|Dùng however khi chuyển sang ý trái ngược. Đặt nó giữa câu, giữa hai dấu phẩy, thì nghe mềm hơn.
+232|seem to be / might + V
+233|Dùng khi chưa chắc chắn hoặc muốn nêu ý kiến nhẹ nhàng trong họp.
+234|Âm t kẹp giữa hai âm khác như trong next time, last Friday thường bị bỏ khi nói nhanh. Next time nghe như nex time, last Friday nghe như las Friday.
+235|Chia câu dài thành cụm, ngắt nhẹ sau simple và trước câu hỏi. Lên giọng ở cuối câu can museums win back young people?
+239|Một số nhà sử học lo kỹ xảo biến lịch sử nghiêm trang thành trò giải trí.
+241|Deepfake: thấy tận mắt chưa chắc đã thật
+244|Deepfake là video, ảnh hay giọng nói do AI tạo ra hoặc chỉnh sửa, giống thật đến mức khó phân biệt. Vài năm trước, muốn làm thứ này phải có chuyên gia và máy móc đắt tiền. Giờ chỉ cần một ứng dụng rẻ và vài giây giọng nói của bạn. Vụ gây chấn động nhất là ở Hồng Kông năm 2024. Một nhân viên chuyển khoảng hai mươi lăm triệu đô la sau cuộc họp video mà sếp và đồng nghiệp đều là hàng giả. Ở Việt Nam, công an nhiều lần cảnh báo hai kiểu lừa: giả cuộc gọi video của người thân để vay tiền, và ghép mặt vào video nhạy cảm để tống tiền. Bài khuyên đừng tin vào khuôn mặt mà hãy xem kỹ lời yêu cầu. Hễ ai đòi tiền, giục gấp và bắt giữ bí mật thì gọi lại kiểm tra. Phần cuối có một ý hơi khó: deepfake vừa làm ta tin cái sai, vừa cho kẻ xấu cái cớ để chối cả chuyện có thật.
+245|Dùng khi biết được điều trước đó bị giấu hoặc chưa biết. Khi nói chuyện, nghe tự nhiên hơn discover.
+246|Thường nghĩa là tin cậy, như You can count on me. Trong bài lại là trông chờ một điều sẽ xảy ra.
+249|Nghĩa gốc là giảm tốc, cũng dùng khi khuyên ai bình tĩnh nghĩ kỹ trước khi làm.
+250|Nghĩa là gọi lại cho ai. Her, me, him đứng ở giữa: call her back, call me back.
+251|However + tính từ nghĩa là dù đến mức nào. Hữu ích khi nói quy định nào cũng phải theo, không có ngoại lệ.
+253|Vốn dùng cho tác dụng phụ của thuốc, nay dùng cho mọi hệ quả không mong muốn. Nhấn từ đầu: SIDE effect.
+254|Dùng để nói lại ý vừa rồi cho dễ hiểu hơn, rất hữu ích khi thuyết trình.
+255|Only later did he + V
+256|Dùng khi muốn nhấn mạnh rằng mãi về sau mới biết. Đưa Only later lên đầu câu, sau đó là did rồi mới đến he.
+257|has been created / has been changed (has been + V3)
+258|Dùng khi cần nói cái gì đã được làm ra hoặc bị sửa, còn ai làm thì không quan trọng.
+259|If you could…, what would you…?
+260|Dùng khi hỏi về chuyện không có thật ở hiện tại để người nghe suy nghĩ.
+261|don't just…, they also…
+262|Dùng khi nêu hai ý mà ý sau mạnh hơn ý trước.
+263|Từ có đuôi -logy, -ity nhấn vào âm thứ ba tính từ cuối: tech-NOL-o-gy, au-THOR-i-ties. Từ có đuôi -ible như responsible nhấn vào âm ngay trước đuôi: re-SPON-si-ble.
+267|Nhìn mặt giờ không còn đáng tin. Nên xem kỹ lời yêu cầu và gọi lại bằng cách liên lạc khác.
+268|Khi ai cũng biết có đồ giả, người bị quay cảnh thật có thể chối là do AI làm.
+270|Bảo vệ kế hoạch sản phẩm trước ban lãnh đạo
+271|Hà, một PM, trình bày kế hoạch phát triển sản phẩm nhân sự. Cô bị ban lãnh đạo chất vấn vì không ưu tiên trợ lý AI và vì năm ngoái từng trễ hạn. Cô nhận sai sót cũ, dùng dữ liệu khách hàng để giữ ưu tiên, rồi một tháng sau quay lại báo cáo thẳng thắn cả phần chưa ổn.
+272|Nói trước rủi ro không làm mình yếu đi, mà khiến người ta tin kế hoạch của mình hơn.
+273|Address a concern là nói thẳng vào điều người ta đang lo, không né tránh. Rất hữu ích khi trả lời câu hỏi khó của sếp.
+274|Push back on something là phản đối lịch sự trong công việc. Có thể mở lời bằng Forgive me for pushing back.
+275|Dùng khi tiến độ hay ngày phát hành bị trễ. Sau by là khoảng thời gian bị trễ.
+276|Dùng khi báo trước một vấn đề để mọi người chú ý. Rất hay gặp trong dự án, như I want to flag one risk.
+277|Build in là tính sẵn vào kế hoạch từ đầu, buffer là khoảng dự phòng. Dùng được cho cả thời gian và ngân sách.
+278|Dùng để cho thấy mình chủ động tìm cách giải quyết. A rather than B nghĩa là A chứ không phải B.
+279|Dùng số liệu để phản đối nhẹ nhàng, tránh nói thẳng là người kia sai.
+280|Dùng để nhận sai thẳng thắn. Nghe gần gũi hơn we made a mistake.
+281|Dùng khi đồng ý kèm điều kiện, nghe chặt chẽ hơn if. Sau đó là một câu đầy đủ.
+282|Dùng khi báo dự án đang đúng tiến độ. Ngược lại là off track hoặc behind schedule.
+283|Hay dùng với not để hỏi hoặc báo chuyện trục trặc, như things didn't go to plan. Nghe nhẹ hơn nói thẳng là có lỗi.
+285|What I'm proposing is… / isn't that…
+286|Dùng khi muốn nói rõ ý chính của mình, nhất là lúc người nghe đang hiểu sai.
+287|Not only did we + V, but we also…
+288|Dùng khi muốn nhấn mạnh cả hai việc, việc sau còn đáng nói hơn. Đưa Not only lên đầu câu rồi đến did. Hay gặp khi nhận sai hoặc lập luận.
+289|should have been
+290|Dùng khi nói điều lẽ ra phải như thế mà đã không như thế.
+292|Dùng khi thà chọn A còn hơn B.
+294|Dùng cho thói quen hay tình trạng trước đây, nay đã khác. Hợp khi so sánh trước và sau một thay đổi.
+295|Ngắt theo cụm khi trình bày: Over the last two quarters, / nearly forty percent of our support tickets / have come from the performance review module alone. Xuống giọng ở cuối mỗi ý để nghe chắc chắn.
+296|Các từ nhỏ đọc nhẹ và ngắn: should have been nghe như "shu-đợv-bin", than nghe như "đần" rất nhẹ, to nghe như "tờ". Đọc nhẹ đúng chỗ thì từ cần nhấn sẽ nổi lên.
+298|Gần bốn mươi phần trăm yêu cầu hỗ trợ đến từ phần đánh giá nhân viên, và khách bỏ đi chủ yếu nói phần mềm chạy chưa ổn định.
+299|Cô nhận đã chốt ngày quá sớm và báo rủi ro muộn. Lần này kỹ sư tự ước lượng, có dự phòng và báo cáo hằng tháng.
+303|Người nói từng cố chia đều thời gian mỗi ngày cho công việc, con cái, bạn bè và sức khỏe, rồi lúc nào cũng thấy áy náy. Lời khuyên của một người đi trước giúp anh nghĩ khác: sống theo từng mùa, mỗi mùa một ưu tiên, kèm ba nguyên tắc để mùa bận không kéo dài mãi.
+304|Không cần cân bằng mỗi ngày, chỉ cần biết lúc này điều gì quan trọng nhất.
+305|Cân bằng công việc và cuộc sống là cụm từ được nhắc nhiều trong giới nhân sự và trên mạng xã hội, thường kèm hình chiếc cân hai đĩa ngang nhau. Bài nói này không đồng ý với hình ảnh đó. Người nói kể lại lúc vừa có con đầu lòng vừa được thăng chức. Anh nhận ra cố chia đều mọi thứ trong một ngày chỉ khiến mình lúc nào cũng áy náy. Cách khác là sống theo mùa: có mùa ưu tiên sự nghiệp, có mùa ưu tiên gia đình hay sức khỏe. Nhìn cả quãng nhiều năm mới thấy cân bằng. Phần đáng chú ý là ba nguyên tắc ở cuối bài: mùa nào cũng phải có ngày kết thúc, luôn giữ vài thứ không đánh đổi, và nói rõ với người xung quanh. Thiếu ba điều này, sống theo mùa dễ thành cái cớ để làm việc quá sức mãi.
+307|Too + tính từ + to V nghĩa là quá… nên không làm được. Câu đã có nghĩa "không", đừng thêm not.
+309|Thường nghĩa là cố ý. Trong bài, choose on purpose là chủ động chọn, không để mọi thứ trôi đi.
+310|Dùng khi hạ tiêu chuẩn xuống. Ngược lại là raise the bar.
+311|Rất hay dùng ở chỗ làm, nhấn vào kết quả chứ không phải số giờ làm.
+312|Dùng khi nhận thêm việc, thêm trách nhiệm: take on a project, take on more work.
+313|It balances out over time nghĩa là lúc được lúc mất, tính lâu dài thì bù cho nhau. Còn balance là chủ động giữ cân bằng.
+314|Nói thành tiếng cho người khác nghe, không chỉ nghĩ trong đầu. Khi luyện nói theo, bạn cũng đang đọc out loud.
+315|Nghĩa là cho phép mình làm điều cần làm mà không tự trách. Hay gặp trong các bài nói về sức khỏe tinh thần.
+316|too tired to go in (too + tính từ + to V)
+317|Dùng khi quá mệt, quá bận, quá áy náy… nên không làm được việc gì.
+318|she told me… was / he said…
+319|Dùng khi kể lại lời người khác. Động từ thường chuyển về quá khứ, như is thành was.
+321|Dùng khi kể nhiều giai đoạn khác nhau trong đời. Lặp lại mẫu câu này để bài nói có nhịp.
+322|Âm a trong balance, family, happened đọc với miệng mở rộng, nghe ở giữa a và e. Đừng đọc balance thành ba-lăng.
+323|Nhấn vào từ mang ý chính như season và các từ được kể ra. Các từ nhỏ đọc lướt để giữ nhịp.
+327|Mùa bận mà không bao giờ kết thúc thì đó chỉ là một cuộc sống tồi.
+330|Chip nhớ, linh kiện ít ai để ý, đang đắt lên nhanh vì các trung tâm dữ liệu AI mua gần hết hàng. Bài giải thích vì sao, giá điện thoại và laptop năm 2027 được dự báo thế nào, ai lợi ai thiệt, và người dùng, doanh nghiệp nhỏ nên làm gì.
+332|Bộ nhớ trong bài chủ yếu là DRAM, loại chip giữ dữ liệu tạm khi máy chạy, có trong điện thoại, laptop và máy chủ. Từ năm 2025, các trung tâm dữ liệu AI cần rất nhiều DRAM và bộ nhớ băng thông cao. Các hãng vì thế ưu tiên làm hàng cho AI và ký hợp đồng dài hạn. Phần dành cho điện thoại, máy tính ít đi và giá tăng. Ngày 21/12, báo Hàn Quốc đưa tin Samsung và SK hynix tăng chi đầu tư khoảng 60% trong năm 2026. Omdia nâng dự báo tăng giá DRAM năm 2027 từ 31,5% lên 40,9%. IDC dự báo giá bán trung bình điện thoại tăng 16,5% năm 2027 và số máy bán ra dưới một tỷ chiếc. Người trong ngành vẫn lo nếu đầu tư vào AI chậm lại thì chip sẽ thừa.
+333|Thường đi theo cặp: has less to do with A and more to do with B, rất hợp khi phân tích nguyên nhân. Đừng nói relate less with.
+335|Nghĩa là theo kịp nhu cầu, tốc độ, xu hướng hay người khác. Rất hay dùng khi nói về khối lượng công việc.
+336|Cách nói thân mật khi hàng hóa, thời gian, tiền đã có người giữ chỗ. Cũng dùng đùa về người đã có đôi.
+337|Dùng khi tiền hoặc thời gian đã kẹt vào việc gì đó. I'm tied up in meetings nghĩa là đang kẹt họp.
+338|Lấy hình ảnh miếng bánh để nói phần mỗi bên được chia. Muốn giành thêm thị phần thì nói a bigger slice of the pie.
+339|Blunt là nói thẳng, có thể hơi mạnh. To be blunt, ... dùng để mở đầu một nhận xét thẳng thắn.
+340|Nghĩa gốc là xếp hàng, cũng dùng khi nhiều người muốn có cùng một thứ.
+341|Dùng khi giục ai làm sớm một cách lịch sự. Hợp với email công việc.
+342|Đặt cuối câu để nói về lý do ban đầu. Đừng nhầm với firstly khi liệt kê ý.
+343|has less to do with A, and much more to do with B
+344|Dùng khi muốn nói nguyên nhân thật là B, không phải A như nhiều người nghĩ.
+345|What is left over … is…
+346|Dùng khi muốn nhấn vào thông tin đứng sau is.
+347|could / may / most likely / is unlikely to + V
+348|Dùng khi nói về dự báo, những điều chưa chắc sẽ xảy ra. Hay gặp trong tin tức.
+352|Ở Việt Nam, con cái, nhất là con gái, ở với bố mẹ đến khi cưới là nếp quen lâu đời. Vài năm gần đây, báo chí và các khảo sát xã hội cho thấy nhiều người trẻ đi làm ở thành phố lớn dọn ra ở riêng sớm. Nhà nhiều thế hệ ở chung cũng ít dần, nhà chỉ có bố mẹ và con cái nhiều lên. Lý do thường được nêu là tự do, tiện đi làm và muốn tập sống tự lập. Mặt trái là chi phí. Tiền thuê nhà ở Hà Nội và Sài Gòn tăng mạnh, nhiều người thấy tiền sinh hoạt gấp đôi, gấp ba so với khi ở nhà. Căn hộ mini rẻ, nhưng sau vụ cháy ở quận Thanh Xuân năm 2023, nhiều người lo về an toàn cháy nổ. Bài không kết luận ai đúng mà để bạn tự cân nhắc: tự do có đáng với cái giá phải trả không, và cần chuẩn bị gì trước khi ra ở riêng.
+353|Nghĩa là một mình hoặc tự lực. Đổi từ ở giữa theo người: on my own, on her own.
+354|Used to + V là điều trước đây đúng mà nay không còn. Used to đọc liền, nghe như "iu-xtờ".
+355|Nghĩa là dọn đi, ngược lại là move in. Đọc nối v sang out, nghe như "mu-vao".
+356|Dùng khi nhiều người hoặc nhiều thế hệ sống chung một nhà. Cũng dùng cho công ty có đủ mọi dịch vụ ở một chỗ.
+357|Keep + V-ing dùng khi việc cứ tiếp diễn mãi, thường có ý than phiền.

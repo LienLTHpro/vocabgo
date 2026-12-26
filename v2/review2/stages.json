@@ -1,0 +1,858 @@
+{
+ "en": [
+  {
+   "key": "L1-1",
+   "cefr": "A1",
+   "lessons": [
+    "Good Morning, Neighbor | Chào buổi sáng, hàng xóm",
+    "One Coffee, Please | Cho tôi một ly cà phê",
+    "My First Day at Work | Ngày đầu tiên đi làm",
+    "Hanoi in Four Seasons | Hà Nội bốn mùa",
+    "Where Is Gate Twelve? | Cổng mười hai ở đâu?"
+   ]
+  },
+  {
+   "key": "L1-2",
+   "cefr": "A1",
+   "lessons": [
+    "A Day in a Busy Family | Một ngày của một gia đình bận rộn",
+    "What Do You Do? (chant) | Bạn làm nghề gì? (đọc theo nhịp)",
+    "Ten Minutes a Day | Mỗi ngày mười phút",
+    "Is This Your Bag? | Túi này của chị phải không?",
+    "Happy Birthday, Mom | Chúc mừng sinh nhật mẹ"
+   ]
+  },
+  {
+   "key": "L1-3",
+   "cefr": "A1",
+   "lessons": [
+    "At the Fruit Market | Đi chợ mua trái cây",
+    "Taking a Taxi | Đi taxi",
+    "At the Pharmacy | Ra hiệu thuốc",
+    "This Is My Apartment | Căn hộ nhỏ của tôi",
+    "What Do You Do on Sundays? | Chủ nhật bạn thường làm gì?"
+   ]
+  },
+  {
+   "key": "L1-4",
+   "cefr": "A1",
+   "lessons": [
+    "Do You Have This in Blue? | Áo này có màu xanh không?",
+    "A Walk by the Lake | Dạo quanh hồ buổi sáng",
+    "Our Summers Are Getting Hotter | Mùa hè ngày càng nóng",
+    "A Phone in Every Hand | Ai cũng cầm điện thoại",
+    "Football Night on Our Street | Đêm bóng đá trên phố nhà mình"
+   ]
+  },
+  {
+   "key": "L1-5",
+   "cefr": "A1",
+   "lessons": [
+    "She Works, He Plays: A Chant | Đọc theo nhịp: cô ấy làm, anh ấy chơi",
+    "Three Thin Thieves: A Chant | Đọc theo nhịp: ba tên trộm gầy",
+    "My Morning Walk | Hai mươi phút đi bộ buổi sáng",
+    "I Like Small Things | Tôi thích những điều nhỏ bé",
+    "This Is My Team | Đây là nhóm của tôi"
+   ]
+  },
+  {
+   "key": "L1-6",
+   "cefr": "A1",
+   "lessons": [
+    "What Time Is the Meeting? | Mấy giờ họp nhỉ?",
+    "My Laptop Is Very Slow | Máy tính chạy chậm quá",
+    "Lunch With My Colleagues | Đi ăn trưa với đồng nghiệp",
+    "Nice to Meet You | Rất vui được gặp bạn",
+    "My Song for Rainy Days | Bài hát của tôi cho ngày mưa"
+   ]
+  },
+  {
+   "key": "L1-7",
+   "cefr": "A1",
+   "lessons": [
+    "My Ten Quiet Minutes | Mười phút yên tĩnh của tôi",
+    "A Quick Update | Cập nhật nhanh tiến độ",
+    "Let's Catch Up | Gặp nhau trò chuyện nhé",
+    "Sunday Dinner | Bữa tối Chủ nhật",
+    "At the Airport | Ở sân bay"
+   ]
+  },
+  {
+   "key": "L1-8",
+   "cefr": "A1",
+   "lessons": [
+    "Ordering at a Café | Gọi đồ ở quán cà phê",
+    "What a Lovely Day | Một ngày thật đẹp",
+    "Excuse Me, Where Is…? | Xin lỗi, cho hỏi… ở đâu?",
+    "Can I Try This On? | Tôi thử cái này được không?",
+    "Saving a Little Every Day | Tiết kiệm mỗi ngày một chút"
+   ]
+  },
+  {
+   "key": "L2-1",
+   "cefr": "A2",
+   "lessons": [
+    "Why Is Everything More Expensive? | Sao cái gì cũng đắt lên?",
+    "My Mother Talks to an AI | Mẹ tôi trò chuyện với AI",
+    "Do We Really Need Ten Thousand Steps? | Có thật cần đi đủ mười nghìn bước mỗi ngày?",
+    "Saying No to Plastic Bags | Nói không với túi ni lông",
+    "Tet Is Changing | Tết đang thay đổi",
+    "Sorry I'm Late | Xin lỗi, tôi đến muộn"
+   ]
+  },
+  {
+   "key": "L2-2",
+   "cefr": "A2",
+   "lessons": [
+    "My Daily Stand-up | Báo cáo nhanh đầu ngày",
+    "Can We Move the Meeting? | Mình dời cuộc họp được không?",
+    "Asking for a Day Off | Xin nghỉ phép một ngày",
+    "Checking In at the Hotel | Nhận phòng khách sạn",
+    "A Table for Two | Bàn cho hai người",
+    "I Have a Sore Throat | Tôi bị đau họng"
+   ]
+  },
+  {
+   "key": "L2-3",
+   "cefr": "A2",
+   "lessons": [
+    "Opening a Bank Account | Mở tài khoản ngân hàng",
+    "Can I Return This? | Tôi trả lại món này được không?",
+    "How Was Your Weekend? | Cuối tuần vừa rồi thế nào?",
+    "Learning English at Forty | Học tiếng Anh ở tuổi bốn mươi",
+    "The Art of Saying No | Học cách nói không",
+    "The Wrong Umbrella | Cầm nhầm ô"
+   ]
+  },
+  {
+   "key": "L2-4",
+   "cefr": "A2",
+   "lessons": [
+    "We Missed the Train | Chúng ta lỡ tàu rồi",
+    "Yesterday: A Chant | Hôm qua (đọc theo nhịp)",
+    "The Surprise Party | Bữa tiệc bất ngờ",
+    "Grandpa's New Phone | Ông tập dùng điện thoại mới",
+    "The Wrong Email | Gửi nhầm email",
+    "Buying a Train Ticket to Hue | Mua vé tàu đi Huế"
+   ]
+  },
+  {
+   "key": "L2-5",
+   "cefr": "A2",
+   "lessons": [
+    "Looking at an Apartment to Rent | Đi xem căn hộ thuê",
+    "The Party Upstairs | Bữa tiệc tầng trên",
+    "At the Hair Salon | Đi cắt tóc",
+    "Cooking Dinner for Friends | Mời bạn về nhà ăn tối",
+    "Lost on the Metro | Đi nhầm chiều tàu điện",
+    "Joining a Gym | Đăng ký phòng tập"
+   ]
+  },
+  {
+   "key": "L2-6",
+   "cefr": "A2",
+   "lessons": [
+    "The ATM Kept My Card | Cây ATM nuốt mất thẻ",
+    "Why Do Children Have So Much Homework? | Vì sao con có nhiều bài tập về nhà đến thế?",
+    "Why Bees Matter | Vì sao loài ong quan trọng",
+    "Robots in the Restaurant | Robot bưng mâm trong nhà hàng",
+    "Street Food Goes Global | Món ăn đường phố đi khắp thế giới",
+    "Why Everyone Is Playing Pickleball | Vì sao ai cũng chơi pickleball?"
+   ]
+  },
+  {
+   "key": "L2-7",
+   "cefr": "A2",
+   "lessons": [
+    "Paying With a QR Code | Quét mã QR để trả tiền",
+    "Fifteen or Fifty? A Chant | Đọc theo nhịp: mười lăm hay năm mươi",
+    "Rain on the Train: A Chant | Mưa trên chuyến tàu (đọc theo nhịp)",
+    "Why I Cook on Sundays | Vì sao Chủ nhật nào tôi cũng nấu ăn",
+    "My First Trip Alone | Lần đầu đi du lịch một mình",
+    "Small Habits, Big Changes | Việc nhỏ mỗi ngày, đổi thay sau một năm"
+   ]
+  },
+  {
+   "key": "L2-8",
+   "cefr": "A2",
+   "lessons": [
+    "Thank You for Your Help | Cảm ơn anh đã giúp",
+    "Booking a Meeting Room | Đặt phòng họp đón khách",
+    "A Customer Can't Log In | Khách hàng không đăng nhập được",
+    "This Button Doesn't Work | Nút này không chạy",
+    "Welcome to the Team | Chào mừng bạn đến với đội",
+    "Our App in One Minute | Giới thiệu ứng dụng trong một phút"
+   ]
+  },
+  {
+   "key": "L2-9",
+   "cefr": "A2",
+   "lessons": [
+    "Why Do You Want This Job? | Vì sao bạn muốn công việc này?",
+    "First Video Call With a New Partner | Cuộc gọi video đầu tiên với đối tác mới",
+    "Small Talk at an Event | Bắt chuyện ở một sự kiện",
+    "The Movie That Changed My Mind | Bộ phim làm tôi thay đổi suy nghĩ",
+    "A Busy Day, Done Right | Một ngày bận rộn, làm cho đúng",
+    "Presenting a New Feature | Thuyết trình một tính năng mới"
+   ]
+  },
+  {
+   "key": "L2-10",
+   "cefr": "A2",
+   "lessons": [
+    "A Friend Who Listens | Người bạn biết lắng nghe",
+    "What My Daughter Taught Me | Điều con gái dạy tôi",
+    "Lost in Kyoto | Lạc đường ở Kyoto",
+    "My Grandmother's Kitchen | Căn bếp của bà",
+    "The Storm That Brought Us Together | Cơn bão gắn kết chúng tôi",
+    "Showing a Friend Around Hanoi | Dẫn bạn đi thăm Hà Nội",
+    "Returning a Gift | Đổi trả một món quà",
+    "Asking for a Bigger Budget | Xin thêm ngân sách"
+   ]
+  },
+  {
+   "key": "L3-1",
+   "cefr": "B1",
+   "lessons": [
+    "Can a Family Live on Eight Million a Month? | Lương tám triệu có nuôi nổi một gia đình?",
+    "Why Young People Are Marrying Later | Vì sao người trẻ kết hôn muộn hơn",
+    "Will AI Take My Job? | AI có lấy mất việc của tôi không?",
+    "The Truth About Sleep | Sự thật về giấc ngủ",
+    "Hanoi's Air in Winter | Không khí Hà Nội mùa đông",
+    "The Rise of Living Alone | Xu hướng sống một mình"
+   ]
+  },
+  {
+   "key": "L3-2",
+   "cefr": "B1",
+   "lessons": [
+    "How Coffee Took Over Vietnam | Cà phê đã phủ khắp Việt Nam như thế nào",
+    "Buy Now, Pay Later: Convenient or Risky? | Mua trước trả sau: tiện lợi hay rủi ro?",
+    "Kicking Off a New Project | Mở đầu buổi họp khởi động dự án mới",
+    "Presenting Last Month's Numbers | Trình bày số liệu tháng trước",
+    "Introducing the New Leave Request Feature | Giới thiệu tính năng xin nghỉ phép mới",
+    "Feedback That Helps | Góp ý để giúp nhau tiến bộ"
+   ]
+  },
+  {
+   "key": "L3-3",
+   "cefr": "B1",
+   "lessons": [
+    "Tell Me About Yourself | Giới thiệu đôi chút về bản thân",
+    "Following Up After a Meeting | Email tổng kết sau cuộc họp",
+    "Your First Week With Us | Tuần đầu tiên của bạn ở công ty",
+    "Asking for More Time | Xin lùi hạn chót",
+    "Disagreeing Politely | Nói không đồng ý mà vẫn lịch sự",
+    "My Suitcase Didn't Arrive | Vali của tôi không về"
+   ]
+  },
+  {
+   "key": "L3-4",
+   "cefr": "B1",
+   "lessons": [
+    "Talking to the Landlord | Nói chuyện với chủ nhà",
+    "Your Annual Check-up | Khám sức khỏe định kỳ",
+    "The Renovation Next Door | Nhà bên cạnh đang sửa",
+    "A Weekend in Da Lat | Cuối tuần ở Đà Lạt",
+    "Busy Is Not the Same as Productive | Bận rộn không có nghĩa là hiệu quả",
+    "Starting Again After a Long Break | Bắt đầu lại sau một quãng nghỉ dài"
+   ]
+  },
+  {
+   "key": "L3-5",
+   "cefr": "B1",
+   "lessons": [
+    "What My Grandmother Knew About Happiness | Điều bà tôi biết về hạnh phúc",
+    "The Job Offer | Lời mời làm việc",
+    "A Second Chance | Một cơ hội thứ hai",
+    "The Water Is Wide: A Traditional Folk Song | Dòng nước rộng (dân ca)",
+    "The Broken Vase | Chiếc bình vỡ",
+    "Moving Back Home | Dọn về sống với bố mẹ"
+   ]
+  },
+  {
+   "key": "L3-6",
+   "cefr": "B1",
+   "lessons": [
+    "The Missed Deadline | Lỡ hạn bàn giao",
+    "Dinner With His Parents | Bữa tối ra mắt nhà người yêu",
+    "Changing a Flight | Gọi đổi chuyến bay",
+    "At the Dentist | Đi khám răng",
+    "Signing a Rental Contract | Ký hợp đồng thuê nhà",
+    "Buying a New Laptop | Đi mua laptop mới"
+   ]
+  },
+  {
+   "key": "L3-7",
+   "cefr": "B1",
+   "lessons": [
+    "Something's Wrong With My Order | Món ăn bị nhầm rồi",
+    "Signing Up for a Pottery Class | Đăng ký học làm gốm cuối tuần",
+    "Why Do We Dream? | Vì sao chúng ta mơ?",
+    "The Secret Life of Mangroves | Rừng ngập mặn, bức tường xanh ven biển",
+    "Are Extra Classes Worth It? | Học thêm có đáng không?",
+    "The Skincare Boom | Cơn sốt chăm sóc da"
+   ]
+  },
+  {
+   "key": "L3-8",
+   "cefr": "B1",
+   "lessons": [
+    "Can You Trust a Chatbot's Answer? | Chatbot trả lời, tin được đến đâu?",
+    "Running Clubs Are the New Coffee Date | Chạy bộ theo nhóm, kiểu hẹn cà phê mới",
+    "Why Second-Hand Is Cool Again | Vì sao đồ si lại thành mốt?",
+    "Why Vinyl Records Came Back | Vì sao đĩa than trở lại",
+    "Eating Less Meat in Vietnam | Người thành phố bớt ăn thịt",
+    "A Lot of People: A Chant | Bài vè: bao nhiêu là người"
+   ]
+  },
+  {
+   "key": "L3-9",
+   "cefr": "B1",
+   "lessons": [
+    "Turn It Off and On Again: An IT Chant | Tắt đi rồi bật lại, bài vè dân IT",
+    "What Running Taught Me About Patience | Chạy bộ dạy tôi kiên nhẫn",
+    "Why I Stopped Checking My Phone at Night | Vì sao tôi thôi cầm điện thoại mỗi tối",
+    "What My Worst Mistake at Work Taught Me | Bài học từ lỗi tệ nhất trong sự nghiệp",
+    "The Joy of Learning Something Useless | Niềm vui học một thứ chẳng để làm gì",
+    "Handling an Angry Customer Call | Nghe cuộc gọi của khách hàng đang bực"
+   ]
+  },
+  {
+   "key": "L3-10",
+   "cefr": "B1",
+   "lessons": [
+    "When a Task Is Blocked | Khi việc bị tắc",
+    "Demo Day: Showing a New Feature | Buổi giới thiệu tính năng mới",
+    "Introducing Yourself to a Partner Abroad | Email tự giới thiệu với đối tác nước ngoài",
+    "Explaining Overtime Pay | Lương làm thêm giờ tính thế nào?",
+    "Chairing Your First Meeting | Lần đầu chủ trì cuộc họp",
+    "Writing a Good User Story | Viết user story sao cho tốt"
+   ]
+  },
+  {
+   "key": "L3-11",
+   "cefr": "B1",
+   "lessons": [
+    "Using AI at Work: The Ground Rules | Dùng AI trong công việc: ba quy tắc",
+    "Interviewing a Candidate | Lần này mình là người phỏng vấn",
+    "Asking for a Raise | Đề nghị tăng lương"
+   ]
+  },
+  {
+   "key": "L4-1",
+   "cefr": "B2",
+   "lessons": [
+    "Should We Work Fewer Days? | Có nên làm việc ít ngày hơn?",
+    "Why Housing Feels Out of Reach | Vì sao mua nhà ngày càng xa vời",
+    "AI in Hiring: Fair or Biased? | AI tuyển dụng: công bằng hay thiên vị?",
+    "Burnout Is Not a Personal Failure | Kiệt sức không phải lỗi của riêng bạn",
+    "Can Our Cities Cope With Flooding? | Thành phố có chống nổi ngập lụt?",
+    "The Sandwich Generation | Thế hệ bánh mì kẹp"
+   ]
+  },
+  {
+   "key": "L4-2",
+   "cefr": "B2",
+   "lessons": [
+    "Why So Many Families Choose Study Abroad | Vì sao nhiều nhà cho con đi du học",
+    "The Gig Economy on Two Wheels | Kinh tế tự do trên hai bánh xe",
+    "Pitching an Idea to Leadership | Trình bày ý tưởng trước ban lãnh đạo",
+    "From Complaint to Problem Statement | Từ lời phàn nàn đến bản mô tả vấn đề",
+    "Negotiating Scope With a Client | Thương lượng phần việc với khách hàng",
+    "Explaining the New Review Process | Giới thiệu quy trình đánh giá mới"
+   ]
+  },
+  {
+   "key": "L4-3",
+   "cefr": "B2",
+   "lessons": [
+    "Running a Retrospective | Dẫn buổi họp rút kinh nghiệm của nhóm",
+    "A Difficult Conversation | Một cuộc trò chuyện khó",
+    "My Biggest Weakness | Điểm yếu lớn nhất của tôi",
+    "Delivering Bad News by Email | Viết email báo tin xấu",
+    "The Night the Hotel Lost My Booking | Đêm khách sạn làm mất phòng của tôi",
+    "Disputing a Card Charge | Khiếu nại giao dịch thẻ lạ"
+   ]
+  },
+  {
+   "key": "L4-4",
+   "cefr": "B2",
+   "lessons": [
+    "The Courage to Be Ordinary | Dám sống bình thường",
+    "Your Career Is Not a Ladder | Sự nghiệp không phải cái thang",
+    "The Resignation Letter | Lá đơn nghỉ việc",
+    "Goodbye at the Airport | Lời tạm biệt ở sân bay",
+    "The Promotion Nobody Expected | Cái ghế trưởng nhóm bất ngờ",
+    "Selling the Family House | Bán căn nhà của bố mẹ"
+   ]
+  },
+  {
+   "key": "L4-5",
+   "cefr": "B2",
+   "lessons": [
+    "The Interview Panel | Hội đồng phỏng vấn",
+    "The Best Man's Speech | Bài phát biểu của phù rể",
+    "At the Emergency Room | Ở phòng cấp cứu",
+    "Getting Your Deposit Back | Đòi lại tiền cọc nhà thuê",
+    "Renting a Car Abroad | Thuê xe tự lái ở nước ngoài",
+    "The Quiet Revolution in Batteries | Pin rẻ đi, nhiều thứ đổi theo"
+   ]
+  },
+  {
+   "key": "L4-6",
+   "cefr": "B2",
+   "lessons": [
+    "Should Schools Ban Smartphones? | Có nên cấm điện thoại trong trường học?",
+    "The Business of Looking Young | Kiếm tiền từ mong muốn trẻ mãi",
+    "When the Mekong Runs Salty | Khi sông Cửu Long nhiễm mặn",
+    "Deepfakes: When Seeing Is No Longer Believing | Deepfake: thấy tận mắt chưa chắc đã thật",
+    "Can Gaming Be a Real Career? | Chơi game có thành nghề được không?",
+    "Subscription Fatigue | Phát mệt vì đủ thứ phí hằng tháng"
+   ]
+  },
+  {
+   "key": "L4-7",
+   "cefr": "B2",
+   "lessons": [
+    "Can Museums Win Back Young People? | Bảo tàng có kéo được người trẻ quay lại?",
+    "The Hidden Life of a Grain of Rice | Chuyện ít người biết về một hạt gạo",
+    "In Defense of Boredom | Buồn chán cũng có cái hay",
+    "The Myth of Work-Life Balance | Cân bằng công việc và cuộc sống: chuyện không có thật?",
+    "What Travel Teaches That Books Cannot | Điều đi xa dạy mà sách không dạy được",
+    "How Memory Really Works | Trí nhớ thật ra hoạt động thế nào"
+   ]
+  },
+  {
+   "key": "L4-8",
+   "cefr": "B2",
+   "lessons": [
+    "Money Is a Story We Tell Ourselves | Tiền là câu chuyện ta tự kể với mình",
+    "Calming a Key Client After an Outage | Gọi cho khách hàng lớn sau sự cố sập hệ thống",
+    "Presenting a Quarterly Business Review | Trình bày báo cáo quý với đối tác",
+    "Saying No to a Feature Request | Từ chối khéo một đề xuất tính năng",
+    "Onboarding a Remote Hire | Đón nhân viên mới làm từ xa",
+    "Facilitating a Stakeholder Workshop | Dẫn dắt buổi họp lấy yêu cầu"
+   ]
+  },
+  {
+   "key": "L4-9",
+   "cefr": "B2",
+   "lessons": [
+    "Negotiating With a Vendor | Thương lượng với nhà cung cấp",
+    "Writing an Escalation Email | Email báo cáo vấn đề lên cấp trên",
+    "Bringing AI Into the Team's Workflow | Đưa AI vào cách làm việc của nhóm",
+    "Coaching an Underperformer | Giúp một nhân viên đang sa sút"
+   ]
+  },
+  {
+   "key": "L5-1",
+   "cefr": "C1",
+   "lessons": [
+    "Who Owns Your Data When You Leave? | Nghỉ việc rồi, dữ liệu của bạn thuộc về ai?",
+    "The Loneliness Paradox | Nghịch lý cô đơn",
+    "The Hidden Cost of Cheap | Cái giá thật của đồ siêu rẻ",
+    "Defending a Roadmap Under Pressure | Bảo vệ kế hoạch sản phẩm trước ban lãnh đạo"
+   ]
+  },
+  {
+   "key": "L5-2",
+   "cefr": "C1",
+   "lessons": [
+    "Designing Work for an Aging Workforce | Thiết kế lại công việc khi người lao động già đi",
+    "On Changing Your Mind | Về chuyện đổi ý",
+    "What We Owe Our Younger Selves | Ta nợ gì chính mình thời trẻ?",
+    "The Board Meeting | Cuộc họp hội đồng quản trị"
+   ]
+  },
+  {
+   "key": "L5-3",
+   "cefr": "C1",
+   "lessons": [
+    "The Whistleblower | Người lên tiếng",
+    "The Inheritance | Bản di chúc",
+    "Last Night at the Restaurant | Đêm cuối ở nhà hàng",
+    "The Diagnosis | Kết quả chẩn đoán"
+   ]
+  },
+  {
+   "key": "L5-4",
+   "cefr": "C1",
+   "lessons": [
+    "The Race to Read the Brain | Cuộc đua đọc bộ não",
+    "Carbon Offsets: Climate Fix or Clever Excuse? | Tín chỉ carbon: giải pháp khí hậu hay cái cớ khéo léo?",
+    "What Is a Degree Worth Now? | Tấm bằng đại học giờ đáng giá bao nhiêu?",
+    "Who Owns a Style? AI and the Artists | Phong cách vẽ là của ai? AI và giới họa sĩ"
+   ]
+  },
+  {
+   "key": "L5-5",
+   "cefr": "C1",
+   "lessons": [
+    "Inside the Longevity Industry | Bên trong ngành kinh doanh sống lâu",
+    "The Real Cost of Hosting the Games | Cái giá thật của việc đăng cai Thế vận hội",
+    "Attention Is the New Wealth | Sự chú ý là tài sản mới",
+    "What Grief Taught Me About Time | Mất cha, tôi mới hiểu về thời gian"
+   ]
+  },
+  {
+   "key": "L5-6",
+   "cefr": "C1",
+   "lessons": [
+    "Why We Need Strangers | Vì sao ta cần người lạ",
+    "The Second Career | Sự nghiệp thứ hai",
+    "Nature Does Not Hurry | Thiên nhiên không vội",
+    "Renegotiating After a Missed Target | Đàm phán lại khi đối tác hụt chỉ tiêu"
+   ]
+  },
+  {
+   "key": "L5-7",
+   "cefr": "C1",
+   "lessons": [
+    "Launching an HR Platform to Customers | Ra mắt nền tảng nhân sự trước khách hàng",
+    "Managing a Restructuring Honestly | Nói thật khi công ty phải cắt giảm người",
+    "When Two Teams Are at War | Khi hai phòng ban đối đầu nhau",
+    "The Executive Interview | Phỏng vấn vị trí quản lý cấp cao"
+   ]
+  },
+  {
+   "key": "L6-1",
+   "cefr": "C1+",
+   "lessons": [
+    "The Automation of Judgment | Khi máy thay người quyết định",
+    "In Praise of Unfinished Things | Ca ngợi những điều dở dang",
+    "Two Old Friends, One Last Argument | Hai người bạn cũ, trận cãi cuối cùng",
+    "The Final Round | Vòng đàm phán cuối"
+   ]
+  },
+  {
+   "key": "L6-2",
+   "cefr": "C1+",
+   "lessons": [
+    "The Founders | Hai người sáng lập",
+    "The Last Performance | Đêm diễn cuối cùng",
+    "Three Sisters, One Mother | Ba chị em, một người mẹ",
+    "The Slow Death of Deep Reading? | Đọc sâu đang chết dần?"
+   ]
+  },
+  {
+   "key": "L6-3",
+   "cefr": "C1+",
+   "lessons": [
+    "Gene Editing: Where Do We Draw the Line? | Chỉnh sửa gen: giới hạn nằm ở đâu?",
+    "Cities in a Hotter World | Thành phố ngày càng nóng, sống sao đây?",
+    "Universal Basic Income: Utopia or Inevitable? | Phát tiền cho mọi người: viển vông hay sớm muộn cũng đến?",
+    "The Dignity of Craft | Cái đáng quý của nghề thủ công"
+   ]
+  },
+  {
+   "key": "L6-4",
+   "cefr": "C1+",
+   "lessons": [
+    "On Being Wrong in Public | Dám sai trước đám đông",
+    "Silence as a Language | Im lặng cũng là một cách nói",
+    "What Machines Cannot Want | Điều máy móc không biết muốn",
+    "The Crisis Press Conference | Cuộc họp báo giữa khủng hoảng"
+   ]
+  },
+  {
+   "key": "L6-5",
+   "cefr": "C1+",
+   "lessons": [
+    "Merging Two Cultures | Khi hai văn hóa về chung một nhà",
+    "Pitching to Investors | Gọi vốn trước nhà đầu tư",
+    "The Exit Interview That Changed Everything | Buổi nói chuyện trước khi nghỉ việc đã thay đổi tất cả"
+   ]
+  }
+ ],
+ "zh": [
+  {
+   "key": "L1-1",
+   "cefr": "HSK 1",
+   "lessons": [
+    "你好！ | Xin chào!",
+    "谢谢！ | Cảm ơn!",
+    "你叫什么名字？ | Bạn tên là gì?",
+    "我是越南人 | Tôi là người Việt Nam",
+    "一二三 | Một, hai, ba"
+   ]
+  },
+  {
+   "key": "L1-2",
+   "cefr": "HSK 1",
+   "lessons": [
+    "这是什么？ | Đây là gì?",
+    "这个，那个 | Cái này, cái kia",
+    "这个多少钱？ | Cái này bao nhiêu tiền?",
+    "一共一百块 | Tất cả một trăm tệ",
+    "我要这个 | Tôi lấy cái này"
+   ]
+  },
+  {
+   "key": "L1-3",
+   "cefr": "HSK 1",
+   "lessons": [
+    "我要一杯咖啡 | Cho tôi một cốc cà phê",
+    "你想吃什么？ | Bạn muốn ăn gì?",
+    "不要辣椒 | Không cho ớt",
+    "买单！ | Tính tiền!",
+    "洗手间在哪儿？ | Nhà vệ sinh ở đâu?"
+   ]
+  },
+  {
+   "key": "L1-4",
+   "cefr": "HSK 1",
+   "lessons": [
+    "酒店怎么走？ | Đến khách sạn đi thế nào?",
+    "坐几号线？ | Đi tuyến số mấy?",
+    "师傅，去这个酒店 | Bác tài, cho đến khách sạn này",
+    "现在几点？ | Bây giờ là mấy giờ?",
+    "今天星期几？ | Hôm nay thứ mấy?"
+   ]
+  },
+  {
+   "key": "L1-5",
+   "cefr": "HSK 1",
+   "lessons": [
+    "昨天，今天，明天 | Hôm qua, hôm nay, ngày mai",
+    "今天天气真好 | Hôm nay trời đẹp thật",
+    "你家有几口人？ | Nhà bạn có mấy người?",
+    "你多大？ | Bạn bao nhiêu tuổi?",
+    "你做什么工作？ | Bạn làm nghề gì?"
+   ]
+  },
+  {
+   "key": "L1-6",
+   "cefr": "HSK 1",
+   "lessons": [
+    "你在哪儿工作？ | Bạn làm ở đâu?",
+    "我会说一点中文 | Tôi biết nói một chút tiếng Trung",
+    "请说慢一点 | Xin nói chậm một chút",
+    "对不起，我听不懂 | Xin lỗi, tôi nghe không hiểu",
+    "我有预订 | Tôi có đặt phòng"
+   ]
+  },
+  {
+   "key": "L1-7",
+   "cefr": "HSK 1",
+   "lessons": [
+    "可以用手机付钱吗？ | Trả bằng điện thoại được không?",
+    "我买两张票 | Tôi mua hai vé",
+    "苹果怎么卖？ | Táo bán thế nào?",
+    "可以试试吗？ | Thử được không?",
+    "我头疼 | Tôi đau đầu"
+   ]
+  },
+  {
+   "key": "L1-8",
+   "cefr": "HSK 1",
+   "lessons": [
+    "你喜欢什么？ | Bạn thích gì?",
+    "你周末做什么？ | Cuối tuần bạn làm gì?",
+    "喂，你在哪儿？ | A lô, bạn đang ở đâu?",
+    "入口和出口 | Lối vào và lối ra",
+    "一二三，早上好 | Một hai ba, chào buổi sáng"
+   ]
+  },
+  {
+   "key": "L2-1",
+   "cefr": "HSK 2",
+   "lessons": [
+    "坐高铁 | Nhầm toa tàu cao tốc",
+    "这是菜单 | Gọi món ở quán",
+    "周六有空吗？ | Rủ bạn đi cà phê",
+    "帮我拍张照 | Nhờ người lạ chụp ảnh"
+   ]
+  },
+  {
+   "key": "L2-2",
+   "cefr": "HSK 2",
+   "lessons": [
+    "可以试一下吗？ | Thử quần áo",
+    "新邻居 | Hàng xóm mới",
+    "我来晚了 | Đến muộn rồi",
+    "在机场 | Làm thủ tục ở sân bay"
+   ]
+  },
+  {
+   "key": "L2-3",
+   "cefr": "HSK 2",
+   "lessons": [
+    "生日快乐！ | Sinh nhật bất ngờ",
+    "吃火锅 | Ăn lẩu Trùng Khánh",
+    "请问怎么走？ | Hỏi đường đến bảo tàng",
+    "在药店 | Mua thuốc cảm"
+   ]
+  },
+  {
+   "key": "L2-4",
+   "cefr": "HSK 2",
+   "lessons": [
+    "下大雨了 | Mưa to vẫn đi đánh cầu",
+    "第一天上班 | Ngày đầu đi làm",
+    "办理入住 | Nhận phòng khách sạn",
+    "猫在哪儿？ | Dọn nhà với con mèo"
+   ]
+  },
+  {
+   "key": "L2-5",
+   "cefr": "HSK 2",
+   "lessons": [
+    "坐错方向了 | Đi nhầm chiều tàu",
+    "能便宜点儿吗？ | Mặc cả ở chợ",
+    "点外卖 | Đặt đồ ăn về nhà",
+    "去看电影 | Rủ nhau xem phim"
+   ]
+  },
+  {
+   "key": "L2-6",
+   "cefr": "HSK 2",
+   "lessons": [
+    "我想请一天假 | Xin nghỉ một ngày",
+    "过边检 | Trả lời khi nhập cảnh",
+    "开个短会 | Họp nhanh, chốt hai việc",
+    "你太累了 | Dạo này mệt quá"
+   ]
+  },
+  {
+   "key": "L2-7",
+   "cefr": "HSK 2",
+   "lessons": [
+    "走一走 | Vè đi bộ sau bữa tối",
+    "我对花生过敏 | Dặn quán vì bị dị ứng",
+    "没赶上火车 | Lỡ tàu, đổi vé",
+    "我考过了！ | Báo tin vui thi đỗ"
+   ]
+  },
+  {
+   "key": "L2-8",
+   "cefr": "HSK 2",
+   "lessons": [
+    "换一件毛衣 | Áo bị lỗi, đem đổi",
+    "帮我看看电脑 | Nhờ đồng nghiệp sửa máy",
+    "去看医生 | Đau bụng đi khám",
+    "看房子 | Đi xem nhà thuê"
+   ]
+  },
+  {
+   "key": "L2-9",
+   "cefr": "HSK 2",
+   "lessons": [
+    "难受就说出来 | An ủi bạn trượt phỏng vấn",
+    "一封短邮件 | Email xin dời lịch họp",
+    "快过年了 | Tết hai nước"
+   ]
+  },
+  {
+   "key": "L3-1",
+   "cefr": "HSK 3",
+   "lessons": [
+    "大理的那碗面 | Bát mì ở Đại Lý",
+    "开口就不怕了 | Cứ mở miệng là hết sợ",
+    "智能助手写的邮件 | Email do trợ lý AI viết",
+    "城里的灯，老家的星星 | Đèn thành phố, sao ở quê"
+   ]
+  },
+  {
+   "key": "L3-2",
+   "cefr": "HSK 3",
+   "lessons": [
+    "女儿画的我 | Bức tranh con gái vẽ tôi",
+    "第一次看茶 | Lần đầu xem trà",
+    "外婆的红烧肉 | Món thịt kho của bà ngoại",
+    "早上六点的公园 | Công viên lúc sáu giờ sáng"
+   ]
+  },
+  {
+   "key": "L3-3",
+   "cefr": "HSK 3",
+   "lessons": [
+    "一本借了三年的书 | Cuốn sách mượn ba năm",
+    "饼干盒里的钱 | Tiền trong hộp bánh quy",
+    "请你介绍一下自己 | Mời bạn giới thiệu bản thân",
+    "三分钟讲清楚 | Ba phút nói cho rõ"
+   ]
+  },
+  {
+   "key": "L3-4",
+   "cefr": "HSK 3",
+   "lessons": [
+    "关上门再说 | Đóng cửa rồi hãy nói",
+    "三个月没说话 | Ba tháng không nói chuyện",
+    "开夜车的王师傅 | Bác Vương lái taxi đêm",
+    "花店快关门了 | Hàng hoa sắp đóng cửa"
+   ]
+  },
+  {
+   "key": "L3-5",
+   "cefr": "HSK 3",
+   "lessons": [
+    "火车站的雨 | Mưa ở ga tàu",
+    "没有手机的一天 | Một ngày không điện thoại",
+    "二十年后的拉面馆 | Quán mì sau hai mươi năm",
+    "奶奶说：慢慢来 | Bà bảo: cứ từ từ"
+   ]
+  },
+  {
+   "key": "L3-6",
+   "cefr": "HSK 3",
+   "lessons": [
+    "散场以后 | Khi phim đã hết",
+    "爸爸的口琴 | Chiếc kèn harmonica của bố",
+    "腰疼的程序员 | Anh lập trình viên đau lưng",
+    "一条小河的变化 | Con sông nhỏ đổi khác",
+    "两个国家，一个年 | Hai nước, một cái Tết"
+   ]
+  },
+  {
+   "key": "L4-1",
+   "cefr": "HSK 4",
+   "lessons": [
+    "慢下来的一顿早饭 | Một bữa sáng chậm lại",
+    "明天再说的秘密 | Vì sao cứ để mai tính",
+    "机器能替你上班吗？ | Máy có đi làm thay bạn?",
+    "四十岁的新同学 | Học viên mới tuổi bốn mươi"
+   ]
+  },
+  {
+   "key": "L4-2",
+   "cefr": "HSK 4",
+   "lessons": [
+    "你先别给建议 | Khoan khuyên đã",
+    "在家上班的人 | Những người làm việc ở nhà",
+    "价格先放一放 | Giá để lát nữa bàn",
+    "今天必须定下来 | Hôm nay phải chốt"
+   ]
+  },
+  {
+   "key": "L4-3",
+   "cefr": "HSK 4",
+   "lessons": [
+    "我当组长的第一年 | Năm đầu tôi làm trưởng nhóm",
+    "一张单人票 | Một vé cho một người",
+    "凌晨两点的天花板 | Trần nhà lúc hai giờ sáng",
+    "购物车里的帐篷 | Chiếc lều trong giỏ hàng"
+   ]
+  },
+  {
+   "key": "L4-4",
+   "cefr": "HSK 4",
+   "lessons": [
+    "安静的出租车 | Chiếc taxi không tiếng động",
+    "一壶茶的时间 | Khoảng thời gian một ấm trà",
+    "一屋子的旧东西 | Căn phòng đầy đồ cũ",
+    "群里的五个人 | Năm người trong nhóm chat"
+   ]
+  },
+  {
+   "key": "L4-5",
+   "cefr": "HSK 4",
+   "lessons": [
+    "妈妈的药盒 | Hộp thuốc của mẹ",
+    "关门的早餐店 | Quán ăn sáng phải đóng cửa",
+    "一条街的树荫 | Bóng cây trên một con phố",
+    "写给十年后的你 | Gửi bạn của mười năm sau"
+   ]
+  }
+ ]
+}

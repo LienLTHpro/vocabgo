@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-life-09",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "shopping",
+  "title": "Do You Have This in Blue?",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Mua áo sơ mi: hỏi màu, cỡ, phòng thử đồ và giá tiền."
+ },
+ {
+  "id": "a1-talk-03",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "talk",
+  "topic": "philosophy",
+  "title": "I Like Small Things",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Những niềm vui nhỏ trong ngày: ly trà nóng, tin nhắn của mẹ, bài hát hay."
+ },
+ {
+  "id": "a2-life-12",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Lost on the Metro",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đi nhầm chiều tàu điện, hỏi đường nhân viên ga, đổi tuyến và tìm cửa ra đúng."
+ },
+ {
+  "id": "a2-work-12",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "First Video Call With a New Partner",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Cuộc gọi video đầu tiên với đối tác nước ngoài: kiểm tra âm thanh, chào hỏi, chênh lệch múi giờ, hẹn lịch."
+ },
+ {
+  "id": "a2-drama-03",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "drama",
+  "topic": "friendship",
+  "title": "The Surprise Party",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Cả nhóm bí mật chuẩn bị tiệc sinh nhật, suýt bị lộ vì một tin nhắn gửi nhầm."
+ },
+ {
+  "id": "b1-work-15",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "Chairing Your First Meeting",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Lần đầu chủ trì cuộc họp: mở đầu, giữ đúng giờ, mời người ít nói, chốt việc cần làm."
+ },
+ {
+  "id": "b1-news-14",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "sports",
+  "title": "Running Clubs Are the New Coffee Date",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Người trẻ ở thành phố rủ nhau chạy bộ theo nhóm để vừa khỏe vừa kết bạn."
+ },
+ {
+  "id": "b1-talk-04",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "talk",
+  "topic": "sports",
+  "title": "What Running Taught Me About Patience",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Một người chạy marathon đầu tiên ở tuổi 38 kể về sự kiên nhẫn và những ngày muốn bỏ cuộc."
+ },
+ {
+  "id": "b2-news-09",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "science",
+  "title": "The Quiet Revolution in Batteries",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Pin rẻ và tốt hơn thay đổi xe điện, điện mặt trời, điện thoại; giới hạn về nguyên liệu và tái chế."
+ },
+ {
+  "id": "b2-work-10",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "Presenting a Quarterly Business Review",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Trình bày báo cáo quý với đối tác: kết quả, điểm chưa đạt, bài học, kế hoạch quý tới."
+ },
+ {
+  "id": "b2-talk-05",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "travel",
+  "title": "What Travel Teaches That Books Cannot",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Một người kể chuyện lạc đường ở một thị trấn xa lạ và bài học về lòng tốt của người lạ."
+ },
+ {
+  "id": "c1-news-04",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "science",
+  "title": "The Race to Read the Brain",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Giao diện não máy tính: giúp người liệt giao tiếp, nhưng đặt ra câu hỏi về quyền riêng tư của suy nghĩ."
+ },
+ {
+  "id": "c1-work-07",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "interview",
+  "title": "The Executive Interview",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Phỏng vấn vị trí quản lý cấp cao: câu hỏi về thất bại, chiến lược, cách dẫn dắt khi khủng hoảng."
+ },
+ {
+  "id": "c2-news-02",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "news",
+  "topic": "culture_arts",
+  "title": "The Slow Death of Deep Reading?",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Đọc trên màn hình làm thay đổi khả năng đọc sâu; nghiên cứu nói gì, và vì sao điều đó quan trọng với xã hội."
+ },
+ {
+  "id": "c2-talk-04",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "talk",
+  "topic": "culture_arts",
+  "title": "Silence as a Language",
+  "target_length_sec": 365,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Im lặng mang nghĩa khác nhau giữa các nền văn hóa; hiểu im lặng trong họp hành, gia đình, tình bạn."
+ }
+]

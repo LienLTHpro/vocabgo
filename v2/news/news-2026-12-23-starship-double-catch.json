@@ -1,0 +1,459 @@
+{
+ "id": "news-2026-12-23-starship-double-catch",
+ "kind": "news",
+ "date": "2026-12-23",
+ "level": "L5",
+ "cefr": "C1",
+ "strand": "news",
+ "topic": "science",
+ "title": "Caught Twice: Why Reusable Rockets Matter",
+ "title_vi": "Hai lần bắt gọn: vì sao tên lửa tái sử dụng quan trọng",
+ "headline_vi": "SpaceX lần đầu bắt gọn cả tầng đẩy lẫn tàu Starship, mở đường cho tên lửa tái sử dụng hoàn toàn",
+ "sapo_vi": "Trong chuyến bay thử thứ 16, tầng đẩy Super Heavy bay về và được cánh tay tháp phóng ở Texas bắt gọn chỉ sau hơn sáu phút, còn tàu Starship bay 14 vòng quanh Trái Đất rồi cũng được bắt lại vào ngày hôm sau. Đây là lần đầu mọi phần chính của một hệ thống phóng lên quỹ đạo được thu hồi, bước quan trọng để giảm chi phí bay vào vũ trụ và đưa người trở lại Mặt Trăng.",
+ "sapo_en": "For the first time, SpaceX has caught both parts of its giant Starship rocket with the arms of its launch tower, the booster just minutes after liftoff and the ship a day later after circling Earth. It is the first time every major part of an orbital rocket has come back in one piece, a big step toward cheaper space travel and a return to the Moon.",
+ "summary_vi": "Bài kể lại chuyến bay thử thứ 16 của Starship, giải thích vì sao bắt lại tên lửa là chuyện lớn, những bước tiếp theo tới Mặt Trăng, và bài học thử, sai, sửa mà người làm sản phẩm nào cũng nhận ra.",
+ "message_vi": "Thất bại lần trước, chỉnh một chi tiết, lần sau có thể làm nên lịch sử.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "m"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "A catch nobody had seen before",
+   "title_vi": "Cú bắt chưa từng có",
+   "sentences": [
+    {
+     "en": "Imagine flying from Hanoi to Tokyo, and then throwing the plane away as soon as everyone has gotten off.",
+     "vi": "Thử tưởng tượng bay từ Hà Nội sang Tokyo, rồi vứt luôn chiếc máy bay ngay khi hành khách vừa xuống hết.",
+     "speaker": "N"
+    },
+    {
+     "en": "It sounds ridiculous, but for most of the space age, that is more or less how rockets have worked.",
+     "vi": "Nghe thật vô lý, nhưng trong phần lớn thời đại vũ trụ, tên lửa gần như vẫn vận hành theo cách đó.",
+     "speaker": "N"
+    },
+    {
+     "en": "This week, that picture changed in a very visible way, on a launch pad in southern Texas.",
+     "vi": "Tuần này, bức tranh ấy đã thay đổi theo một cách rất rõ ràng, trên một bệ phóng ở miền nam bang Texas.",
+     "speaker": "N"
+    },
+    {
+     "en": "SpaceX caught both parts of its huge Starship rocket with the giant mechanical arms of its launch tower.",
+     "vi": "SpaceX đã dùng cặp cánh tay cơ khí khổng lồ của tháp phóng để bắt lại cả hai phần của tên lửa Starship.",
+     "speaker": "N"
+    },
+    {
+     "en": "First the booster came back, and then, a day later, the ship itself returned from orbit and was caught too.",
+     "vi": "Đầu tiên là tầng đẩy bay về, rồi một ngày sau, chính con tàu từ quỹ đạo quay lại và cũng được bắt gọn.",
+     "speaker": "N"
+    },
+    {
+     "en": "According to the company, it is the first time every major part of an orbital launch system has been recovered.",
+     "vi": "Theo công ty, đây là lần đầu tiên mọi bộ phận chính của một hệ thống phóng lên quỹ đạo đều được thu hồi.",
+     "speaker": "N"
+    },
+    {
+     "en": "People in the industry have been calling it the first double catch, and it has been a long time coming.",
+     "vi": "Giới trong ngành gọi đây là cú bắt kép đầu tiên, và để có được nó đã phải chờ rất lâu.",
+     "speaker": "N"
+    },
+    {
+     "en": "So what exactly happened, and why are engineers and space fans getting so excited about it?",
+     "vi": "Vậy chính xác điều gì đã xảy ra, và vì sao giới kỹ sư lẫn người mê vũ trụ lại hào hứng đến thế?",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Twenty two hours, two catches",
+   "title_vi": "Hai mươi hai giờ, hai lần bắt",
+   "sentences": [
+    {
+     "en": "Starship is roughly as tall as a forty story building, and this was its sixteenth test flight.",
+     "vi": "Starship cao xấp xỉ một tòa nhà bốn mươi tầng, và đây là chuyến bay thử thứ mười sáu của nó.",
+     "speaker": "N"
+    },
+    {
+     "en": "A launch attempt on Sunday was called off after fuel leaked from equipment on the ground.",
+     "vi": "Lần phóng hôm Chủ nhật bị hủy sau khi nhiên liệu rò rỉ từ thiết bị dưới mặt đất.",
+     "speaker": "N"
+    },
+    {
+     "en": "On Monday, the rocket finally lifted off, and the first stage, called the booster, separated and turned back toward Texas.",
+     "vi": "Sang thứ Hai, tên lửa cuối cùng cũng cất cánh, tầng thứ nhất, gọi là tầng đẩy, tách ra và quay đầu về Texas.",
+     "speaker": "N"
+    },
+    {
+     "en": "On the way home, it was flying at nearly the speed of sound before slowing down for the catch.",
+     "vi": "Trên đường về, nó bay với tốc độ gần bằng tốc độ âm thanh trước khi giảm tốc để được bắt.",
+     "speaker": "N"
+    },
+    {
+     "en": "Just over six minutes after liftoff, the tower's arms closed around it and held it in place.",
+     "vi": "Chỉ hơn sáu phút sau khi cất cánh, cánh tay của tháp phóng khép lại quanh nó và giữ chặt.",
+     "speaker": "N"
+    },
+    {
+     "en": "Meanwhile, the ship carried on into orbit and released twenty four new satellites for the company's internet service.",
+     "vi": "Trong lúc đó, con tàu tiếp tục bay lên quỹ đạo và thả hai mươi bốn vệ tinh mới cho dịch vụ internet của công ty.",
+     "speaker": "N"
+    },
+    {
+     "en": "Three of those satellites carried cameras, so engineers could check the ship's heat shield before it came back.",
+     "vi": "Ba trong số đó mang theo camera để kỹ sư kiểm tra tấm chắn nhiệt của con tàu trước khi nó quay về.",
+     "speaker": "N"
+    },
+    {
+     "en": "After that, the ship circled Earth fourteen times, spending more than twenty two hours up in space.",
+     "vi": "Sau đó con tàu bay mười bốn vòng quanh Trái Đất, ở ngoài không gian hơn hai mươi hai giờ.",
+     "speaker": "N"
+    },
+    {
+     "en": "On Tuesday, it came down through the atmosphere, slowed itself, and was caught by the same tower.",
+     "vi": "Đến thứ Ba, nó lao xuống xuyên qua bầu khí quyển, tự giảm tốc và được chính tháp phóng ấy bắt gọn.",
+     "speaker": "N"
+    },
+    {
+     "en": "It sounds simple when you say it quickly, but every step has to go right for the whole thing to work.",
+     "vi": "Kể nhanh thì nghe đơn giản, nhưng mọi bước đều phải trơn tru thì cả quá trình mới thành công.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Why catching rockets matters",
+   "title_vi": "Vì sao bắt lại tên lửa lại quan trọng",
+   "sentences": [
+    {
+     "en": "The reason all this matters comes down to money, because building a new rocket for every launch is extremely expensive.",
+     "vi": "Lý do mọi chuyện này quan trọng suy cho cùng là tiền, vì đóng một tên lửa mới cho mỗi lần phóng cực kỳ tốn kém.",
+     "speaker": "N"
+    },
+    {
+     "en": "If you can land a rocket, refuel it, and fly it again, the cost of each trip can drop dramatically.",
+     "vi": "Nếu hạ cánh được tên lửa, nạp lại nhiên liệu rồi bay tiếp, chi phí mỗi chuyến có thể giảm mạnh.",
+     "speaker": "N"
+    },
+    {
+     "en": "SpaceX already reuses the boosters of its smaller rockets, which is one reason it now launches so often.",
+     "vi": "SpaceX vốn đã tái sử dụng tầng đẩy của các tên lửa nhỏ hơn, đó là một lý do khiến họ phóng thường xuyên như hiện nay.",
+     "speaker": "N"
+    },
+    {
+     "en": "With Starship, the goal is to reuse the whole vehicle, top and bottom, in a way that feels closer to an airline.",
+     "vi": "Với Starship, mục tiêu là tái sử dụng toàn bộ phương tiện, cả phần trên lẫn phần dưới, theo cách gần giống một hãng hàng không.",
+     "speaker": "N"
+    },
+    {
+     "en": "Elon Musk, who runs the company, wrote that reusability is the key breakthrough needed for humans to live on other planets.",
+     "vi": "Elon Musk, người điều hành công ty, viết rằng khả năng tái sử dụng là đột phá then chốt để con người sống được trên hành tinh khác.",
+     "speaker": "N"
+    },
+    {
+     "en": "You do not have to share that dream to see the practical side of cheaper and more frequent launches.",
+     "vi": "Bạn không cần chung giấc mơ đó vẫn thấy được mặt thực tế của việc phóng rẻ hơn và thường xuyên hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "More launches can mean more satellites for weather forecasts, navigation, and internet access in remote places.",
+     "vi": "Phóng nhiều hơn có thể đồng nghĩa với nhiều vệ tinh hơn cho dự báo thời tiết, định vị và internet ở vùng xa xôi.",
+     "speaker": "N"
+    },
+    {
+     "en": "They can also make space research more affordable for universities and smaller countries that could never pay old prices.",
+     "vi": "Nó cũng có thể giúp các trường đại học và những nước nhỏ hơn, vốn không kham nổi mức giá cũ, làm nghiên cứu không gian với chi phí vừa phải hơn.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "Learning from the last flight",
+   "title_vi": "Học từ chuyến bay trước",
+   "sentences": [
+    {
+     "en": "What makes this result even more interesting, at least for engineers, is what went wrong just one month earlier.",
+     "vi": "Ít nhất với giới kỹ sư, điều khiến kết quả này thú vị hơn nữa là chuyện trục trặc xảy ra chỉ một tháng trước đó.",
+     "speaker": "N"
+    },
+    {
+     "en": "On the fifteenth flight in November, SpaceX caught the ship for the first time, but lost the booster.",
+     "vi": "Ở chuyến bay thứ mười lăm hồi tháng Mười Một, SpaceX lần đầu bắt được con tàu nhưng lại mất tầng đẩy.",
+     "speaker": "N"
+    },
+    {
+     "en": "It ran low on fuel on the way back, so its computer aborted the landing and sent it out over the Gulf of Mexico.",
+     "vi": "Trên đường về, nó cạn nhiên liệu nên máy tính hủy lệnh hạ cánh và đưa nó ra vịnh Mexico.",
+     "speaker": "N"
+    },
+    {
+     "en": "This time, the engineers simply kept more fuel in reserve for the booster's return, and it worked.",
+     "vi": "Lần này, các kỹ sư chỉ đơn giản giữ lại nhiều nhiên liệu dự phòng hơn cho tầng đẩy bay về, và cách đó đã hiệu quả.",
+     "speaker": "N"
+    },
+    {
+     "en": "The head of NASA, Jared Isaacman, watched the launch in person and praised what he called undeniable progress.",
+     "vi": "Người đứng đầu NASA, Jared Isaacman, có mặt xem trực tiếp và khen ngợi điều ông gọi là tiến bộ không thể phủ nhận.",
+     "speaker": "N"
+    },
+    {
+     "en": "NASA cares a lot, because a special version of Starship is meant to carry astronauts down to the surface of the Moon.",
+     "vi": "NASA rất quan tâm, vì một phiên bản đặc biệt của Starship sẽ đưa phi hành gia xuống bề mặt Mặt Trăng.",
+     "speaker": "N"
+    },
+    {
+     "en": "The next Starship flight may launch from Florida, perhaps around the end of January, if everything goes to plan.",
+     "vi": "Chuyến bay tiếp theo của Starship có thể phóng từ Florida, có lẽ vào khoảng cuối tháng Một, nếu mọi việc suôn sẻ.",
+     "speaker": "N"
+    },
+    {
+     "en": "Next summer, astronauts are expected to practice docking with Moon landers in orbit, with a landing possible as soon as 2028.",
+     "vi": "Mùa hè năm sau, phi hành gia dự kiến tập ghép nối với tàu đổ bộ Mặt Trăng trên quỹ đạo, và cuộc đổ bộ có thể diễn ra sớm nhất vào năm 2028.",
+     "speaker": "N"
+    },
+    {
+     "en": "Nobody has walked on the Moon since 1972, so for many people, this would be a truly historic moment.",
+     "vi": "Chưa ai đặt chân lên Mặt Trăng kể từ năm 1972, nên với nhiều người, đó sẽ là khoảnh khắc thực sự lịch sử.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "Cheering, with a little caution",
+   "title_vi": "Hoan nghênh, nhưng vẫn thận trọng",
+   "sentences": [
+    {
+     "en": "Not everyone sees this as a finished success, and it is worth keeping both sides of the story in mind.",
+     "vi": "Không phải ai cũng coi đây là thành công trọn vẹn, và nên nhìn cả hai mặt của câu chuyện.",
+     "speaker": "N"
+    },
+    {
+     "en": "Supporters say the double catch proves that a fully reusable rocket is no longer just science fiction.",
+     "vi": "Người ủng hộ nói cú bắt kép chứng minh tên lửa tái sử dụng hoàn toàn không còn là chuyện khoa học viễn tưởng.",
+     "speaker": "N"
+    },
+    {
+     "en": "More cautious voices point out that one good flight is very different from a safe, reliable routine.",
+     "vi": "Những ý kiến thận trọng hơn chỉ ra rằng một chuyến bay tốt khác rất xa một quy trình an toàn, ổn định.",
+     "speaker": "N"
+    },
+    {
+     "en": "The ship still has to show it can fly again and again, and eventually carry people without serious risk.",
+     "vi": "Con tàu vẫn phải chứng minh nó bay được nhiều lần, và rốt cuộc chở được người mà không gặp rủi ro nghiêm trọng.",
+     "speaker": "N"
+    },
+    {
+     "en": "Gene Kranz, a famous flight director from the Apollo years, joked that he wished he were about eighty years younger to join the team.",
+     "vi": "Gene Kranz, giám đốc bay nổi tiếng thời Apollo, đùa rằng ông ước mình trẻ lại chừng tám mươi tuổi để được vào đội.",
+     "speaker": "N"
+    },
+    {
+     "en": "For those of us who build products here on the ground, there is a familiar lesson in this story.",
+     "vi": "Với những người làm sản phẩm dưới mặt đất như chúng ta, câu chuyện này có một bài học rất quen thuộc.",
+     "speaker": "N"
+    },
+    {
+     "en": "You test early, you accept that some tests will fail, and you fix one thing at a time until it works.",
+     "vi": "Thử sớm, chấp nhận có lần sẽ hỏng, và sửa từng thứ một cho đến khi chạy được.",
+     "speaker": "N"
+    },
+    {
+     "en": "So, thinking about your own work, what project would you happily test, break, and try again, if failure were not so scary?",
+     "vi": "Vậy nghĩ về công việc của mình, bạn sẵn lòng đem dự án nào ra thử, làm hỏng rồi làm lại, nếu thất bại không đáng sợ đến thế?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "more or less",
+   "ipa": "/mɔːr ɔːr lɛs/",
+   "vi": "gần như, đại khái",
+   "note": "Dùng khi muốn nói gần đúng mà không khẳng định tuyệt đối. Đặt giữa câu hoặc cuối câu đều được.",
+   "example": "The report is more or less finished, I just need to check the numbers.",
+   "example_vi": "Báo cáo gần như xong rồi, tôi chỉ cần kiểm lại số liệu."
+  },
+  {
+   "w": "a long time coming",
+   "ipa": "/ə lɔːŋ taɪm ˈkʌmɪŋ/",
+   "vi": "phải chờ đợi rất lâu mới có",
+   "note": "Dùng khi một điều tốt cuối cùng cũng đến sau thời gian dài cố gắng, thường kèm ý mừng.",
+   "example": "Your promotion was a long time coming, congratulations!",
+   "example_vi": "Lần thăng chức này bạn chờ lâu lắm rồi, chúc mừng nhé!"
+  },
+  {
+   "w": "called off",
+   "ipa": "/kɔːld ɔːf/",
+   "vi": "bị hủy",
+   "note": "Call off là hủy một sự kiện đã lên lịch, như cuộc họp, chuyến đi, buổi phóng. Thân mật hơn cancel.",
+   "example": "The outdoor team event was called off because of the rain.",
+   "example_vi": "Buổi hoạt động nhóm ngoài trời bị hủy vì mưa."
+  },
+  {
+   "w": "held it in place",
+   "ipa": "/hɛld ɪt ɪn pleɪs/",
+   "vi": "giữ chặt tại chỗ",
+   "note": "Hold something in place là giữ cố định không cho xê dịch. Lưu ý held là quá khứ của hold.",
+   "example": "Use a clip to hold the cable in place.",
+   "example_vi": "Dùng kẹp để giữ cố định dây cáp."
+  },
+  {
+   "w": "comes down to",
+   "ipa": "/kʌmz daʊn tuː/",
+   "vi": "suy cho cùng là, quy về",
+   "note": "A comes down to B nghĩa là yếu tố quyết định của A là B. Rất hay dùng khi chốt lại một cuộc thảo luận.",
+   "example": "In the end, it comes down to what our users really need.",
+   "example_vi": "Suy cho cùng, mọi chuyện quy về việc người dùng thật sự cần gì."
+  },
+  {
+   "w": "in reserve",
+   "ipa": "/ɪn rɪˈzɝːv/",
+   "vi": "dự phòng, để dành",
+   "note": "Keep something in reserve là giữ lại phòng khi cần. Dùng cho tiền, thời gian, nhân lực.",
+   "example": "Let's keep two days in reserve in case testing takes longer.",
+   "example_vi": "Hãy để dành hai ngày dự phòng phòng khi kiểm thử lâu hơn."
+  },
+  {
+   "w": "goes to plan",
+   "ipa": "/ɡoʊz tə plæn/",
+   "vi": "diễn ra đúng kế hoạch",
+   "note": "Thường dùng trong cụm if everything goes to plan. Người Anh cũng nói goes according to plan.",
+   "example": "If everything goes to plan, we'll launch the app in March.",
+   "example_vi": "Nếu mọi việc đúng kế hoạch, chúng ta sẽ ra mắt ứng dụng vào tháng Ba."
+  },
+  {
+   "w": "point out",
+   "ipa": "/pɔɪnt aʊt/",
+   "vi": "chỉ ra",
+   "note": "Point out that + mệnh đề, để nêu một điểm người khác có thể bỏ sót. Lịch sự hơn say you are wrong.",
+   "example": "She pointed out that the deadline falls on a public holiday.",
+   "example_vi": "Cô ấy chỉ ra rằng hạn chót rơi đúng ngày nghỉ lễ."
+  },
+  {
+   "w": "keeping both sides of the story in mind",
+   "ipa": "/ˈkiːpɪŋ boʊθ saɪdz əv ðə ˈstɔːri ɪn maɪnd/",
+   "vi": "nhìn cả hai mặt của câu chuyện",
+   "note": "Keep something in mind là ghi nhớ để cân nhắc. Cả cụm rất hợp khi muốn nhắc nhóm nhìn vấn đề công bằng.",
+   "example": "Before we decide, let's try keeping both sides of the story in mind.",
+   "example_vi": "Trước khi quyết, mình thử cân nhắc cả hai phía nhé."
+  },
+  {
+   "w": "one thing at a time",
+   "ipa": "/wʌn θɪŋ æt ə taɪm/",
+   "vi": "từng việc một",
+   "note": "Câu khuyên quen thuộc khi khối lượng việc lớn. Có thể nói Let's take it one thing at a time.",
+   "example": "There are many bugs, so let's fix them one thing at a time.",
+   "example_vi": "Lỗi thì nhiều, nên mình sửa từng cái một."
+  }
+ ],
+ "explainer_vi": "Starship là hệ thống tên lửa lớn nhất của SpaceX, gồm tầng đẩy Super Heavy ở dưới và tàu Starship ở trên. Thay vì để tên lửa rơi xuống biển, SpaceX cho chúng bay về và dùng hai cánh tay cơ khí trên tháp phóng, hay được gọi vui là đôi đũa, kẹp lại giữa không trung. Năm 2024 và 2025 họ mới bắt được tầng đẩy. Tháng 11/2026, chuyến bay thứ 15 bắt được tàu nhưng mất tầng đẩy vì thiếu nhiên liệu. Ở chuyến thứ 16, tầng đẩy được bắt ngày 21/12 và tàu ngày 22/12 theo giờ Mỹ, tức sáng 23/12 giờ Việt Nam. Ý nghĩa lớn nhất là chi phí: tên lửa dùng lại được như máy bay thì mỗi lần phóng rẻ hơn nhiều. NASA cũng cần Starship cho chương trình Artemis đưa người trở lại Mặt Trăng.",
+ "grammar_points": [
+  {
+   "pattern": "Câu chẻ với what: What makes this ... is ...",
+   "vi": "Mệnh đề what làm chủ ngữ để dồn trọng tâm vào phần sau is, rất hợp khi kể chuyện hoặc thuyết trình.",
+   "example": "What makes this result even more interesting, at least for engineers, is what went wrong just one month earlier."
+  },
+  {
+   "pattern": "Present perfect bị động: has been recovered",
+   "vi": "Nhấn vào kết quả đến hiện tại, không cần nói ai làm. Hay gặp trong tin tức về kỷ lục, lần đầu tiên.",
+   "example": "According to the company, it is the first time every major part of an orbital launch system has been recovered."
+  },
+  {
+   "pattern": "Câu điều kiện với if + quá khứ: if failure were not so scary",
+   "vi": "Câu điều kiện loại 2, dùng were cho mọi ngôi trong văn trang trọng, để nói về tình huống giả định.",
+   "example": "So, thinking about your own work, what project would you happily test, break, and try again, if failure were not so scary?"
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P19",
+   "words": [
+    "forty story",
+    "sixteenth",
+    "twenty four",
+    "fourteen times"
+   ],
+   "note_vi": "Phân biệt FORty với fourTEEN, SIXteenth nhấn TEENTH khi đứng một mình. Số đếm có -teen nhấn ở cuối, số tròn chục nhấn ở đầu."
+  },
+  {
+   "unit_id": "P26",
+   "words": [
+    "So what exactly happened",
+    "Meanwhile"
+   ],
+   "note_vi": "Câu hỏi dẫn chuyện nên hạ giọng cuối câu như người kể chuyện. Từ nối Meanwhile tách thành một cụm, ngừng nhẹ sau đó."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "What made this Starship flight historic?",
+   "options": [
+    "It landed on the Moon",
+    "Both the booster and the ship were caught by the tower",
+    "It carried astronauts",
+    "It was the first launch from Florida"
+   ],
+   "answer": 1,
+   "explain_vi": "Lần đầu cả tầng đẩy và tàu đều được tháp phóng bắt lại, tức mọi phần chính đều được thu hồi."
+  },
+  {
+   "q": "What went wrong on the previous flight in November?",
+   "options": [
+    "The ship exploded on the pad",
+    "The booster ran low on fuel and was lost",
+    "The satellites failed",
+    "The tower broke"
+   ],
+   "answer": 1,
+   "explain_vi": "Tầng đẩy thiếu nhiên liệu trên đường về nên phải hủy hạ cánh và rơi ra vịnh Mexico."
+  },
+  {
+   "q": "Why does reusing rockets matter so much?",
+   "options": [
+    "It makes rockets faster",
+    "It can make each launch much cheaper",
+    "It is required by law",
+    "It looks good on TV"
+   ],
+   "answer": 1,
+   "explain_vi": "Dùng lại tên lửa giúp chi phí mỗi chuyến giảm mạnh, giống như hãng bay không vứt máy bay sau mỗi chuyến."
+  },
+  {
+   "q": "What point do more cautious voices make?",
+   "options": [
+    "Rockets should never be reused",
+    "One good flight is not the same as a safe routine",
+    "NASA should stop working with SpaceX",
+    "The Moon is not important"
+   ],
+   "answer": 1,
+   "explain_vi": "Họ nhắc rằng một chuyến bay tốt chưa phải là quy trình an toàn, ổn định, nhất là khi chở người."
+  }
+ ],
+ "retell_prompt": "In about one minute, explain what happened on Starship's sixteenth flight, why catching rockets can make space travel cheaper, what was fixed after the November flight, and what lesson you take from it for your own work.",
+ "source_notes": "Chuyến bay thử thứ 16 của Starship (cao khoảng 40 tầng) phóng từ Starbase, Texas thứ Hai 21/12/2026 giờ Mỹ; lần phóng Chủ nhật bị hủy do rò nhiên liệu từ thiết bị mặt đất; tầng đẩy bay về và được cánh tay tháp bắt; tàu bay hơn 22 giờ, 14 vòng quanh Trái Đất, được bắt thứ Ba 22/12; first double catch, lần đầu mọi bộ phận chính của hệ thống phóng lên quỹ đạo được thu hồi; Isaacman: undeniable progress; Gene Kranz, 93 tuổi, ước trẻ lại khoảng 80 tuổi để vào đội; chuyến tiếp theo có thể phóng từ Florida khoảng cuối tháng 1; Artemis III mùa hè năm sau tập ghép nối trên quỹ đạo, đổ bộ Mặt Trăng sớm nhất 2028; lần đi bộ trên Mặt Trăng cuối cùng là Apollo 17 năm 1972 (AP qua ABC7 News 22/12/2026: https://abc7news.com/post/spacex-scores-first-double-catch-starship-elon-musks-drive-full-rocket-reusability/20188473/ ; AP qua ABC11 21 đến 22/12/2026: https://abc11.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/). Tầng đẩy được bắt hơn sáu phút sau khi cất cánh; thả 24 vệ tinh Starlink thế hệ mới, 3 vệ tinh có camera kiểm tra tấm chắn nhiệt; chuyến 15 tháng 11 bắt được tàu, tầng đẩy thiếu nhiên liệu nên hủy hạ cánh, rơi ra vịnh Mexico; chuyến 16 tăng nhiên liệu dự phòng cho tầng đẩy; Musk: reusability is the fundamental breakthrough needed to make life multiplanetary (Fox Weather 22/12/2026: https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster). Ý SpaceX đã tái sử dụng tầng đẩy tên lửa nhỏ (Falcon 9) là kiến thức phổ thông. Ví dụ Hà Nội đi Tokyo là minh họa.",
+ "sources": [
+  {
+   "title": "SpaceX scores its first double catch of Starship in Musk's drive for full rocket reusability (AP via ABC7 News, 22/12/2026)",
+   "url": "https://abc7news.com/post/spacex-scores-first-double-catch-starship-elon-musks-drive-full-rocket-reusability/20188473/"
+  },
+  {
+   "title": "SpaceX makes history with first-ever double catch of Starship and Super Heavy booster (Fox Weather, 22/12/2026)",
+   "url": "https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster"
+  },
+  {
+   "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time (AP via ABC11, 21/12/2026)",
+   "url": "https://abc11.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/"
+  }
+ ],
+ "originality": "original",
+ "img_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\">\n<defs>\n <filter id=\"ink\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter>\n <filter id=\"wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter>\n</defs>\n<rect width=\"640\" height=\"360\" fill=\"#FBF8F1\"/>\n<g filter=\"url(#wash)\" opacity=\".55\">\n <ellipse cx=\"320\" cy=\"324\" rx=\"290\" ry=\"20\" fill=\"#D9CBB0\"/>\n <path d=\"M150 60 h44 v240 h-44z\" fill=\"#D9CBB0\"/>\n <path d=\"M232 92 q16-30 32 0 v150 h-32z\" fill=\"#8FB3C9\"/>\n <circle cx=\"540\" cy=\"80\" r=\"44\" fill=\"#F2D48A\"/>\n <path d=\"M420 250 q30-26 60 0 v50 h-60z\" fill=\"#D98C7A\"/>\n <path d=\"M500 250 q26-22 52 0 v50 h-52z\" fill=\"#B7C99A\"/>\n</g>\n<g filter=\"url(#ink)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n <path d=\"M40 302 Q320 294 600 304\" stroke-width=\"2.4\"/>\n <!-- tower -->\n <path d=\"M150 302 V60 M194 302 V60 M150 60 h44\" stroke-width=\"3\"/>\n <path d=\"M150 90 l44 30 M194 90 l-44 30 M150 150 l44 30 M194 150 l-44 30 M150 210 l44 30 M194 210 l-44 30 M150 260 l44 30 M194 260 l-44 30\" stroke-width=\"1.6\"/>\n <!-- chopstick arms -->\n <path d=\"M194 120 h66 l14 8 M194 136 h66 l14 -8\" stroke-width=\"2.6\"/>\n <!-- rocket being caught -->\n <path d=\"M232 242 V96 q16-34 32 0 V242\" stroke-width=\"2.8\"/>\n <path d=\"M232 242 l-12 18 h56 l-12 -18\" stroke-width=\"2.4\"/>\n <path d=\"M236 160 h24 M236 200 h24\" stroke-width=\"1.5\"/>\n <path d=\"M238 264 q4 14 0 24 M258 264 q-4 14 0 24 M248 264 v30\" stroke-width=\"1.8\" opacity=\".7\"/>\n <!-- earth curve and orbit -->\n <path d=\"M420 120 q60 -40 140 -10\" stroke-width=\"1.6\" opacity=\".6\" stroke-dasharray=\"6 8\"/>\n <path d=\"M560 108 l10 -6 l-2 12z\" stroke-width=\"1.8\"/>\n <!-- watchers -->\n <circle cx=\"450\" cy=\"218\" r=\"17\" stroke-width=\"2.6\"/>\n <path d=\"M442 215 q3 -3 6 0 M454 215 q3 -3 6 0 M444 226 q6 7 12 0\" stroke-width=\"1.6\"/>\n <path d=\"M436 206 q14 -18 30 0\" stroke-width=\"2\"/>\n <path d=\"M450 235 v13 M420 252 q30-26 60 0 v48 M424 252 v48\" stroke-width=\"2.6\"/>\n <path d=\"M476 258 q20 -40 10 -70 M482 186 l-6 -10 M486 186 l4 -10\" stroke-width=\"2.2\"/>\n <circle cx=\"526\" cy=\"222\" r=\"16\" stroke-width=\"2.6\"/>\n <path d=\"M518 220 q3 3 6 0 M530 220 q3 3 6 0 M520 231 q6 6 12 0\" stroke-width=\"1.6\"/>\n <path d=\"M512 214 q14 -24 30 0 q6 16 -2 26\" stroke-width=\"2\"/>\n <path d=\"M526 238 v12 M500 254 q26-22 52 0 v46 M504 254 v46\" stroke-width=\"2.6\"/>\n <path d=\"M504 262 q-14 -20 -6 -44 M546 262 q14 -20 4 -46\" stroke-width=\"2.2\"/>\n <!-- stars -->\n <path d=\"M330 60 l0 12 M324 66 h12 M380 40 l0 10 M375 45 h10 M600 170 v10 M595 175 h10\" stroke-width=\"1.6\"/>\n</g>\n<g stroke=\"#25221E\" stroke-width=\"1\" opacity=\".35\" filter=\"url(#ink)\"><path d=\"M154 298 l16-16 M170 298 l20-20 M236 236 l20-20 M236 220 l20-20 M424 296 l14-14 M504 296 l14-14\"/></g>\n</svg>"
+}

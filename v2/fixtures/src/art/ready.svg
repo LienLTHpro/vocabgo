@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+ <filter id="rInk" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
+ <filter id="rWash" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="11"/><feDisplacementMap in="SourceGraphic" scale="14"/><feGaussianBlur stdDeviation="1.6"/></filter>
+</defs>
+<rect width="640" height="360" fill="#FBF8F1"/>
+<g filter="url(#rWash)" opacity=".55">
+ <path d="M60 330 q120 -40 200 -40 q90 0 120 -60 q30 -60 120 -70 q60 -6 90 -60 l20 10 q-30 70 -104 76 q-80 6 -104 62 q-36 70 -140 74 q-80 2 -190 40z" fill="#E9B872"/>
+ <circle cx="140" cy="300" r="16" fill="#8FB3C9"/><circle cx="292" cy="262" r="16" fill="#B7C99A"/><circle cx="410" cy="158" r="16" fill="#D98C7A"/><circle cx="560" cy="88" r="20" fill="#F2D48A"/>
+ <path d="M566 40 l40 12 l-40 14z" fill="#D98C7A"/>
+ <circle cx="96" cy="80" r="30" fill="#F2D48A"/>
+</g>
+<g filter="url(#rInk)" fill="none" stroke="#25221E" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M60 330 q120 -40 200 -40 q90 0 120 -60 q30 -60 120 -70 q60 -6 90 -60" stroke-width="2.6"/>
+ <path d="M80 344 q120 -36 196 -38 q100 -4 130 -66 q28 -56 112 -64 q60 -6 92 -54" stroke-width="1.6" stroke-dasharray="6 9"/>
+ <circle cx="140" cy="300" r="16" stroke-width="2.4"/><path d="M133 300 l5 5 l9 -10" stroke-width="2"/>
+ <circle cx="292" cy="262" r="16" stroke-width="2.4"/><path d="M286 262 h12 M292 256 v12" stroke-width="1.6"/>
+ <circle cx="410" cy="158" r="16" stroke-width="2.4"/>
+ <circle cx="560" cy="88" r="20" stroke-width="2.4"/>
+ <path d="M566 92 V24 M566 28 l40 12 l-40 14" stroke-width="2.4"/>
+ <path d="M96 40 v-10 M126 50 l7 -7 M66 50 l-7 -7 M136 80 h10 M56 80 h-10" stroke-width="1.8"/>
+ <path d="M210 120 l6 -14 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6z M470 260 l4 -10 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4z M340 70 l4 -9 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4z" stroke-width="1.8"/>
+ <path d="M250 60 l10 6 M380 300 l12 -4 M520 200 l8 8 M180 200 l-10 6 M460 40 l6 -10" stroke-width="2"/>
+</g>
+</svg>

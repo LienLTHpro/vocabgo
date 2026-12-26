@@ -1,0 +1,332 @@
+{
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Foundation",
+   "name_vi": "Nền tảng",
+   "cefr": "A1",
+   "wpm": [
+    90,
+    100
+   ],
+   "sentence_words": [
+    5,
+    8
+   ],
+   "vocab_band": "top 500–1000 (NGSL/Oxford 3000 mức A1)",
+   "grammar": [
+    "to be, have got",
+    "present simple",
+    "can/can't",
+    "there is/are",
+    "câu hỏi Wh- ngắn",
+    "giới từ chỉ nơi chốn/thời gian"
+   ],
+   "lesson_length_sec": [
+    30,
+    45
+   ],
+   "sentences_per_lesson": [
+    4,
+    6
+   ],
+   "parts": 1,
+   "default_mode": "sentence",
+   "mode_detail": "Nghe từng câu, lặp 3 lần; có nút 0.8x; hiện chữ + nghĩa mặc định",
+   "accent_default": "US/UK chuẩn, giọng chậm rõ"
+  },
+  {
+   "id": "L2",
+   "name": "Everyday",
+   "name_vi": "Đời thường",
+   "cefr": "A2",
+   "wpm": [
+    100,
+    120
+   ],
+   "sentence_words": [
+    8,
+    12
+   ],
+   "vocab_band": "top 1000–2000",
+   "grammar": [
+    "past simple (đều/bất quy tắc)",
+    "be going to / will",
+    "so sánh hơn, nhất",
+    "should, have to",
+    "present continuous cho kế hoạch",
+    "liên từ because/so/but"
+   ],
+   "lesson_length_sec": [
+    45,
+    75
+   ],
+   "sentences_per_lesson": [
+    6,
+    9
+   ],
+   "parts": 1,
+   "default_mode": "sentence",
+   "mode_detail": "Từng câu, sau đó 'nối 2 câu'; cuối bài ghi âm cả đoạn (không bắt buộc)",
+   "accent_default": "US/UK"
+  },
+  {
+   "id": "L3",
+   "name": "Working English",
+   "name_vi": "Tiếng Anh đi làm",
+   "cefr": "B1",
+   "wpm": [
+    120,
+    140
+   ],
+   "sentence_words": [
+    10,
+    16
+   ],
+   "vocab_band": "top 2000–3000 + ~150 từ công việc/PM/HR",
+   "grammar": [
+    "present perfect (kinh nghiệm, kết quả)",
+    "câu điều kiện loại 1–2",
+    "bị động thì đơn",
+    "mệnh đề quan hệ who/which/that",
+    "used to",
+    "modal suy đoán might/could"
+   ],
+   "lesson_length_sec": [
+    60,
+    120
+   ],
+   "sentences_per_lesson": [
+    10,
+    16
+   ],
+   "parts": [
+    1,
+    2
+   ],
+   "default_mode": "chunk",
+   "mode_detail": "Shadow theo cụm 2–3 câu; bước cuối shadow liền cả bài có chữ",
+   "accent_default": "US/UK + 1 giọng châu Á (SG/PH) mỗi 5 bài"
+  },
+  {
+   "id": "L4",
+   "name": "Professional",
+   "name_vi": "Chuyên nghiệp",
+   "cefr": "B2",
+   "wpm": [
+    140,
+    160
+   ],
+   "sentence_words": [
+    14,
+    22
+   ],
+   "vocab_band": "top 3000–5000 + AWL sublist 1–5",
+   "grammar": [
+    "điều kiện hỗn hợp",
+    "bị động đủ thì, have something done",
+    "câu tường thuật",
+    "từ nối diễn ngôn (however, as a result, on the other hand)",
+    "hedging (it seems, tend to)",
+    "phrasal verbs thông dụng nơi làm việc"
+   ],
+   "lesson_length_sec": [
+    120,
+    240
+   ],
+   "sentences_per_lesson": [
+    16,
+    30
+   ],
+   "parts": 2,
+   "default_mode": "continuous_part",
+   "mode_detail": "Mỗi phần 1–1.5 phút shadow liền; có thể bật 'cả bài'; chữ mờ dần sau lượt 2",
+   "accent_default": "US/UK/AU luân phiên"
+  },
+  {
+   "id": "L5",
+   "name": "Advanced",
+   "name_vi": "Nâng cao",
+   "cefr": "C1",
+   "wpm": [
+    160,
+    180
+   ],
+   "sentence_words": [
+    18,
+    30
+   ],
+   "vocab_band": "5000–8000 + toàn bộ AWL + collocation, idiom",
+   "grammar": [
+    "đảo ngữ (Not only…, Rarely…)",
+    "câu chẻ (What I mean is…, It was… that)",
+    "danh từ hóa",
+    "phân từ rút gọn",
+    "modal quá khứ (should have, might have)",
+    "giọng điệu mỉa/nhấn mạnh"
+   ],
+   "lesson_length_sec": [
+    180,
+    300
+   ],
+   "sentences_per_lesson": [
+    25,
+    45
+   ],
+   "parts": [
+    2,
+    3
+   ],
+   "default_mode": "continuous_whole",
+   "mode_detail": "Shadow liền cả bài; ẩn chữ mặc định, chỉ xem lại khi chấm",
+   "accent_default": "đa giọng, gồm giọng châu Á, Ấn"
+  },
+  {
+   "id": "L6",
+   "name": "Mastery",
+   "name_vi": "Thành thạo",
+   "cefr": "C1+/C2",
+   "wpm": [
+    170,
+    200
+   ],
+   "sentence_words": [
+    5,
+    35
+   ],
+   "vocab_band": "từ tần suất thấp, idiom, ẩn dụ, tiếng lóng nhẹ",
+   "grammar": [
+    "câu dài nhiều tầng mệnh đề",
+    "ellipsis, câu cụt trong hội thoại",
+    "tu từ (rhetorical questions, tricolon)",
+    "chồng lời trong hội thoại"
+   ],
+   "lesson_length_sec": [
+    240,
+    360
+   ],
+   "sentences_per_lesson": [
+    35,
+    60
+   ],
+   "parts": 3,
+   "default_mode": "blind_continuous",
+   "mode_detail": "Shadow mù (không chữ) cả bài; chấm độ trùng + nhịp",
+   "accent_default": "tốc độ tự nhiên, nhiều giọng, có hội thoại 2–3 người"
+  }
+ ],
+ "pronunciation_units": [
+  {
+   "id": "P01",
+   "title": "Final stops /p t k/"
+  },
+  {
+   "id": "P02",
+   "title": "Final -s: /s z ɪz/"
+  },
+  {
+   "id": "P03",
+   "title": "-ed endings /t d ɪd/"
+  },
+  {
+   "id": "P04",
+   "title": "Final /l/, /n/ vs /ŋ/"
+  },
+  {
+   "id": "P05",
+   "title": "Final clusters"
+  },
+  {
+   "id": "P06",
+   "title": "Initial clusters"
+  },
+  {
+   "id": "P07",
+   "title": "/θ/ and /ð/"
+  },
+  {
+   "id": "P08",
+   "title": "/ʃ ʒ tʃ dʒ/"
+  },
+  {
+   "id": "P09",
+   "title": "/s/ vs /ʃ/"
+  },
+  {
+   "id": "P10",
+   "title": "/l n/ and /r z/"
+  },
+  {
+   "id": "P11",
+   "title": "/v w f/"
+  },
+  {
+   "id": "P12",
+   "title": "/iː/ vs /ɪ/"
+  },
+  {
+   "id": "P13",
+   "title": "/uː ʊ/ and /ɔː ɒ/"
+  },
+  {
+   "id": "P14",
+   "title": "/æ e/ and /ʌ ɑː/"
+  },
+  {
+   "id": "P15",
+   "title": "Schwa /ə/"
+  },
+  {
+   "id": "P16",
+   "title": "Diphthongs /eɪ aɪ əʊ aʊ/"
+  },
+  {
+   "id": "P17",
+   "title": "Word stress 1: noun vs verb"
+  },
+  {
+   "id": "P18",
+   "title": "Word stress 2: suffixes"
+  },
+  {
+   "id": "P19",
+   "title": "Word stress 3: numbers & compounds"
+  },
+  {
+   "id": "P20",
+   "title": "Sentence stress & rhythm"
+  },
+  {
+   "id": "P21",
+   "title": "Weak forms"
+  },
+  {
+   "id": "P22",
+   "title": "Linking"
+  },
+  {
+   "id": "P23",
+   "title": "Elision & assimilation"
+  },
+  {
+   "id": "P24",
+   "title": "Intrusive /j w r/ & flap T"
+  },
+  {
+   "id": "P25",
+   "title": "Intonation 1: rise & fall"
+  },
+  {
+   "id": "P26",
+   "title": "Intonation 2: attitude & chunking"
+  },
+  {
+   "id": "P27",
+   "title": "Tricky words 1: silent letters"
+  },
+  {
+   "id": "P28",
+   "title": "Tricky words 2: spelling ≠ sound"
+  }
+ ]
+}

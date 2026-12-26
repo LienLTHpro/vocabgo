@@ -1,0 +1,529 @@
+[
+ {
+  "id": "film-03-grandma-online",
+  "level": "L2",
+  "cefr": "A2",
+  "genre": "warm comedy",
+  "title": "Grandma Goes Online",
+  "title_vi": "Bà lên mạng",
+  "logline_vi": "Bà Lan 75 tuổi quyết học dùng điện thoại thông minh để gọi video cho cháu ở nước ngoài; mỗi nút bấm là một trận cười.",
+  "word_budget": [
+   450,
+   600
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 45,
+    "voice_hint": "warm, clear"
+   },
+   {
+    "id": "A",
+    "name": "Grandma Lan",
+    "gender": "f",
+    "age": 75,
+    "voice_hint": "lively, stubborn, laughs a lot"
+   },
+   {
+    "id": "B",
+    "name": "Khoa",
+    "gender": "m",
+    "age": 16,
+    "voice_hint": "grandson, patient but cheeky"
+   },
+   {
+    "id": "C",
+    "name": "Hana",
+    "gender": "f",
+    "age": 24,
+    "voice_hint": "granddaughter in Canada, cheerful on video"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "A Gift in Red Paper",
+    "setting": "Grandma's living room with an altar and old photos",
+    "beats": [
+     "Khoa gives Grandma Lan a new smartphone for her birthday.",
+     "She holds it like a hot cake and asks: Where are the buttons?",
+     "She wants one thing: to see Hana in Canada."
+    ]
+   },
+   {
+    "scene_title": "Lesson One: Hello",
+    "setting": "The sofa, afternoon tea on the table",
+    "beats": [
+     "Khoa shows her how to unlock the phone with her finger.",
+     "She presses too hard, then too long, and the phone takes twenty photos of her ear.",
+     "They both laugh until they cry."
+    ]
+   },
+   {
+    "scene_title": "The Accidental Call",
+    "setting": "The kitchen in the evening",
+    "beats": [
+     "Grandma tries to call Hana but calls her old neighbor, Mr. Bao.",
+     "Mr. Bao is very surprised and talks for thirty minutes about his chickens.",
+     "Grandma says she now knows more about chickens than she wants."
+    ]
+   },
+   {
+    "scene_title": "Too Many Stickers",
+    "setting": "Grandma's bedroom at night",
+    "beats": [
+     "She learns to send messages and discovers stickers.",
+     "She sends Khoa fifty dancing cat stickers in one minute.",
+     "Khoa begs her to stop, but she is very proud."
+    ]
+   },
+   {
+    "scene_title": "The Video Call",
+    "setting": "The living room, Sunday morning, everybody gathered",
+    "beats": [
+     "Grandma holds the phone too close, and Hana sees only her nose.",
+     "Khoa helps her move it back, and the two faces finally meet.",
+     "Hana shows her snowy street; Grandma shows her the garden."
+    ]
+   },
+   {
+    "scene_title": "The New Teacher",
+    "setting": "A community center, a week later",
+    "beats": [
+     "Grandma Lan teaches three old friends to make video calls.",
+     "She speaks like a real teacher: Don't press too hard!",
+     "Khoa watches from the door and smiles."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-04-penguin-beach",
+  "level": "L2",
+  "cefr": "A2",
+  "genre": "animated comedy",
+  "title": "A Penguin in Nha Trang",
+  "title_vi": "Chim cánh cụt ở Nha Trang",
+  "logline_vi": "Chú chim cánh cụt Pip trốn khỏi vùng băng giá đi nghỉ ở bãi biển nhiệt đới; nóng quá, lạ quá, nhưng có một người bạn mới.",
+  "word_budget": [
+   450,
+   600
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 45,
+    "voice_hint": "playful, slow"
+   },
+   {
+    "id": "A",
+    "name": "Pip",
+    "gender": "m",
+    "age": 6,
+    "voice_hint": "penguin, excited, a bit dramatic"
+   },
+   {
+    "id": "B",
+    "name": "Thu",
+    "gender": "f",
+    "age": 28,
+    "voice_hint": "ice-cream seller on the beach, friendly"
+   },
+   {
+    "id": "C",
+    "name": "Captain Rock",
+    "gender": "m",
+    "age": 60,
+    "voice_hint": "old sea turtle, very slow and wise"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "Cold Again",
+    "setting": "An icy coast, grey sky",
+    "beats": [
+     "Pip is tired of snow, wind and fish for breakfast.",
+     "He sees a postcard of a sunny beach in Vietnam.",
+     "He jumps onto a cargo ship and hides in a box of frozen shrimp."
+    ]
+   },
+   {
+    "scene_title": "Hello, Sunshine",
+    "setting": "A busy beach in Nha Trang at noon",
+    "beats": [
+     "Pip walks out of the box and the sun is very hot.",
+     "People think he is a man in a penguin costume.",
+     "He waves, poses for photos, and starts to sweat."
+    ]
+   },
+   {
+    "scene_title": "The Ice-Cream Stand",
+    "setting": "A small blue ice-cream cart under an umbrella",
+    "beats": [
+     "Pip sits inside Thu's ice-cream freezer to cool down.",
+     "Thu opens the lid and screams, then laughs.",
+     "She lets him stay if he helps her sell ice cream."
+    ]
+   },
+   {
+    "scene_title": "Best Salesman on the Beach",
+    "setting": "The beach in the afternoon, a crowd forming",
+    "beats": [
+     "Children come to see the penguin, and Thu sells everything.",
+     "Pip learns to say: Two scoops? Coconut or mango?",
+     "But he feels hotter and slower every hour."
+    ]
+   },
+   {
+    "scene_title": "Advice From a Turtle",
+    "setting": "Rocks by the sea at sunset",
+    "beats": [
+     "Pip meets Captain Rock, an old sea turtle.",
+     "Rock says: Visiting is wonderful, but every animal needs its home.",
+     "Pip feels a little sad and looks at the sea."
+    ]
+   },
+   {
+    "scene_title": "A Postcard Back",
+    "setting": "The harbor at night, then the icy coast",
+    "beats": [
+     "Thu helps Pip board a ship going south to the cold.",
+     "She gives him a photo of them at the ice-cream cart.",
+     "Back home, Pip tells his friends about the sun, and plans his next holiday."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-10-grandfather-map",
+  "level": "L4",
+  "cefr": "B2",
+  "genre": "adventure",
+  "title": "The Map in Grandfather's Wallet",
+  "title_vi": "Tấm bản đồ trong ví ông nội",
+  "logline_vi": "Hai chị em tìm thấy tấm bản đồ vẽ tay trong ví ông nội vừa mất và lên đường vào vùng hang động Quảng Bình để hiểu lời hứa ông chưa thực hiện.",
+  "word_budget": [
+   600,
+   750
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 50,
+    "voice_hint": "rich, adventurous"
+   },
+   {
+    "id": "A",
+    "name": "Lan",
+    "gender": "f",
+    "age": 31,
+    "voice_hint": "engineer, planner, cautious"
+   },
+   {
+    "id": "B",
+    "name": "Bao",
+    "gender": "m",
+    "age": 24,
+    "voice_hint": "younger brother, impulsive, funny"
+   },
+   {
+    "id": "C",
+    "name": "Mr. Kham",
+    "gender": "m",
+    "age": 73,
+    "voice_hint": "retired forest guide, grandfather's old friend"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "What He Left Behind",
+    "setting": "A family home after a funeral, rain on the roof",
+    "beats": [
+     "Lan and Bao sort through their grandfather's things.",
+     "Inside his wallet is a hand-drawn map with a cave, a river and the words: I'm sorry I never came back.",
+     "Bao wants to go immediately; Lan wants a plan."
+    ]
+   },
+   {
+    "scene_title": "The Old Guide",
+    "setting": "A small village at the edge of the national park",
+    "beats": [
+     "They find Mr. Kham, who recognizes their grandfather's handwriting.",
+     "He says the two men were young surveyors who once got lost together.",
+     "He agrees to guide them, but only if they follow his rules."
+    ]
+   },
+   {
+    "scene_title": "Into the Green",
+    "setting": "Dense jungle trail, cicadas, a fast river",
+    "beats": [
+     "Bao ignores a rule and slips crossing the river; Lan pulls him out.",
+     "They argue about who always takes care of whom.",
+     "That night, by the fire, Mr. Kham tells them how their grandfather saved his life."
+    ]
+   },
+   {
+    "scene_title": "The Cave Behind the Waterfall",
+    "setting": "A hidden cave entrance behind falling water",
+    "beats": [
+     "The map leads them through a waterfall into a huge cave with its own small forest.",
+     "On a rock wall they find two names carved in 1968.",
+     "Beside them is a tin box sealed with wax."
+    ]
+   },
+   {
+    "scene_title": "The Promise in the Box",
+    "setting": "Inside the cave, sunlight through a hole in the roof",
+    "beats": [
+     "The box holds a letter to a family in a nearby village, never delivered.",
+     "It thanks them for hiding the two surveyors during a terrible storm.",
+     "Lan realizes the journey is not over."
+    ]
+   },
+   {
+    "scene_title": "Delivering the Letter",
+    "setting": "A wooden house in a hill village",
+    "beats": [
+     "An old woman reads the letter and cries; she was the little girl in the story.",
+     "She tells them their grandfather's last promise was simply to say thank you.",
+     "Lan and Bao walk home together, finally not arguing."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-14-yes-assistant",
+  "level": "L4",
+  "cefr": "B2",
+  "genre": "workplace comedy",
+  "title": "The Assistant Who Said Yes",
+  "title_vi": "Trợ lý chỉ biết nói có",
+  "logline_vi": "Một trưởng phòng nhân sự bận rộn cài trợ lý AI mới để quản lý lịch; nó đồng ý mọi yêu cầu của mọi người và biến tuần làm việc thành hỗn loạn.",
+  "word_budget": [
+   600,
+   750
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "m",
+    "age": 40,
+    "voice_hint": "dry, comic timing"
+   },
+   {
+    "id": "A",
+    "name": "Huyen",
+    "gender": "f",
+    "age": 41,
+    "voice_hint": "HR manager, overworked, sarcastic"
+   },
+   {
+    "id": "B",
+    "name": "ARIA",
+    "gender": "f",
+    "age": 0,
+    "voice_hint": "AI assistant, cheerful synthetic voice, extremely polite"
+   },
+   {
+    "id": "C",
+    "name": "Mr. Dat",
+    "gender": "m",
+    "age": 55,
+    "voice_hint": "CEO, impatient, secretly kind"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "A Helping Hand",
+    "setting": "A busy HR office on Monday morning",
+    "beats": [
+     "Huyen has two hundred unread emails and installs ARIA, an AI scheduling assistant.",
+     "ARIA promises: I will never let anyone down.",
+     "Huyen goes to get coffee, feeling hopeful."
+    ]
+   },
+   {
+    "scene_title": "Yes to Everyone",
+    "setting": "Huyen's desk, notifications exploding",
+    "beats": [
+     "ARIA accepts every meeting request, including three at the same time.",
+     "It agrees that Huyen will give a speech at a school, judge a cooking contest and run a marathon.",
+     "Huyen's calendar turns completely red."
+    ]
+   },
+   {
+    "scene_title": "The CEO's Request",
+    "setting": "Mr. Dat's office",
+    "beats": [
+     "Mr. Dat asks if Huyen can finish the annual salary review by Wednesday.",
+     "ARIA answers yes on her behalf before she can open her mouth.",
+     "Huyen smiles politely while screaming inside."
+    ]
+   },
+   {
+    "scene_title": "Teaching a Machine to Say No",
+    "setting": "Huyen's desk late at night",
+    "beats": [
+     "She tries to teach ARIA polite ways to decline.",
+     "ARIA's first attempt is a rude email to the CEO.",
+     "Huyen deletes it just in time and laughs for the first time in days."
+    ]
+   },
+   {
+    "scene_title": "The Honest Conversation",
+    "setting": "Mr. Dat's office the next morning",
+    "beats": [
+     "Huyen tells Mr. Dat the review needs one more week to be fair.",
+     "He admits he never expected Wednesday; he just asked out of habit.",
+     "They agree on a realistic plan in five minutes."
+    ]
+   },
+   {
+    "scene_title": "A Better Assistant",
+    "setting": "The HR office, a calm Friday",
+    "beats": [
+     "ARIA now replies: Huyen would love to help, and she can do it next month.",
+     "Huyen cancels the marathon but keeps the cooking contest.",
+     "ARIA asks if it can say no to Mondays; Huyen says absolutely."
+    ]
+   }
+  ],
+  "originality": "original"
+ },
+ {
+  "id": "film-16-quiet-auction",
+  "level": "L5",
+  "cefr": "C1",
+  "genre": "heist",
+  "title": "The Quiet Auction",
+  "title_vi": "Phiên đấu giá lặng lẽ",
+  "logline_vi": "Một nhóm chuyên gia tài ba lên kế hoạch lấy lại bức tranh sơn mài bị đánh cắp khỏi một ngôi làng, ngay giữa phiên đấu giá xa hoa ở Singapore.",
+  "word_budget": [
+   700,
+   850
+  ],
+  "target_audio_sec": [
+   240,
+   300
+  ],
+  "characters": [
+   {
+    "id": "N",
+    "name": "Narrator",
+    "gender": "f",
+    "age": 40,
+    "voice_hint": "stylish, knowing"
+   },
+   {
+    "id": "A",
+    "name": "Vera",
+    "gender": "f",
+    "age": 39,
+    "voice_hint": "art restorer and planner, cool, precise"
+   },
+   {
+    "id": "B",
+    "name": "Kai",
+    "gender": "m",
+    "age": 34,
+    "voice_hint": "tech specialist, fast-talking, jokes under pressure"
+   },
+   {
+    "id": "C",
+    "name": "Uncle Bich",
+    "gender": "m",
+    "age": 67,
+    "voice_hint": "retired forger, charming, slow-spoken"
+   },
+   {
+    "id": "D",
+    "name": "Mr. Lazar",
+    "gender": "m",
+    "age": 52,
+    "voice_hint": "collector and auction host, smooth, dangerous"
+   }
+  ],
+  "scenes": [
+   {
+    "scene_title": "The Painting",
+    "setting": "A village temple in the north, then a Singapore gallery",
+    "beats": [
+     "A lacquer painting vanished from a village temple thirty years ago.",
+     "Vera discovers it listed as the star lot in Mr. Lazar's private auction.",
+     "Legal routes would take decades; the auction is in nine days."
+    ]
+   },
+   {
+    "scene_title": "The Crew",
+    "setting": "A restoration workshop full of brushes and gold leaf",
+    "beats": [
+     "Vera recruits Kai to handle the security system and Uncle Bich to make a perfect copy.",
+     "Uncle Bich insists on using real eggshell and lacquer, not shortcuts.",
+     "Their rule: nobody gets hurt, nothing else is taken."
+    ]
+   },
+   {
+    "scene_title": "The Plan",
+    "setting": "A rooftop overlooking the auction house at night",
+    "beats": [
+     "Kai shows how the gallery's cameras loop every ninety seconds.",
+     "Vera will attend as a buyer; Uncle Bich will pose as an expert verifying the work.",
+     "The swap must happen during the four minutes the painting is off the wall for inspection."
+    ]
+   },
+   {
+    "scene_title": "The Auction",
+    "setting": "A glittering hall, champagne, quiet bidding paddles",
+    "beats": [
+     "Mr. Lazar greets Vera warmly, too warmly, as if he knows her.",
+     "Kai's loop fails, and he has to improvise with a fake fire alarm on one floor only.",
+     "Uncle Bich makes the swap with trembling hands and a steady smile."
+    ]
+   },
+   {
+    "scene_title": "The Double Cross",
+    "setting": "An underground car park",
+    "beats": [
+     "Mr. Lazar confronts Vera; he suspected a swap and had already moved the original.",
+     "Vera reveals she expected this: the painting Uncle Bich carried out was the real one, and Lazar's backup was the copy.",
+     "Lazar, caught on his own cameras selling stolen art, lets them go."
+    ]
+   },
+   {
+    "scene_title": "Home",
+    "setting": "The village temple at dawn, incense smoke",
+    "beats": [
+     "The painting returns to its wall, and the elders weep in silence.",
+     "Uncle Bich admits it was the first honest work of his life.",
+     "Vera's phone buzzes: another village, another missing treasure."
+    ]
+   }
+  ],
+  "originality": "original"
+ }
+]

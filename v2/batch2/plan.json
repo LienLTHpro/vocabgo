@@ -1,0 +1,2102 @@
+[
+ {
+  "id": "a1-life-04",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "food",
+  "title": "At the Fruit Market",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Mua xoài, cam ở chợ: hỏi giá, nói số lượng, mặc cả nhẹ nhàng, cảm ơn người bán."
+ },
+ {
+  "id": "a1-life-05",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Taking a Taxi",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Gọi taxi, nói địa chỉ khách sạn, hỏi thời gian đi, trả tiền và xin hóa đơn."
+ },
+ {
+  "id": "a1-life-06",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "doctor",
+  "title": "At the Pharmacy",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Đau đầu, ra hiệu thuốc hỏi mua thuốc, dược sĩ dặn uống mấy viên một ngày."
+ },
+ {
+  "id": "a1-life-07",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "housing",
+  "title": "This Is My Flat",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Giới thiệu căn hộ nhỏ của mình: có mấy phòng, cửa sổ nhìn ra đâu, thích góc nào nhất."
+ },
+ {
+  "id": "a1-life-08",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "hobbies",
+  "title": "What Do You Do on Sundays?",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Hai người bạn kể việc thường làm ngày Chủ nhật: đọc sách, bơi, nấu ăn, gặp gia đình."
+ },
+ {
+  "id": "a1-life-09",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "shopping",
+  "title": "Do You Have This in Blue?",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Mua áo sơ mi: hỏi màu, cỡ, phòng thử đồ và giá tiền."
+ },
+ {
+  "id": "a1-life-10",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "nature",
+  "title": "A Walk by the Lake",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Đi dạo quanh hồ buổi sáng: cây, chim, người tập thể dục, không khí mát."
+ },
+ {
+  "id": "a1-work-02",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "work",
+  "topic": "hr",
+  "title": "This Is My Team",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Giới thiệu từng người trong nhóm: tên, vai trò, ngồi ở đâu, giỏi việc gì."
+ },
+ {
+  "id": "a1-work-03",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "What Time Is the Meeting?",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Hỏi và trả lời về giờ họp, ngày trong tuần, phòng họp nào, họp bao lâu."
+ },
+ {
+  "id": "a1-work-04",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "work",
+  "topic": "tech_ai",
+  "title": "My Laptop Is Very Slow",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Gọi bộ phận IT: máy chạy chậm, không vào được mạng, được hướng dẫn khởi động lại."
+ },
+ {
+  "id": "a1-work-05",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "work",
+  "topic": "food",
+  "title": "Lunch With My Colleagues",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Rủ đồng nghiệp đi ăn trưa, chọn món, chia tiền, quay lại văn phòng đúng giờ."
+ },
+ {
+  "id": "a1-news-03",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "news",
+  "topic": "environment",
+  "title": "Our Summers Are Getting Hotter",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Mùa hè ngày càng nóng: người dân làm gì để mát, vì sao cần trồng thêm cây."
+ },
+ {
+  "id": "a1-news-04",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "news",
+  "topic": "tech_ai",
+  "title": "A Phone in Every Hand",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Ai cũng dùng điện thoại: để làm việc, mua sắm, gọi cho gia đình; dùng bao nhiêu là vừa."
+ },
+ {
+  "id": "a1-news-05",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "news",
+  "topic": "sports",
+  "title": "Football Night on Our Street",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Cả phố cùng xem đội tuyển đá bóng: tiếng hò reo, cờ đỏ, niềm vui chung."
+ },
+ {
+  "id": "a1-talk-02",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "talk",
+  "topic": "wellbeing",
+  "title": "My Morning Walk",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Một người kể thói quen đi bộ 20 phút mỗi sáng và điều nhỏ mình nhận được từ đó."
+ },
+ {
+  "id": "a1-talk-03",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "talk",
+  "topic": "philosophy",
+  "title": "I Like Small Things",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Những niềm vui nhỏ trong ngày: ly trà nóng, tin nhắn của mẹ, bài hát hay."
+ },
+ {
+  "id": "a1-drama-01",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "drama",
+  "topic": "friendship",
+  "title": "Is This Your Bag?",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Trên xe buýt, một người nhặt được túi xách và tìm đúng chủ nhân; hai người làm quen."
+ },
+ {
+  "id": "a1-drama-02",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Happy Birthday, Mom",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Hai chị em gọi video chúc mừng sinh nhật mẹ, hỏi mẹ muốn quà gì."
+ },
+ {
+  "id": "a1-rhythm-02",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "She Works, He Plays (chant)",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Chant nhịp 4/4 luyện đuôi -s ngôi thứ ba (P02): works, plays, watches."
+ },
+ {
+  "id": "a1-rhythm-03",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "Three Thin Thieves (chant)",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Chant vui luyện âm /θ/ và /ð/ (P07): three, thin, this, that, together."
+ },
+ {
+  "id": "a2-life-07",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Buying a Train Ticket",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Mua vé tàu đi Huế: hỏi giờ tàu, giường nằm hay ghế ngồi, giá vé, sân ga số mấy."
+ },
+ {
+  "id": "a2-life-08",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "housing",
+  "title": "Looking at a Flat to Rent",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đi xem căn hộ thuê: hỏi tiền nhà, tiền điện nước, có cho nuôi mèo không, bao giờ dọn vào được."
+ },
+ {
+  "id": "a2-life-09",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "neighbours",
+  "title": "The Party Upstairs",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Nhà trên tổ chức tiệc ồn đến khuya; gõ cửa nhờ vặn nhỏ nhạc một cách lịch sự."
+ },
+ {
+  "id": "a2-life-10",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "beauty_wellness",
+  "title": "At the Hair Salon",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đi cắt tóc: mô tả kiểu muốn cắt, ngắn bao nhiêu, nhuộm hay không, hỏi giá gội sấy."
+ },
+ {
+  "id": "a2-life-11",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "food",
+  "title": "Cooking Dinner for Friends",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Mời bạn đến ăn tối: lên thực đơn, đi chợ, hỏi bạn có dị ứng món gì, cùng nấu."
+ },
+ {
+  "id": "a2-life-12",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Lost on the Metro",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đi nhầm chiều tàu điện, hỏi đường nhân viên ga, đổi tuyến và tìm cửa ra đúng."
+ },
+ {
+  "id": "a2-life-13",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "sports",
+  "title": "Joining a Gym",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đăng ký phòng tập: hỏi gói tháng, giờ mở cửa, lớp yoga, thử buổi đầu miễn phí."
+ },
+ {
+  "id": "a2-life-14",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "banking",
+  "title": "The ATM Kept My Card",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Cây ATM nuốt thẻ; gọi tổng đài ngân hàng, khóa thẻ, hẹn ngày lấy thẻ mới."
+ },
+ {
+  "id": "a2-work-05",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "email",
+  "title": "Thank You for Your Help",
+  "target_length_sec": 55,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đọc to một email ngắn cảm ơn đồng nghiệp bên đối tác đã giúp sửa lỗi gấp."
+ },
+ {
+  "id": "a2-work-06",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "Booking a Meeting Room",
+  "target_length_sec": 55,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đặt phòng họp cho khách nước ngoài: số người, máy chiếu, nước uống, đổi giờ khi phòng bận."
+ },
+ {
+  "id": "a2-work-07",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "customer",
+  "title": "A Customer Can't Log In",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Nghe điện thoại khách hàng không đăng nhập được, hỏi từng bước và hướng dẫn đặt lại mật khẩu."
+ },
+ {
+  "id": "a2-work-08",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "product",
+  "title": "This Button Doesn't Work",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Báo lỗi cho dev: bấm nút Lưu không có gì xảy ra, ở trang nào, máy nào, thử lại mấy lần."
+ },
+ {
+  "id": "a2-work-09",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Welcome to the Team",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "HR chào nhân viên mới, nói lịch tuần đầu: nhận máy, học quy trình, ăn trưa với nhóm."
+ },
+ {
+  "id": "a2-work-10",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "Our App in One Minute",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Giới thiệu sản phẩm phần mềm trong một phút: dành cho ai, giải quyết việc gì, vì sao dễ dùng."
+ },
+ {
+  "id": "a2-work-11",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "interview",
+  "title": "Why Do You Want This Job?",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Trả lời câu phỏng vấn \"Vì sao bạn muốn công việc này?\" bằng ba lý do rõ ràng."
+ },
+ {
+  "id": "a2-work-12",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "First Video Call With a New Partner",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Cuộc gọi video đầu tiên với đối tác nước ngoài: kiểm tra âm thanh, chào hỏi, chênh lệch múi giờ, hẹn lịch."
+ },
+ {
+  "id": "a2-news-06",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "education",
+  "title": "Why Do Children Have So Much Homework?",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Trẻ em ngày càng nhiều bài tập về nhà; phụ huynh, giáo viên nghĩ gì, bao nhiêu là vừa."
+ },
+ {
+  "id": "a2-news-07",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "nature",
+  "title": "Why Bees Matter",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Ong giúp cây ra quả; vì sao số ong giảm và mỗi người làm được gì."
+ },
+ {
+  "id": "a2-news-08",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "tech_ai",
+  "title": "Robots in the Restaurant",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Robot bưng đồ ăn xuất hiện ở nhà hàng: khách thấy vui hay thấy thiếu tình người?"
+ },
+ {
+  "id": "a2-news-09",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "food",
+  "title": "Street Food Goes Global",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Bánh mì, phở có mặt ở nhiều thành phố trên thế giới; vì sao món ăn đường phố hấp dẫn khách nước ngoài."
+ },
+ {
+  "id": "a2-news-10",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "sports",
+  "title": "Why Everyone Is Playing Pickleball",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Môn pickleball nở rộ: dễ chơi, hợp mọi lứa tuổi, nhưng sân thiếu và ồn."
+ },
+ {
+  "id": "a2-news-11",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "money",
+  "title": "Paying With a QR Code",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Người Việt quét mã QR để trả tiền ở khắp nơi: tiện lợi, nhưng cần cẩn thận lừa đảo."
+ },
+ {
+  "id": "a2-talk-03",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "talk",
+  "topic": "family",
+  "title": "Why I Cook on Sundays",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Một người mẹ đi làm kể vì sao Chủ nhật nào cũng nấu một bữa thật ngon cho cả nhà."
+ },
+ {
+  "id": "a2-talk-04",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "talk",
+  "topic": "motivation",
+  "title": "My First Trip Alone",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Lần đầu đi du lịch một mình: sợ hãi lúc đầu, rồi tự tin dần lên."
+ },
+ {
+  "id": "a2-talk-05",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "talk",
+  "topic": "learning",
+  "title": "Small Habits, Big Changes",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Mỗi ngày làm một việc thật nhỏ, sau một năm thấy khác biệt lớn."
+ },
+ {
+  "id": "a2-drama-03",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "drama",
+  "topic": "friendship",
+  "title": "The Surprise Party",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Cả nhóm bí mật chuẩn bị tiệc sinh nhật, suýt bị lộ vì một tin nhắn gửi nhầm."
+ },
+ {
+  "id": "a2-drama-04",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Grandpa's New Phone",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Cháu dạy ông dùng điện thoại mới: chụp ảnh, gọi video, ông bấm nhầm liên tục."
+ },
+ {
+  "id": "a2-drama-05",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Wrong Email",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Gửi nhầm email phàn nàn cho chính sếp; hai đồng nghiệp tìm cách xin lỗi cho khéo."
+ },
+ {
+  "id": "a2-rhythm-02",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "Fifteen or Fifty? (chant)",
+  "target_length_sec": 50,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Chant luyện trọng âm số đếm (P19): thirTEEN, THIRty; tránh báo nhầm số."
+ },
+ {
+  "id": "a2-rhythm-03",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "Rain on the Train (chant)",
+  "target_length_sec": 50,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Chant luyện nguyên âm đôi /eɪ/, /oʊ/ (P16): rain, train, late, go, home."
+ },
+ {
+  "id": "b1-work-10",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "customer",
+  "title": "Handling an Angry Customer Call",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Khách hàng gọi đến bực tức vì bảng lương tính sai; lắng nghe, xin lỗi, hẹn thời gian xử lý."
+ },
+ {
+  "id": "b1-work-11",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "standup",
+  "title": "When a Task Is Blocked",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Báo cáo ở stand-up khi việc bị tắc vì chờ API của đối tác, đề xuất cách gỡ."
+ },
+ {
+  "id": "b1-work-12",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "Demo Day: Showing a New Feature",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Demo tính năng chấm công mới cho khách: kể theo luồng người dùng, xử lý khi demo bị lỗi."
+ },
+ {
+  "id": "b1-work-13",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "email",
+  "title": "Introducing Yourself to a Partner Abroad",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đọc to email tự giới thiệu với đối tác nước ngoài mới: vai trò, dự án chung, đề nghị gọi họp."
+ },
+ {
+  "id": "b1-work-14",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Explaining Overtime Pay",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "HR giải thích cách tính lương làm thêm giờ ngày thường, cuối tuần, ngày lễ cho nhân viên mới."
+ },
+ {
+  "id": "b1-work-15",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "Chairing Your First Meeting",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Lần đầu chủ trì cuộc họp: mở đầu, giữ đúng giờ, mời người ít nói, chốt việc cần làm."
+ },
+ {
+  "id": "b1-work-16",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "product",
+  "title": "Writing a Good User Story",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "PM giải thích cấu trúc user story \"As a... I want... so that...\" và tiêu chí chấp nhận."
+ },
+ {
+  "id": "b1-work-17",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "tech_ai",
+  "title": "Using AI at Work: The Ground Rules",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Trưởng nhóm phổ biến quy tắc dùng AI: không đưa dữ liệu khách hàng, luôn kiểm tra lại kết quả."
+ },
+ {
+  "id": "b1-work-18",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "interview",
+  "title": "Interviewing a Candidate",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Lần này mình là người phỏng vấn: mở đầu thân thiện, hỏi về kinh nghiệm, giới thiệu bước tiếp theo."
+ },
+ {
+  "id": "b1-work-19",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "negotiation",
+  "title": "Asking for a Raise",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đề nghị tăng lương với sếp: dẫn kết quả công việc, đưa con số, chuẩn bị phương án dự phòng."
+ },
+ {
+  "id": "b1-news-09",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "science",
+  "title": "Why Do We Dream?",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Các giả thuyết khoa học về giấc mơ: xử lý ký ức, cảm xúc; vì sao ta hay quên giấc mơ."
+ },
+ {
+  "id": "b1-news-10",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "environment",
+  "title": "The Secret Life of Mangroves",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Rừng ngập mặn ở miền Tây: che chắn bờ biển, giữ carbon, nuôi tôm cá; vì sao đang bị mất."
+ },
+ {
+  "id": "b1-news-11",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "education",
+  "title": "Are Extra Classes Worth It?",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Phong trào học thêm ở Việt Nam: phụ huynh lo lắng, học sinh mệt mỏi, có thật sự hiệu quả?"
+ },
+ {
+  "id": "b1-news-12",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "beauty_wellness",
+  "title": "The Skincare Boom",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Chăm sóc da bùng nổ, cả nam giới cũng dùng: lợi ích, quảng cáo phóng đại, chi tiêu bao nhiêu là đủ."
+ },
+ {
+  "id": "b1-news-13",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "tech_ai",
+  "title": "Can You Trust a Chatbot's Answer?",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Chatbot đôi khi \"bịa\" thông tin rất tự tin; vì sao điều này xảy ra và cách kiểm tra lại."
+ },
+ {
+  "id": "b1-news-14",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "sports",
+  "title": "Running Clubs Are the New Coffee Date",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Người trẻ ở thành phố rủ nhau chạy bộ theo nhóm để vừa khỏe vừa kết bạn."
+ },
+ {
+  "id": "b1-news-15",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "money",
+  "title": "Why Second-Hand Is Cool Again",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đồ si, đồ cũ được giới trẻ ưa chuộng: tiết kiệm, phong cách riêng, tốt cho môi trường."
+ },
+ {
+  "id": "b1-news-16",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "culture_arts",
+  "title": "Why Vinyl Records Came Back",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đĩa than trở lại trong thời nghe nhạc trực tuyến: cảm giác cầm nắm, nghe trọn album."
+ },
+ {
+  "id": "b1-news-17",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "food",
+  "title": "Eating Less Meat in Vietnam",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Xu hướng ăn chay, ăn ít thịt ở thành phố: vì sức khỏe, môi trường, và cả truyền thống ăn chay."
+ },
+ {
+  "id": "b1-life-06",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Changing a Flight",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Gọi hãng bay đổi chuyến vì công việc thay đổi: hỏi phí, giờ bay khác, hành lý."
+ },
+ {
+  "id": "b1-life-07",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "doctor",
+  "title": "At the Dentist",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đi khám răng vì ê buốt: mô tả triệu chứng, nghe giải thích, hỏi chi phí và bảo hiểm."
+ },
+ {
+  "id": "b1-life-08",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "housing",
+  "title": "Signing a Rental Contract",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đọc kỹ hợp đồng thuê nhà: tiền cọc, thời hạn, ai sửa đồ hỏng, điều kiện chấm dứt sớm."
+ },
+ {
+  "id": "b1-life-09",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "shopping",
+  "title": "Buying a New Laptop",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Mua laptop ở cửa hàng: hỏi cấu hình, pin, bảo hành, so sánh hai mẫu, xin giảm giá."
+ },
+ {
+  "id": "b1-life-10",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "food",
+  "title": "Something's Wrong With My Order",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Nhà hàng mang sai món và quá lâu; phàn nàn lịch sự và được xử lý chu đáo."
+ },
+ {
+  "id": "b1-life-11",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "hobbies",
+  "title": "Signing Up for a Pottery Class",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đăng ký lớp làm gốm cuối tuần: hỏi lịch học, có cần kinh nghiệm không, đất sét, phí."
+ },
+ {
+  "id": "b1-talk-04",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "talk",
+  "topic": "sports",
+  "title": "What Running Taught Me About Patience",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Một người chạy marathon đầu tiên ở tuổi 38 kể về sự kiên nhẫn và những ngày muốn bỏ cuộc."
+ },
+ {
+  "id": "b1-talk-05",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "talk",
+  "topic": "wellbeing",
+  "title": "Why I Stopped Checking My Phone at Night",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Một tháng không cầm điện thoại sau 10 giờ tối: ngủ ngon hơn, đọc nhiều hơn, bớt lo âu."
+ },
+ {
+  "id": "b1-talk-06",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "talk",
+  "topic": "career",
+  "title": "What My Worst Mistake at Work Taught Me",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Gửi nhầm số liệu cho khách hàng lớn, nhận lỗi ra sao và học được gì từ đó."
+ },
+ {
+  "id": "b1-talk-07",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "talk",
+  "topic": "learning",
+  "title": "The Joy of Learning Something Useless",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Học vẽ màu nước chẳng để làm gì, nhưng giúp tâm trí thư thái và tò mò trở lại."
+ },
+ {
+  "id": "b1-drama-03",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "drama",
+  "topic": "family",
+  "title": "The Broken Vase",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Hai anh em về nhà bố mẹ, làm vỡ chiếc bình quý của mẹ; tranh cãi nên nói thật hay giấu."
+ },
+ {
+  "id": "b1-drama-04",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "drama",
+  "topic": "decision",
+  "title": "Moving Back Home",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Con gái 30 tuổi định chuyển về sống cùng bố mẹ để tiết kiệm; bố mẹ vừa mừng vừa lo."
+ },
+ {
+  "id": "b1-drama-05",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Missed Deadline",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Trưởng nhóm và lập trình viên trẻ nói chuyện sau khi lỡ hạn bàn giao; tìm nguyên nhân thay vì đổ lỗi."
+ },
+ {
+  "id": "b1-drama-06",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Dinner With the In-Laws",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Bữa tối đầu tiên ra mắt gia đình người yêu: hỏi han nghề nghiệp, món ăn cay, một câu nói hớ."
+ },
+ {
+  "id": "b1-rhythm-02",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "A Lot of People (chant)",
+  "target_length_sec": 80,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Chant luyện dạng yếu (P21): a lot of, cup of tea, to the, and, can."
+ },
+ {
+  "id": "b1-rhythm-03",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "Turn It Off and On Again (chant)",
+  "target_length_sec": 80,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Chant chủ đề IT luyện nối âm (P22): turn it off, log in again, check it out."
+ },
+ {
+  "id": "b2-news-09",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "science",
+  "title": "The Quiet Revolution in Batteries",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Pin rẻ và tốt hơn thay đổi xe điện, điện mặt trời, điện thoại; giới hạn về nguyên liệu và tái chế."
+ },
+ {
+  "id": "b2-news-10",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "education",
+  "title": "Should Schools Ban Smartphones?",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Nhiều nước cấm điện thoại trong trường; lý lẽ về tập trung, sức khỏe tinh thần, và quyền liên lạc của phụ huynh."
+ },
+ {
+  "id": "b2-news-11",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "beauty_wellness",
+  "title": "The Business of Looking Young",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Ngành chống lão hóa: kem, tiêm, thực phẩm chức năng; khoa học nói gì và áp lực ngoại hình."
+ },
+ {
+  "id": "b2-news-12",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "environment",
+  "title": "When the Mekong Runs Salty",
+  "target_length_sec": 265,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Xâm nhập mặn ở đồng bằng sông Cửu Long: nguyên nhân, ảnh hưởng đến lúa và nước sinh hoạt, cách nông dân thích nghi."
+ },
+ {
+  "id": "b2-news-13",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "tech_ai",
+  "title": "Deepfakes: When Seeing Is No Longer Believing",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Video giả bằng AI dùng để lừa đảo, bôi nhọ; cách nhận biết và trách nhiệm của các nền tảng."
+ },
+ {
+  "id": "b2-news-14",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "sports",
+  "title": "Can Gaming Be a Real Career?",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Thể thao điện tử thành nghề: thu nhập, áp lực, tuổi nghề ngắn, cái nhìn của phụ huynh."
+ },
+ {
+  "id": "b2-news-15",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "money",
+  "title": "Subscription Fatigue",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đăng ký quá nhiều dịch vụ trả phí hằng tháng; vì sao khó hủy và cách kiểm soát chi tiêu."
+ },
+ {
+  "id": "b2-news-16",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "culture_arts",
+  "title": "Can Museums Win Back Young People?",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Bảo tàng làm gì để thu hút người trẻ: triển lãm tương tác, mở cửa đêm, nội dung trên mạng."
+ },
+ {
+  "id": "b2-news-17",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "food",
+  "title": "The Hidden Life of a Grain of Rice",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Hành trình hạt gạo từ ruộng đến bàn ăn: nước, khí thải từ ruộng lúa, gạo Việt trên thị trường thế giới."
+ },
+ {
+  "id": "b2-work-09",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "customer",
+  "title": "Calming a Key Client After an Outage",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Hệ thống của khách lớn bị sập hai giờ; gọi điện giải thích nguyên nhân, cách khắc phục, cam kết."
+ },
+ {
+  "id": "b2-work-10",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "Presenting a Quarterly Business Review",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Trình bày báo cáo quý với đối tác: kết quả, điểm chưa đạt, bài học, kế hoạch quý tới."
+ },
+ {
+  "id": "b2-work-11",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "product",
+  "title": "Saying No to a Feature Request",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "PM từ chối khéo đề xuất tính năng của sếp bộ phận khác: dựa vào dữ liệu, đưa phương án thay thế."
+ },
+ {
+  "id": "b2-work-12",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Onboarding a Remote Hire",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đón nhân viên làm từ xa ở nước khác: buddy, tài liệu, giờ chồng lấn, giúp họ thấy mình thuộc về nhóm."
+ },
+ {
+  "id": "b2-work-13",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "Facilitating a Stakeholder Workshop",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Điều phối workshop thu thập yêu cầu với nhiều phòng ban: luật chơi, xử lý người nói át, tổng kết."
+ },
+ {
+  "id": "b2-work-14",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "negotiation",
+  "title": "Negotiating With a Vendor",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đàm phán hợp đồng với nhà cung cấp phần mềm: giá, SLA, điều khoản thoát, đổi điều kiện lấy điều kiện."
+ },
+ {
+  "id": "b2-work-15",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "email",
+  "title": "Writing an Escalation Email",
+  "target_length_sec": 245,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đọc to email báo vấn đề lên cấp trên: bối cảnh, tác động, việc đã làm, quyết định cần có."
+ },
+ {
+  "id": "b2-work-16",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "tech_ai",
+  "title": "Bringing AI Into the Team's Workflow",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Trưởng nhóm giới thiệu thử nghiệm dùng AI viết tài liệu, trả lời lo ngại của nhóm về việc làm và chất lượng."
+ },
+ {
+  "id": "b2-work-17",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "feedback",
+  "title": "Coaching an Underperformer",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Buổi 1:1 với nhân viên kết quả giảm sút: hỏi nguyên nhân, đặt mục tiêu rõ, hẹn theo dõi."
+ },
+ {
+  "id": "b2-talk-03",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "wellbeing",
+  "title": "In Defense of Boredom",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Vì sao những lúc buồn chán lại cần thiết cho sáng tạo, trong thời ai cũng lướt điện thoại."
+ },
+ {
+  "id": "b2-talk-04",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "career",
+  "title": "The Myth of Work-Life Balance",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Cân bằng hoàn hảo là ảo tưởng; nên nghĩ theo mùa, theo giai đoạn của cuộc đời."
+ },
+ {
+  "id": "b2-talk-05",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "travel",
+  "title": "What Travel Teaches That Books Cannot",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Một người kể chuyện lạc đường ở một thị trấn xa lạ và bài học về lòng tốt của người lạ."
+ },
+ {
+  "id": "b2-talk-06",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "learning",
+  "title": "How Memory Really Works",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Khoa học về ghi nhớ: lặp lại giãn cách, tự kiểm tra, giấc ngủ; áp dụng vào học ngoại ngữ."
+ },
+ {
+  "id": "b2-talk-07",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "money",
+  "title": "Money Is a Story We Tell Ourselves",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Thái độ với tiền bạc hình thành từ gia đình, ký ức tuổi thơ; viết lại câu chuyện ấy thế nào."
+ },
+ {
+  "id": "b2-drama-03",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Promotion Nobody Expected",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Hai đồng nghiệp thân cùng ứng tuyển vị trí trưởng nhóm; người ít kinh nghiệm hơn được chọn."
+ },
+ {
+  "id": "b2-drama-04",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Selling the Family House",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Ba anh chị em bàn chuyện bán căn nhà cũ của bố mẹ; tiền bạc và ký ức va chạm."
+ },
+ {
+  "id": "b2-drama-05",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "drama",
+  "topic": "decision",
+  "title": "The Interview Panel",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Hai người phỏng vấn tranh luận nên chọn ứng viên giỏi chuyên môn hay ứng viên hợp văn hóa."
+ },
+ {
+  "id": "b2-drama-06",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "drama",
+  "topic": "friendship",
+  "title": "The Best Man's Speech",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Phù rể chuẩn bị bài phát biểu đám cưới, bạn thân phát hiện nó có chuyện cũ dễ gây rắc rối."
+ },
+ {
+  "id": "b2-life-03",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "life",
+  "topic": "doctor",
+  "title": "At the Emergency Room",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đưa bạn vào phòng cấp cứu ở nước ngoài: mô tả triệu chứng, bảo hiểm, giấy tờ, hỏi bác sĩ."
+ },
+ {
+  "id": "b2-life-04",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "life",
+  "topic": "housing",
+  "title": "Getting Your Deposit Back",
+  "target_length_sec": 245,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Chủ nhà giữ tiền cọc vì \"hư hỏng\"; thương lượng bằng ảnh chụp, hợp đồng, và sự bình tĩnh."
+ },
+ {
+  "id": "b2-life-05",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Renting a Car Abroad",
+  "target_length_sec": 245,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Thuê xe tự lái ở nước ngoài: bằng lái quốc tế, bảo hiểm, kiểm tra vết xước, quy định xăng."
+ },
+ {
+  "id": "c1-news-04",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "science",
+  "title": "The Race to Read the Brain",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Giao diện não máy tính: giúp người liệt giao tiếp, nhưng đặt ra câu hỏi về quyền riêng tư của suy nghĩ."
+ },
+ {
+  "id": "c1-news-05",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "environment",
+  "title": "Carbon Offsets: Climate Fix or Clever Excuse?",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Mua tín chỉ carbon để \"bù\" khí thải: cơ chế, các vụ bê bối, và điều gì làm nên một dự án đáng tin."
+ },
+ {
+  "id": "c1-news-06",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "education",
+  "title": "What Is a Degree Worth Now?",
+  "target_length_sec": 320,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Giá trị bằng đại học khi doanh nghiệp tuyển theo kỹ năng và AI thay đổi nghề nghiệp."
+ },
+ {
+  "id": "c1-news-07",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "culture_arts",
+  "title": "Who Owns a Style? AI and the Artists",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "AI vẽ theo phong cách họa sĩ có thật: tranh cãi bản quyền, sinh kế nghệ sĩ, ranh giới cảm hứng và sao chép."
+ },
+ {
+  "id": "c1-news-08",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "health",
+  "title": "Inside the Longevity Industry",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Ngành kinh doanh sống lâu: xét nghiệm, chế độ ăn, thuốc thử nghiệm; khoa học vững tới đâu, ai được hưởng."
+ },
+ {
+  "id": "c1-news-09",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "sports",
+  "title": "The Real Cost of Hosting the Games",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Đăng cai Thế vận hội, World Cup: lời hứa kinh tế, sân bỏ hoang, và những thành phố làm khác đi."
+ },
+ {
+  "id": "c1-work-03",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "negotiation",
+  "title": "Renegotiating After a Missed Target",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Đối tác không đạt chỉ tiêu theo hợp đồng; đàm phán lại mà vẫn giữ quan hệ lâu dài."
+ },
+ {
+  "id": "c1-work-04",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "Launching an HR Platform to Customers",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Bài phát biểu ra mắt nền tảng quản trị nhân sự trước khách hàng: câu chuyện, giá trị, demo, lời kêu gọi."
+ },
+ {
+  "id": "c1-work-05",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Managing a Restructuring Honestly",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Giám đốc nhân sự thông báo tái cấu trúc: minh bạch lý do, hỗ trợ người ra đi, giữ niềm tin người ở lại."
+ },
+ {
+  "id": "c1-work-06",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "When Two Teams Are at War",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "PM hòa giải mâu thuẫn giữa nhóm sản phẩm và nhóm kinh doanh về lời hứa với khách hàng."
+ },
+ {
+  "id": "c1-work-07",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "interview",
+  "title": "The Executive Interview",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Phỏng vấn vị trí quản lý cấp cao: câu hỏi về thất bại, chiến lược, cách dẫn dắt khi khủng hoảng."
+ },
+ {
+  "id": "c1-talk-03",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "tech_ai",
+  "title": "Attention Is the New Wealth",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Sự chú ý là tài sản quý nhất bị các ứng dụng tranh giành; cách lấy lại quyền làm chủ nó."
+ },
+ {
+  "id": "c1-talk-04",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "wellbeing",
+  "title": "What Grief Taught Me About Time",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Mất người thân khiến diễn giả nhìn lại cách dùng thời gian và những điều thật sự quan trọng."
+ },
+ {
+  "id": "c1-talk-05",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "philosophy",
+  "title": "Why We Need Strangers",
+  "target_length_sec": 320,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Những cuộc trò chuyện ngắn với người lạ làm ta hạnh phúc hơn ta nghĩ; xã hội cần \"mối quan hệ yếu\"."
+ },
+ {
+  "id": "c1-talk-06",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "career",
+  "title": "The Second Career",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Đổi nghề ở tuổi 45: nỗi sợ, cái giá phải trả, và tài sản kinh nghiệm mang theo."
+ },
+ {
+  "id": "c1-talk-07",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "nature",
+  "title": "Nature Does Not Hurry",
+  "target_length_sec": 320,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Học nhịp chậm từ thiên nhiên: cây lớn, mùa màng, sông chảy; áp vào cuộc sống vội vã ở thành phố."
+ },
+ {
+  "id": "c1-drama-02",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Whistleblower",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Kỹ sư phát hiện công ty che giấu lỗi bảo mật dữ liệu nhân viên; tranh luận với sếp và với chính mình."
+ },
+ {
+  "id": "c1-drama-03",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "drama",
+  "topic": "family",
+  "title": "The Inheritance",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Đọc di chúc của cha: người con chăm cha nhiều nhất lại được ít nhất; sự thật dần lộ ra."
+ },
+ {
+  "id": "c1-drama-04",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "drama",
+  "topic": "friendship",
+  "title": "Last Night at the Restaurant",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Hai người bạn cùng mở nhà hàng đóng cửa đêm cuối; ôn lại mười năm, trách móc và biết ơn."
+ },
+ {
+  "id": "c1-drama-05",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "drama",
+  "topic": "decision",
+  "title": "The Diagnosis",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Người chồng biết mình bệnh nặng, bàn với vợ có nên nói với các con và có nhận điều trị thử nghiệm."
+ },
+ {
+  "id": "c2-news-02",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "news",
+  "topic": "culture_arts",
+  "title": "The Slow Death of Deep Reading?",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Đọc trên màn hình làm thay đổi khả năng đọc sâu; nghiên cứu nói gì, và vì sao điều đó quan trọng với xã hội."
+ },
+ {
+  "id": "c2-news-03",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "news",
+  "topic": "science",
+  "title": "Gene Editing: Where Do We Draw the Line?",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Chỉnh sửa gen chữa bệnh hiểm nghèo và \"em bé thiết kế\": khoa học, đạo đức, khoảng cách giàu nghèo."
+ },
+ {
+  "id": "c2-news-04",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "news",
+  "topic": "environment",
+  "title": "Cities in a Hotter World",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Đô thị đối mặt nắng nóng cực đoan: đảo nhiệt, người lao động ngoài trời, thiết kế lại thành phố."
+ },
+ {
+  "id": "c2-news-05",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "news",
+  "topic": "money",
+  "title": "Universal Basic Income: Utopia or Inevitable?",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Thu nhập cơ bản phổ quát: các thử nghiệm, lo ngại về chi phí và động lực, bối cảnh tự động hóa."
+ },
+ {
+  "id": "c2-work-02",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "The Crisis Press Conference",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "CEO một công ty phần mềm nhân sự họp báo sau vụ rò rỉ dữ liệu, đối đáp phóng viên gay gắt."
+ },
+ {
+  "id": "c2-work-03",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Merging Two Cultures",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Sau sáp nhập, giám đốc nhân sự nói chuyện với hai nhóm có văn hóa trái ngược; lắng nghe và đặt nguyên tắc chung."
+ },
+ {
+  "id": "c2-work-04",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "work",
+  "topic": "negotiation",
+  "title": "Pitching to Investors",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Nhà sáng lập gọi vốn trước quỹ đầu tư: kể câu chuyện thị trường, trả lời câu hỏi khó về định giá."
+ },
+ {
+  "id": "c2-work-05",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "work",
+  "topic": "feedback",
+  "title": "The Exit Interview That Changed Everything",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Một nhân viên giỏi nghỉ việc nói thẳng trong buổi phỏng vấn thôi việc; ban lãnh đạo buộc phải nhìn lại."
+ },
+ {
+  "id": "c2-talk-02",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "talk",
+  "topic": "culture_arts",
+  "title": "The Dignity of Craft",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Người thợ sơn mài và bài học về sự tỉ mỉ, kiên nhẫn trong thời mọi thứ đều nhanh và dùng một lần."
+ },
+ {
+  "id": "c2-talk-03",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "talk",
+  "topic": "philosophy",
+  "title": "On Being Wrong in Public",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Can đảm thừa nhận sai lầm trước đám đông, trong thời mạng xã hội không bao giờ quên."
+ },
+ {
+  "id": "c2-talk-04",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "talk",
+  "topic": "culture_arts",
+  "title": "Silence as a Language",
+  "target_length_sec": 365,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Im lặng mang nghĩa khác nhau giữa các nền văn hóa; hiểu im lặng trong họp hành, gia đình, tình bạn."
+ },
+ {
+  "id": "c2-talk-05",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "talk",
+  "topic": "tech_ai",
+  "title": "What Machines Cannot Want",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Máy móc làm được nhiều việc, nhưng ham muốn, ý nghĩa và lựa chọn giá trị vẫn là của con người."
+ },
+ {
+  "id": "c2-drama-02",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Founders",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Hai nhà đồng sáng lập tranh cãi đêm trước khi ký bán công ty: tiền, lý tưởng, và tình bạn hai mươi năm."
+ },
+ {
+  "id": "c2-drama-03",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "drama",
+  "topic": "culture_arts",
+  "title": "The Last Performance",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Nghệ sĩ dương cầm lớn tuổi và con gái kiêm quản lý tranh cãi trước buổi diễn cuối cùng của bà."
+ },
+ {
+  "id": "c2-drama-04",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Three Sisters, One Mother",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Ba chị em gái tranh luận ai sẽ chăm người mẹ mắc chứng sa sút trí nhớ; chồng lời, nhiều lớp cảm xúc."
+ }
+]

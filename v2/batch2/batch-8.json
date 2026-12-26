@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-work-03",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "What Time Is the Meeting?",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Hỏi và trả lời về giờ họp, ngày trong tuần, phòng họp nào, họp bao lâu."
+ },
+ {
+  "id": "a1-rhythm-02",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "She Works, He Plays (chant)",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Chant nhịp 4/4 luyện đuôi -s ngôi thứ ba (P02): works, plays, watches."
+ },
+ {
+  "id": "a2-work-05",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "email",
+  "title": "Thank You for Your Help",
+  "target_length_sec": 55,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đọc to một email ngắn cảm ơn đồng nghiệp bên đối tác đã giúp sửa lỗi gấp."
+ },
+ {
+  "id": "a2-news-08",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "tech_ai",
+  "title": "Robots in the Restaurant",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Robot bưng đồ ăn xuất hiện ở nhà hàng: khách thấy vui hay thấy thiếu tình người?"
+ },
+ {
+  "id": "a2-rhythm-02",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "Fifteen or Fifty? (chant)",
+  "target_length_sec": 50,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Chant luyện trọng âm số đếm (P19): thirTEEN, THIRty; tránh báo nhầm số."
+ },
+ {
+  "id": "b1-work-18",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "interview",
+  "title": "Interviewing a Candidate",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Lần này mình là người phỏng vấn: mở đầu thân thiện, hỏi về kinh nghiệm, giới thiệu bước tiếp theo."
+ },
+ {
+  "id": "b1-news-17",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "food",
+  "title": "Eating Less Meat in Vietnam",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Xu hướng ăn chay, ăn ít thịt ở thành phố: vì sức khỏe, môi trường, và cả truyền thống ăn chay."
+ },
+ {
+  "id": "b1-talk-07",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "talk",
+  "topic": "learning",
+  "title": "The Joy of Learning Something Useless",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Học vẽ màu nước chẳng để làm gì, nhưng giúp tâm trí thư thái và tò mò trở lại."
+ },
+ {
+  "id": "b2-news-12",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "environment",
+  "title": "When the Mekong Runs Salty",
+  "target_length_sec": 265,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Xâm nhập mặn ở đồng bằng sông Cửu Long: nguyên nhân, ảnh hưởng đến lúa và nước sinh hoạt, cách nông dân thích nghi."
+ },
+ {
+  "id": "b2-work-13",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "Facilitating a Stakeholder Workshop",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Điều phối workshop thu thập yêu cầu với nhiều phòng ban: luật chơi, xử lý người nói át, tổng kết."
+ },
+ {
+  "id": "b2-drama-03",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Promotion Nobody Expected",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Hai đồng nghiệp thân cùng ứng tuyển vị trí trưởng nhóm; người ít kinh nghiệm hơn được chọn."
+ },
+ {
+  "id": "c1-news-07",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "culture_arts",
+  "title": "Who Owns a Style? AI and the Artists",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "AI vẽ theo phong cách họa sĩ có thật: tranh cãi bản quyền, sinh kế nghệ sĩ, ranh giới cảm hứng và sao chép."
+ },
+ {
+  "id": "c1-talk-05",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "philosophy",
+  "title": "Why We Need Strangers",
+  "target_length_sec": 320,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Những cuộc trò chuyện ngắn với người lạ làm ta hạnh phúc hơn ta nghĩ; xã hội cần \"mối quan hệ yếu\"."
+ },
+ {
+  "id": "c2-news-05",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "news",
+  "topic": "money",
+  "title": "Universal Basic Income: Utopia or Inevitable?",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Thu nhập cơ bản phổ quát: các thử nghiệm, lo ngại về chi phí và động lực, bối cảnh tự động hóa."
+ },
+ {
+  "id": "c2-drama-03",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "drama",
+  "topic": "culture_arts",
+  "title": "The Last Performance",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Nghệ sĩ dương cầm lớn tuổi và con gái kiêm quản lý tranh cãi trước buổi diễn cuối cùng của bà."
+ }
+]

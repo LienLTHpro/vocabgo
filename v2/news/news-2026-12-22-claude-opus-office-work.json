@@ -1,0 +1,396 @@
+{
+ "id": "news-2026-12-22-claude-opus-office-work",
+ "kind": "news",
+ "date": "2026-12-22",
+ "level": "L4",
+ "cefr": "B2",
+ "strand": "news",
+ "topic": "tech_ai",
+ "title": "A New Claude Model, and a Big Test of Office Work",
+ "title_vi": "Claude bản mới và phép thử lớn với việc văn phòng",
+ "headline_vi": "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6, thử nghiệm lớn cho thấy AI tự làm xong khoảng một nửa việc văn phòng thường ngày",
+ "sapo_vi": "Ngày 21/12 (giờ Mỹ), Anthropic tung ra Claude Opus 5.6 và Sonnet 5.6, giữ nguyên giá và nhắm thẳng vào việc lập trình, việc văn phòng hằng ngày. Ngay sau đó, một thử nghiệm với hơn năm nghìn đầu việc trên máy tính cho thấy AI tự hoàn thành khoảng một nửa việc đơn giản, dù chính người làm thử nghiệm khuyên đừng tin vội.",
+ "sapo_en": "This week, Anthropic released Claude Opus five point six and Sonnet five point six, two new AI models built for everyday coding and office work. A huge experiment then suggested the new Opus can finish about half of simple computer tasks on its own, but the professor behind it says we should not trust the scores too quickly.",
+ "summary_vi": "Bài kể về hai mô hình Claude mới, các bài kiểm tra nói gì, và thử nghiệm của giáo sư Ethan Mollick xem AI làm được bao nhiêu việc văn phòng. Nghe xong, bạn có thêm cách nói về AI trong công việc và một câu hỏi đáng mang vào cuộc họp nhóm.",
+ "message_vi": "AI làm nhanh thật, nhưng quyết định nào cần người chịu trách nhiệm thì vẫn phải là người.",
+ "speakers": [
+  {
+   "id": "N",
+   "name": "Narrator",
+   "gender": "f"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "A new model for everyday work",
+   "title_vi": "Mô hình mới cho việc hằng ngày",
+   "sentences": [
+    {
+     "en": "How much of your working day goes to emails, spreadsheets, and small tasks that nobody ever notices?",
+     "vi": "Mỗi ngày làm việc của bạn tốn bao nhiêu thời gian cho email, bảng tính và những việc lặt vặt chẳng ai để ý?",
+     "speaker": "N"
+    },
+    {
+     "en": "That question got more interesting this week, after another big launch in the race to build smarter AI.",
+     "vi": "Câu hỏi đó trở nên thú vị hơn trong tuần này, sau thêm một màn ra mắt lớn trong cuộc đua làm AI thông minh hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "On Monday, the American company Anthropic released two new models, Claude Opus five point six and Claude Sonnet five point six.",
+     "vi": "Hôm thứ Hai, công ty Mỹ Anthropic tung ra hai mô hình mới là Claude Opus 5.6 và Claude Sonnet 5.6.",
+     "speaker": "N"
+    },
+    {
+     "en": "The company describes them as smarter models for everyday coding and professional work, not just for researchers.",
+     "vi": "Công ty gọi đây là những mô hình thông minh hơn cho việc lập trình và công việc chuyên môn hằng ngày, không chỉ dành cho giới nghiên cứu.",
+     "speaker": "N"
+    },
+    {
+     "en": "Prices stay the same as before, and the cheaper Sonnet model is now the default for people on the free plan.",
+     "vi": "Giá vẫn giữ như cũ, và mô hình Sonnet rẻ hơn giờ là lựa chọn mặc định cho người dùng gói miễn phí.",
+     "speaker": "N"
+    },
+    {
+     "en": "Anthropic also says the new Sonnet is more dependable for repetitive, high-volume jobs, like working through inboxes and spreadsheets.",
+     "vi": "Anthropic cũng nói Sonnet mới đáng tin cậy hơn với những việc lặp đi lặp lại, khối lượng lớn, như xử lý hộp thư và bảng tính.",
+     "speaker": "N"
+    },
+    {
+     "en": "In other words, it is aimed squarely at the kind of work many office teams do every single day.",
+     "vi": "Nói cách khác, nó nhắm thẳng vào đúng loại việc mà nhiều nhóm văn phòng làm mỗi ngày.",
+     "speaker": "N"
+    },
+    {
+     "en": "So the real question is not whether the model is clever, but whether it can actually take work off our plates.",
+     "vi": "Vậy câu hỏi thật sự không phải là mô hình có thông minh không, mà là nó có thật sự san bớt việc cho chúng ta không.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "What the tests say",
+   "title_vi": "Các bài kiểm tra nói gì",
+   "sentences": [
+    {
+     "en": "One test that caught people's attention is called AutomationBench, which checks how well AI can complete business tasks across different apps.",
+     "vi": "Một bài kiểm tra gây chú ý có tên AutomationBench, đo xem AI hoàn thành công việc kinh doanh trên nhiều ứng dụng khác nhau tốt đến đâu.",
+     "speaker": "N"
+    },
+    {
+     "en": "On that test, the new Opus scored sixty three percent, up from just twenty seven percent for the previous version.",
+     "vi": "Ở bài này, Opus mới đạt sáu mươi ba phần trăm, tăng từ mức chỉ hai mươi bảy phần trăm của phiên bản trước.",
+     "speaker": "N"
+    },
+    {
+     "en": "That is a big jump, although a model from Google still scored higher, at seventy one percent.",
+     "vi": "Đó là bước nhảy lớn, dù một mô hình của Google vẫn đạt điểm cao hơn, ở mức bảy mươi mốt phần trăm.",
+     "speaker": "N"
+    },
+    {
+     "en": "Anthropic also says the new Opus is more careful, reading sources more deeply and doing more to check its own work.",
+     "vi": "Anthropic cũng nói Opus mới cẩn thận hơn, đọc nguồn kỹ hơn và chịu khó tự kiểm tra lại việc mình làm hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "In one coding test, it used leaked answers far less often than older models, so it seems less likely to cut corners.",
+     "vi": "Trong một bài kiểm tra lập trình, nó dùng đáp án bị lộ ít hơn hẳn các mô hình cũ, nên có vẻ ít làm tắt hơn.",
+     "speaker": "N"
+    },
+    {
+     "en": "At the same time, the company added new safety filters, and it admits some harmless requests may be blocked at first.",
+     "vi": "Đồng thời, công ty thêm các bộ lọc an toàn mới và thừa nhận lúc đầu một số yêu cầu vô hại có thể bị chặn nhầm.",
+     "speaker": "N"
+    },
+    {
+     "en": "Early business testers sounded impressed, but a high test score is one thing, and a messy real workday is quite another.",
+     "vi": "Các doanh nghiệp dùng thử sớm tỏ ra ấn tượng, nhưng điểm kiểm tra cao là một chuyện, còn một ngày làm việc thật bề bộn lại là chuyện khác hẳn.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Can AI do half of office work?",
+   "title_vi": "AI làm được một nửa việc văn phòng?",
+   "sentences": [
+    {
+     "en": "To find out, Ethan Mollick, a professor at the Wharton business school, ran an unusually large experiment with the new model.",
+     "vi": "Để tìm câu trả lời, Ethan Mollick, giáo sư trường kinh doanh Wharton, đã làm một thử nghiệm quy mô lớn hiếm thấy với mô hình mới.",
+     "speaker": "N"
+    },
+    {
+     "en": "He gave Claude agents thousands of computer-based tasks taken from a United States government list of real jobs.",
+     "vi": "Ông giao cho các tác tử Claude hàng nghìn đầu việc trên máy tính, lấy từ danh mục nghề nghiệp thật của Chính phủ Mỹ.",
+     "speaker": "N"
+    },
+    {
+     "en": "These covered more than eight hundred different occupations, and every task could be done entirely on a computer.",
+     "vi": "Các đầu việc này thuộc hơn tám trăm nghề khác nhau, và việc nào cũng làm trọn được trên máy tính.",
+     "speaker": "N"
+    },
+    {
+     "en": "According to AI graders, about half of the everyday tasks were done well enough to need no more human work.",
+     "vi": "Theo các AI chấm điểm, khoảng một nửa số việc thường ngày được làm đủ tốt để con người không phải sửa thêm.",
+     "speaker": "N"
+    },
+    {
+     "en": "For the harder versions of the tasks, though, only around one in ten passed that same test.",
+     "vi": "Nhưng với phiên bản khó hơn của các đầu việc, chỉ khoảng một phần mười vượt qua được mức đó.",
+     "speaker": "N"
+    },
+    {
+     "en": "And when a stricter judge from another company checked a small sample, it passed only about a third of them.",
+     "vi": "Còn khi một giám khảo khắt khe hơn của công ty khác chấm thử một mẫu nhỏ, nó chỉ cho qua khoảng một phần ba.",
+     "speaker": "N"
+    },
+    {
+     "en": "Mollick was very honest about the limits, saying people should be skeptical of any AI benchmark, including his own.",
+     "vi": "Mollick rất thẳng thắn về giới hạn, nói rằng nên hoài nghi mọi bài đo năng lực AI, kể cả bài của chính ông.",
+     "speaker": "N"
+    },
+    {
+     "en": "The tasks were simulated, the AI partly graded its own work, and no full human check has been done yet.",
+     "vi": "Các đầu việc đều là mô phỏng, AI tự chấm một phần bài của mình, và chưa có đợt kiểm tra đầy đủ nào do con người làm.",
+     "speaker": "N"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "What it means for working people",
+   "title_vi": "Ý nghĩa với người đi làm",
+   "sentences": [
+    {
+     "en": "So what does all this mean for people like us, who spend our days in meetings, documents, and chat apps?",
+     "vi": "Vậy tất cả chuyện này có ý nghĩa gì với những người như chúng ta, ngày nào cũng ngập trong họp hành, tài liệu và ứng dụng nhắn tin?",
+     "speaker": "N"
+    },
+    {
+     "en": "Optimists say these tools can take care of the boring parts, so we have more time for thinking and for customers.",
+     "vi": "Người lạc quan cho rằng các công cụ này lo được phần việc nhàm chán, để ta có thêm thời gian suy nghĩ và chăm lo khách hàng.",
+     "speaker": "N"
+    },
+    {
+     "en": "Skeptics worry that companies will trust the scores too quickly, and that small AI mistakes could hurt real people.",
+     "vi": "Người hoài nghi lo các công ty sẽ tin vào điểm số quá vội, và những lỗi nhỏ của AI có thể gây hại cho người thật.",
+     "speaker": "N"
+    },
+    {
+     "en": "Either way, many jobs may slowly shift from doing every step ourselves to checking, fixing, and signing off on AI work.",
+     "vi": "Dù theo hướng nào, nhiều công việc có thể dần chuyển từ tự làm từng bước sang kiểm tra, chỉnh sửa và duyệt kết quả AI làm.",
+     "speaker": "N"
+    },
+    {
+     "en": "That makes skills like clear instructions, careful review, and good judgment more valuable, not less.",
+     "vi": "Điều đó khiến những kỹ năng như giao việc rõ ràng, rà soát cẩn thận và óc phán đoán tốt càng quý hơn, chứ không hề kém đi.",
+     "speaker": "N"
+    },
+    {
+     "en": "Mollick puts the key question simply, which decisions do we want a person to make, and to be responsible for?",
+     "vi": "Mollick đặt câu hỏi cốt lõi rất giản dị, những quyết định nào ta muốn do con người đưa ra và chịu trách nhiệm?",
+     "speaker": "N"
+    },
+    {
+     "en": "It is a good question to bring to your next team meeting, whatever tools your company uses.",
+     "vi": "Đó là câu hỏi đáng mang vào cuộc họp nhóm tới, dù công ty bạn đang dùng công cụ nào.",
+     "speaker": "N"
+    },
+    {
+     "en": "So, if an AI agent could finish half of your tasks tomorrow, which half would you happily hand over?",
+     "vi": "Vậy nếu ngày mai một tác tử AI làm được một nửa việc của bạn, bạn sẽ vui vẻ giao nửa nào?",
+     "speaker": "N"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "take work off our plates",
+   "ipa": "/teɪk wɝːk ɔːf ˈaʊər pleɪts/",
+   "vi": "san bớt việc cho mình",
+   "note": "Take something off someone's plate là đỡ bớt việc cho ai. Câu quen thuộc khi nhờ hoặc đề nghị giúp: Can I take this off your plate?",
+   "example": "Our new intern can take some of the reporting off your plate.",
+   "example_vi": "Bạn thực tập mới có thể đỡ cho bạn một phần việc báo cáo."
+  },
+  {
+   "w": "aimed squarely at",
+   "ipa": "/eɪmd ˈskwɛrli æt/",
+   "vi": "nhắm thẳng vào",
+   "note": "Squarely nhấn mạnh là nhắm đúng, không lệch. Hay dùng khi nói sản phẩm hoặc chính sách hướng tới nhóm khách hàng nào.",
+   "example": "This feature is aimed squarely at small business owners.",
+   "example_vi": "Tính năng này nhắm thẳng vào các chủ doanh nghiệp nhỏ."
+  },
+  {
+   "w": "caught people's attention",
+   "ipa": "/kɔːt ˈpiːpəlz əˈtɛnʃən/",
+   "vi": "gây chú ý",
+   "note": "Catch someone's attention là thu hút sự chú ý. Dùng caught ở quá khứ, đừng nói took attention.",
+   "example": "Your idea about flexible hours really caught people's attention.",
+   "example_vi": "Ý tưởng giờ làm linh hoạt của bạn thật sự gây chú ý."
+  },
+  {
+   "w": "cut corners",
+   "ipa": "/kʌt ˈkɔːrnərz/",
+   "vi": "làm tắt, làm ẩu cho nhanh",
+   "note": "Mang nghĩa tiêu cực, bỏ bớt bước để nhanh hoặc rẻ. Rất hay gặp khi bàn về chất lượng sản phẩm.",
+   "example": "We are under pressure, but we can't cut corners on testing.",
+   "example_vi": "Dù bị dí tiến độ, mình không được làm tắt khâu kiểm thử."
+  },
+  {
+   "w": "quite another",
+   "ipa": "/kwaɪt əˈnʌðər/",
+   "vi": "lại là chuyện khác hẳn",
+   "note": "Đi theo cặp A is one thing, B is quite another, để so sánh lý thuyết với thực tế. Cách nói lịch sự khi muốn phản biện nhẹ.",
+   "example": "Planning a project is one thing, and running it is quite another.",
+   "example_vi": "Lên kế hoạch dự án là một chuyện, triển khai lại là chuyện khác hẳn."
+  },
+  {
+   "w": "To find out",
+   "ipa": "/tə faɪnd aʊt/",
+   "vi": "để tìm hiểu, để biết",
+   "note": "Find out là tìm ra thông tin mình chưa biết. Đặt đầu câu để dẫn vào cách làm, rất tự nhiên khi thuyết trình.",
+   "example": "To find out what users really want, we talked to twenty customers.",
+   "example_vi": "Để biết người dùng thật sự muốn gì, chúng tôi đã nói chuyện với hai mươi khách hàng."
+  },
+  {
+   "w": "be skeptical of",
+   "ipa": "/bi ˈskɛptɪkəl əv/",
+   "vi": "hoài nghi, dè chừng",
+   "note": "Skeptical đi với of hoặc about. Dùng khi muốn nhắc mọi người cẩn trọng mà không phủ định thẳng.",
+   "example": "I'm a little skeptical of numbers that look too good.",
+   "example_vi": "Mình hơi dè chừng những con số đẹp quá mức."
+  },
+  {
+   "w": "take care of",
+   "ipa": "/teɪk kɛr əv/",
+   "vi": "lo, xử lý",
+   "note": "Nghĩa rộng hơn chăm sóc, dùng cho cả công việc: I'll take care of it nghĩa là để tôi lo.",
+   "example": "Don't worry about the slides, I'll take care of them tonight.",
+   "example_vi": "Đừng lo phần slide, tối nay tôi sẽ lo."
+  },
+  {
+   "w": "signing off on",
+   "ipa": "/ˈsaɪnɪŋ ɔːf ɑːn/",
+   "vi": "phê duyệt, ký duyệt",
+   "note": "Sign off on something là chính thức duyệt cho đi tiếp. Rất hay dùng trong quy trình sản phẩm và dự án.",
+   "example": "The director is signing off on the budget this afternoon.",
+   "example_vi": "Chiều nay giám đốc sẽ duyệt ngân sách."
+  },
+  {
+   "w": "hand over",
+   "ipa": "/hænd ˈoʊvər/",
+   "vi": "giao lại, bàn giao",
+   "note": "Hand over something to someone là chuyển việc hoặc trách nhiệm cho người khác. Danh từ là handover, buổi bàn giao.",
+   "example": "Before your leave, please hand over your tasks to Minh.",
+   "example_vi": "Trước khi nghỉ phép, bạn nhớ bàn giao việc cho Minh nhé."
+  }
+ ],
+ "explainer_vi": "Anthropic là công ty AI của Mỹ làm ra trợ lý Claude. Ngày 21/12 theo giờ Mỹ, tức rạng sáng 22/12 giờ Việt Nam, công ty ra mắt Opus 5.6, bản mạnh nhất, và Sonnet 5.6, bản rẻ bằng một nửa, giữ nguyên giá cũ. AutomationBench là bài kiểm tra của Zapier, đo khả năng AI tự làm các quy trình kinh doanh trên nhiều ứng dụng. Cùng lúc, giáo sư Ethan Mollick của Wharton cho Claude thử hơn mười nghìn bài tập mô phỏng, dựa trên 5.327 đầu việc làm trên máy tính thuộc 806 nghề trong cơ sở dữ liệu O*NET của Bộ Lao động Mỹ. Con số khoảng một nửa là do chính AI chấm. Giám khảo ngoài khắt khe nhất chỉ cho qua khoảng một phần ba của một mẫu nhỏ. Các đầu việc này cũng chỉ chiếm khoảng 28% đầu việc trong O*NET.",
+ "grammar_points": [
+  {
+   "pattern": "not whether A, but whether B",
+   "vi": "Dùng để chuyển trọng tâm câu hỏi, gạt ý người ta hay nghĩ tới để nói điều thật sự quan trọng.",
+   "example": "So the real question is not whether the model is clever, but whether it can actually take work off our plates."
+  },
+  {
+   "pattern": "shift from V-ing to V-ing",
+   "vi": "Diễn tả sự chuyển đổi từ việc này sang việc khác; sau from và to là danh động từ.",
+   "example": "Either way, many jobs may slowly shift from doing every step ourselves to checking, fixing, and signing off on AI work."
+  },
+  {
+   "pattern": "A is one thing, and B is quite another",
+   "vi": "So sánh hai việc tưởng giống mà khác xa, hay dùng để phản biện nhẹ nhàng.",
+   "example": "Early business testers sounded impressed, but a high test score is one thing, and a messy real workday is quite another."
+  }
+ ],
+ "pronunciation_focus": [
+  {
+   "unit_id": "P19",
+   "words": [
+    "sixty three percent",
+    "twenty seven percent",
+    "seventy one percent"
+   ],
+   "note_vi": "Số có hai thành phần thì nhấn vào từ sau: sixty THREE, twenty SEVEN. Percent nhấn âm thứ hai: per-CENT."
+  },
+  {
+   "unit_id": "P22",
+   "words": [
+    "take care of",
+    "signing off on",
+    "hand over"
+   ],
+   "note_vi": "Nối phụ âm cuối với nguyên âm đầu từ sau: care-of đọc như ca-rəv, off-on như o-fon, hand-over như han-do-vər."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "What kind of work are the new Claude models mainly built for?",
+   "options": [
+    "Video games",
+    "Everyday coding and professional work",
+    "Medical surgery",
+    "Music writing"
+   ],
+   "answer": 1,
+   "explain_vi": "Anthropic nói đây là mô hình cho lập trình và công việc chuyên môn hằng ngày."
+  },
+  {
+   "q": "How did the new Opus do on AutomationBench?",
+   "options": [
+    "It scored lower than before",
+    "It scored the highest of all models",
+    "It jumped from twenty seven to sixty three percent",
+    "It did not take the test"
+   ],
+   "answer": 2,
+   "explain_vi": "Điểm tăng từ hai mươi bảy lên sáu mươi ba phần trăm, nhưng vẫn thấp hơn một mô hình của Google."
+  },
+  {
+   "q": "Why should we be careful with Mollick's results?",
+   "options": [
+    "The tasks were real and very hard",
+    "The AI partly graded its own work",
+    "Only humans checked the work",
+    "He tested just one job"
+   ],
+   "answer": 1,
+   "explain_vi": "Các đầu việc là mô phỏng, AI tự chấm một phần và chưa có con người kiểm tra đầy đủ."
+  },
+  {
+   "q": "What skills become more valuable, according to the report?",
+   "options": [
+    "Typing fast",
+    "Clear instructions, careful review, and good judgment",
+    "Working longer hours",
+    "Memorizing data"
+   ],
+   "answer": 1,
+   "explain_vi": "Khi AI làm nhiều hơn, người đi làm cần giao việc rõ, rà soát kỹ và phán đoán tốt."
+  }
+ ],
+ "retell_prompt": "In about one minute, say what Anthropic launched this week, what Ethan Mollick's experiment found, why we should be careful with the numbers, and which of your own tasks you would hand over to AI.",
+ "source_notes": "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6 thứ Hai 21/12/2026 (giờ Mỹ), gọi là smarter models for everyday coding and professional work; giá giữ nguyên (Opus 4/20 USD, Sonnet 2/10 USD mỗi triệu token); Sonnet 5.6 thành mặc định gói Free; Sonnet đáng tin hơn cho việc lặp lại khối lượng lớn như inbox, spreadsheet; AutomationBench 1.5: Gemini 4 Neon 71%, Opus 5.6 63%, Opus 5.5 27%; safeguard mới, có thể chặn nhầm một số yêu cầu vô hại lúc đầu (The New Stack 21/12/2026: https://thenewstack.io/anthropic-opus-sonnet-5-6/). AutomationBench là bài test của Zapier; ra mắt 21/12 (Crypto Briefing 21/12/2026: https://cryptobriefing.com/anthropic-launches-claude-opus-5-6-flat-pricing/). Opus 5.6 cẩn thận hơn, đọc nguồn kỹ và tự kiểm tra; bài test đáp án bị lộ: Opus 5.6 dùng 3,3% so với 17,3% của Opus 5.5 (AI Weekly 22/12/2026: https://aiweekly.co/alerts/anthropic-ships-claude-opus-56-and-sonnet-56-at-flat-pricing). Thử nghiệm Ethan Mollick (Wharton) công bố 21/12 trên One Useful Thing: 10.643 bài mô phỏng, 5.327 đầu việc chỉ làm trên máy tính, 806 nghề O*NET; AI chấm: 52% việc thường ngày không cần người sửa, 11% việc khó; giám khảo ngoài khắt khe nhất cho qua 33% (23/70) mẫu việc thường ngày; caveat: AI tự chấm, mô phỏng, chưa có kiểm tra đầy đủ bởi người, chỉ khoảng 28% đầu việc O*NET; Mollick: nên hoài nghi mọi benchmark, câu hỏi là quyết định nào muốn con người đưa ra và chịu trách nhiệm (Let's Data Science 22/12/2026: https://letsdatascience.com/blog/ai-graders-passed-52-claude-work-806-jobs-neutral-judge-33 ; AI Weekly 22/12/2026: https://aiweekly.co/alerts/mollicks-ai-graders-pass-opus-56-on-52-of-5327-onet-tasks).",
+ "sources": [
+  {
+   "title": "Anthropic launches Opus 5.6 and Sonnet 5.6 (The New Stack, 21/12/2026)",
+   "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/"
+  },
+  {
+   "title": "Anthropic launches Claude Opus 5.6 at flat pricing, lifts AutomationBench score from 27% to 63% (Crypto Briefing, 21/12/2026)",
+   "url": "https://cryptobriefing.com/anthropic-launches-claude-opus-5-6-flat-pricing/"
+  },
+  {
+   "title": "AI graders passed 52% of Claude's work across 806 jobs; neutral judge 33% (Let's Data Science, 22/12/2026)",
+   "url": "https://letsdatascience.com/blog/ai-graders-passed-52-claude-work-806-jobs-neutral-judge-33"
+  },
+  {
+   "title": "Mollick's AI graders pass Opus 5.6 on 52% of 5,327 O*NET tasks (AI Weekly, 22/12/2026)",
+   "url": "https://aiweekly.co/alerts/mollicks-ai-graders-pass-opus-56-on-52-of-5327-onet-tasks"
+  }
+ ],
+ "originality": "original",
+ "img_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\">\n<defs>\n <filter id=\"ink\" x=\"-5%\" y=\"-5%\" width=\"110%\" height=\"110%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.035\" numOctaves=\"2\" seed=\"3\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"2.6\"/></filter>\n <filter id=\"wash\" x=\"-10%\" y=\"-10%\" width=\"120%\" height=\"120%\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.018\" numOctaves=\"3\" seed=\"7\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"14\"/><feGaussianBlur stdDeviation=\"1.6\"/></filter>\n</defs>\n<rect width=\"640\" height=\"360\" fill=\"#FBF8F1\"/>\n<g filter=\"url(#wash)\" opacity=\".55\">\n <ellipse cx=\"320\" cy=\"322\" rx=\"280\" ry=\"22\" fill=\"#D9CBB0\"/>\n <path d=\"M196 170 q34-30 68 0 l6 90 h-80z\" fill=\"#8FB3C9\"/>\n <rect x=\"300\" y=\"196\" width=\"92\" height=\"58\" fill=\"#B7C99A\"/>\n <rect x=\"440\" y=\"96\" width=\"64\" height=\"52\" rx=\"14\" fill=\"#E9B872\"/>\n <path d=\"M436 160 h72 v84 h-72z\" fill=\"#E9B872\"/>\n <circle cx=\"560\" cy=\"70\" r=\"30\" fill=\"#F2D48A\"/>\n <path d=\"M120 236 h56 v24 h-56z\" fill=\"#D98C7A\"/>\n</g>\n<g filter=\"url(#ink)\" fill=\"none\" stroke=\"#25221E\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n <path d=\"M60 300 Q320 292 590 302\" stroke-width=\"2.4\"/>\n <path d=\"M110 262 H540\" stroke-width=\"3\"/>\n <path d=\"M130 262 v38 M520 262 v38\" stroke-width=\"2.6\"/>\n <!-- worker -->\n <circle cx=\"230\" cy=\"134\" r=\"21\" stroke-width=\"2.6\"/>\n <path d=\"M209 130 q4-30 30-26 q18 4 14 26\" stroke-width=\"2\"/>\n <path d=\"M221 133 q3 3 6 0 M235 133 q3 3 6 0 M222 146 q8 6 15 0\" stroke-width=\"1.6\"/>\n <path d=\"M230 155 v12 M196 172 q34-30 68 0 l6 88 M200 172 l-8 88\" stroke-width=\"2.6\"/>\n <path d=\"M258 196 q26 18 52 30\" stroke-width=\"2.4\"/>\n <path d=\"M204 200 q-20 30 -6 44\" stroke-width=\"2.2\"/>\n <!-- laptop with grid -->\n <path d=\"M300 254 v-58 h92 v58 M290 260 h112\" stroke-width=\"2.4\"/>\n <path d=\"M310 210 h72 M310 224 h72 M310 238 h72 M334 204 v44 M358 204 v44\" stroke-width=\"1.3\"/>\n <!-- inbox tray -->\n <path d=\"M120 236 h56 v24 h-56z M126 236 l6-10 h44 l-6 10 M132 226 l4-8 h40 l-4 8\" stroke-width=\"2\"/>\n <!-- AI helper -->\n <rect x=\"440\" y=\"96\" width=\"64\" height=\"52\" rx=\"14\" stroke-width=\"2.6\"/>\n <circle cx=\"458\" cy=\"120\" r=\"5\" stroke-width=\"2\"/><circle cx=\"486\" cy=\"120\" r=\"5\" stroke-width=\"2\"/>\n <path d=\"M460 136 q12 7 24 0 M472 96 v-14 M472 78 m-4 0 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0\" stroke-width=\"1.8\"/>\n <path d=\"M472 148 v12 M436 160 h72 v84 h-72z\" stroke-width=\"2.6\"/>\n <path d=\"M448 244 v18 M496 244 v18\" stroke-width=\"2.4\"/>\n <!-- arm handing papers -->\n <path d=\"M436 176 q-30 6 -44 -4\" stroke-width=\"2.4\"/>\n <path d=\"M372 150 l30 -6 l6 26 l-30 6z M368 158 l30 -6 M376 142 l30 -6 l2 8\" stroke-width=\"2\"/>\n <path d=\"M508 180 q20 20 6 40\" stroke-width=\"2.4\"/>\n <!-- check marks -->\n <path d=\"M540 64 l10 10 l20 -22\" stroke-width=\"2.6\"/>\n <path d=\"M300 92 l8 8 l14 -16 M330 70 l7 7 l12 -14\" stroke-width=\"2\" opacity=\".8\"/>\n <path d=\"M268 100 q4 -16 18 -12\" stroke-width=\"1.6\" opacity=\".6\"/>\n</g>\n<g stroke=\"#25221E\" stroke-width=\"1\" opacity=\".35\" filter=\"url(#ink)\"><path d=\"M440 236 l16-16 M452 240 l20-20 M466 242 l22-22 M120 256 l12-12 M134 258 l14-14\"/></g>\n</svg>"
+}

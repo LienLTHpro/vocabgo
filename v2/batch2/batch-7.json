@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-work-02",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "work",
+  "topic": "hr",
+  "title": "This Is My Team",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Giới thiệu từng người trong nhóm: tên, vai trò, ngồi ở đâu, giỏi việc gì."
+ },
+ {
+  "id": "a1-drama-02",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Happy Birthday, Mom",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Hai chị em gọi video chúc mừng sinh nhật mẹ, hỏi mẹ muốn quà gì."
+ },
+ {
+  "id": "a2-life-14",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "banking",
+  "title": "The ATM Kept My Card",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Cây ATM nuốt thẻ; gọi tổng đài ngân hàng, khóa thẻ, hẹn ngày lấy thẻ mới."
+ },
+ {
+  "id": "a2-news-07",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "nature",
+  "title": "Why Bees Matter",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Ong giúp cây ra quả; vì sao số ong giảm và mỗi người làm được gì."
+ },
+ {
+  "id": "a2-drama-05",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Wrong Email",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Gửi nhầm email phàn nàn cho chính sếp; hai đồng nghiệp tìm cách xin lỗi cho khéo."
+ },
+ {
+  "id": "b1-work-17",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "tech_ai",
+  "title": "Using AI at Work: The Ground Rules",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Trưởng nhóm phổ biến quy tắc dùng AI: không đưa dữ liệu khách hàng, luôn kiểm tra lại kết quả."
+ },
+ {
+  "id": "b1-news-16",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "culture_arts",
+  "title": "Why Vinyl Records Came Back",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đĩa than trở lại trong thời nghe nhạc trực tuyến: cảm giác cầm nắm, nghe trọn album."
+ },
+ {
+  "id": "b1-talk-06",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "talk",
+  "topic": "career",
+  "title": "What My Worst Mistake at Work Taught Me",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Gửi nhầm số liệu cho khách hàng lớn, nhận lỗi ra sao và học được gì từ đó."
+ },
+ {
+  "id": "b2-news-11",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "beauty_wellness",
+  "title": "The Business of Looking Young",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Ngành chống lão hóa: kem, tiêm, thực phẩm chức năng; khoa học nói gì và áp lực ngoại hình."
+ },
+ {
+  "id": "b2-work-12",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Onboarding a Remote Hire",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đón nhân viên làm từ xa ở nước khác: buddy, tài liệu, giờ chồng lấn, giúp họ thấy mình thuộc về nhóm."
+ },
+ {
+  "id": "b2-talk-07",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "money",
+  "title": "Money Is a Story We Tell Ourselves",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Thái độ với tiền bạc hình thành từ gia đình, ký ức tuổi thơ; viết lại câu chuyện ấy thế nào."
+ },
+ {
+  "id": "c1-news-06",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "education",
+  "title": "What Is a Degree Worth Now?",
+  "target_length_sec": 320,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Giá trị bằng đại học khi doanh nghiệp tuyển theo kỹ năng và AI thay đổi nghề nghiệp."
+ },
+ {
+  "id": "c1-talk-04",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "wellbeing",
+  "title": "What Grief Taught Me About Time",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Mất người thân khiến diễn giả nhìn lại cách dùng thời gian và những điều thật sự quan trọng."
+ },
+ {
+  "id": "c2-news-04",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "news",
+  "topic": "environment",
+  "title": "Cities in a Hotter World",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Đô thị đối mặt nắng nóng cực đoan: đảo nhiệt, người lao động ngoài trời, thiết kế lại thành phố."
+ },
+ {
+  "id": "c2-drama-02",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Founders",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Hai nhà đồng sáng lập tranh cãi đêm trước khi ký bán công ty: tiền, lý tưởng, và tình bạn hai mươi năm."
+ }
+]

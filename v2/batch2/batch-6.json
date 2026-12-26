@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-life-10",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "nature",
+  "title": "A Walk by the Lake",
+  "target_length_sec": 35,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Đi dạo quanh hồ buổi sáng: cây, chim, người tập thể dục, không khí mát."
+ },
+ {
+  "id": "a1-drama-01",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "drama",
+  "topic": "friendship",
+  "title": "Is This Your Bag?",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Trên xe buýt, một người nhặt được túi xách và tìm đúng chủ nhân; hai người làm quen."
+ },
+ {
+  "id": "a2-life-13",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "sports",
+  "title": "Joining a Gym",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đăng ký phòng tập: hỏi gói tháng, giờ mở cửa, lớp yoga, thử buổi đầu miễn phí."
+ },
+ {
+  "id": "a2-news-06",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "education",
+  "title": "Why Do Children Have So Much Homework?",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Trẻ em ngày càng nhiều bài tập về nhà; phụ huynh, giáo viên nghĩ gì, bao nhiêu là vừa."
+ },
+ {
+  "id": "a2-drama-04",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Grandpa's New Phone",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Cháu dạy ông dùng điện thoại mới: chụp ảnh, gọi video, ông bấm nhầm liên tục."
+ },
+ {
+  "id": "b1-work-16",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "product",
+  "title": "Writing a Good User Story",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "PM giải thích cấu trúc user story \"As a... I want... so that...\" và tiêu chí chấp nhận."
+ },
+ {
+  "id": "b1-news-15",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "money",
+  "title": "Why Second-Hand Is Cool Again",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đồ si, đồ cũ được giới trẻ ưa chuộng: tiết kiệm, phong cách riêng, tốt cho môi trường."
+ },
+ {
+  "id": "b1-talk-05",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "talk",
+  "topic": "wellbeing",
+  "title": "Why I Stopped Checking My Phone at Night",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Một tháng không cầm điện thoại sau 10 giờ tối: ngủ ngon hơn, đọc nhiều hơn, bớt lo âu."
+ },
+ {
+  "id": "b2-news-10",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "education",
+  "title": "Should Schools Ban Smartphones?",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Nhiều nước cấm điện thoại trong trường; lý lẽ về tập trung, sức khỏe tinh thần, và quyền liên lạc của phụ huynh."
+ },
+ {
+  "id": "b2-work-11",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "product",
+  "title": "Saying No to a Feature Request",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "PM từ chối khéo đề xuất tính năng của sếp bộ phận khác: dựa vào dữ liệu, đưa phương án thay thế."
+ },
+ {
+  "id": "b2-talk-06",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "learning",
+  "title": "How Memory Really Works",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Khoa học về ghi nhớ: lặp lại giãn cách, tự kiểm tra, giấc ngủ; áp dụng vào học ngoại ngữ."
+ },
+ {
+  "id": "c1-news-05",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "news",
+  "topic": "environment",
+  "title": "Carbon Offsets: Climate Fix or Clever Excuse?",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Mua tín chỉ carbon để \"bù\" khí thải: cơ chế, các vụ bê bối, và điều gì làm nên một dự án đáng tin."
+ },
+ {
+  "id": "c1-talk-03",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "talk",
+  "topic": "tech_ai",
+  "title": "Attention Is the New Wealth",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Sự chú ý là tài sản quý nhất bị các ứng dụng tranh giành; cách lấy lại quyền làm chủ nó."
+ },
+ {
+  "id": "c2-news-03",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "news",
+  "topic": "science",
+  "title": "Gene Editing: Where Do We Draw the Line?",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Chỉnh sửa gen chữa bệnh hiểm nghèo và \"em bé thiết kế\": khoa học, đạo đức, khoảng cách giàu nghèo."
+ },
+ {
+  "id": "c2-talk-05",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "talk",
+  "topic": "tech_ai",
+  "title": "What Machines Cannot Want",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Máy móc làm được nhiều việc, nhưng ham muốn, ý nghĩa và lựa chọn giá trị vẫn là của con người."
+ }
+]

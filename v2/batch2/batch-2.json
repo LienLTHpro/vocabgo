@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-life-06",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "doctor",
+  "title": "At the Pharmacy",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Đau đầu, ra hiệu thuốc hỏi mua thuốc, dược sĩ dặn uống mấy viên một ngày."
+ },
+ {
+  "id": "a1-news-04",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "news",
+  "topic": "tech_ai",
+  "title": "A Phone in Every Hand",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Ai cũng dùng điện thoại: để làm việc, mua sắm, gọi cho gia đình; dùng bao nhiêu là vừa."
+ },
+ {
+  "id": "a2-life-09",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "neighbours",
+  "title": "The Party Upstairs",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Nhà trên tổ chức tiệc ồn đến khuya; gõ cửa nhờ vặn nhỏ nhạc một cách lịch sự."
+ },
+ {
+  "id": "a2-work-09",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Welcome to the Team",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "HR chào nhân viên mới, nói lịch tuần đầu: nhận máy, học quy trình, ăn trưa với nhóm."
+ },
+ {
+  "id": "a2-talk-03",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "talk",
+  "topic": "family",
+  "title": "Why I Cook on Sundays",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Một người mẹ đi làm kể vì sao Chủ nhật nào cũng nấu một bữa thật ngon cho cả nhà."
+ },
+ {
+  "id": "b1-work-12",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "Demo Day: Showing a New Feature",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Demo tính năng chấm công mới cho khách: kể theo luồng người dùng, xử lý khi demo bị lỗi."
+ },
+ {
+  "id": "b1-news-11",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "education",
+  "title": "Are Extra Classes Worth It?",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Phong trào học thêm ở Việt Nam: phụ huynh lo lắng, học sinh mệt mỏi, có thật sự hiệu quả?"
+ },
+ {
+  "id": "b1-life-09",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "shopping",
+  "title": "Buying a New Laptop",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Mua laptop ở cửa hàng: hỏi cấu hình, pin, bảo hành, so sánh hai mẫu, xin giảm giá."
+ },
+ {
+  "id": "b1-drama-06",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "drama",
+  "topic": "family",
+  "title": "Dinner With the In-Laws",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Bữa tối đầu tiên ra mắt gia đình người yêu: hỏi han nghề nghiệp, món ăn cay, một câu nói hớ."
+ },
+ {
+  "id": "b2-news-16",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "culture_arts",
+  "title": "Can Museums Win Back Young People?",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Bảo tàng làm gì để thu hút người trẻ: triển lãm tương tác, mở cửa đêm, nội dung trên mạng."
+ },
+ {
+  "id": "b2-work-17",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "feedback",
+  "title": "Coaching an Underperformer",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Buổi 1:1 với nhân viên kết quả giảm sút: hỏi nguyên nhân, đặt mục tiêu rõ, hẹn theo dõi."
+ },
+ {
+  "id": "b2-life-03",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "life",
+  "topic": "doctor",
+  "title": "At the Emergency Room",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đưa bạn vào phòng cấp cứu ở nước ngoài: mô tả triệu chứng, bảo hiểm, giấy tờ, hỏi bác sĩ."
+ },
+ {
+  "id": "c1-work-04",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "presenting",
+  "title": "Launching an HR Platform to Customers",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Bài phát biểu ra mắt nền tảng quản trị nhân sự trước khách hàng: câu chuyện, giá trị, demo, lời kêu gọi."
+ },
+ {
+  "id": "c1-drama-03",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "drama",
+  "topic": "family",
+  "title": "The Inheritance",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Đọc di chúc của cha: người con chăm cha nhiều nhất lại được ít nhất; sự thật dần lộ ra."
+ },
+ {
+  "id": "c2-work-05",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "work",
+  "topic": "feedback",
+  "title": "The Exit Interview That Changed Everything",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Một nhân viên giỏi nghỉ việc nói thẳng trong buổi phỏng vấn thôi việc; ban lãnh đạo buộc phải nhìn lại."
+ }
+]

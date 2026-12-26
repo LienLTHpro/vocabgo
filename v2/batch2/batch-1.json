@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-life-05",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Taking a Taxi",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Gọi taxi, nói địa chỉ khách sạn, hỏi thời gian đi, trả tiền và xin hóa đơn."
+ },
+ {
+  "id": "a1-news-03",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "news",
+  "topic": "environment",
+  "title": "Our Summers Are Getting Hotter",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Mùa hè ngày càng nóng: người dân làm gì để mát, vì sao cần trồng thêm cây."
+ },
+ {
+  "id": "a2-life-08",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "housing",
+  "title": "Looking at a Flat to Rent",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Đi xem căn hộ thuê: hỏi tiền nhà, tiền điện nước, có cho nuôi mèo không, bao giờ dọn vào được."
+ },
+ {
+  "id": "a2-work-08",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "product",
+  "title": "This Button Doesn't Work",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Báo lỗi cho dev: bấm nút Lưu không có gì xảy ra, ở trang nào, máy nào, thử lại mấy lần."
+ },
+ {
+  "id": "a2-news-11",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "news",
+  "topic": "money",
+  "title": "Paying With a QR Code",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Người Việt quét mã QR để trả tiền ở khắp nơi: tiện lợi, nhưng cần cẩn thận lừa đảo."
+ },
+ {
+  "id": "b1-work-11",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "standup",
+  "title": "When a Task Is Blocked",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Báo cáo ở stand-up khi việc bị tắc vì chờ API của đối tác, đề xuất cách gỡ."
+ },
+ {
+  "id": "b1-news-10",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "environment",
+  "title": "The Secret Life of Mangroves",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Rừng ngập mặn ở miền Tây: che chắn bờ biển, giữ carbon, nuôi tôm cá; vì sao đang bị mất."
+ },
+ {
+  "id": "b1-life-08",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "housing",
+  "title": "Signing a Rental Contract",
+  "target_length_sec": 105,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đọc kỹ hợp đồng thuê nhà: tiền cọc, thời hạn, ai sửa đồ hỏng, điều kiện chấm dứt sớm."
+ },
+ {
+  "id": "b1-drama-05",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Missed Deadline",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Trưởng nhóm và lập trình viên trẻ nói chuyện sau khi lỡ hạn bàn giao; tìm nguyên nhân thay vì đổ lỗi."
+ },
+ {
+  "id": "b2-news-15",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "news",
+  "topic": "money",
+  "title": "Subscription Fatigue",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Đăng ký quá nhiều dịch vụ trả phí hằng tháng; vì sao khó hủy và cách kiểm soát chi tiêu."
+ },
+ {
+  "id": "b2-work-16",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "tech_ai",
+  "title": "Bringing AI Into the Team's Workflow",
+  "target_length_sec": 260,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Trưởng nhóm giới thiệu thử nghiệm dùng AI viết tài liệu, trả lời lo ngại của nhóm về việc làm và chất lượng."
+ },
+ {
+  "id": "b2-drama-06",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "drama",
+  "topic": "friendship",
+  "title": "The Best Man's Speech",
+  "target_length_sec": 250,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Phù rể chuẩn bị bài phát biểu đám cưới, bạn thân phát hiện nó có chuyện cũ dễ gây rắc rối."
+ },
+ {
+  "id": "c1-work-03",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "negotiation",
+  "title": "Renegotiating After a Missed Target",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Đối tác không đạt chỉ tiêu theo hợp đồng; đàm phán lại mà vẫn giữ quan hệ lâu dài."
+ },
+ {
+  "id": "c1-drama-02",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "drama",
+  "topic": "office",
+  "title": "The Whistleblower",
+  "target_length_sec": 330,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Kỹ sư phát hiện công ty che giấu lỗi bảo mật dữ liệu nhân viên; tranh luận với sếp và với chính mình."
+ },
+ {
+  "id": "c2-work-04",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "work",
+  "topic": "negotiation",
+  "title": "Pitching to Investors",
+  "target_length_sec": 375,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Nhà sáng lập gọi vốn trước quỹ đầu tư: kể câu chuyện thị trường, trả lời câu hỏi khó về định giá."
+ }
+]

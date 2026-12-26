@@ -1,0 +1,157 @@
+{
+ "id": "fx-drama-01",
+ "level": "L3",
+ "cefr": "B1",
+ "strand": "drama",
+ "topic": "decision",
+ "title": "The Job Offer",
+ "title_vi": "Lời mời làm việc",
+ "summary_vi": "Mai nhận được lời mời làm việc ở nước ngoài và kể với đồng nghiệp thân. Cảnh ngắn luyện ngữ điệu khi chia sẻ tin vui lẫn băn khoăn.",
+ "message_vi": "Quyết định lớn cần thời gian, và cần người đứng về phía mình.",
+ "speakers": [
+  {
+   "id": "A",
+   "name": "Mai",
+   "gender": "f"
+  },
+  {
+   "id": "B",
+   "name": "Duc",
+   "gender": "m"
+  }
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title": "Big news",
+   "title_vi": "Tin lớn",
+   "sentences": [
+    {
+     "en": "Hey, do you have a minute? I need to tell you something.",
+     "vi": "Này, anh có một phút không? Em cần nói với anh chuyện này.",
+     "speaker": "A"
+    },
+    {
+     "en": "Sure. You look worried. What's going on?",
+     "vi": "Được chứ. Trông em lo lắng thế. Có chuyện gì vậy?",
+     "speaker": "B"
+    },
+    {
+     "en": "I got a job offer from a company in Singapore.",
+     "vi": "Em nhận được lời mời làm việc từ một công ty ở Singapore.",
+     "speaker": "A"
+    },
+    {
+     "en": "Wow, that's amazing news! Congratulations!",
+     "vi": "Ồ, tin tuyệt quá! Chúc mừng em!",
+     "speaker": "B"
+    },
+    {
+     "en": "Thanks, but I haven't decided yet.",
+     "vi": "Cảm ơn anh, nhưng em chưa quyết định.",
+     "speaker": "A"
+    },
+    {
+     "en": "Why not? It sounds like a big step forward.",
+     "vi": "Sao lại chưa? Nghe như một bước tiến lớn mà.",
+     "speaker": "B"
+    },
+    {
+     "en": "It is, but my parents are getting older.",
+     "vi": "Đúng vậy, nhưng bố mẹ em đang già đi.",
+     "speaker": "A"
+    },
+    {
+     "en": "I see. That's a hard choice to make.",
+     "vi": "Anh hiểu. Đó là một lựa chọn khó.",
+     "speaker": "B"
+    },
+    {
+     "en": "I keep changing my mind every day.",
+     "vi": "Ngày nào em cũng đổi ý.",
+     "speaker": "A"
+    },
+    {
+     "en": "Take your time. Whatever you choose, I'm on your side.",
+     "vi": "Cứ từ từ. Em chọn gì thì anh cũng ủng hộ em.",
+     "speaker": "B"
+    }
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "w": "do you have a minute",
+   "ipa": "/du ju hæv ə ˈmɪnɪt/",
+   "vi": "anh/chị có rảnh một chút không",
+   "note": "Cách mở lời lịch sự trước khi nói chuyện quan trọng.",
+   "example": "Do you have a minute to look at this slide?",
+   "example_vi": "Anh có một phút xem slide này không?"
+  },
+  {
+   "w": "what's going on",
+   "ipa": "/wʌts ˈɡoʊɪŋ ɑn/",
+   "vi": "có chuyện gì vậy",
+   "note": "Thân mật, dùng với người quen.",
+   "example": "Everyone is outside. What's going on?",
+   "example_vi": "Mọi người ra ngoài hết. Có chuyện gì vậy?"
+  },
+  {
+   "w": "a big step forward",
+   "ipa": "/ə bɪɡ stɛp ˈfɔrwərd/",
+   "vi": "một bước tiến lớn",
+   "note": "Dùng cho sự nghiệp, dự án, sản phẩm.",
+   "example": "The new version is a big step forward.",
+   "example_vi": "Phiên bản mới là một bước tiến lớn."
+  },
+  {
+   "w": "changing my mind",
+   "ipa": "/ˈtʃeɪndʒɪŋ maɪ maɪnd/",
+   "vi": "đổi ý",
+   "note": "change one's mind: đổi ý, không dùng change my idea.",
+   "example": "I was going to stay home, but I changed my mind.",
+   "example_vi": "Tôi định ở nhà nhưng rồi đổi ý."
+  },
+  {
+   "w": "on your side",
+   "ipa": "/ɑn jɔr saɪd/",
+   "vi": "đứng về phía bạn",
+   "note": "Thể hiện sự ủng hộ.",
+   "example": "Don't worry, the whole team is on your side.",
+   "example_vi": "Đừng lo, cả nhóm đứng về phía bạn."
+  }
+ ],
+ "grammar_points": [
+  {
+   "pattern": "present perfect: haven't + V3",
+   "vi": "Việc chưa xảy ra tính đến bây giờ.",
+   "example": "I haven't decided yet."
+  }
+ ],
+ "comprehension": [
+  {
+   "q": "Where is the job offer from?",
+   "options": [
+    "Singapore",
+    "Hanoi",
+    "Tokyo",
+    "Seoul"
+   ],
+   "answer": 0,
+   "explain_vi": "A company in Singapore."
+  },
+  {
+   "q": "Why hasn't she decided?",
+   "options": [
+    "The salary is low",
+    "Her parents are getting older",
+    "She doesn't like the job",
+    "Her boss said no"
+   ],
+   "answer": 1,
+   "explain_vi": "My parents are getting older."
+  }
+ ],
+ "retell_prompt": "Tell the story of Mai's choice in thirty seconds.",
+ "originality": "original"
+}

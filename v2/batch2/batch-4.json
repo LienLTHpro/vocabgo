@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1-life-08",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "life",
+  "topic": "hobbies",
+  "title": "What Do You Do on Sundays?",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Hai người bạn kể việc thường làm ngày Chủ nhật: đọc sách, bơi, nấu ăn, gặp gia đình."
+ },
+ {
+  "id": "a1-talk-02",
+  "level": "L1",
+  "cefr": "A1",
+  "strand": "talk",
+  "topic": "wellbeing",
+  "title": "My Morning Walk",
+  "target_length_sec": 40,
+  "target_words": [
+   50,
+   80
+  ],
+  "brief_vi": "Một người kể thói quen đi bộ 20 phút mỗi sáng và điều nhỏ mình nhận được từ đó."
+ },
+ {
+  "id": "a2-life-11",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "life",
+  "topic": "food",
+  "title": "Cooking Dinner for Friends",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Mời bạn đến ăn tối: lên thực đơn, đi chợ, hỏi bạn có dị ứng món gì, cùng nấu."
+ },
+ {
+  "id": "a2-work-11",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "work",
+  "topic": "interview",
+  "title": "Why Do You Want This Job?",
+  "target_length_sec": 65,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Trả lời câu phỏng vấn \"Vì sao bạn muốn công việc này?\" bằng ba lý do rõ ràng."
+ },
+ {
+  "id": "a2-talk-05",
+  "level": "L2",
+  "cefr": "A2",
+  "strand": "talk",
+  "topic": "learning",
+  "title": "Small Habits, Big Changes",
+  "target_length_sec": 60,
+  "target_words": [
+   90,
+   150
+  ],
+  "brief_vi": "Mỗi ngày làm một việc thật nhỏ, sau một năm thấy khác biệt lớn."
+ },
+ {
+  "id": "b1-work-14",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "work",
+  "topic": "hr",
+  "title": "Explaining Overtime Pay",
+  "target_length_sec": 100,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "HR giải thích cách tính lương làm thêm giờ ngày thường, cuối tuần, ngày lễ cho nhân viên mới."
+ },
+ {
+  "id": "b1-news-13",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "news",
+  "topic": "tech_ai",
+  "title": "Can You Trust a Chatbot's Answer?",
+  "target_length_sec": 110,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Chatbot đôi khi \"bịa\" thông tin rất tự tin; vì sao điều này xảy ra và cách kiểm tra lại."
+ },
+ {
+  "id": "b1-life-11",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "life",
+  "topic": "hobbies",
+  "title": "Signing Up for a Pottery Class",
+  "target_length_sec": 95,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Đăng ký lớp làm gốm cuối tuần: hỏi lịch học, có cần kinh nghiệm không, đất sét, phí."
+ },
+ {
+  "id": "b1-rhythm-03",
+  "level": "L3",
+  "cefr": "B1",
+  "strand": "rhythm",
+  "topic": "chant",
+  "title": "Turn It Off and On Again (chant)",
+  "target_length_sec": 80,
+  "target_words": [
+   160,
+   280
+  ],
+  "brief_vi": "Chant chủ đề IT luyện nối âm (P22): turn it off, log in again, check it out."
+ },
+ {
+  "id": "b2-work-09",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "work",
+  "topic": "customer",
+  "title": "Calming a Key Client After an Outage",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Hệ thống của khách lớn bị sập hai giờ; gọi điện giải thích nguyên nhân, cách khắc phục, cam kết."
+ },
+ {
+  "id": "b2-talk-04",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "talk",
+  "topic": "career",
+  "title": "The Myth of Work-Life Balance",
+  "target_length_sec": 255,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Cân bằng hoàn hảo là ảo tưởng; nên nghĩ theo mùa, theo giai đoạn của cuộc đời."
+ },
+ {
+  "id": "b2-life-05",
+  "level": "L4",
+  "cefr": "B2",
+  "strand": "life",
+  "topic": "travel",
+  "title": "Renting a Car Abroad",
+  "target_length_sec": 245,
+  "target_words": [
+   560,
+   720
+  ],
+  "brief_vi": "Thuê xe tự lái ở nước ngoài: bằng lái quốc tế, bảo hiểm, kiểm tra vết xước, quy định xăng."
+ },
+ {
+  "id": "c1-work-06",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "work",
+  "topic": "meetings",
+  "title": "When Two Teams Are at War",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "PM hòa giải mâu thuẫn giữa nhóm sản phẩm và nhóm kinh doanh về lời hứa với khách hàng."
+ },
+ {
+  "id": "c1-drama-05",
+  "level": "L5",
+  "cefr": "C1",
+  "strand": "drama",
+  "topic": "decision",
+  "title": "The Diagnosis",
+  "target_length_sec": 325,
+  "target_words": [
+   800,
+   1000
+  ],
+  "brief_vi": "Người chồng biết mình bệnh nặng, bàn với vợ có nên nói với các con và có nhận điều trị thử nghiệm."
+ },
+ {
+  "id": "c2-talk-03",
+  "level": "L6",
+  "cefr": "C1+",
+  "strand": "talk",
+  "topic": "philosophy",
+  "title": "On Being Wrong in Public",
+  "target_length_sec": 370,
+  "target_words": [
+   1000,
+   1250
+  ],
+  "brief_vi": "Can đảm thừa nhận sai lầm trước đám đông, trong thời mạng xã hội không bao giờ quên."
+ }
+]
