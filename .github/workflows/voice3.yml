@@ -9,11 +9,13 @@ concurrency: {group: voice2zh, cancel-in-progress: false}
 jobs:
   plan:
     runs-on: ubuntu-latest
-    outputs: {f: "${{ steps.r.outputs.f }}"}
+    outputs: {f: "${{ steps.r.outputs.f }}", n: "${{ steps.r.outputs.n }}", m: "${{ steps.r.outputs.m }}"}
     steps:
       - uses: actions/checkout@v4
       - id: r
-        run: echo "f=$(head -1 tools/voice/request3.txt)" >> "$GITHUB_OUTPUT"
+        run: |
+          n=$(sed -n 2p tools/voice/request3.txt); n=${n:-16}
+          { echo "f=$(head -1 tools/voice/request3.txt)"; echo "n=$n"; echo "m=$(seq -s, 0 $((n-1)) | sed 's/.*/[&]/')"; } >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         if: hashFiles('tools/voice/refs/*.wav') == ''
         with: {name: refs, path: rf, run-id: 51822253549, github-token: "${{ github.token }}"}
@@ -25,7 +27,7 @@ jobs:
     needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 355
-    strategy: {fail-fast: false, matrix: {shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]}}
+    strategy: {fail-fast: false, matrix: {shard: "${{ fromJSON(needs.plan.outputs.m) }}"}}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
@@ -36,7 +38,7 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q qwen-tts soundfile sherpa-onnx pypinyin
           N=sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17
           curl -sfL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$N.tar.bz2 | tar xj; mv $N asr
-      - run: python tools/voice/gen2.py ${{ matrix.shard }} 16 "$F"
+      - run: python tools/voice/gen2.py ${{ matrix.shard }} ${{ needs.plan.outputs.n }} "$F"
         env: {F: "${{ needs.plan.outputs.f }}", VOICE_MODEL: 1.7B-CustomVoice, VOICE_LANG: zh}
       - uses: actions/upload-artifact@v4
         if: always()
