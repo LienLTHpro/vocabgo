@@ -1588,3 +1588,45 @@ label.srow{grid-template-columns:44px minmax(0,1fr) auto}
 .hv-l{display:block;font:italic 400 var(--t5)/1.4 var(--ui);color:var(--muted);margin-top:2px}
 .scard2{display:block;min-width:0;color:inherit}.scard2 .thumb{margin-bottom:8px}.scard2 b{display:block;font-size:var(--t4);line-height:1.3}.scard2 small{display:block;font-size:var(--t5);color:var(--muted);margin-top:2px}
 .fs-row.songs{grid-auto-columns:44%}
+
+/* ---------- v3.1: theo phản hồi dùng thử ---------- */
+/* cỡ chữ bài học: câu, bản dịch, phiên âm */
+:root{--rvi:var(--t4);--rbig:var(--t2)}
+:root[data-target=zh]{--rbig:var(--t1)}
+:root[data-fs=lg]{--read:24px;--rbig:26px;--rvi:18px}:root[data-fs=xl]{--read:28px;--rbig:30px;--rvi:20px}
+:root[data-target=zh][data-fs=lg]{--read:26px;--rbig:32px}:root[data-target=zh][data-fs=xl]{--read:30px;--rbig:36px}
+.tr-body .vi-l,.tr-body .para .vi-l,.shcard .vi,.hf .vi,.cs-vi,.ex-txt{font-size:var(--rvi)}
+.shcard .big,.hf .big,.pt-card .big,[data-target=zh] .shcard .big,[data-target=zh] .hf .big{font-size:var(--rbig)}
+.phx-ex p,[data-target=zh] .phx-ex p,.phx-ex small{font-size:var(--rvi)}
+.fsseg{width:auto;flex:none;padding:3px}.seg.fsseg button{flex:none;width:44px;min-width:0;height:var(--h-sm);padding:0}
+.fsseg button:nth-child(1){font-size:var(--t5)}.fsseg button:nth-child(2){font-size:var(--t3)}.fsseg button:nth-child(3){font-size:var(--t2)}
+.seg button[aria-checked=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.srow.norow{grid-template-columns:44px minmax(0,1fr) auto;cursor:default}.srow.norow:hover{background:none}
+@media (max-width:359px){.seg.fsseg button{width:38px}}
+/* YC-02 lời khuyên từng từ: từ và nút hàng trên, lời khuyên hàng dưới */
+.fix{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:0;padding:4px 4px 12px 14px;border-radius:var(--r-mdb)}
+.fix b{font-size:var(--t4);overflow-wrap:anywhere}.fix span{grid-column:1/-1;padding-right:10px;font-size:var(--t5);line-height:1.5}
+/* YC-03 */
+.onb-foot.col .btn.lg{flex:none;width:100%;white-space:normal}
+/* YC-05 nghĩa tiếng Việt dưới tên bài */
+.tvi{display:block;font-size:var(--t5);line-height:1.4;color:var(--ink2);margin-top:2px}.tfirst .tvi{font-size:var(--t4);padding:0 52px 0 4px}
+/* YC-09, YC-10 */
+.nextcard{display:grid;grid-template-columns:96px minmax(0,1fr) 18px;gap:12px;align-items:center;margin:12px 0 0;padding:10px;border-radius:var(--r-lgb);background:color-mix(in srgb,var(--blue-soft) 60%,var(--card));text-align:left}
+.nextcard .thumb,.nextcard .icon-tile{width:96px;border-radius:12px}.nextcard small{display:block;font-size:var(--t5);color:var(--muted)}.nextcard b{display:block;font-size:var(--t4);font-weight:600;line-height:1.35}
+.results .nextcard{margin:12px 16px}.restrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);font-weight:600}
+.restnote{padding:12px 16px 0;font-size:var(--t5);color:var(--muted)}
+/* YC-11 */
+.sh-acts .btn.sec[aria-pressed=true],.ib[aria-pressed=true]{background:var(--blue-soft);color:var(--blue-ink)}
+.sh-acts circle[fill^="var(--accent"],.hf-ctrl circle[fill^="var(--accent"]{display:none}
+.spk .spy,.cs-spk .spy,.cn .spy{margin-left:6px;font:500 var(--t6)/1 var(--ui);color:inherit;opacity:.85}.cs-spk .spy{margin-right:auto}.cs-spk .spy+small{margin-left:0}
+[data-py=off] .spy{display:none}
+.shcard .num .spk{font:600 var(--t5)/1.3 var(--ui)}
+/* YC-13 */
+.cine.started.playing .cine-big{opacity:0;pointer-events:none}.cine.started.playing.ui .cine-big{opacity:.92;pointer-events:auto}
+/* YC-22 biểu tượng dịch dính với chữ cuối câu: câu chừa sẵn chỗ, nút lùi vào chỗ đó */
+.para .s::after{content:"\00a0";word-spacing:24px;text-shadow:none}.para .s+.tx{margin:0 0 0 -28px}
+.seg.auto .segbtn{flex:1 1 auto;padding:0 8px;white-space:nowrap}
+.sthumb{height:auto;aspect-ratio:16/9!important;background:none}.sthumb img{object-fit:contain}
+.fw{font-weight:600;color:var(--ink)}
+.opts-list .srow:has(.pico){grid-template-columns:44px minmax(0,1fr) auto}
+@media (max-width:359px){.fix{grid-template-columns:minmax(0,1fr) 40px 40px;padding-left:10px}.fix .ib{width:40px}.res{padding-inline:12px}}
