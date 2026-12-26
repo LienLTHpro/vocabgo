@@ -29,7 +29,7 @@ PR={'L3':0,'L4':1,'L2':2,'L1':3,'L5':4,'L6':5}
 mine=sorted(bins[SH][1],key=lambda j:PR.get(j[2]['level'],9));print(len(jobs),'bai cho,',len(mine),'o day',flush=True)
 if not mine:sys.exit()
 torch.manual_seed(11+SH);m=Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-'+MODEL,device_map='cpu',dtype=torch.float32);P={}
-A='asr/';rec=sherpa_onnx.OfflineRecognizer.from_sense_voice(model=A+'model.int8.onnx',tokens=A+'tokens.txt',language='zh' if ZH else 'en',use_itn=False,num_threads=2)
+A='nghe-lai/';rec=sherpa_onnx.OfflineRecognizer.from_sense_voice(model=A+'model.int8.onnx',tokens=A+'tokens.txt',language='zh' if ZH else 'en',use_itn=False,num_threads=2)
 nrm=lambda s:lazy_pinyin(''.join(HAN.findall(s))) if ZH else re.sub(r'[^a-z ]','',s.lower().replace('-',' ')).split()
 def hear(a,sr):
     st=rec.create_stream();z=np.zeros(int(sr*.15),np.float32);st.accept_waveform(sr,np.concatenate([z,a,z]));rec.decode_stream(st);return st.result.text
