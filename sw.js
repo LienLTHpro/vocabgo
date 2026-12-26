@@ -1,8 +1,8 @@
 /* VocabGo Shadowing service worker (works under any sub-path, e.g. GitHub Pages /<repo>/).
    app shell + data: network-first, cache fallback · daily news: always network (no HTTP cache), cache only for offline
    images: cache-first · audio: recently played files cached whole (LRU), Range requests served from cache */
-const V = 'v13', SHELL = 'vg2-shell-' + V, MEDIA = 'vg2-media-' + V, AUDIO = 'vg2-audio-' + V, AUDIO_MAX = 40;
-const SHELL_FILES = ['./', 'index.html', 'app.css', 'onboard.css', 'hanzi.css', 'app.js', 'icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
+const V = 'v14', SHELL = 'vg2-shell-' + V, MEDIA = 'vg2-media-' + V, AUDIO = 'vg2-audio-' + V, AUDIO_MAX = 40;
+const SHELL_FILES = ['./', 'index.html', 'app.css', 'onboard.css', 'hanzi.css', 'app.js', 'img/ui/hello.webp', 'img/ui/hi.webp', 'icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).catch(() => {})); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => ![SHELL, MEDIA, AUDIO, 'vg2-asr'].includes(k)).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 async function rangeFrom(resp, range) {

@@ -6,7 +6,7 @@
   {
    "id": "L1",
    "name": "Foundation",
-   "name_vi": "Nền tảng",
+   "name_vi": "Mới bắt đầu",
    "cefr": "A1",
    "wpm": [
     90,
@@ -41,7 +41,7 @@
   {
    "id": "L2",
    "name": "Everyday",
-   "name_vi": "Đời thường",
+   "name_vi": "Sơ cấp",
    "cefr": "A2",
    "wpm": [
     100,
@@ -76,7 +76,7 @@
   {
    "id": "L3",
    "name": "Working English",
-   "name_vi": "Tiếng Anh đi làm",
+   "name_vi": "Trung cấp",
    "cefr": "B1",
    "wpm": [
     120,
@@ -114,7 +114,7 @@
   {
    "id": "L4",
    "name": "Professional",
-   "name_vi": "Chuyên nghiệp",
+   "name_vi": "Trung cao cấp",
    "cefr": "B2",
    "wpm": [
     140,
@@ -149,7 +149,7 @@
   {
    "id": "L5",
    "name": "Advanced",
-   "name_vi": "Nâng cao",
+   "name_vi": "Cao cấp",
    "cefr": "C1",
    "wpm": [
     160,
@@ -188,7 +188,7 @@
    "id": "L6",
    "name": "Mastery",
    "name_vi": "Thành thạo",
-   "cefr": "C1+/C2",
+   "cefr": "C2",
    "wpm": [
     170,
     200
