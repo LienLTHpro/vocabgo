@@ -1,0 +1,28 @@
+name: Bo nghe giong
+on:
+  push:
+    branches: [main]
+    paths: ['tools/asr/request.txt']
+permissions: {contents: write}
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: '${{ github.token }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, sparse-checkout: tools}
+      - run: |
+          mkdir -p /tmp/o; cd /tmp
+          for p in 1 2 3; do gh api "repos/k2-fsa/sherpa-onnx/releases?per_page=30&page=$p" --jq '.[]|.assets[]?|select(.name|test("wasm"))|[.name,(.size/1048576|floor),.browser_download_url]|@tsv' >> a.tsv || true; done
+          sort -u a.tsv > o/assets.tsv; wc -l o/assets.tsv; grep -iE 'asr' o/assets.tsv | head -60
+          get(){ u=$(grep -E "$1" o/assets.tsv | sort -V | tail -1 | cut -f3); echo "== $2 $u"; [ -n "$u" ] || return 0; mkdir -p x/$2; curl -sL "$u" | tar xj -C x/$2 --strip-components=1; ls -la x/$2 | tee o/$2.txt; }
+          get 'vad-asr-en-moonshine_tiny' en-moonshine
+          get 'vad-asr-en-whisper_tiny' en-whisper
+          get 'vad-asr-zh_en-paraformer_small' zh-para
+          get 'vad-asr-zh-zipformer_ctc' zh-zip
+          for h in en-moonshine-tiny en-whisper-tiny zh-en-paraformer-small; do n=hf-$h; [ -n "$(ls x 2>/dev/null)" ] && continue; git clone --depth 1 https://huggingface.co/spaces/k2-fsa/web-assembly-vad-asr-sherpa-onnx-$h x/$n && ls -la x/$n | tee o/$n.txt || true; done
+          for d in x/*; do n=$(basename $d); mkdir -p o/$n; find $d -maxdepth 1 -type f -size -99M \( -name '*.js' -o -name '*.wasm' -o -name '*.data' -o -name '*.html' \) -exec cp {} o/$n/ \; ; done
+          du -sh o/*
+      - run: |
+          cd /tmp/o; git init -q -b asr; git config user.name LienLTHpro; git config user.email LienLTHpro@users.noreply.github.com
+          git add -A; git commit -qm "Bo nghe giong"; git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" asr
