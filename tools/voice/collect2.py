@@ -7,6 +7,9 @@ T=json.load(open('data/timing.json'));D=set(json.load(open('data/voice2.json')))
 for f in glob.glob('in/**/audio/*.mp3',recursive=True):shutil.copy2(f,'audio/'+os.path.basename(f))
 for f in glob.glob('in/**/*.timing.json',recursive=True):
     for i,t in json.load(open(f)).items():
+        if 'alt' in t:
+            if os.path.exists(f'audio/{i}-alt.mp3') and i in T:T[i]['alt']=t['alt'];n+=1
+            continue
         if not os.path.exists(f'audio/{i}-v2.mp3'):continue
         keep={k:v for k,v in T.get(i,{}).items() if k=='song'};T[i]={**keep,**t};D.add(i);n+=1
 json.dump(T,open('data/timing.json','w'),ensure_ascii=False,separators=(',',':'));json.dump(sorted(D),open('data/voice2.json','w'))

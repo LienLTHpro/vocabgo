@@ -9,12 +9,14 @@ TEMPO={'L1':.84,'L2':.9,'L3':.96} if ZH else {'L1':.88,'L2':.93,'L3':.98}
 HAN=re.compile(r'[\u4e00-\u9fff]')
 if ZH:
     from pypinyin import lazy_pinyin
+ALT=FILT.startswith('alt:');FILT=FILT[4:] if ALT else FILT;TM=json.load(open(RT+'data/timing.json')) if ALT else {}
 jobs=[]
 for kind,pat in(('news','data/news/news-*.json'),('film','data/films/*.json'),('lesson','data/lessons/*.json')):
     for p in glob.glob(RT+pat):
         i=os.path.basename(p)[:-5]
-        if i in DONE:continue
+        if not ALT and i in DONE:continue
         L=json.load(open(p))
+        if ALT and (i not in DONE or 'heart' not in TM.get(i,{}) or 'alt' in TM[i] or L.get('strand')=='song'):continue
         F=FILT.split(',')
         if FILT!='all' and kind not in F and not (kind=='lesson' and L['level'] in F):continue
         if L.get('strand')=='song' and kind=='lesson':pass
@@ -55,6 +57,7 @@ def cast(L):
         o=(['girl'] if age in('child','young') else ['granny'] if age=='old' else [])+['woman','boss_f','nar_f','girl','granny'] if f else (['boy'] if age in('child','young') else ['grandpa'] if age=='old' else [])+['man','boss_m','nar_m','boy','grandpa']
         cm[s['id']]=next((v for v in o if v not in use),o[0]);use.add(cm[s['id']])
     return cm
+SFX='alt' if ALT else 'v2'
 os.makedirs('out/audio',exist_ok=True)
 for w,i,L in mine:
     if time.time()-T0>LIMIT:print('het gio, de lan sau');break
@@ -62,7 +65,9 @@ for w,i,L in mine:
         news=i.startswith('news-');multi=len({s.get('speaker') for p in L['parts'] for s in p['sentences']})>1;cm=cast(L);sg=L.get('strand')=='song';tp=TEMPO.get(L['level'],1)
         main='nar_m' if news and zlib.crc32(i.encode())%2 else 'nar_f'
         if news or not cm:cm={k:main for k in list(cm)+['N']}
-        key='cast' if multi else 'heart';out=[];pos=0;R={};px=[];sr=24000;low=[]
+        if ALT:
+            main='nar_f' if next(iter(cm.values()),main).startswith(('nar_m','man','boy','grandpa','boss_m')) else 'nar_m';cm={k:main for k in list(cm)+['N']}
+        key='alt' if ALT else 'cast' if multi else 'heart';out=[];pos=0;R={};px=[];sr=24000;low=[]
         def add(a,g):
             global pos
             s=pos/sr;out.append(a);pos+=len(a);e=pos/sr;z=np.zeros(int(sr*g),np.float32);out.append(z);pos+=len(z);return [round(s,3),round(e,3)]
@@ -71,10 +76,12 @@ for w,i,L in mine:
             for s in p['sentences']:
                 a,sr,q=one(cm.get(s.get('speaker'),main),s['en'],tp);S.append(add(a,.38 if multi else .42))
                 if q<.85:low.append([round(q,2),s['en']])
-            R[p['id']]={'file':f'audio/{i}-v2.mp3','spans':S}
-        for q in L.get('phrases',[]):
+            R[p['id']]={'file':f'audio/{i}-{SFX}.mp3','spans':S}
+        for q in [] if ALT else L.get('phrases',[]):
             for t in(q['w'],q.get('example') or q['w']):a,sr,_=one('nar_f',t if re.search(r'[.?!。？！]$',t) else t+('。' if ZH else '.'),.95);px.append(add(a,.35))
-        sf.write('t.wav',np.concatenate(out),sr);subprocess.run(['ffmpeg','-loglevel','error','-y','-i','t.wav','-ac','1','-b:a','64k',f'out/audio/{i}-v2.mp3'],check=True)
+        sf.write('t.wav',np.concatenate(out),sr);subprocess.run(['ffmpeg','-loglevel','error','-y','-i','t.wav','-ac','1','-b:a','64k',f'out/audio/{i}-{SFX}.mp3'],check=True)
+        G=lambda v:'m' if v.startswith(('nar_m','man','boy','grandpa','boss_m')) else 'f'
+        R['g']='x' if multi and not ALT else G(next(iter(cm.values()),main))
         o={key:R}
         if px:o['phx']={'file':f'audio/{i}-v2.mp3','spans':px}
         json.dump({i:o},open(f'out/{i}.timing.json','w'));print(i,'ok',round(pos/sr),'s, da chay',round((time.time()-T0)/60),'phut',low,flush=True)
