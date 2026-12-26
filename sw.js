@@ -1,18 +1,10 @@
 /* VocabGo Shadowing service worker (works under any sub-path, e.g. GitHub Pages /<repo>/).
    app shell + data: network-first, cache fallback · daily news: always network (no HTTP cache), cache only for offline
    images: cache-first · audio: recently played files cached whole (LRU), Range requests served from cache */
-const V = 'v9', SHELL = 'vg2-shell-' + V, MEDIA = 'vg2-media-' + V, AUDIO = 'vg2-audio-' + V, AUDIO_MAX = 40;
-const SHELL_FILES = ['./', 'index.html', 'app.css', 'onboard.css', 'app.js', 'icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
+const V = 'v12', SHELL = 'vg2-shell-' + V, MEDIA = 'vg2-media-' + V, AUDIO = 'vg2-audio-' + V, AUDIO_MAX = 40;
+const SHELL_FILES = ['./', 'index.html', 'app.css', 'onboard.css', 'hanzi.css', 'app.js', 'icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).catch(() => {})); self.skipWaiting(); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => ![SHELL, MEDIA, AUDIO].includes(k)).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
-const filling = new Set();
-async function fillAudio(url) {
-  if (filling.has(url)) return; filling.add(url);
-  try {
-    const r = await fetch(url, { cache: 'no-store' });
-    if (r.ok && r.status === 200) { const c = await caches.open(AUDIO); await c.put(url, r); const ks = await c.keys(); for (let i = 0; i < ks.length - AUDIO_MAX; i++) await c.delete(ks[i]); }
-  } catch (e) { } finally { filling.delete(url); }
-}
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => ![SHELL, MEDIA, AUDIO, 'vg2-asr'].includes(k)).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 async function rangeFrom(resp, range) {
   const buf = await resp.arrayBuffer(), size = buf.byteLength;
   const m = /bytes=(\d*)-(\d*)/.exec(range || '') || [];
@@ -34,12 +26,12 @@ self.addEventListener('fetch', e => {
     e.respondWith((async () => {
       const hit = await caches.open(AUDIO).then(c => c.match(key)).catch(() => null);
       if (hit) return req.headers.has('range') ? rangeFrom(hit, req.headers.get('range')) : hit;
-      e.waitUntil(fillAudio(key));
+      if (!req.headers.has('range')) { const r = await fetch(req); if (r.ok && r.status === 200) { const cp = r.clone(); e.waitUntil(caches.open(AUDIO).then(async c => { await c.put(key, cp); const ks = await c.keys(); for (let i = 0; i < ks.length - AUDIO_MAX; i++) await c.delete(ks[i]); }).catch(() => {})); } return r; }
       return fetch(req);
     })());
     return;
   }
-  if (req.headers.has('range')) return;
+  if (req.headers.has('range') || /\/asr\/.*\.(onnx|txt)$/.test(url.pathname)) return;
   if (/\/img\//.test(url.pathname) || /\/data\/img-bundle-\d+\.json$/.test(url.pathname)) {
     e.respondWith(caches.open(MEDIA).then(async c => { const hit = await c.match(req); if (hit) return hit; const r = await fetch(req); if (r.ok && r.status === 200) c.put(req, r.clone()); return r; }));
     return;
