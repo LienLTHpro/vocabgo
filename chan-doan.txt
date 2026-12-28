@@ -13,3 +13,24 @@ CHAN DOAN LICH "VocabGo ban tin hang ngay" - 2026-12-28, bat dau 01:24 UTC (08:2
     Quyen qua API GitHub: push=true, admin=true; nhanh main khong bat bao ve.
 
 (c) git config, tao nhanh chan-doan, commit: xem ket qua push ben duoi.
+    push lan 1: exit=0, 2 giay. Nguyen van:
+      remote: 
+      remote: Create a pull request for 'chan-doan' on GitHub by visiting:        
+      remote:      https://github.com/LienLTHpro/vocabgo/pull/new/chan-doan        
+      remote: 
+      To https://github.com/LienLTHpro/vocabgo
+       * [new branch]      chan-doan -> chan-doan
+
+DOI CHIEU
+    Lan chay lich hang ngay gan nhat: 2026-12-27 22:34:23 -> 22:35:10 UTC, tuc 47 giay, trang thai SUCCEEDED.
+    47 giay la qua ngan de viet 4 bai. Prompt cua lich ghi: khong gan duoc repo thi dung.
+    Tren main chua co commit "Tin ngay ..." nao cua lich; commit data/news moi nhat la 2026-12-26 03:15 UTC.
+    SUCCEEDED chi cho biet phien ket thuc, khong cho biet tin da duoc day.
+
+NHAN DINH (suy ra, chua doc duoc nhat ky cua phien 27/12)
+    Kha nang cao nhat: phien cua lich khong co tool add_repo nen dung ngay o buoc 1.
+    Khong phai do kho nang, o dia, quyen push hay bao ve nhanh, vi cac phan nay deu dat trong phien nay.
+    Chua ro: phien hang ngay co duoc gan san kho nhu phien nay hay khong.
+    Huong sua: gan san kho vocabgo vao lich, va doi buoc 1 thanh: neu thu muc lam viec da la kho vocabgo
+    (hoac git clone chay duoc) thi lam tiep, chi goi add_repo khi can va khi co tool.
+    Chua thu: push thang len main (theo yeu cau khong dung main).
