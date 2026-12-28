@@ -1,0 +1,15 @@
+CHAN DOAN LICH "VocabGo ban tin hang ngay" - 2026-12-28, bat dau 01:24 UTC (08:24 gio VN)
+
+(a) add_repo: KHONG LAM DUOC. Khong tim thay tool trong phien, nen khong goi duoc.
+    ToolSearch 3 lan: "select:mcp__claude-code-remote__add_repo" (kem list_repos), "add_repo repository attach",
+    "select:mcp__claude-code-remote__add_repo,mcp__Claude_Code_Remote__add_repo,add_repo".
+    Lan 1 va 2 chi tra ve tool khac, khong co add_repo. Lan cuoi, nguyen van: "No matching deferred tools found"
+    Cac tool Claude_Code_Remote co mat: create/update/delete/fire/list_trigger(s), send_later, subscribe/unsubscribe_pr_activity.
+    Rieng phien nay kho da duoc gan san luc khoi dong (thu muc lam viec la ban clone day du), nen (b), (c) van lam duoc.
+
+(b) git clone --depth 1 https://github.com/LienLTHpro/vocabgo : DUOC, exit=0, 20 giay, khong loi.
+    Dung luong ban clone 1.6G (gom .git). O dia: 252G, truoc clone con 59G, sau clone con 57G.
+    Khong can thu cach --filter=blob:none --sparse.
+    Quyen qua API GitHub: push=true, admin=true; nhanh main khong bat bao ve.
+
+(c) git config, tao nhanh chan-doan, commit: xem ket qua push ben duoi.
